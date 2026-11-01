@@ -1,0 +1,21 @@
+4180|uz|Untranslated caruncles
+4303|ru|Fornix column mistranslated
+4307|ru|Commissure mistaken for commissar
+4325|uz|Pelvic conjugate mistaken for compound
+4338|ru|Arterial cone phrase untranslated
+4341|ru|Ammon horn merely transliterated
+4362|ru|Fornix body untranslated
+4431|ru|Cerebral crus phrase corrupted
+4436|ru|Helical crus phrase untranslated
+4439|ru|Left bundle branch phrase corrupted
+4481|ru|Diagnostics noun rendered as adjective
+4493|uz|Untranslated ring finger
+4496|uz|Untranslated little
+4510|ru|Back noun rendered as backwards
+4518|uz|Arterial qualifier untranslated
+4598|uz|Untranslated extremity
+4658|ru|Inguinal falx mistaken for elk
+4668|ru|Fascia mistaken for chamfer
+4686|ru|Medial mistaken for middle thread
+4687|ru|Muscular fascicle mistaken for ligament
+4694|ru|Vestibular window mistaken for ventilation window

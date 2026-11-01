@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.medstudy.app.PolishLayoutTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-10-29T17:42:33" hostname="59f879db6c79" time="0.82">
+  <properties/>
+  <testcase name="compactRussianSettingsKeepAllChoicesAndReminderReachable" classname="com.medstudy.app.PolishLayoutTest" time="0.119"/>
+  <testcase name="tabletOnboardingStaysCenteredAndCanFinishAllSteps" classname="com.medstudy.app.PolishLayoutTest" time="0.159"/>
+  <testcase name="dictionarySearchRemainsAccessibleAfterScrollingResults" classname="com.medstudy.app.PolishLayoutTest" time="0.538"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

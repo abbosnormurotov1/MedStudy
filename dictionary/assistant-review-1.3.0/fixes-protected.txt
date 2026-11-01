@@ -1,0 +1,29 @@
+4012|uz|O‘qqa oid
+4069|uz|Katta dumba mushagining o‘tirg‘ich xaltasi
+4180|uz|Qizlik pardasining qoldiq so‘rg‘ichchalari
+4325|uz|Diagonal konyugata
+4493|uz|Nomsiz barmoq
+4496|uz|Oyoq jimjilog‘i
+4518|uz|Arterial yo‘l
+4598|uz|Tuxumdonning nay tomondagi uchi
+4716|uz|Yumaloq boylam yorig‘i
+4758|uz|Yurakning oval teshigi
+4761|uz|Ko‘ndalang teshik
+4893|uz|Ilmoqsimon suyak ilmoqchasi
+4958|uz|Burchak o‘ymasi
+4972|uz|Qovurg‘a o‘ymalari
+5106|uz|Ayrisimon boylam
+5119|uz|Qovurg‘a-ko‘ndalang o‘siq boylami
+5121|uz|Yuqori qovurg‘a-ko‘ndalang o‘siq boylami
+5152|uz|Qovurg‘a boshchasining nursimon boylami
+5183|uz|Venoz boylam
+5438|uz|Tirsak bo‘g‘imi mushagi
+5474|uz|Uchinchi kichik boldir mushagi
+5528|uz|Oyoq jimjilog‘ini qarama-qarshi qo‘yuvchi mushak
+5782|uz|Pulpoz yadro
+6010|uz|Umurtqa ravog‘ining oyoqchasi
+6103|uz|Anatomik holat
+6332|uz|Ichkariga aylanish
+6368|uz|Moyak to‘siqchalari
+6386|uz|Orqa chiqaruv sinuschalari
+6716|uz|Kvadrat do‘mboqcha

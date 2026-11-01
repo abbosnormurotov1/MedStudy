@@ -1,0 +1,6238 @@
+[
+  {
+    "latin": "organum visus",
+    "uz": "Ko‘rish a’zosi",
+    "providedMeanings": [
+      "Ko‘rish a’zosi"
+    ]
+  },
+  {
+    "latin": "bulbus oculi",
+    "uz": "Ko‘z olmasi",
+    "providedMeanings": [
+      "Ko‘z olmasi"
+    ]
+  },
+  {
+    "latin": "polus anterior bulbi",
+    "uz": "Ko‘z olmasining oldingi qutbi",
+    "providedMeanings": [
+      "Ko‘z olmasining oldingi qutbi"
+    ]
+  },
+  {
+    "latin": "polus posterior bulbi",
+    "uz": "Ko‘z olmasining orqa qutbi",
+    "providedMeanings": [
+      "Ko‘z olmasining orqa qutbi"
+    ]
+  },
+  {
+    "latin": "axis bulbi externus",
+    "uz": "Ko‘z olmasining tashqi o‘qi",
+    "providedMeanings": [
+      "Ko‘z olmasining tashqi o‘qi"
+    ]
+  },
+  {
+    "latin": "axis bulbi internus",
+    "uz": "Ko‘z olmasining ichki o‘qi",
+    "providedMeanings": [
+      "Ko‘z olmasining ichki o‘qi"
+    ]
+  },
+  {
+    "latin": "aequator bulbi",
+    "uz": "Ko‘z olmasi ekvatori",
+    "providedMeanings": [
+      "Ko‘z olmasi ekvatori"
+    ]
+  },
+  {
+    "latin": "meridiani bulbi",
+    "uz": "Ko‘z olmasi meridianlari",
+    "providedMeanings": [
+      "Ko‘z olmasi meridianlari"
+    ]
+  },
+  {
+    "latin": "tunica fibrosa bulbi",
+    "uz": "Ko‘z olmasining fibroz pardasi",
+    "providedMeanings": [
+      "Ko‘z olmasining fibroz pardasi"
+    ]
+  },
+  {
+    "latin": "tunica vasculosa bulbi",
+    "uz": "Ko‘z olmasining tomirli pardasi",
+    "providedMeanings": [
+      "Ko‘z olmasining tomirli pardasi"
+    ]
+  },
+  {
+    "latin": "tunica interna bulbi",
+    "uz": "Ko‘z olmasining ichki pardasi",
+    "providedMeanings": [
+      "Ko‘z olmasining ichki pardasi"
+    ]
+  },
+  {
+    "latin": "camera anterior bulbi",
+    "uz": "Ko‘z olmasining oldingi kamerasi",
+    "providedMeanings": [
+      "Ko‘z olmasining oldingi kamerasi"
+    ]
+  },
+  {
+    "latin": "camera posterior bulbi",
+    "uz": "Ko‘z olmasining orqa kamerasi",
+    "providedMeanings": [
+      "Ko‘z olmasining orqa kamerasi"
+    ]
+  },
+  {
+    "latin": "humor aquosus",
+    "uz": "Ko‘zning suvli suyuqligi; Suvli suyuqlik",
+    "providedMeanings": [
+      "Ko‘zning suvli suyuqligi",
+      "Suvli suyuqlik"
+    ]
+  },
+  {
+    "latin": "corpus vitreum",
+    "uz": "Shishasimon tana",
+    "providedMeanings": [
+      "Shishasimon tana"
+    ]
+  },
+  {
+    "latin": "sclera",
+    "uz": "Sklera, oqsil parda",
+    "providedMeanings": [
+      "Sklera, oqsil parda"
+    ]
+  },
+  {
+    "latin": "cornea",
+    "uz": "Shox parda",
+    "providedMeanings": [
+      "Shox parda"
+    ]
+  },
+  {
+    "latin": "limbus corneae",
+    "uz": "Shox parda chegarasi",
+    "providedMeanings": [
+      "Shox parda chegarasi"
+    ]
+  },
+  {
+    "latin": "sulcus sclerae externus",
+    "uz": "Skleraning tashqi egati",
+    "providedMeanings": [
+      "Skleraning tashqi egati"
+    ]
+  },
+  {
+    "latin": "sulcus sclerae internus",
+    "uz": "Skleraning ichki egati",
+    "providedMeanings": [
+      "Skleraning ichki egati"
+    ]
+  },
+  {
+    "latin": "lamina cribrosa sclerae",
+    "uz": "Skleraning g‘alvirsimon plastinkasi",
+    "providedMeanings": [
+      "Skleraning g‘alvirsimon plastinkasi"
+    ]
+  },
+  {
+    "latin": "epithelium corneae",
+    "uz": "Shox parda epiteliysi",
+    "providedMeanings": [
+      "Shox parda epiteliysi"
+    ]
+  },
+  {
+    "latin": "stroma corneae",
+    "uz": "Shox parda stromasi",
+    "providedMeanings": [
+      "Shox parda stromasi"
+    ]
+  },
+  {
+    "latin": "endothelium corneae",
+    "uz": "Shox parda endoteliysi",
+    "providedMeanings": [
+      "Shox parda endoteliysi"
+    ]
+  },
+  {
+    "latin": "membrana limitans anterior",
+    "uz": "Oldingi chegaralovchi membrana",
+    "providedMeanings": [
+      "Oldingi chegaralovchi membrana"
+    ]
+  },
+  {
+    "latin": "membrana limitans posterior",
+    "uz": "Orqa chegaralovchi membrana",
+    "providedMeanings": [
+      "Orqa chegaralovchi membrana"
+    ]
+  },
+  {
+    "latin": "choroidea",
+    "uz": "Tomirli pardaning xususiy qismi",
+    "providedMeanings": [
+      "Tomirli pardaning xususiy qismi"
+    ]
+  },
+  {
+    "latin": "corpus ciliare",
+    "uz": "Kipriksimon tana",
+    "providedMeanings": [
+      "Kipriksimon tana"
+    ]
+  },
+  {
+    "latin": "processus ciliares",
+    "uz": "Kipriksimon o‘simtalar",
+    "providedMeanings": [
+      "Kipriksimon o‘simtalar"
+    ]
+  },
+  {
+    "latin": "musculus ciliaris",
+    "uz": "Kipriksimon mushak",
+    "providedMeanings": [
+      "Kipriksimon mushak"
+    ]
+  },
+  {
+    "latin": "iris",
+    "uz": "Rangdor parda",
+    "providedMeanings": [
+      "Rangdor parda"
+    ]
+  },
+  {
+    "latin": "pupilla",
+    "uz": "Qorachiq",
+    "providedMeanings": [
+      "Qorachiq"
+    ]
+  },
+  {
+    "latin": "margo pupillaris",
+    "uz": "Qorachiq cheti",
+    "providedMeanings": [
+      "Qorachiq cheti"
+    ]
+  },
+  {
+    "latin": "margo ciliaris iridis",
+    "uz": "Rangdor pardaning kipriksimon cheti",
+    "providedMeanings": [
+      "Rangdor pardaning kipriksimon cheti"
+    ]
+  },
+  {
+    "latin": "stroma iridis",
+    "uz": "Rangdor parda stromasi",
+    "providedMeanings": [
+      "Rangdor parda stromasi"
+    ]
+  },
+  {
+    "latin": "musculus sphincter pupillae",
+    "uz": "Qorachiqni toraytiruvchi mushak",
+    "providedMeanings": [
+      "Qorachiqni toraytiruvchi mushak"
+    ]
+  },
+  {
+    "latin": "musculus dilatator pupillae",
+    "uz": "Qorachiqni kengaytiruvchi mushak",
+    "providedMeanings": [
+      "Qorachiqni kengaytiruvchi mushak"
+    ]
+  },
+  {
+    "latin": "ligamentum pectinatum iridis",
+    "uz": "Rangdor pardaning taroqsimon boylami",
+    "providedMeanings": [
+      "Rangdor pardaning taroqsimon boylami"
+    ]
+  },
+  {
+    "latin": "angulus iridocornealis",
+    "uz": "Rangdor parda va shox parda orasidagi burchak",
+    "providedMeanings": [
+      "Rangdor parda va shox parda orasidagi burchak"
+    ]
+  },
+  {
+    "latin": "spatia anguli iridocornealis",
+    "uz": "Iridokorneal burchak bo‘shliqlari",
+    "providedMeanings": [
+      "Iridokorneal burchak bo‘shliqlari"
+    ]
+  },
+  {
+    "latin": "retina",
+    "uz": "To‘r parda",
+    "providedMeanings": [
+      "To‘r parda"
+    ]
+  },
+  {
+    "latin": "pars optica retinae",
+    "uz": "To‘r pardaning ko‘ruv qismi",
+    "providedMeanings": [
+      "To‘r pardaning ko‘ruv qismi"
+    ]
+  },
+  {
+    "latin": "pars ciliaris retinae",
+    "uz": "To‘r pardaning kipriksimon qismi",
+    "providedMeanings": [
+      "To‘r pardaning kipriksimon qismi"
+    ]
+  },
+  {
+    "latin": "pars iridica retinae",
+    "uz": "To‘r pardaning rangdor parda qismi",
+    "providedMeanings": [
+      "To‘r pardaning rangdor parda qismi"
+    ]
+  },
+  {
+    "latin": "macula lutea",
+    "uz": "Sariq dog‘",
+    "providedMeanings": [
+      "Sariq dog‘"
+    ]
+  },
+  {
+    "latin": "fovea centralis",
+    "uz": "Markaziy chuqurcha",
+    "providedMeanings": [
+      "Markaziy chuqurcha"
+    ]
+  },
+  {
+    "latin": "discus nervi optici",
+    "uz": "Ko‘ruv nervi diski",
+    "providedMeanings": [
+      "Ko‘ruv nervi diski"
+    ]
+  },
+  {
+    "latin": "papilla nervi optici",
+    "uz": "Ko‘ruv nervi so‘rg‘ichi",
+    "providedMeanings": [
+      "Ko‘ruv nervi so‘rg‘ichi"
+    ]
+  },
+  {
+    "latin": "ora serrata",
+    "uz": "To‘r pardaning tishsimon chegarasi",
+    "providedMeanings": [
+      "To‘r pardaning tishsimon chegarasi"
+    ]
+  },
+  {
+    "latin": "stratum pigmentosum retinae",
+    "uz": "To‘r pardaning pigmentli qavati",
+    "providedMeanings": [
+      "To‘r pardaning pigmentli qavati"
+    ]
+  },
+  {
+    "latin": "stratum nervosum retinae",
+    "uz": "To‘r pardaning nerv qavati",
+    "providedMeanings": [
+      "To‘r pardaning nerv qavati"
+    ]
+  },
+  {
+    "latin": "cellulae photoreceptoriae",
+    "uz": "Fotoretseptor hujayralar",
+    "providedMeanings": [
+      "Fotoretseptor hujayralar"
+    ]
+  },
+  {
+    "latin": "bacilli retinae",
+    "uz": "To‘r parda tayoqchalari",
+    "providedMeanings": [
+      "To‘r parda tayoqchalari"
+    ]
+  },
+  {
+    "latin": "coni retinae",
+    "uz": "To‘r parda kolbachalari",
+    "providedMeanings": [
+      "To‘r parda kolbachalari"
+    ]
+  },
+  {
+    "latin": "cellulae ganglionares retinae",
+    "uz": "To‘r pardaning ganglioz hujayralari",
+    "providedMeanings": [
+      "To‘r pardaning ganglioz hujayralari"
+    ]
+  },
+  {
+    "latin": "lens crystallina",
+    "uz": "Ko‘z gavhari",
+    "providedMeanings": [
+      "Ko‘z gavhari"
+    ]
+  },
+  {
+    "latin": "capsula lentis",
+    "uz": "Gavhar kapsulasi",
+    "providedMeanings": [
+      "Gavhar kapsulasi"
+    ]
+  },
+  {
+    "latin": "cortex lentis",
+    "uz": "Gavharning po‘stloq qismi",
+    "providedMeanings": [
+      "Gavharning po‘stloq qismi"
+    ]
+  },
+  {
+    "latin": "nucleus lentis",
+    "uz": "Gavhar yadrosi",
+    "providedMeanings": [
+      "Gavhar yadrosi"
+    ]
+  },
+  {
+    "latin": "zonula ciliaris",
+    "uz": "Kipriksimon boylam",
+    "providedMeanings": [
+      "Kipriksimon boylam"
+    ]
+  },
+  {
+    "latin": "fibrae zonulares",
+    "uz": "Kipriksimon boylam tolalari",
+    "providedMeanings": [
+      "Kipriksimon boylam tolalari"
+    ]
+  },
+  {
+    "latin": "camera anterior oculi",
+    "uz": "Ko‘zning oldingi kamerasi",
+    "providedMeanings": [
+      "Ko‘zning oldingi kamerasi"
+    ]
+  },
+  {
+    "latin": "camera posterior oculi",
+    "uz": "Ko‘zning orqa kamerasi",
+    "providedMeanings": [
+      "Ko‘zning orqa kamerasi"
+    ]
+  },
+  {
+    "latin": "fossa hyaloidea",
+    "uz": "Shishasimon tanadagi gavhar chuqurchasi",
+    "providedMeanings": [
+      "Shishasimon tanadagi gavhar chuqurchasi"
+    ]
+  },
+  {
+    "latin": "membrana vitrea",
+    "uz": "Shishasimon tana membranasi",
+    "providedMeanings": [
+      "Shishasimon tana membranasi"
+    ]
+  },
+  {
+    "latin": "canaliculus ciliaris",
+    "uz": "Kipriksimon kanalcha",
+    "providedMeanings": [
+      "Kipriksimon kanalcha"
+    ]
+  },
+  {
+    "latin": "canalis hyaloideus",
+    "uz": "Shishasimon tana kanali",
+    "providedMeanings": [
+      "Shishasimon tana kanali"
+    ]
+  },
+  {
+    "latin": "axis opticus",
+    "uz": "Optik o‘q",
+    "providedMeanings": [
+      "Optik o‘q"
+    ]
+  },
+  {
+    "latin": "musculus rectus superior",
+    "uz": "Yuqori to‘g‘ri mushak",
+    "providedMeanings": [
+      "Yuqori to‘g‘ri mushak"
+    ]
+  },
+  {
+    "latin": "musculus rectus inferior",
+    "uz": "Pastki to‘g‘ri mushak",
+    "providedMeanings": [
+      "Pastki to‘g‘ri mushak"
+    ]
+  },
+  {
+    "latin": "musculus rectus medialis",
+    "uz": "Ichki to‘g‘ri mushak",
+    "providedMeanings": [
+      "Ichki to‘g‘ri mushak"
+    ]
+  },
+  {
+    "latin": "musculus rectus lateralis",
+    "uz": "Tashqi to‘g‘ri mushak",
+    "providedMeanings": [
+      "Tashqi to‘g‘ri mushak"
+    ]
+  },
+  {
+    "latin": "musculus obliquus superior",
+    "uz": "Yuqori qiyshiq mushak",
+    "providedMeanings": [
+      "Yuqori qiyshiq mushak"
+    ]
+  },
+  {
+    "latin": "musculus obliquus inferior",
+    "uz": "Pastki qiyshiq mushak",
+    "providedMeanings": [
+      "Pastki qiyshiq mushak"
+    ]
+  },
+  {
+    "latin": "musculus levator palpebrae superioris",
+    "uz": "Yuqori qovoqni ko‘taruvchi mushak",
+    "providedMeanings": [
+      "Yuqori qovoqni ko‘taruvchi mushak"
+    ]
+  },
+  {
+    "latin": "trochlea musculi obliqui superioris",
+    "uz": "Yuqori qiyshiq mushak g‘altagi",
+    "providedMeanings": [
+      "Yuqori qiyshiq mushak g‘altagi"
+    ]
+  },
+  {
+    "latin": "anulus tendineus communis",
+    "uz": "Umumiy pay halqasi",
+    "providedMeanings": [
+      "Umumiy pay halqasi"
+    ]
+  },
+  {
+    "latin": "fascia bulbi",
+    "uz": "Ko‘z olmasi fassiyasi",
+    "providedMeanings": [
+      "Ko‘z olmasi fassiyasi"
+    ]
+  },
+  {
+    "latin": "organa oculi accessoria",
+    "uz": "Ko‘zning yordamchi a’zolari",
+    "providedMeanings": [
+      "Ko‘zning yordamchi a’zolari"
+    ]
+  },
+  {
+    "latin": "palpebra superior",
+    "uz": "Yuqori qovoq",
+    "providedMeanings": [
+      "Yuqori qovoq"
+    ]
+  },
+  {
+    "latin": "palpebra inferior",
+    "uz": "Pastki qovoq",
+    "providedMeanings": [
+      "Pastki qovoq"
+    ]
+  },
+  {
+    "latin": "rima palpebrarum",
+    "uz": "Qovoqlar orasidagi yoriq",
+    "providedMeanings": [
+      "Qovoqlar orasidagi yoriq"
+    ]
+  },
+  {
+    "latin": "angulus oculi medialis",
+    "uz": "Ko‘zning ichki burchagi",
+    "providedMeanings": [
+      "Ko‘zning ichki burchagi"
+    ]
+  },
+  {
+    "latin": "angulus oculi lateralis",
+    "uz": "Ko‘zning tashqi burchagi",
+    "providedMeanings": [
+      "Ko‘zning tashqi burchagi"
+    ]
+  },
+  {
+    "latin": "cilia",
+    "uz": "Kipriklar",
+    "providedMeanings": [
+      "Kipriklar"
+    ]
+  },
+  {
+    "latin": "tarsus superior",
+    "uz": "Yuqori qovoqning fibroz plastinkasi",
+    "providedMeanings": [
+      "Yuqori qovoqning fibroz plastinkasi"
+    ]
+  },
+  {
+    "latin": "tarsus inferior",
+    "uz": "Pastki qovoqning fibroz plastinkasi",
+    "providedMeanings": [
+      "Pastki qovoqning fibroz plastinkasi"
+    ]
+  },
+  {
+    "latin": "glandulae tarsales",
+    "uz": "Qovoqning tarsal bezlari; Qovoqdagi tarsal bezlar",
+    "providedMeanings": [
+      "Qovoqning tarsal bezlari",
+      "Qovoqdagi tarsal bezlar"
+    ]
+  },
+  {
+    "latin": "conjunctiva",
+    "uz": "Konyunktiva",
+    "providedMeanings": [
+      "Konyunktiva"
+    ]
+  },
+  {
+    "latin": "conjunctiva palpebrarum",
+    "uz": "Qovoq konyunktivasi",
+    "providedMeanings": [
+      "Qovoq konyunktivasi"
+    ]
+  },
+  {
+    "latin": "conjunctiva bulbi",
+    "uz": "Ko‘z olmasi konyunktivasi",
+    "providedMeanings": [
+      "Ko‘z olmasi konyunktivasi"
+    ]
+  },
+  {
+    "latin": "fornix conjunctivae superior",
+    "uz": "Konyunktivaning yuqori gumbazi",
+    "providedMeanings": [
+      "Konyunktivaning yuqori gumbazi"
+    ]
+  },
+  {
+    "latin": "fornix conjunctivae inferior",
+    "uz": "Konyunktivaning pastki gumbazi",
+    "providedMeanings": [
+      "Konyunktivaning pastki gumbazi"
+    ]
+  },
+  {
+    "latin": "glandula lacrimalis",
+    "uz": "Ko‘z yoshi bezi",
+    "providedMeanings": [
+      "Ko‘z yoshi bezi"
+    ]
+  },
+  {
+    "latin": "ductus excretorii glandulae lacrimalis",
+    "uz": "Ko‘z yoshi bezining chiqaruv yo‘llari",
+    "providedMeanings": [
+      "Ko‘z yoshi bezining chiqaruv yo‘llari"
+    ]
+  },
+  {
+    "latin": "punctum lacrimale",
+    "uz": "Ko‘z yoshi nuqtasi",
+    "providedMeanings": [
+      "Ko‘z yoshi nuqtasi"
+    ]
+  },
+  {
+    "latin": "canaliculus lacrimalis",
+    "uz": "Ko‘z yoshi kanalchasi",
+    "providedMeanings": [
+      "Ko‘z yoshi kanalchasi"
+    ]
+  },
+  {
+    "latin": "saccus lacrimalis",
+    "uz": "Ko‘z yoshi xaltachasi",
+    "providedMeanings": [
+      "Ko‘z yoshi xaltachasi"
+    ]
+  },
+  {
+    "latin": "organum vestibulocochleare",
+    "uz": "Eshitish va muvozanat a’zosi",
+    "providedMeanings": [
+      "Eshitish va muvozanat a’zosi"
+    ]
+  },
+  {
+    "latin": "auris externa",
+    "uz": "Tashqi quloq",
+    "providedMeanings": [
+      "Tashqi quloq"
+    ]
+  },
+  {
+    "latin": "auricula",
+    "uz": "Quloq suprasi",
+    "providedMeanings": [
+      "Quloq suprasi"
+    ]
+  },
+  {
+    "latin": "helix",
+    "uz": "Quloq suprasining tashqi burmasi",
+    "providedMeanings": [
+      "Quloq suprasining tashqi burmasi"
+    ]
+  },
+  {
+    "latin": "crus helicis",
+    "uz": "Burmaning oyoqchasi",
+    "providedMeanings": [
+      "Burmaning oyoqchasi"
+    ]
+  },
+  {
+    "latin": "antihelix",
+    "uz": "Quloq suprasining ichki burmasi",
+    "providedMeanings": [
+      "Quloq suprasining ichki burmasi"
+    ]
+  },
+  {
+    "latin": "fossa triangularis",
+    "uz": "Uchburchak chuqurcha",
+    "providedMeanings": [
+      "Uchburchak chuqurcha"
+    ]
+  },
+  {
+    "latin": "scapha",
+    "uz": "Quloq burmalari orasidagi qayiqsimon chuqurcha",
+    "providedMeanings": [
+      "Quloq burmalari orasidagi qayiqsimon chuqurcha"
+    ]
+  },
+  {
+    "latin": "concha auriculae",
+    "uz": "Quloq suprasi kosachasi",
+    "providedMeanings": [
+      "Quloq suprasi kosachasi"
+    ]
+  },
+  {
+    "latin": "tragus",
+    "uz": "Quloq suprasining oldingi tog‘ay bo‘rtig‘i",
+    "providedMeanings": [
+      "Quloq suprasining oldingi tog‘ay bo‘rtig‘i"
+    ]
+  },
+  {
+    "latin": "antitragus",
+    "uz": "Tragus qarshisidagi bo‘rtik",
+    "providedMeanings": [
+      "Tragus qarshisidagi bo‘rtik"
+    ]
+  },
+  {
+    "latin": "lobulus auriculae",
+    "uz": "Quloq yumshog‘i",
+    "providedMeanings": [
+      "Quloq yumshog‘i"
+    ]
+  },
+  {
+    "latin": "meatus acusticus externus",
+    "uz": "Tashqi eshituv yo‘li",
+    "providedMeanings": [
+      "Tashqi eshituv yo‘li"
+    ]
+  },
+  {
+    "latin": "porus acusticus externus",
+    "uz": "Tashqi eshituv yo‘lining teshigi",
+    "providedMeanings": [
+      "Tashqi eshituv yo‘lining teshigi"
+    ]
+  },
+  {
+    "latin": "cartilago auriculae",
+    "uz": "Quloq suprasi tog‘ayi",
+    "providedMeanings": [
+      "Quloq suprasi tog‘ayi"
+    ]
+  },
+  {
+    "latin": "membrana tympanica",
+    "uz": "Nog‘ora parda",
+    "providedMeanings": [
+      "Nog‘ora parda"
+    ]
+  },
+  {
+    "latin": "pars tensa membranae tympanicae",
+    "uz": "Nog‘ora pardaning tarang qismi",
+    "providedMeanings": [
+      "Nog‘ora pardaning tarang qismi"
+    ]
+  },
+  {
+    "latin": "pars flaccida membranae tympanicae",
+    "uz": "Nog‘ora pardaning bo‘sh qismi",
+    "providedMeanings": [
+      "Nog‘ora pardaning bo‘sh qismi"
+    ]
+  },
+  {
+    "latin": "umbo membranae tympanicae",
+    "uz": "Nog‘ora pardaning markaziy botiqligi",
+    "providedMeanings": [
+      "Nog‘ora pardaning markaziy botiqligi"
+    ]
+  },
+  {
+    "latin": "annulus fibrocartilagineus",
+    "uz": "Fibroz-tog‘ay halqasi",
+    "providedMeanings": [
+      "Fibroz-tog‘ay halqasi"
+    ]
+  },
+  {
+    "latin": "auris media",
+    "uz": "O‘rta quloq",
+    "providedMeanings": [
+      "O‘rta quloq"
+    ]
+  },
+  {
+    "latin": "cavitas tympani",
+    "uz": "Nog‘ora bo‘shlig‘i",
+    "providedMeanings": [
+      "Nog‘ora bo‘shlig‘i"
+    ]
+  },
+  {
+    "latin": "paries tegmentalis",
+    "uz": "Nog‘ora bo‘shlig‘ining yuqori devori",
+    "providedMeanings": [
+      "Nog‘ora bo‘shlig‘ining yuqori devori"
+    ]
+  },
+  {
+    "latin": "paries jugularis",
+    "uz": "Pastki, bo‘yinturuq venasi tomondagi devor",
+    "providedMeanings": [
+      "Pastki, bo‘yinturuq venasi tomondagi devor"
+    ]
+  },
+  {
+    "latin": "paries membranaceus",
+    "uz": "Nog‘ora parda devori",
+    "providedMeanings": [
+      "Nog‘ora parda devori"
+    ]
+  },
+  {
+    "latin": "paries labyrinthicus",
+    "uz": "Labirint tomondagi devor",
+    "providedMeanings": [
+      "Labirint tomondagi devor"
+    ]
+  },
+  {
+    "latin": "paries mastoideus",
+    "uz": "So‘rg‘ichsimon o‘simta tomondagi devor",
+    "providedMeanings": [
+      "So‘rg‘ichsimon o‘simta tomondagi devor"
+    ]
+  },
+  {
+    "latin": "paries caroticus",
+    "uz": "Uyqu arteriyasi tomondagi devor",
+    "providedMeanings": [
+      "Uyqu arteriyasi tomondagi devor"
+    ]
+  },
+  {
+    "latin": "ossicula auditus",
+    "uz": "Eshitish suyakchalari",
+    "providedMeanings": [
+      "Eshitish suyakchalari"
+    ]
+  },
+  {
+    "latin": "malleus",
+    "uz": "Bolg‘acha",
+    "providedMeanings": [
+      "Bolg‘acha"
+    ]
+  },
+  {
+    "latin": "caput mallei",
+    "uz": "Bolg‘acha boshi",
+    "providedMeanings": [
+      "Bolg‘acha boshi"
+    ]
+  },
+  {
+    "latin": "manubrium mallei",
+    "uz": "Bolg‘acha dastasi",
+    "providedMeanings": [
+      "Bolg‘acha dastasi"
+    ]
+  },
+  {
+    "latin": "incus",
+    "uz": "Sandon",
+    "providedMeanings": [
+      "Sandon"
+    ]
+  },
+  {
+    "latin": "corpus incudis",
+    "uz": "Sandon tanasi",
+    "providedMeanings": [
+      "Sandon tanasi"
+    ]
+  },
+  {
+    "latin": "crus longum incudis",
+    "uz": "Sandonning uzun oyoqchasi",
+    "providedMeanings": [
+      "Sandonning uzun oyoqchasi"
+    ]
+  },
+  {
+    "latin": "crus breve incudis",
+    "uz": "Sandonning kalta oyoqchasi",
+    "providedMeanings": [
+      "Sandonning kalta oyoqchasi"
+    ]
+  },
+  {
+    "latin": "stapes",
+    "uz": "Uzangi",
+    "providedMeanings": [
+      "Uzangi"
+    ]
+  },
+  {
+    "latin": "caput stapedis",
+    "uz": "Uzangi boshi",
+    "providedMeanings": [
+      "Uzangi boshi"
+    ]
+  },
+  {
+    "latin": "basis stapedis",
+    "uz": "Uzangi asosi",
+    "providedMeanings": [
+      "Uzangi asosi"
+    ]
+  },
+  {
+    "latin": "fenestra vestibuli",
+    "uz": "Daxliz oynasi",
+    "providedMeanings": [
+      "Daxliz oynasi"
+    ]
+  },
+  {
+    "latin": "fenestra cochleae",
+    "uz": "Chig‘anoq oynasi",
+    "providedMeanings": [
+      "Chig‘anoq oynasi"
+    ]
+  },
+  {
+    "latin": "musculus tensor tympani",
+    "uz": "Nog‘ora pardani taranglovchi mushak",
+    "providedMeanings": [
+      "Nog‘ora pardani taranglovchi mushak"
+    ]
+  },
+  {
+    "latin": "musculus stapedius",
+    "uz": "Uzangi mushagi",
+    "providedMeanings": [
+      "Uzangi mushagi"
+    ]
+  },
+  {
+    "latin": "tuba auditiva",
+    "uz": "Eshituv nayi",
+    "providedMeanings": [
+      "Eshituv nayi"
+    ]
+  },
+  {
+    "latin": "ostium tympanicum tubae auditivae",
+    "uz": "Eshituv nayining nog‘ora bo‘shlig‘iga ochiladigan teshigi",
+    "providedMeanings": [
+      "Eshituv nayining nog‘ora bo‘shlig‘iga ochiladigan teshigi"
+    ]
+  },
+  {
+    "latin": "ostium pharyngeum tubae auditivae",
+    "uz": "Eshituv nayining halqumga ochiladigan teshigi",
+    "providedMeanings": [
+      "Eshituv nayining halqumga ochiladigan teshigi"
+    ]
+  },
+  {
+    "latin": "antrum mastoideum",
+    "uz": "So‘rg‘ichsimon g‘or",
+    "providedMeanings": [
+      "So‘rg‘ichsimon g‘or"
+    ]
+  },
+  {
+    "latin": "cellulae mastoideae",
+    "uz": "So‘rg‘ichsimon katakchalar",
+    "providedMeanings": [
+      "So‘rg‘ichsimon katakchalar"
+    ]
+  },
+  {
+    "latin": "promontorium",
+    "uz": "Nog‘ora bo‘shlig‘ining ichki devoridagi bo‘rtma",
+    "providedMeanings": [
+      "Nog‘ora bo‘shlig‘ining ichki devoridagi bo‘rtma"
+    ]
+  },
+  {
+    "latin": "eminentia pyramidalis",
+    "uz": "Piramidasimon bo‘rtma",
+    "providedMeanings": [
+      "Piramidasimon bo‘rtma"
+    ]
+  },
+  {
+    "latin": "auris interna",
+    "uz": "Ichki quloq",
+    "providedMeanings": [
+      "Ichki quloq"
+    ]
+  },
+  {
+    "latin": "labyrinthus osseus",
+    "uz": "Suyak labirint",
+    "providedMeanings": [
+      "Suyak labirint"
+    ]
+  },
+  {
+    "latin": "labyrinthus membranaceus",
+    "uz": "Pardali labirint",
+    "providedMeanings": [
+      "Pardali labirint"
+    ]
+  },
+  {
+    "latin": "vestibulum labyrinthi",
+    "uz": "Labirint dahlizi",
+    "providedMeanings": [
+      "Labirint dahlizi"
+    ]
+  },
+  {
+    "latin": "canales semicirculares",
+    "uz": "Yarim doira kanallari",
+    "providedMeanings": [
+      "Yarim doira kanallari"
+    ]
+  },
+  {
+    "latin": "canalis semicircularis anterior",
+    "uz": "Oldingi yarim doira kanali",
+    "providedMeanings": [
+      "Oldingi yarim doira kanali"
+    ]
+  },
+  {
+    "latin": "canalis semicircularis posterior",
+    "uz": "Orqa yarim doira kanali",
+    "providedMeanings": [
+      "Orqa yarim doira kanali"
+    ]
+  },
+  {
+    "latin": "canalis semicircularis lateralis",
+    "uz": "Yon yarim doira kanali",
+    "providedMeanings": [
+      "Yon yarim doira kanali"
+    ]
+  },
+  {
+    "latin": "ampulla ossea",
+    "uz": "Suyak ampulasi",
+    "providedMeanings": [
+      "Suyak ampulasi"
+    ]
+  },
+  {
+    "latin": "cochlea",
+    "uz": "Chig‘anoq",
+    "providedMeanings": [
+      "Chig‘anoq"
+    ]
+  },
+  {
+    "latin": "modiolus cochleae",
+    "uz": "Chig‘anoq o‘qi",
+    "providedMeanings": [
+      "Chig‘anoq o‘qi"
+    ]
+  },
+  {
+    "latin": "lamina spiralis ossea",
+    "uz": "Suyak spiral plastinkasi",
+    "providedMeanings": [
+      "Suyak spiral plastinkasi"
+    ]
+  },
+  {
+    "latin": "canalis spiralis cochleae",
+    "uz": "Chig‘anoqning spiral kanali",
+    "providedMeanings": [
+      "Chig‘anoqning spiral kanali"
+    ]
+  },
+  {
+    "latin": "scala vestibuli",
+    "uz": "Daxliz narvoni",
+    "providedMeanings": [
+      "Daxliz narvoni"
+    ]
+  },
+  {
+    "latin": "scala tympani",
+    "uz": "Nog‘ora narvoni",
+    "providedMeanings": [
+      "Nog‘ora narvoni"
+    ]
+  },
+  {
+    "latin": "ductus cochlearis",
+    "uz": "Chig‘anoq yo‘li",
+    "providedMeanings": [
+      "Chig‘anoq yo‘li"
+    ]
+  },
+  {
+    "latin": "helicotrema",
+    "uz": "Chig‘anoq cho‘qqisidagi ikki narvonni tutashtiruvchi teshik",
+    "providedMeanings": [
+      "Chig‘anoq cho‘qqisidagi ikki narvonni tutashtiruvchi teshik"
+    ]
+  },
+  {
+    "latin": "apex cochleae",
+    "uz": "Chig‘anoq cho‘qqisi",
+    "providedMeanings": [
+      "Chig‘anoq cho‘qqisi"
+    ]
+  },
+  {
+    "latin": "basis cochleae",
+    "uz": "Chig‘anoq asosi",
+    "providedMeanings": [
+      "Chig‘anoq asosi"
+    ]
+  },
+  {
+    "latin": "macula utriculi",
+    "uz": "Utrikulusning sezuvchi dog‘i",
+    "providedMeanings": [
+      "Utrikulusning sezuvchi dog‘i"
+    ]
+  },
+  {
+    "latin": "macula sacculi",
+    "uz": "Sakulusning sezuvchi dog‘i",
+    "providedMeanings": [
+      "Sakulusning sezuvchi dog‘i"
+    ]
+  },
+  {
+    "latin": "utriculus",
+    "uz": "Bachadoncha",
+    "providedMeanings": [
+      "Bachadoncha"
+    ]
+  },
+  {
+    "latin": "sacculus",
+    "uz": "Xaltacha",
+    "providedMeanings": [
+      "Xaltacha"
+    ]
+  },
+  {
+    "latin": "ductus semicirculares",
+    "uz": "Pardali yarim doira yo‘llari",
+    "providedMeanings": [
+      "Pardali yarim doira yo‘llari"
+    ]
+  },
+  {
+    "latin": "crista ampullaris",
+    "uz": "Ampulaning sezuvchi qirrasi",
+    "providedMeanings": [
+      "Ampulaning sezuvchi qirrasi"
+    ]
+  },
+  {
+    "latin": "organum spirale",
+    "uz": "Spiral a’zo, Korti a’zosi",
+    "providedMeanings": [
+      "Spiral a’zo, Korti a’zosi"
+    ]
+  },
+  {
+    "latin": "membrana basilaris",
+    "uz": "Bazilyar parda",
+    "providedMeanings": [
+      "Bazilyar parda"
+    ]
+  },
+  {
+    "latin": "membrana tectoria",
+    "uz": "Qoplovchi parda",
+    "providedMeanings": [
+      "Qoplovchi parda"
+    ]
+  },
+  {
+    "latin": "cellulae pilosae",
+    "uz": "Tukli sezuvchi hujayralar",
+    "providedMeanings": [
+      "Tukli sezuvchi hujayralar"
+    ]
+  },
+  {
+    "latin": "cellulae ciliatae internae",
+    "uz": "Ichki tukli hujayralar",
+    "providedMeanings": [
+      "Ichki tukli hujayralar"
+    ]
+  },
+  {
+    "latin": "cellulae ciliatae externae",
+    "uz": "Tashqi tukli hujayralar",
+    "providedMeanings": [
+      "Tashqi tukli hujayralar"
+    ]
+  },
+  {
+    "latin": "cellulae sustentaculares",
+    "uz": "Tayanch hujayralar",
+    "providedMeanings": [
+      "Tayanch hujayralar"
+    ]
+  },
+  {
+    "latin": "ganglion spirale cochleae",
+    "uz": "Chig‘anoqning spiral gangliysi",
+    "providedMeanings": [
+      "Chig‘anoqning spiral gangliysi"
+    ]
+  },
+  {
+    "latin": "ganglion vestibulare",
+    "uz": "Vestibulyar gangliy",
+    "providedMeanings": [
+      "Vestibulyar gangliy"
+    ]
+  },
+  {
+    "latin": "nervus vestibulocochlearis",
+    "uz": "Eshitish va muvozanat nervi",
+    "providedMeanings": [
+      "Eshitish va muvozanat nervi"
+    ]
+  },
+  {
+    "latin": "pars cochlearis nervi vestibulocochlearis",
+    "uz": "Eshituv nervi qismi",
+    "providedMeanings": [
+      "Eshituv nervi qismi"
+    ]
+  },
+  {
+    "latin": "pars vestibularis nervi vestibulocochlearis",
+    "uz": "Vestibulyar nerv qismi",
+    "providedMeanings": [
+      "Vestibulyar nerv qismi"
+    ]
+  },
+  {
+    "latin": "nervus ampullaris anterior",
+    "uz": "Oldingi ampulyar nerv",
+    "providedMeanings": [
+      "Oldingi ampulyar nerv"
+    ]
+  },
+  {
+    "latin": "nervus ampullaris lateralis",
+    "uz": "Yon ampulyar nerv",
+    "providedMeanings": [
+      "Yon ampulyar nerv"
+    ]
+  },
+  {
+    "latin": "nervus ampullaris posterior",
+    "uz": "Orqa ampulyar nerv",
+    "providedMeanings": [
+      "Orqa ampulyar nerv"
+    ]
+  },
+  {
+    "latin": "porus acusticus internus",
+    "uz": "Ichki eshituv yo‘li teshigi",
+    "providedMeanings": [
+      "Ichki eshituv yo‘li teshigi"
+    ]
+  },
+  {
+    "latin": "meatus acusticus internus",
+    "uz": "Ichki eshituv yo‘li",
+    "providedMeanings": [
+      "Ichki eshituv yo‘li"
+    ]
+  },
+  {
+    "latin": "aqueductus vestibuli",
+    "uz": "Daxliz suv yo‘li",
+    "providedMeanings": [
+      "Daxliz suv yo‘li"
+    ]
+  },
+  {
+    "latin": "aqueductus cochleae",
+    "uz": "Chig‘anoq suv yo‘li",
+    "providedMeanings": [
+      "Chig‘anoq suv yo‘li"
+    ]
+  },
+  {
+    "latin": "ductus endolymphaticus",
+    "uz": "Endolimfa yo‘li",
+    "providedMeanings": [
+      "Endolimfa yo‘li"
+    ]
+  },
+  {
+    "latin": "saccus endolymphaticus",
+    "uz": "Endolimfa xaltachasi",
+    "providedMeanings": [
+      "Endolimfa xaltachasi"
+    ]
+  },
+  {
+    "latin": "perilympha",
+    "uz": "Perilimfa",
+    "providedMeanings": [
+      "Perilimfa"
+    ]
+  },
+  {
+    "latin": "endolympha",
+    "uz": "Endolimfa",
+    "providedMeanings": [
+      "Endolimfa"
+    ]
+  },
+  {
+    "latin": "recessus epitympanicus",
+    "uz": "Nog‘ora bo‘shlig‘ining yuqori chuqurchasi",
+    "providedMeanings": [
+      "Nog‘ora bo‘shlig‘ining yuqori chuqurchasi"
+    ]
+  },
+  {
+    "latin": "tegmen tympani",
+    "uz": "Nog‘ora bo‘shlig‘ining tom qismi",
+    "providedMeanings": [
+      "Nog‘ora bo‘shlig‘ining tom qismi"
+    ]
+  },
+  {
+    "latin": "integumentum commune",
+    "uz": "Tashqi qoplamlar tizimi",
+    "providedMeanings": [
+      "Tashqi qoplamlar tizimi"
+    ]
+  },
+  {
+    "latin": "cutis",
+    "uz": "Teri",
+    "providedMeanings": [
+      "Teri"
+    ]
+  },
+  {
+    "latin": "epidermis",
+    "uz": "Terining ustki qavati",
+    "providedMeanings": [
+      "Terining ustki qavati"
+    ]
+  },
+  {
+    "latin": "dermis",
+    "uz": "Terining xususiy qavati",
+    "providedMeanings": [
+      "Terining xususiy qavati"
+    ]
+  },
+  {
+    "latin": "hypodermis",
+    "uz": "Teri osti qavati",
+    "providedMeanings": [
+      "Teri osti qavati"
+    ]
+  },
+  {
+    "latin": "stratum corneum",
+    "uz": "Muguz qavat",
+    "providedMeanings": [
+      "Muguz qavat"
+    ]
+  },
+  {
+    "latin": "stratum lucidum",
+    "uz": "Yaltiroq qavat",
+    "providedMeanings": [
+      "Yaltiroq qavat"
+    ]
+  },
+  {
+    "latin": "stratum granulosum",
+    "uz": "Donador qavat",
+    "providedMeanings": [
+      "Donador qavat"
+    ]
+  },
+  {
+    "latin": "stratum spinosum",
+    "uz": "Tikanaksimon qavat",
+    "providedMeanings": [
+      "Tikanaksimon qavat"
+    ]
+  },
+  {
+    "latin": "stratum basale",
+    "uz": "Bazal qavat",
+    "providedMeanings": [
+      "Bazal qavat"
+    ]
+  },
+  {
+    "latin": "papillae dermales",
+    "uz": "Dermal so‘rg‘ichlar",
+    "providedMeanings": [
+      "Dermal so‘rg‘ichlar"
+    ]
+  },
+  {
+    "latin": "papillae epidermales",
+    "uz": "Epidermal o‘simtalar",
+    "providedMeanings": [
+      "Epidermal o‘simtalar"
+    ]
+  },
+  {
+    "latin": "stratum papillare dermidis",
+    "uz": "Dermisning so‘rg‘ichli qavati",
+    "providedMeanings": [
+      "Dermisning so‘rg‘ichli qavati"
+    ]
+  },
+  {
+    "latin": "stratum reticulare dermidis",
+    "uz": "Dermisning to‘rsimon qavati",
+    "providedMeanings": [
+      "Dermisning to‘rsimon qavati"
+    ]
+  },
+  {
+    "latin": "tela subcutanea",
+    "uz": "Teri osti to‘qimasi",
+    "providedMeanings": [
+      "Teri osti to‘qimasi"
+    ]
+  },
+  {
+    "latin": "panniculus adiposus",
+    "uz": "Teri osti yog‘ qavati",
+    "providedMeanings": [
+      "Teri osti yog‘ qavati"
+    ]
+  },
+  {
+    "latin": "pori cutanei",
+    "uz": "Teri teshikchalari",
+    "providedMeanings": [
+      "Teri teshikchalari"
+    ]
+  },
+  {
+    "latin": "sulci cutis",
+    "uz": "Teri egatlari",
+    "providedMeanings": [
+      "Teri egatlari"
+    ]
+  },
+  {
+    "latin": "cristae cutis",
+    "uz": "Teri qirralari",
+    "providedMeanings": [
+      "Teri qirralari"
+    ]
+  },
+  {
+    "latin": "pigmentum cutaneum",
+    "uz": "Teri pigmenti",
+    "providedMeanings": [
+      "Teri pigmenti"
+    ]
+  },
+  {
+    "latin": "pilus",
+    "uz": "Soch",
+    "providedMeanings": [
+      "Soch"
+    ]
+  },
+  {
+    "latin": "scapus pili",
+    "uz": "Soch tanasi",
+    "providedMeanings": [
+      "Soch tanasi"
+    ]
+  },
+  {
+    "latin": "radix pili",
+    "uz": "Soch ildizi",
+    "providedMeanings": [
+      "Soch ildizi"
+    ]
+  },
+  {
+    "latin": "bulbus pili",
+    "uz": "Soch piyozchasi",
+    "providedMeanings": [
+      "Soch piyozchasi"
+    ]
+  },
+  {
+    "latin": "folliculus pili",
+    "uz": "Soch follikulasi",
+    "providedMeanings": [
+      "Soch follikulasi"
+    ]
+  },
+  {
+    "latin": "papilla pili",
+    "uz": "Soch so‘rg‘ichi",
+    "providedMeanings": [
+      "Soch so‘rg‘ichi"
+    ]
+  },
+  {
+    "latin": "matrix pili",
+    "uz": "Soch matriksi",
+    "providedMeanings": [
+      "Soch matriksi"
+    ]
+  },
+  {
+    "latin": "cortex pili",
+    "uz": "Soch po‘stloq qavati",
+    "providedMeanings": [
+      "Soch po‘stloq qavati"
+    ]
+  },
+  {
+    "latin": "cuticula pili",
+    "uz": "Sochning tashqi qavati",
+    "providedMeanings": [
+      "Sochning tashqi qavati"
+    ]
+  },
+  {
+    "latin": "medulla pili",
+    "uz": "Soch mag‘iz qavati",
+    "providedMeanings": [
+      "Soch mag‘iz qavati"
+    ]
+  },
+  {
+    "latin": "musculus arrector pili",
+    "uz": "Sochni tiklovchi mushak",
+    "providedMeanings": [
+      "Sochni tiklovchi mushak"
+    ]
+  },
+  {
+    "latin": "lanugo",
+    "uz": "Homila va yangi tug‘ilgan chaqaloqning mayin tuklari",
+    "providedMeanings": [
+      "Homila va yangi tug‘ilgan chaqaloqning mayin tuklari"
+    ]
+  },
+  {
+    "latin": "capilli",
+    "uz": "Bosh sochlari",
+    "providedMeanings": [
+      "Bosh sochlari"
+    ]
+  },
+  {
+    "latin": "supercilia",
+    "uz": "Qoshlar",
+    "providedMeanings": [
+      "Qoshlar"
+    ]
+  },
+  {
+    "latin": "unguis",
+    "uz": "Tirnoq",
+    "providedMeanings": [
+      "Tirnoq"
+    ]
+  },
+  {
+    "latin": "corpus unguis",
+    "uz": "Tirnoq tanasi",
+    "providedMeanings": [
+      "Tirnoq tanasi"
+    ]
+  },
+  {
+    "latin": "radix unguis",
+    "uz": "Tirnoq ildizi",
+    "providedMeanings": [
+      "Tirnoq ildizi"
+    ]
+  },
+  {
+    "latin": "margo liber unguis",
+    "uz": "Tirnoqning erkin cheti",
+    "providedMeanings": [
+      "Tirnoqning erkin cheti"
+    ]
+  },
+  {
+    "latin": "margo occultus unguis",
+    "uz": "Tirnoqning teri ostida joylashgan cheti",
+    "providedMeanings": [
+      "Tirnoqning teri ostida joylashgan cheti"
+    ]
+  },
+  {
+    "latin": "lamina unguis",
+    "uz": "Tirnoq plastinkasi",
+    "providedMeanings": [
+      "Tirnoq plastinkasi"
+    ]
+  },
+  {
+    "latin": "matrix unguis",
+    "uz": "Tirnoq matriksi",
+    "providedMeanings": [
+      "Tirnoq matriksi"
+    ]
+  },
+  {
+    "latin": "lunula unguis",
+    "uz": "Tirnoq yarimoysimon sohasi",
+    "providedMeanings": [
+      "Tirnoq yarimoysimon sohasi"
+    ]
+  },
+  {
+    "latin": "lectulus unguis",
+    "uz": "Tirnoq o‘rni",
+    "providedMeanings": [
+      "Tirnoq o‘rni"
+    ]
+  },
+  {
+    "latin": "eponychium",
+    "uz": "Tirnoq ildizi ustidagi teri qavati",
+    "providedMeanings": [
+      "Tirnoq ildizi ustidagi teri qavati"
+    ]
+  },
+  {
+    "latin": "hyponychium",
+    "uz": "Tirnoq erkin cheti ostidagi teri qismi",
+    "providedMeanings": [
+      "Tirnoq erkin cheti ostidagi teri qismi"
+    ]
+  },
+  {
+    "latin": "vallum unguis",
+    "uz": "Tirnoqni chegaralovchi teri burmasi",
+    "providedMeanings": [
+      "Tirnoqni chegaralovchi teri burmasi"
+    ]
+  },
+  {
+    "latin": "sulcus unguis",
+    "uz": "Tirnoq egati",
+    "providedMeanings": [
+      "Tirnoq egati"
+    ]
+  },
+  {
+    "latin": "plica unguis proximalis",
+    "uz": "Tirnoqning proksimal burmasi",
+    "providedMeanings": [
+      "Tirnoqning proksimal burmasi"
+    ]
+  },
+  {
+    "latin": "plicae unguis laterales",
+    "uz": "Tirnoqning yon burmalari",
+    "providedMeanings": [
+      "Tirnoqning yon burmalari"
+    ]
+  },
+  {
+    "latin": "glandulae cutis",
+    "uz": "Teri bezlari",
+    "providedMeanings": [
+      "Teri bezlari"
+    ]
+  },
+  {
+    "latin": "glandula sebacea",
+    "uz": "Yog‘ bezi",
+    "providedMeanings": [
+      "Yog‘ bezi"
+    ]
+  },
+  {
+    "latin": "glandula sudorifera",
+    "uz": "Ter bezi",
+    "providedMeanings": [
+      "Ter bezi"
+    ]
+  },
+  {
+    "latin": "glandula sudorifera eccrina",
+    "uz": "Ekrin ter bezi",
+    "providedMeanings": [
+      "Ekrin ter bezi"
+    ]
+  },
+  {
+    "latin": "glandula sudorifera apocrina",
+    "uz": "Apokrin ter bezi",
+    "providedMeanings": [
+      "Apokrin ter bezi"
+    ]
+  },
+  {
+    "latin": "glandula ceruminosa",
+    "uz": "Quloq kiri ishlab chiqaruvchi bez",
+    "providedMeanings": [
+      "Quloq kiri ishlab chiqaruvchi bez"
+    ]
+  },
+  {
+    "latin": "glandula mammaria",
+    "uz": "Sut bezi",
+    "providedMeanings": [
+      "Sut bezi"
+    ]
+  },
+  {
+    "latin": "adenomerum",
+    "uz": "Bezning sekret ishlab chiqaruvchi qismi",
+    "providedMeanings": [
+      "Bezning sekret ishlab chiqaruvchi qismi"
+    ]
+  },
+  {
+    "latin": "ductus glandulae",
+    "uz": "Bez chiqaruv yo‘li",
+    "providedMeanings": [
+      "Bez chiqaruv yo‘li"
+    ]
+  },
+  {
+    "latin": "ostium ductus glandulae",
+    "uz": "Bez yo‘lining teshigi",
+    "providedMeanings": [
+      "Bez yo‘lining teshigi"
+    ]
+  },
+  {
+    "latin": "sebum",
+    "uz": "Teri yog‘i",
+    "providedMeanings": [
+      "Teri yog‘i"
+    ]
+  },
+  {
+    "latin": "sudor",
+    "uz": "Ter",
+    "providedMeanings": [
+      "Ter"
+    ]
+  },
+  {
+    "latin": "cerumen",
+    "uz": "Quloq kiri",
+    "providedMeanings": [
+      "Quloq kiri"
+    ]
+  },
+  {
+    "latin": "glandulae areolares",
+    "uz": "Ko‘krak so‘rg‘ichi atrofidagi bezlar",
+    "providedMeanings": [
+      "Ko‘krak so‘rg‘ichi atrofidagi bezlar"
+    ]
+  },
+  {
+    "latin": "receptores cutanei",
+    "uz": "Teri retseptorlari",
+    "providedMeanings": [
+      "Teri retseptorlari"
+    ]
+  },
+  {
+    "latin": "corpusculum tactus",
+    "uz": "Tegishni sezuvchi tanacha",
+    "providedMeanings": [
+      "Tegishni sezuvchi tanacha"
+    ]
+  },
+  {
+    "latin": "corpusculum lamellosum",
+    "uz": "Lamellyar tanacha",
+    "providedMeanings": [
+      "Lamellyar tanacha"
+    ]
+  },
+  {
+    "latin": "corpusculum bulboideum",
+    "uz": "Bulbsimon sezgi tanachasi",
+    "providedMeanings": [
+      "Bulbsimon sezgi tanachasi"
+    ]
+  },
+  {
+    "latin": "corpusculum tactile",
+    "uz": "Taktil tanacha",
+    "providedMeanings": [
+      "Taktil tanacha"
+    ]
+  },
+  {
+    "latin": "corpusculum nervosum",
+    "uz": "Nerv tanachasi",
+    "providedMeanings": [
+      "Nerv tanachasi"
+    ]
+  },
+  {
+    "latin": "terminationes nervosae liberae",
+    "uz": "Erkin nerv oxirlari",
+    "providedMeanings": [
+      "Erkin nerv oxirlari"
+    ]
+  },
+  {
+    "latin": "receptores thermici",
+    "uz": "Harorat retseptorlari",
+    "providedMeanings": [
+      "Harorat retseptorlari"
+    ]
+  },
+  {
+    "latin": "nociceptores",
+    "uz": "Og‘riq retseptorlari",
+    "providedMeanings": [
+      "Og‘riq retseptorlari"
+    ]
+  },
+  {
+    "latin": "mechanoreceptores",
+    "uz": "Mexanik ta’sir retseptorlari",
+    "providedMeanings": [
+      "Mexanik ta’sir retseptorlari"
+    ]
+  },
+  {
+    "latin": "plexus nervosus cutaneus",
+    "uz": "Terining nerv chigali",
+    "providedMeanings": [
+      "Terining nerv chigali"
+    ]
+  },
+  {
+    "latin": "nervi cutanei",
+    "uz": "Teri nervlari",
+    "providedMeanings": [
+      "Teri nervlari"
+    ]
+  },
+  {
+    "latin": "vasa sanguinea cutis",
+    "uz": "Terining qon tomirlari",
+    "providedMeanings": [
+      "Terining qon tomirlari"
+    ]
+  },
+  {
+    "latin": "plexus vascularis dermidis",
+    "uz": "Dermisning tomirlar chigali",
+    "providedMeanings": [
+      "Dermisning tomirlar chigali"
+    ]
+  },
+  {
+    "latin": "corpusculum tactile meissneri",
+    "uz": "Meysnerning taktil tanachasi",
+    "providedMeanings": [
+      "Meysnerning taktil tanachasi"
+    ]
+  },
+  {
+    "latin": "melanocytus",
+    "uz": "Melanotsit",
+    "providedMeanings": [
+      "Melanotsit"
+    ]
+  },
+  {
+    "latin": "keratinocytus",
+    "uz": "Keratinotsit",
+    "providedMeanings": [
+      "Keratinotsit"
+    ]
+  },
+  {
+    "latin": "langerhans cellula",
+    "uz": "Langerhans hujayrasi",
+    "providedMeanings": [
+      "Langerhans hujayrasi"
+    ]
+  },
+  {
+    "latin": "cellula merkeliana",
+    "uz": "Merkel hujayrasi",
+    "providedMeanings": [
+      "Merkel hujayrasi"
+    ]
+  },
+  {
+    "latin": "melaninum",
+    "uz": "Melanin pigmenti",
+    "providedMeanings": [
+      "Melanin pigmenti"
+    ]
+  },
+  {
+    "latin": "keratinum",
+    "uz": "Keratin oqsili",
+    "providedMeanings": [
+      "Keratin oqsili"
+    ]
+  },
+  {
+    "latin": "collagenum",
+    "uz": "Kollagen",
+    "providedMeanings": [
+      "Kollagen"
+    ]
+  },
+  {
+    "latin": "fibroblastus",
+    "uz": "Fibroblast",
+    "providedMeanings": [
+      "Fibroblast"
+    ]
+  },
+  {
+    "latin": "fibrocytus",
+    "uz": "Fibrotsit",
+    "providedMeanings": [
+      "Fibrotsit"
+    ]
+  },
+  {
+    "latin": "macrophagocytus",
+    "uz": "Makrofag",
+    "providedMeanings": [
+      "Makrofag"
+    ]
+  },
+  {
+    "latin": "arteriola cutanea",
+    "uz": "Terining kichik arteriyasi",
+    "providedMeanings": [
+      "Terining kichik arteriyasi"
+    ]
+  },
+  {
+    "latin": "venula cutanea",
+    "uz": "Terining kichik venasi",
+    "providedMeanings": [
+      "Terining kichik venasi"
+    ]
+  },
+  {
+    "latin": "capillaria sanguinea",
+    "uz": "Qon kapillyarlari",
+    "providedMeanings": [
+      "Qon kapillyarlari"
+    ]
+  },
+  {
+    "latin": "anastomoses arteriovenosae",
+    "uz": "Arteriya va venani tutashtiruvchi anastomozlar",
+    "providedMeanings": [
+      "Arteriya va venani tutashtiruvchi anastomozlar"
+    ]
+  },
+  {
+    "latin": "plexus subpapillaris",
+    "uz": "So‘rg‘ichlar ostidagi tomirlar chigali",
+    "providedMeanings": [
+      "So‘rg‘ichlar ostidagi tomirlar chigali"
+    ]
+  },
+  {
+    "latin": "plexus subcutaneus",
+    "uz": "Teri osti tomirlar chigali",
+    "providedMeanings": [
+      "Teri osti tomirlar chigali"
+    ]
+  },
+  {
+    "latin": "vasa lymphatica cutis",
+    "uz": "Terining limfa tomirlari",
+    "providedMeanings": [
+      "Terining limfa tomirlari"
+    ]
+  },
+  {
+    "latin": "lymphocapillaria",
+    "uz": "Limfa kapillyarlari",
+    "providedMeanings": [
+      "Limfa kapillyarlari"
+    ]
+  },
+  {
+    "latin": "sudoratio",
+    "uz": "Ter ajralishi",
+    "providedMeanings": [
+      "Ter ajralishi"
+    ]
+  },
+  {
+    "latin": "keratinisatio",
+    "uz": "Muguzlanish jarayoni",
+    "providedMeanings": [
+      "Muguzlanish jarayoni"
+    ]
+  },
+  {
+    "latin": "radiographia",
+    "uz": "Rentgenografiya",
+    "providedMeanings": [
+      "Rentgenografiya"
+    ]
+  },
+  {
+    "latin": "radiogramma",
+    "uz": "Rentgen tasviri",
+    "providedMeanings": [
+      "Rentgen tasviri"
+    ]
+  },
+  {
+    "latin": "radiologia",
+    "uz": "Radiologiya",
+    "providedMeanings": [
+      "Radiologiya"
+    ]
+  },
+  {
+    "latin": "tomographia computatoria",
+    "uz": "Kompyuter tomografiyasi (KT)",
+    "providedMeanings": [
+      "Kompyuter tomografiyasi (KT)"
+    ]
+  },
+  {
+    "latin": "imaginatio resonantiae magneticae",
+    "uz": "Magnit-rezonans tasvirlash (MRT)",
+    "providedMeanings": [
+      "Magnit-rezonans tasvirlash (MRT)"
+    ]
+  },
+  {
+    "latin": "ultrasonographia",
+    "uz": "Ultrasonografiya, UTT",
+    "providedMeanings": [
+      "Ultrasonografiya, UTT"
+    ]
+  },
+  {
+    "latin": "echographia",
+    "uz": "Ultratovush tekshiruvi",
+    "providedMeanings": [
+      "Ultratovush tekshiruvi"
+    ]
+  },
+  {
+    "latin": "angiographia",
+    "uz": "Qon tomirlarni kontrast bilan tasvirlash",
+    "providedMeanings": [
+      "Qon tomirlarni kontrast bilan tasvirlash"
+    ]
+  },
+  {
+    "latin": "fluoroscopia",
+    "uz": "Rentgen orqali real vaqt rejimida kuzatish",
+    "providedMeanings": [
+      "Rentgen orqali real vaqt rejimida kuzatish"
+    ]
+  },
+  {
+    "latin": "scintigraphia",
+    "uz": "Sintigrafiya",
+    "providedMeanings": [
+      "Sintigrafiya"
+    ]
+  },
+  {
+    "latin": "tomographia emissionis positronum",
+    "uz": "Pozitron-emission tomografiya (PET)",
+    "providedMeanings": [
+      "Pozitron-emission tomografiya (PET)"
+    ]
+  },
+  {
+    "latin": "densitometria ossea",
+    "uz": "Suyak zichligini o‘lchash",
+    "providedMeanings": [
+      "Suyak zichligini o‘lchash"
+    ]
+  },
+  {
+    "latin": "endoscopia",
+    "uz": "Endoskopik tekshiruv",
+    "providedMeanings": [
+      "Endoskopik tekshiruv"
+    ]
+  },
+  {
+    "latin": "laparoscopia",
+    "uz": "Laparoskopiya",
+    "providedMeanings": [
+      "Laparoskopiya"
+    ]
+  },
+  {
+    "latin": "bronchoscopia",
+    "uz": "Bronxoskopiya",
+    "providedMeanings": [
+      "Bronxoskopiya"
+    ]
+  },
+  {
+    "latin": "gastroscopia",
+    "uz": "Gastroskopiya",
+    "providedMeanings": [
+      "Gastroskopiya"
+    ]
+  },
+  {
+    "latin": "colonoscopia",
+    "uz": "Kolonoskopiya",
+    "providedMeanings": [
+      "Kolonoskopiya"
+    ]
+  },
+  {
+    "latin": "arthroscopia",
+    "uz": "Artroskopiya",
+    "providedMeanings": [
+      "Artroskopiya"
+    ]
+  },
+  {
+    "latin": "electrocardiographia",
+    "uz": "Elektrokardiografiya (EKG)",
+    "providedMeanings": [
+      "Elektrokardiografiya (EKG)"
+    ]
+  },
+  {
+    "latin": "echocardiographia",
+    "uz": "Exokardiografiya",
+    "providedMeanings": [
+      "Exokardiografiya"
+    ]
+  },
+  {
+    "latin": "sectio sagittalis",
+    "uz": "Sagittal kesim",
+    "providedMeanings": [
+      "Sagittal kesim"
+    ]
+  },
+  {
+    "latin": "sectio coronalis",
+    "uz": "Koronal kesim",
+    "providedMeanings": [
+      "Koronal kesim"
+    ]
+  },
+  {
+    "latin": "sectio transversalis",
+    "uz": "Ko‘ndalang kesim",
+    "providedMeanings": [
+      "Ko‘ndalang kesim"
+    ]
+  },
+  {
+    "latin": "sectio axialis",
+    "uz": "Aksial kesim",
+    "providedMeanings": [
+      "Aksial kesim"
+    ]
+  },
+  {
+    "latin": "sectio obliqua",
+    "uz": "Qiyshiq kesim",
+    "providedMeanings": [
+      "Qiyshiq kesim"
+    ]
+  },
+  {
+    "latin": "reconstructio multiplanaris",
+    "uz": "Ko‘p tekislikli rekonstruksiya",
+    "providedMeanings": [
+      "Ko‘p tekislikli rekonstruksiya"
+    ]
+  },
+  {
+    "latin": "reconstructio tridimensionalis",
+    "uz": "Uch o‘lchamli rekonstruksiya",
+    "providedMeanings": [
+      "Uch o‘lchamli rekonstruksiya"
+    ]
+  },
+  {
+    "latin": "imago anatomica",
+    "uz": "Anatomik tasvir",
+    "providedMeanings": [
+      "Anatomik tasvir"
+    ]
+  },
+  {
+    "latin": "structura radiopaca",
+    "uz": "Rentgen nurlarini ko‘proq yutuvchi tuzilma",
+    "providedMeanings": [
+      "Rentgen nurlarini ko‘proq yutuvchi tuzilma"
+    ]
+  },
+  {
+    "latin": "structura radiolucens",
+    "uz": "Rentgen nurlarini ko‘proq o‘tkazuvchi tuzilma",
+    "providedMeanings": [
+      "Rentgen nurlarini ko‘proq o‘tkazuvchi tuzilma"
+    ]
+  },
+  {
+    "latin": "opacitas",
+    "uz": "Tasvirdagi zichlik yoki xiralik",
+    "providedMeanings": [
+      "Tasvirdagi zichlik yoki xiralik"
+    ]
+  },
+  {
+    "latin": "contrarium radiologicum",
+    "uz": "Radiologik kontrast modda",
+    "providedMeanings": [
+      "Radiologik kontrast modda"
+    ]
+  },
+  {
+    "latin": "lumen",
+    "uz": "A’zo yoki nayning ichki bo‘shlig‘i",
+    "providedMeanings": [
+      "A’zo yoki nayning ichki bo‘shlig‘i"
+    ]
+  },
+  {
+    "latin": "parenchyma",
+    "uz": "A’zoning asosiy funksional to‘qimasi; A’zoning funksional to‘qimasi",
+    "providedMeanings": [
+      "A’zoning asosiy funksional to‘qimasi",
+      "A’zoning funksional to‘qimasi"
+    ]
+  },
+  {
+    "latin": "stroma",
+    "uz": "A’zoning tayanch biriktiruvchi to‘qimasi; Tayanch to‘qima",
+    "providedMeanings": [
+      "A’zoning tayanch biriktiruvchi to‘qimasi",
+      "Tayanch to‘qima"
+    ]
+  },
+  {
+    "latin": "situs normalis",
+    "uz": "Normal joylashuv",
+    "providedMeanings": [
+      "Normal joylashuv"
+    ]
+  },
+  {
+    "latin": "situs inversus",
+    "uz": "Ichki a’zolarning teskari joylashuvi",
+    "providedMeanings": [
+      "Ichki a’zolarning teskari joylashuvi"
+    ]
+  },
+  {
+    "latin": "ectopia",
+    "uz": "A’zoning odatiy joyidan tashqarida joylashishi",
+    "providedMeanings": [
+      "A’zoning odatiy joyidan tashqarida joylashishi"
+    ]
+  },
+  {
+    "latin": "dystopia",
+    "uz": "A’zoning noto‘g‘ri joylashuvi",
+    "providedMeanings": [
+      "A’zoning noto‘g‘ri joylashuvi"
+    ]
+  },
+  {
+    "latin": "agenesis",
+    "uz": "A’zoning tug‘ma rivojlanmay qolishi",
+    "providedMeanings": [
+      "A’zoning tug‘ma rivojlanmay qolishi"
+    ]
+  },
+  {
+    "latin": "aplasia",
+    "uz": "A’zoning to‘liq rivojlanmasligi",
+    "providedMeanings": [
+      "A’zoning to‘liq rivojlanmasligi"
+    ]
+  },
+  {
+    "latin": "hypoplasia",
+    "uz": "A’zoning yetarlicha rivojlanmasligi",
+    "providedMeanings": [
+      "A’zoning yetarlicha rivojlanmasligi"
+    ]
+  },
+  {
+    "latin": "hyperplasia",
+    "uz": "Hujayralar sonining ortishi",
+    "providedMeanings": [
+      "Hujayralar sonining ortishi"
+    ]
+  },
+  {
+    "latin": "hypertrophia",
+    "uz": "To‘qima yoki a’zo hajmining hujayralar kattalashishi hisobiga ortishi",
+    "providedMeanings": [
+      "To‘qima yoki a’zo hajmining hujayralar kattalashishi hisobiga ortishi"
+    ]
+  },
+  {
+    "latin": "atrophia",
+    "uz": "To‘qima yoki a’zo hajmining kichrayishi",
+    "providedMeanings": [
+      "To‘qima yoki a’zo hajmining kichrayishi"
+    ]
+  },
+  {
+    "latin": "stenosis",
+    "uz": "Nay yoki teshikning torayishi",
+    "providedMeanings": [
+      "Nay yoki teshikning torayishi"
+    ]
+  },
+  {
+    "latin": "obstructio",
+    "uz": "To‘siq sababli o‘tishning buzilishi",
+    "providedMeanings": [
+      "To‘siq sababli o‘tishning buzilishi"
+    ]
+  },
+  {
+    "latin": "dilatatio",
+    "uz": "Kengayish",
+    "providedMeanings": [
+      "Kengayish"
+    ]
+  },
+  {
+    "latin": "ruptura",
+    "uz": "Yorilish",
+    "providedMeanings": [
+      "Yorilish"
+    ]
+  },
+  {
+    "latin": "perforatio",
+    "uz": "A’zo devorining teshilishi",
+    "providedMeanings": [
+      "A’zo devorining teshilishi"
+    ]
+  },
+  {
+    "latin": "incisio",
+    "uz": "Kesish",
+    "providedMeanings": [
+      "Kesish"
+    ]
+  },
+  {
+    "latin": "excisio",
+    "uz": "To‘qima yoki qismini kesib olib tashlash",
+    "providedMeanings": [
+      "To‘qima yoki qismini kesib olib tashlash"
+    ]
+  },
+  {
+    "latin": "resectio",
+    "uz": "A’zoning bir qismini olib tashlash",
+    "providedMeanings": [
+      "A’zoning bir qismini olib tashlash"
+    ]
+  },
+  {
+    "latin": "extirpatio",
+    "uz": "A’zoni to‘liq olib tashlash",
+    "providedMeanings": [
+      "A’zoni to‘liq olib tashlash"
+    ]
+  },
+  {
+    "latin": "anastomosis",
+    "uz": "Ikki nay yoki tomir orasida sun’iy tutashma",
+    "providedMeanings": [
+      "Ikki nay yoki tomir orasida sun’iy tutashma"
+    ]
+  },
+  {
+    "latin": "sutura",
+    "uz": "Chok; Bosh suyagi choklari",
+    "providedMeanings": [
+      "Chok",
+      "Bosh suyagi choklari"
+    ]
+  },
+  {
+    "latin": "haemostasis",
+    "uz": "Qon ketishini to‘xtatish",
+    "providedMeanings": [
+      "Qon ketishini to‘xtatish"
+    ]
+  },
+  {
+    "latin": "ligatura",
+    "uz": "Tomir yoki tuzilmani bog‘lash",
+    "providedMeanings": [
+      "Tomir yoki tuzilmani bog‘lash"
+    ]
+  },
+  {
+    "latin": "transplantatio",
+    "uz": "Ko‘chirib o‘tkazish",
+    "providedMeanings": [
+      "Ko‘chirib o‘tkazish"
+    ]
+  },
+  {
+    "latin": "implantatio",
+    "uz": "Implant joylashtirish",
+    "providedMeanings": [
+      "Implant joylashtirish"
+    ]
+  },
+  {
+    "latin": "biopsia",
+    "uz": "Tekshirish uchun to‘qima olish",
+    "providedMeanings": [
+      "Tekshirish uchun to‘qima olish"
+    ]
+  },
+  {
+    "latin": "punctio",
+    "uz": "Igna bilan teshish",
+    "providedMeanings": [
+      "Igna bilan teshish"
+    ]
+  },
+  {
+    "latin": "catheterisatio",
+    "uz": "Kateter kiritish",
+    "providedMeanings": [
+      "Kateter kiritish"
+    ]
+  },
+  {
+    "latin": "drainatio",
+    "uz": "Suyuqlikni drenaj orqali chiqarish",
+    "providedMeanings": [
+      "Suyuqlikni drenaj orqali chiqarish"
+    ]
+  },
+  {
+    "latin": "debridementum",
+    "uz": "O‘lgan yoki zararlangan to‘qimani olib tashlash",
+    "providedMeanings": [
+      "O‘lgan yoki zararlangan to‘qimani olib tashlash"
+    ]
+  },
+  {
+    "latin": "laesio",
+    "uz": "Shikastlanish",
+    "providedMeanings": [
+      "Shikastlanish"
+    ]
+  },
+  {
+    "latin": "inflammatio",
+    "uz": "Yallig‘lanish",
+    "providedMeanings": [
+      "Yallig‘lanish"
+    ]
+  },
+  {
+    "latin": "oedema",
+    "uz": "Shish",
+    "providedMeanings": [
+      "Shish"
+    ]
+  },
+  {
+    "latin": "haemorrhagia",
+    "uz": "Qon ketishi",
+    "providedMeanings": [
+      "Qon ketishi"
+    ]
+  },
+  {
+    "latin": "thrombosis",
+    "uz": "Tomir ichida tromb hosil bo‘lishi",
+    "providedMeanings": [
+      "Tomir ichida tromb hosil bo‘lishi"
+    ]
+  },
+  {
+    "latin": "embolia",
+    "uz": "Tomirning embol bilan berkilishi",
+    "providedMeanings": [
+      "Tomirning embol bilan berkilishi"
+    ]
+  },
+  {
+    "latin": "ischaemia",
+    "uz": "To‘qimaga qon kelishining kamayishi",
+    "providedMeanings": [
+      "To‘qimaga qon kelishining kamayishi"
+    ]
+  },
+  {
+    "latin": "necrosis",
+    "uz": "To‘qimaning patologik nobud bo‘lishi",
+    "providedMeanings": [
+      "To‘qimaning patologik nobud bo‘lishi"
+    ]
+  },
+  {
+    "latin": "infarctus",
+    "uz": "Qon ta’minoti buzilishi tufayli to‘qima nekrozi",
+    "providedMeanings": [
+      "Qon ta’minoti buzilishi tufayli to‘qima nekrozi"
+    ]
+  },
+  {
+    "latin": "fibrosis",
+    "uz": "Fibroz to‘qimaning ko‘payishi",
+    "providedMeanings": [
+      "Fibroz to‘qimaning ko‘payishi"
+    ]
+  },
+  {
+    "latin": "sclerosis",
+    "uz": "To‘qimaning qattiqlashishi",
+    "providedMeanings": [
+      "To‘qimaning qattiqlashishi"
+    ]
+  },
+  {
+    "latin": "atresia",
+    "uz": "Tabiiy teshik yoki kanalning yo‘qligi yoki berk bo‘lishi",
+    "providedMeanings": [
+      "Tabiiy teshik yoki kanalning yo‘qligi yoki berk bo‘lishi"
+    ]
+  },
+  {
+    "latin": "fistula",
+    "uz": "Ikki bo‘shliq yoki a’zo bilan tashqi muhit orasidagi patologik yo‘l",
+    "providedMeanings": [
+      "Ikki bo‘shliq yoki a’zo bilan tashqi muhit orasidagi patologik yo‘l"
+    ]
+  },
+  {
+    "latin": "abscessus",
+    "uz": "Yiringli bo‘shliq",
+    "providedMeanings": [
+      "Yiringli bo‘shliq"
+    ]
+  },
+  {
+    "latin": "cysta",
+    "uz": "Kista",
+    "providedMeanings": [
+      "Kista"
+    ]
+  },
+  {
+    "latin": "palpatio",
+    "uz": "Paypaslab tekshirish",
+    "providedMeanings": [
+      "Paypaslab tekshirish"
+    ]
+  },
+  {
+    "latin": "percussio",
+    "uz": "Urib tekshirish",
+    "providedMeanings": [
+      "Urib tekshirish"
+    ]
+  },
+  {
+    "latin": "auscultatio",
+    "uz": "Eshitib tekshirish",
+    "providedMeanings": [
+      "Eshitib tekshirish"
+    ]
+  },
+  {
+    "latin": "inspectio",
+    "uz": "Ko‘zdan kechirish",
+    "providedMeanings": [
+      "Ko‘zdan kechirish"
+    ]
+  },
+  {
+    "latin": "mensuratio",
+    "uz": "O‘lchash",
+    "providedMeanings": [
+      "O‘lchash"
+    ]
+  },
+  {
+    "latin": "diameter",
+    "uz": "Diametr",
+    "providedMeanings": [
+      "Diametr"
+    ]
+  },
+  {
+    "latin": "longitudo",
+    "uz": "Uzunlik",
+    "providedMeanings": [
+      "Uzunlik"
+    ]
+  },
+  {
+    "latin": "latitudo",
+    "uz": "Kenglik",
+    "providedMeanings": [
+      "Kenglik"
+    ]
+  },
+  {
+    "latin": "altitudo",
+    "uz": "Balandlik",
+    "providedMeanings": [
+      "Balandlik"
+    ]
+  },
+  {
+    "latin": "circumferentia",
+    "uz": "Aylana uzunligi",
+    "providedMeanings": [
+      "Aylana uzunligi"
+    ]
+  },
+  {
+    "latin": "volumen",
+    "uz": "Hajm",
+    "providedMeanings": [
+      "Hajm"
+    ]
+  },
+  {
+    "latin": "massa",
+    "uz": "Massa",
+    "providedMeanings": [
+      "Massa"
+    ]
+  },
+  {
+    "latin": "angulus",
+    "uz": "Burchak",
+    "providedMeanings": [
+      "Burchak"
+    ]
+  },
+  {
+    "latin": "axis",
+    "uz": "O‘q; Ikkinchi bo‘yin umurtqasi",
+    "providedMeanings": [
+      "O‘q",
+      "Ikkinchi bo‘yin umurtqasi"
+    ]
+  },
+  {
+    "latin": "margo",
+    "uz": "Chekka",
+    "providedMeanings": [
+      "Chekka"
+    ]
+  },
+  {
+    "latin": "facies",
+    "uz": "Yuzasi",
+    "providedMeanings": [
+      "Yuzasi"
+    ]
+  },
+  {
+    "latin": "apex",
+    "uz": "Cho‘qqi",
+    "providedMeanings": [
+      "Cho‘qqi"
+    ]
+  },
+  {
+    "latin": "basis",
+    "uz": "Asos",
+    "providedMeanings": [
+      "Asos"
+    ]
+  },
+  {
+    "latin": "cavitas",
+    "uz": "Bo‘shliq",
+    "providedMeanings": [
+      "Bo‘shliq"
+    ]
+  },
+  {
+    "latin": "septum",
+    "uz": "To‘siq, devor",
+    "providedMeanings": [
+      "To‘siq, devor"
+    ]
+  },
+  {
+    "latin": "organum",
+    "uz": "A’zo",
+    "providedMeanings": [
+      "A’zo"
+    ]
+  },
+  {
+    "latin": "apparatus",
+    "uz": "A’zolar majmuasi",
+    "providedMeanings": [
+      "A’zolar majmuasi"
+    ]
+  },
+  {
+    "latin": "systema",
+    "uz": "Tizim",
+    "providedMeanings": [
+      "Tizim"
+    ]
+  },
+  {
+    "latin": "textus",
+    "uz": "To‘qima",
+    "providedMeanings": [
+      "To‘qima"
+    ]
+  },
+  {
+    "latin": "cellula",
+    "uz": "Hujayra",
+    "providedMeanings": [
+      "Hujayra"
+    ]
+  },
+  {
+    "latin": "membrana",
+    "uz": "Parda",
+    "providedMeanings": [
+      "Parda"
+    ]
+  },
+  {
+    "latin": "tunica",
+    "uz": "Qavat, parda",
+    "providedMeanings": [
+      "Qavat, parda"
+    ]
+  },
+  {
+    "latin": "capsula",
+    "uz": "Kapsula",
+    "providedMeanings": [
+      "Kapsula"
+    ]
+  },
+  {
+    "latin": "cortex",
+    "uz": "Po‘stloq qavat",
+    "providedMeanings": [
+      "Po‘stloq qavat"
+    ]
+  },
+  {
+    "latin": "medulla",
+    "uz": "Mag‘iz qavat",
+    "providedMeanings": [
+      "Mag‘iz qavat"
+    ]
+  },
+  {
+    "latin": "lobus",
+    "uz": "Bo‘lak",
+    "providedMeanings": [
+      "Bo‘lak"
+    ]
+  },
+  {
+    "latin": "lobulus",
+    "uz": "Bo‘lakcha",
+    "providedMeanings": [
+      "Bo‘lakcha"
+    ]
+  },
+  {
+    "latin": "segmentum",
+    "uz": "Segment",
+    "providedMeanings": [
+      "Segment"
+    ]
+  },
+  {
+    "latin": "pars",
+    "uz": "Qism",
+    "providedMeanings": [
+      "Qism"
+    ]
+  },
+  {
+    "latin": "portio",
+    "uz": "Bo‘lak, qism",
+    "providedMeanings": [
+      "Bo‘lak, qism"
+    ]
+  },
+  {
+    "latin": "ramus",
+    "uz": "Shox",
+    "providedMeanings": [
+      "Shox"
+    ]
+  },
+  {
+    "latin": "rami",
+    "uz": "Shoxlar",
+    "providedMeanings": [
+      "Shoxlar"
+    ]
+  },
+  {
+    "latin": "truncus",
+    "uz": "Asosiy tana yoki magistral",
+    "providedMeanings": [
+      "Asosiy tana yoki magistral"
+    ]
+  },
+  {
+    "latin": "processus",
+    "uz": "O‘simta",
+    "providedMeanings": [
+      "O‘simta"
+    ]
+  },
+  {
+    "latin": "tuberculum",
+    "uz": "Do‘mboqcha",
+    "providedMeanings": [
+      "Do‘mboqcha"
+    ]
+  },
+  {
+    "latin": "tuberositas",
+    "uz": "G‘adir-budur bo‘rtma",
+    "providedMeanings": [
+      "G‘adir-budur bo‘rtma"
+    ]
+  },
+  {
+    "latin": "eminentia",
+    "uz": "Bo‘rtma",
+    "providedMeanings": [
+      "Bo‘rtma"
+    ]
+  },
+  {
+    "latin": "protuberantia",
+    "uz": "Do‘nglik",
+    "providedMeanings": [
+      "Do‘nglik"
+    ]
+  },
+  {
+    "latin": "spina",
+    "uz": "Tikan, o‘tkir o‘simta",
+    "providedMeanings": [
+      "Tikan, o‘tkir o‘simta"
+    ]
+  },
+  {
+    "latin": "crista",
+    "uz": "Qirra",
+    "providedMeanings": [
+      "Qirra"
+    ]
+  },
+  {
+    "latin": "linea",
+    "uz": "Chiziq",
+    "providedMeanings": [
+      "Chiziq"
+    ]
+  },
+  {
+    "latin": "fossa",
+    "uz": "Chuqurcha",
+    "providedMeanings": [
+      "Chuqurcha"
+    ]
+  },
+  {
+    "latin": "fovea",
+    "uz": "Kichik chuqurcha",
+    "providedMeanings": [
+      "Kichik chuqurcha"
+    ]
+  },
+  {
+    "latin": "sulcus",
+    "uz": "Egat",
+    "providedMeanings": [
+      "Egat"
+    ]
+  },
+  {
+    "latin": "incisura",
+    "uz": "O‘yiq",
+    "providedMeanings": [
+      "O‘yiq"
+    ]
+  },
+  {
+    "latin": "foramen",
+    "uz": "Teshik",
+    "providedMeanings": [
+      "Teshik"
+    ]
+  },
+  {
+    "latin": "canalis",
+    "uz": "Kanal",
+    "providedMeanings": [
+      "Kanal"
+    ]
+  },
+  {
+    "latin": "meatus",
+    "uz": "Yo‘l, kanal",
+    "providedMeanings": [
+      "Yo‘l, kanal"
+    ]
+  },
+  {
+    "latin": "hiatus",
+    "uz": "Yoriq yoki tirqish",
+    "providedMeanings": [
+      "Yoriq yoki tirqish"
+    ]
+  },
+  {
+    "latin": "fissura",
+    "uz": "Yoriq",
+    "providedMeanings": [
+      "Yoriq"
+    ]
+  },
+  {
+    "latin": "apertura",
+    "uz": "Teshik, ochilish",
+    "providedMeanings": [
+      "Teshik, ochilish"
+    ]
+  },
+  {
+    "latin": "ostium",
+    "uz": "Kirish yoki chiqish teshigi",
+    "providedMeanings": [
+      "Kirish yoki chiqish teshigi"
+    ]
+  },
+  {
+    "latin": "orificium",
+    "uz": "Teshik, og‘izcha",
+    "providedMeanings": [
+      "Teshik, og‘izcha"
+    ]
+  },
+  {
+    "latin": "articulatio",
+    "uz": "Bo‘g‘im",
+    "providedMeanings": [
+      "Bo‘g‘im"
+    ]
+  },
+  {
+    "latin": "ligamentum",
+    "uz": "Boylam",
+    "providedMeanings": [
+      "Boylam"
+    ]
+  },
+  {
+    "latin": "tendo",
+    "uz": "Pay",
+    "providedMeanings": [
+      "Pay"
+    ]
+  },
+  {
+    "latin": "aponeurosis",
+    "uz": "Yassi pay",
+    "providedMeanings": [
+      "Yassi pay"
+    ]
+  },
+  {
+    "latin": "fascia",
+    "uz": "Fassiya",
+    "providedMeanings": [
+      "Fassiya"
+    ]
+  },
+  {
+    "latin": "bursae synoviales",
+    "uz": "Sinovial xaltachalar",
+    "providedMeanings": [
+      "Sinovial xaltachalar"
+    ]
+  },
+  {
+    "latin": "cavitas articularis",
+    "uz": "Bo‘g‘im bo‘shlig‘i",
+    "providedMeanings": [
+      "Bo‘g‘im bo‘shlig‘i"
+    ]
+  },
+  {
+    "latin": "cartilago articularis",
+    "uz": "Bo‘g‘im tog‘ayi",
+    "providedMeanings": [
+      "Bo‘g‘im tog‘ayi"
+    ]
+  },
+  {
+    "latin": "capsula articularis",
+    "uz": "Bo‘g‘im kapsulasi",
+    "providedMeanings": [
+      "Bo‘g‘im kapsulasi"
+    ]
+  },
+  {
+    "latin": "membrana synovialis",
+    "uz": "Sinovial parda",
+    "providedMeanings": [
+      "Sinovial parda"
+    ]
+  },
+  {
+    "latin": "membrana fibrosa",
+    "uz": "Fibroz parda",
+    "providedMeanings": [
+      "Fibroz parda"
+    ]
+  },
+  {
+    "latin": "discus articularis",
+    "uz": "Bo‘g‘im diski",
+    "providedMeanings": [
+      "Bo‘g‘im diski"
+    ]
+  },
+  {
+    "latin": "meniscus articularis",
+    "uz": "Bo‘g‘im meniski",
+    "providedMeanings": [
+      "Bo‘g‘im meniski"
+    ]
+  },
+  {
+    "latin": "labrum articulare",
+    "uz": "Bo‘g‘im labrasi",
+    "providedMeanings": [
+      "Bo‘g‘im labrasi"
+    ]
+  },
+  {
+    "latin": "synovia",
+    "uz": "Sinovial suyuqlik",
+    "providedMeanings": [
+      "Sinovial suyuqlik"
+    ]
+  },
+  {
+    "latin": "flexio",
+    "uz": "Bukilish",
+    "providedMeanings": [
+      "Bukilish"
+    ]
+  },
+  {
+    "latin": "extensio",
+    "uz": "Yozilish",
+    "providedMeanings": [
+      "Yozilish"
+    ]
+  },
+  {
+    "latin": "abductio",
+    "uz": "Tanadan uzoqlashtirish",
+    "providedMeanings": [
+      "Tanadan uzoqlashtirish"
+    ]
+  },
+  {
+    "latin": "adductio",
+    "uz": "Tanaga yaqinlashtirish",
+    "providedMeanings": [
+      "Tanaga yaqinlashtirish"
+    ]
+  },
+  {
+    "latin": "rotatio",
+    "uz": "Aylantirish",
+    "providedMeanings": [
+      "Aylantirish"
+    ]
+  },
+  {
+    "latin": "circumductio",
+    "uz": "Aylana bo‘ylab harakat",
+    "providedMeanings": [
+      "Aylana bo‘ylab harakat"
+    ]
+  },
+  {
+    "latin": "pronatio",
+    "uz": "Kaftni pastga qaratish",
+    "providedMeanings": [
+      "Kaftni pastga qaratish"
+    ]
+  },
+  {
+    "latin": "supinatio",
+    "uz": "Kaftni yuqoriga qaratish",
+    "providedMeanings": [
+      "Kaftni yuqoriga qaratish"
+    ]
+  },
+  {
+    "latin": "elevatio",
+    "uz": "Ko‘tarish",
+    "providedMeanings": [
+      "Ko‘tarish"
+    ]
+  },
+  {
+    "latin": "depressio",
+    "uz": "Pastga tushirish",
+    "providedMeanings": [
+      "Pastga tushirish"
+    ]
+  },
+  {
+    "latin": "protractio",
+    "uz": "Oldinga surish",
+    "providedMeanings": [
+      "Oldinga surish"
+    ]
+  },
+  {
+    "latin": "retractio",
+    "uz": "Orqaga tortish",
+    "providedMeanings": [
+      "Orqaga tortish"
+    ]
+  },
+  {
+    "latin": "inversio",
+    "uz": "Oyoq kaftini ichkariga burish",
+    "providedMeanings": [
+      "Oyoq kaftini ichkariga burish"
+    ]
+  },
+  {
+    "latin": "eversio",
+    "uz": "Oyoq kaftini tashqariga burish",
+    "providedMeanings": [
+      "Oyoq kaftini tashqariga burish"
+    ]
+  },
+  {
+    "latin": "oppositio",
+    "uz": "Bosh barmoqni boshqa barmoqlarga qarshi olib kelish",
+    "providedMeanings": [
+      "Bosh barmoqni boshqa barmoqlarga qarshi olib kelish"
+    ]
+  },
+  {
+    "latin": "normalis",
+    "uz": "Normal",
+    "providedMeanings": [
+      "Normal"
+    ]
+  },
+  {
+    "latin": "abnormalis",
+    "uz": "Me’yordan tashqari",
+    "providedMeanings": [
+      "Me’yordan tashqari"
+    ]
+  },
+  {
+    "latin": "congenitus",
+    "uz": "Tug‘ma",
+    "providedMeanings": [
+      "Tug‘ma"
+    ]
+  },
+  {
+    "latin": "acquisitus",
+    "uz": "Orttirilgan",
+    "providedMeanings": [
+      "Orttirilgan"
+    ]
+  },
+  {
+    "latin": "unilateralis",
+    "uz": "Bir tomonlama",
+    "providedMeanings": [
+      "Bir tomonlama"
+    ]
+  },
+  {
+    "latin": "bilateralis",
+    "uz": "Ikki tomonlama",
+    "providedMeanings": [
+      "Ikki tomonlama"
+    ]
+  },
+  {
+    "latin": "ipsilateralis",
+    "uz": "Bir tomonda joylashgan",
+    "providedMeanings": [
+      "Bir tomonda joylashgan"
+    ]
+  },
+  {
+    "latin": "contralateralis",
+    "uz": "Qarama-qarshi tomonda joylashgan",
+    "providedMeanings": [
+      "Qarama-qarshi tomonda joylashgan"
+    ]
+  },
+  {
+    "latin": "symmetricus",
+    "uz": "Simmetrik",
+    "providedMeanings": [
+      "Simmetrik"
+    ]
+  },
+  {
+    "latin": "asymmetricus",
+    "uz": "Assimetrik",
+    "providedMeanings": [
+      "Assimetrik"
+    ]
+  },
+  {
+    "latin": "superficialis",
+    "uz": "Yuzaki",
+    "providedMeanings": [
+      "Yuzaki"
+    ]
+  },
+  {
+    "latin": "profundus",
+    "uz": "Chuqur",
+    "providedMeanings": [
+      "Chuqur"
+    ]
+  },
+  {
+    "latin": "acutus",
+    "uz": "O‘tkir, tez boshlangan",
+    "providedMeanings": [
+      "O‘tkir, tez boshlangan"
+    ]
+  },
+  {
+    "latin": "chronicus",
+    "uz": "Surunkali",
+    "providedMeanings": [
+      "Surunkali"
+    ]
+  },
+  {
+    "latin": "localis",
+    "uz": "Mahalliy",
+    "providedMeanings": [
+      "Mahalliy"
+    ]
+  },
+  {
+    "latin": "diffusus",
+    "uz": "Tarqalgan",
+    "providedMeanings": [
+      "Tarqalgan"
+    ]
+  },
+  {
+    "latin": "focalis",
+    "uz": "Muayyan o‘choqqa tegishli",
+    "providedMeanings": [
+      "Muayyan o‘choqqa tegishli"
+    ]
+  },
+  {
+    "latin": "multiplex",
+    "uz": "Ko‘p sonli",
+    "providedMeanings": [
+      "Ko‘p sonli"
+    ]
+  },
+  {
+    "latin": "solitarius",
+    "uz": "Yakka",
+    "providedMeanings": [
+      "Yakka"
+    ]
+  },
+  {
+    "latin": "recurrens",
+    "uz": "Qaytalanuvchi",
+    "providedMeanings": [
+      "Qaytalanuvchi"
+    ]
+  },
+  {
+    "latin": "diagnostica",
+    "uz": "Diagnostikaga oid",
+    "providedMeanings": [
+      "Diagnostikaga oid"
+    ]
+  },
+  {
+    "latin": "prognosis",
+    "uz": "Kasallik kechishi va natijasi haqidagi bashorat",
+    "providedMeanings": [
+      "Kasallik kechishi va natijasi haqidagi bashorat"
+    ]
+  },
+  {
+    "latin": "symptoma",
+    "uz": "Subyektiv belgi, simptom",
+    "providedMeanings": [
+      "Subyektiv belgi, simptom"
+    ]
+  },
+  {
+    "latin": "signum",
+    "uz": "Obyektiv belgi",
+    "providedMeanings": [
+      "Obyektiv belgi"
+    ]
+  },
+  {
+    "latin": "syndroma",
+    "uz": "Sindrom",
+    "providedMeanings": [
+      "Sindrom"
+    ]
+  },
+  {
+    "latin": "morbus",
+    "uz": "Kasallik",
+    "providedMeanings": [
+      "Kasallik"
+    ]
+  },
+  {
+    "latin": "pathologia",
+    "uz": "Patologiya",
+    "providedMeanings": [
+      "Patologiya"
+    ]
+  },
+  {
+    "latin": "laesio anatomica",
+    "uz": "Anatomik shikastlanish",
+    "providedMeanings": [
+      "Anatomik shikastlanish"
+    ]
+  },
+  {
+    "latin": "complicatio",
+    "uz": "Asorat",
+    "providedMeanings": [
+      "Asorat"
+    ]
+  },
+  {
+    "latin": "remissio",
+    "uz": "Kasallik belgilarining susayishi",
+    "providedMeanings": [
+      "Kasallik belgilarining susayishi"
+    ]
+  },
+  {
+    "latin": "neurocranium",
+    "uz": "Miya qutisi",
+    "providedMeanings": [
+      "Miya qutisi"
+    ]
+  },
+  {
+    "latin": "os frontale",
+    "uz": "Peshona suyagi",
+    "providedMeanings": [
+      "Peshona suyagi"
+    ]
+  },
+  {
+    "latin": "squama frontalis",
+    "uz": "Peshona suyagining tangachasimon qismi",
+    "providedMeanings": [
+      "Peshona suyagining tangachasimon qismi"
+    ]
+  },
+  {
+    "latin": "pars orbitalis ossis frontalis",
+    "uz": "Peshona suyagining ko‘z kosasi qismi",
+    "providedMeanings": [
+      "Peshona suyagining ko‘z kosasi qismi"
+    ]
+  },
+  {
+    "latin": "pars nasalis ossis frontalis",
+    "uz": "Peshona suyagining burun qismi",
+    "providedMeanings": [
+      "Peshona suyagining burun qismi"
+    ]
+  },
+  {
+    "latin": "os parietale",
+    "uz": "Tepa suyagi",
+    "providedMeanings": [
+      "Tepa suyagi"
+    ]
+  },
+  {
+    "latin": "os occipitale",
+    "uz": "Ensa suyagi",
+    "providedMeanings": [
+      "Ensa suyagi"
+    ]
+  },
+  {
+    "latin": "squama occipitalis",
+    "uz": "Ensa suyagining tangachasimon qismi",
+    "providedMeanings": [
+      "Ensa suyagining tangachasimon qismi"
+    ]
+  },
+  {
+    "latin": "pars basilaris ossis occipitalis",
+    "uz": "Ensa suyagining asosiy qismi",
+    "providedMeanings": [
+      "Ensa suyagining asosiy qismi"
+    ]
+  },
+  {
+    "latin": "pars lateralis ossis occipitalis",
+    "uz": "Ensa suyagining yon qismi",
+    "providedMeanings": [
+      "Ensa suyagining yon qismi"
+    ]
+  },
+  {
+    "latin": "os temporale",
+    "uz": "Chakka suyagi",
+    "providedMeanings": [
+      "Chakka suyagi"
+    ]
+  },
+  {
+    "latin": "pars squamosa ossis temporalis",
+    "uz": "Chakka suyagining tangachasimon qismi",
+    "providedMeanings": [
+      "Chakka suyagining tangachasimon qismi"
+    ]
+  },
+  {
+    "latin": "pars petrosa ossis temporalis",
+    "uz": "Chakka suyagining piramidasimon qismi",
+    "providedMeanings": [
+      "Chakka suyagining piramidasimon qismi"
+    ]
+  },
+  {
+    "latin": "pars tympanica ossis temporalis",
+    "uz": "Chakka suyagining nog‘ora qismi",
+    "providedMeanings": [
+      "Chakka suyagining nog‘ora qismi"
+    ]
+  },
+  {
+    "latin": "os sphenoidale",
+    "uz": "Ponasimon suyak",
+    "providedMeanings": [
+      "Ponasimon suyak"
+    ]
+  },
+  {
+    "latin": "corpus ossis sphenoidalis",
+    "uz": "Ponasimon suyak tanasi",
+    "providedMeanings": [
+      "Ponasimon suyak tanasi"
+    ]
+  },
+  {
+    "latin": "ala major ossis sphenoidalis",
+    "uz": "Ponasimon suyakning katta qanoti",
+    "providedMeanings": [
+      "Ponasimon suyakning katta qanoti"
+    ]
+  },
+  {
+    "latin": "ala minor ossis sphenoidalis",
+    "uz": "Ponasimon suyakning kichik qanoti",
+    "providedMeanings": [
+      "Ponasimon suyakning kichik qanoti"
+    ]
+  },
+  {
+    "latin": "processus pterygoideus",
+    "uz": "Qanotsimon o‘simta",
+    "providedMeanings": [
+      "Qanotsimon o‘simta"
+    ]
+  },
+  {
+    "latin": "os ethmoidale",
+    "uz": "G‘alvirsimon suyak",
+    "providedMeanings": [
+      "G‘alvirsimon suyak"
+    ]
+  },
+  {
+    "latin": "basis cranii externa",
+    "uz": "Bosh suyagi tashqi asosi",
+    "providedMeanings": [
+      "Bosh suyagi tashqi asosi"
+    ]
+  },
+  {
+    "latin": "basis cranii interna",
+    "uz": "Bosh suyagi ichki asosi",
+    "providedMeanings": [
+      "Bosh suyagi ichki asosi"
+    ]
+  },
+  {
+    "latin": "fossa cranii anterior",
+    "uz": "Oldingi kalla chuqurchasi",
+    "providedMeanings": [
+      "Oldingi kalla chuqurchasi"
+    ]
+  },
+  {
+    "latin": "fossa cranii media",
+    "uz": "O‘rta kalla chuqurchasi",
+    "providedMeanings": [
+      "O‘rta kalla chuqurchasi"
+    ]
+  },
+  {
+    "latin": "fossa cranii posterior",
+    "uz": "Orqa kalla chuqurchasi",
+    "providedMeanings": [
+      "Orqa kalla chuqurchasi"
+    ]
+  },
+  {
+    "latin": "sella turcica",
+    "uz": "Turk egari",
+    "providedMeanings": [
+      "Turk egari"
+    ]
+  },
+  {
+    "latin": "fossa hypophysialis",
+    "uz": "Gipofiz chuqurchasi",
+    "providedMeanings": [
+      "Gipofiz chuqurchasi"
+    ]
+  },
+  {
+    "latin": "dorsum sellae",
+    "uz": "Turk egarining orqa qismi",
+    "providedMeanings": [
+      "Turk egarining orqa qismi"
+    ]
+  },
+  {
+    "latin": "clivus",
+    "uz": "Qiya yuza",
+    "providedMeanings": [
+      "Qiya yuza"
+    ]
+  },
+  {
+    "latin": "foramen magnum",
+    "uz": "Katta ensa teshigi",
+    "providedMeanings": [
+      "Katta ensa teshigi"
+    ]
+  },
+  {
+    "latin": "canalis opticus",
+    "uz": "Ko‘ruv nervi kanali",
+    "providedMeanings": [
+      "Ko‘ruv nervi kanali"
+    ]
+  },
+  {
+    "latin": "fissura orbitalis superior",
+    "uz": "Yuqori ko‘z kosasi yorig‘i",
+    "providedMeanings": [
+      "Yuqori ko‘z kosasi yorig‘i"
+    ]
+  },
+  {
+    "latin": "fissura orbitalis inferior",
+    "uz": "Pastki ko‘z kosasi yorig‘i",
+    "providedMeanings": [
+      "Pastki ko‘z kosasi yorig‘i"
+    ]
+  },
+  {
+    "latin": "foramen rotundum",
+    "uz": "Yumaloq teshik",
+    "providedMeanings": [
+      "Yumaloq teshik"
+    ]
+  },
+  {
+    "latin": "foramen ovale",
+    "uz": "Oval teshik",
+    "providedMeanings": [
+      "Oval teshik"
+    ]
+  },
+  {
+    "latin": "foramen spinosum",
+    "uz": "Tikanli teshik",
+    "providedMeanings": [
+      "Tikanli teshik"
+    ]
+  },
+  {
+    "latin": "foramen jugulare",
+    "uz": "Bo‘yinturuq teshigi",
+    "providedMeanings": [
+      "Bo‘yinturuq teshigi"
+    ]
+  },
+  {
+    "latin": "canalis caroticus",
+    "uz": "Uyqu arteriyasi kanali",
+    "providedMeanings": [
+      "Uyqu arteriyasi kanali"
+    ]
+  },
+  {
+    "latin": "canalis hypoglossi",
+    "uz": "Tilosti nervi kanali",
+    "providedMeanings": [
+      "Tilosti nervi kanali"
+    ]
+  },
+  {
+    "latin": "viscerocranium",
+    "uz": "Yuz skeleti",
+    "providedMeanings": [
+      "Yuz skeleti"
+    ]
+  },
+  {
+    "latin": "maxilla",
+    "uz": "Yuqori jag‘ suyagi",
+    "providedMeanings": [
+      "Yuqori jag‘ suyagi"
+    ]
+  },
+  {
+    "latin": "corpus maxillae",
+    "uz": "Yuqori jag‘ tanasi",
+    "providedMeanings": [
+      "Yuqori jag‘ tanasi"
+    ]
+  },
+  {
+    "latin": "processus frontalis maxillae",
+    "uz": "Yuqori jag‘ning peshona o‘simtasi",
+    "providedMeanings": [
+      "Yuqori jag‘ning peshona o‘simtasi"
+    ]
+  },
+  {
+    "latin": "processus zygomaticus maxillae",
+    "uz": "Yuqori jag‘ning yonoq o‘simtasi",
+    "providedMeanings": [
+      "Yuqori jag‘ning yonoq o‘simtasi"
+    ]
+  },
+  {
+    "latin": "processus alveolaris maxillae",
+    "uz": "Yuqori jag‘ning alveolyar o‘simtasi",
+    "providedMeanings": [
+      "Yuqori jag‘ning alveolyar o‘simtasi"
+    ]
+  },
+  {
+    "latin": "processus palatinus maxillae",
+    "uz": "Yuqori jag‘ning tanglay o‘simtasi",
+    "providedMeanings": [
+      "Yuqori jag‘ning tanglay o‘simtasi"
+    ]
+  },
+  {
+    "latin": "mandibula",
+    "uz": "Pastki jag‘ suyagi",
+    "providedMeanings": [
+      "Pastki jag‘ suyagi"
+    ]
+  },
+  {
+    "latin": "corpus mandibulae",
+    "uz": "Pastki jag‘ tanasi",
+    "providedMeanings": [
+      "Pastki jag‘ tanasi"
+    ]
+  },
+  {
+    "latin": "ramus mandibulae",
+    "uz": "Pastki jag‘ shoxi",
+    "providedMeanings": [
+      "Pastki jag‘ shoxi"
+    ]
+  },
+  {
+    "latin": "angulus mandibulae",
+    "uz": "Pastki jag‘ burchagi",
+    "providedMeanings": [
+      "Pastki jag‘ burchagi"
+    ]
+  },
+  {
+    "latin": "processus condylaris mandibulae",
+    "uz": "Pastki jag‘ning bo‘g‘im o‘simtasi",
+    "providedMeanings": [
+      "Pastki jag‘ning bo‘g‘im o‘simtasi"
+    ]
+  },
+  {
+    "latin": "processus coronoideus mandibulae",
+    "uz": "Pastki jag‘ning toj o‘simtasi",
+    "providedMeanings": [
+      "Pastki jag‘ning toj o‘simtasi"
+    ]
+  },
+  {
+    "latin": "foramen mentale",
+    "uz": "Iyak teshigi",
+    "providedMeanings": [
+      "Iyak teshigi"
+    ]
+  },
+  {
+    "latin": "foramen mandibulae",
+    "uz": "Pastki jag‘ teshigi",
+    "providedMeanings": [
+      "Pastki jag‘ teshigi"
+    ]
+  },
+  {
+    "latin": "os zygomaticum",
+    "uz": "Yonoq suyagi",
+    "providedMeanings": [
+      "Yonoq suyagi"
+    ]
+  },
+  {
+    "latin": "os nasale",
+    "uz": "Burun suyagi",
+    "providedMeanings": [
+      "Burun suyagi"
+    ]
+  },
+  {
+    "latin": "os lacrimale",
+    "uz": "Ko‘z yoshi suyagi",
+    "providedMeanings": [
+      "Ko‘z yoshi suyagi"
+    ]
+  },
+  {
+    "latin": "os palatinum",
+    "uz": "Tanglay suyagi",
+    "providedMeanings": [
+      "Tanglay suyagi"
+    ]
+  },
+  {
+    "latin": "vomer",
+    "uz": "Dimog‘ suyagi",
+    "providedMeanings": [
+      "Dimog‘ suyagi"
+    ]
+  },
+  {
+    "latin": "concha nasalis inferior",
+    "uz": "Pastki burun chig‘anog‘i",
+    "providedMeanings": [
+      "Pastki burun chig‘anog‘i"
+    ]
+  },
+  {
+    "latin": "concha nasalis media",
+    "uz": "O‘rta burun chig‘anog‘i",
+    "providedMeanings": [
+      "O‘rta burun chig‘anog‘i"
+    ]
+  },
+  {
+    "latin": "concha nasalis superior",
+    "uz": "Yuqori burun chig‘anog‘i",
+    "providedMeanings": [
+      "Yuqori burun chig‘anog‘i"
+    ]
+  },
+  {
+    "latin": "lamina perpendicularis ossis ethmoidalis",
+    "uz": "G‘alvirsimon suyakning tik plastinkasi",
+    "providedMeanings": [
+      "G‘alvirsimon suyakning tik plastinkasi"
+    ]
+  },
+  {
+    "latin": "lamina cribrosa ossis ethmoidalis",
+    "uz": "G‘alvirsimon suyakning g‘alvirsimon plastinkasi",
+    "providedMeanings": [
+      "G‘alvirsimon suyakning g‘alvirsimon plastinkasi"
+    ]
+  },
+  {
+    "latin": "crista galli",
+    "uz": "Xo‘roz toji",
+    "providedMeanings": [
+      "Xo‘roz toji"
+    ]
+  },
+  {
+    "latin": "labyrinthus ethmoidalis",
+    "uz": "G‘alvirsimon suyak labirinti",
+    "providedMeanings": [
+      "G‘alvirsimon suyak labirinti"
+    ]
+  },
+  {
+    "latin": "orbita",
+    "uz": "Ko‘z kosasi",
+    "providedMeanings": [
+      "Ko‘z kosasi"
+    ]
+  },
+  {
+    "latin": "paries superior orbitae",
+    "uz": "Ko‘z kosasining yuqori devori",
+    "providedMeanings": [
+      "Ko‘z kosasining yuqori devori"
+    ]
+  },
+  {
+    "latin": "paries inferior orbitae",
+    "uz": "Ko‘z kosasining pastki devori",
+    "providedMeanings": [
+      "Ko‘z kosasining pastki devori"
+    ]
+  },
+  {
+    "latin": "paries medialis orbitae",
+    "uz": "Ko‘z kosasining ichki devori",
+    "providedMeanings": [
+      "Ko‘z kosasining ichki devori"
+    ]
+  },
+  {
+    "latin": "paries lateralis orbitae",
+    "uz": "Ko‘z kosasining tashqi devori",
+    "providedMeanings": [
+      "Ko‘z kosasining tashqi devori"
+    ]
+  },
+  {
+    "latin": "apertura piriformis",
+    "uz": "Nok shaklidagi burun teshigi",
+    "providedMeanings": [
+      "Nok shaklidagi burun teshigi"
+    ]
+  },
+  {
+    "latin": "septum nasi osseum",
+    "uz": "Burun suyak to‘sig‘i",
+    "providedMeanings": [
+      "Burun suyak to‘sig‘i"
+    ]
+  },
+  {
+    "latin": "sinus frontalis",
+    "uz": "Peshona bo‘shlig‘i",
+    "providedMeanings": [
+      "Peshona bo‘shlig‘i"
+    ]
+  },
+  {
+    "latin": "sinus maxillaris",
+    "uz": "Yuqori jag‘ bo‘shlig‘i",
+    "providedMeanings": [
+      "Yuqori jag‘ bo‘shlig‘i"
+    ]
+  },
+  {
+    "latin": "sinus sphenoidalis",
+    "uz": "Ponasimon suyak bo‘shlig‘i",
+    "providedMeanings": [
+      "Ponasimon suyak bo‘shlig‘i"
+    ]
+  },
+  {
+    "latin": "cellulae ethmoidales",
+    "uz": "G‘alvirsimon suyak katakchalari",
+    "providedMeanings": [
+      "G‘alvirsimon suyak katakchalari"
+    ]
+  },
+  {
+    "latin": "arcus zygomaticus",
+    "uz": "Yonoq ravog‘i",
+    "providedMeanings": [
+      "Yonoq ravog‘i"
+    ]
+  },
+  {
+    "latin": "palatum osseum",
+    "uz": "Suyakli tanglay",
+    "providedMeanings": [
+      "Suyakli tanglay"
+    ]
+  },
+  {
+    "latin": "columna vertebralis",
+    "uz": "Umurtqa pog‘onasi",
+    "providedMeanings": [
+      "Umurtqa pog‘onasi"
+    ]
+  },
+  {
+    "latin": "vertebra cervicalis",
+    "uz": "Bo‘yin umurtqasi",
+    "providedMeanings": [
+      "Bo‘yin umurtqasi"
+    ]
+  },
+  {
+    "latin": "vertebra thoracica",
+    "uz": "Ko‘krak umurtqasi",
+    "providedMeanings": [
+      "Ko‘krak umurtqasi"
+    ]
+  },
+  {
+    "latin": "vertebra lumbalis",
+    "uz": "Bel umurtqasi",
+    "providedMeanings": [
+      "Bel umurtqasi"
+    ]
+  },
+  {
+    "latin": "atlas",
+    "uz": "Birinchi bo‘yin umurtqasi",
+    "providedMeanings": [
+      "Birinchi bo‘yin umurtqasi"
+    ]
+  },
+  {
+    "latin": "dens axis",
+    "uz": "Ikkinchi bo‘yin umurtqasining tishsimon o‘simtasi",
+    "providedMeanings": [
+      "Ikkinchi bo‘yin umurtqasining tishsimon o‘simtasi"
+    ]
+  },
+  {
+    "latin": "vertebra prominens",
+    "uz": "Yettinchi bo‘yin umurtqasi",
+    "providedMeanings": [
+      "Yettinchi bo‘yin umurtqasi"
+    ]
+  },
+  {
+    "latin": "corpus vertebrae",
+    "uz": "Umurtqa tanasi",
+    "providedMeanings": [
+      "Umurtqa tanasi"
+    ]
+  },
+  {
+    "latin": "arcus vertebrae",
+    "uz": "Umurtqa ravog‘i",
+    "providedMeanings": [
+      "Umurtqa ravog‘i"
+    ]
+  },
+  {
+    "latin": "foramen vertebrale",
+    "uz": "Umurtqa teshigi",
+    "providedMeanings": [
+      "Umurtqa teshigi"
+    ]
+  },
+  {
+    "latin": "canalis vertebralis",
+    "uz": "Umurtqa kanali",
+    "providedMeanings": [
+      "Umurtqa kanali"
+    ]
+  },
+  {
+    "latin": "processus spinosus",
+    "uz": "Tikanli o‘simta",
+    "providedMeanings": [
+      "Tikanli o‘simta"
+    ]
+  },
+  {
+    "latin": "processus transversus",
+    "uz": "Ko‘ndalang o‘simta",
+    "providedMeanings": [
+      "Ko‘ndalang o‘simta"
+    ]
+  },
+  {
+    "latin": "processus articularis superior",
+    "uz": "Yuqori bo‘g‘im o‘simtasi",
+    "providedMeanings": [
+      "Yuqori bo‘g‘im o‘simtasi"
+    ]
+  },
+  {
+    "latin": "processus articularis inferior",
+    "uz": "Pastki bo‘g‘im o‘simtasi",
+    "providedMeanings": [
+      "Pastki bo‘g‘im o‘simtasi"
+    ]
+  },
+  {
+    "latin": "incisura vertebralis superior",
+    "uz": "Yuqori umurtqa o‘ymasi",
+    "providedMeanings": [
+      "Yuqori umurtqa o‘ymasi"
+    ]
+  },
+  {
+    "latin": "incisura vertebralis inferior",
+    "uz": "Pastki umurtqa o‘ymasi",
+    "providedMeanings": [
+      "Pastki umurtqa o‘ymasi"
+    ]
+  },
+  {
+    "latin": "discus intervertebralis",
+    "uz": "Umurtqalararo disk",
+    "providedMeanings": [
+      "Umurtqalararo disk"
+    ]
+  },
+  {
+    "latin": "foramen intervertebrale",
+    "uz": "Umurtqalararo teshik",
+    "providedMeanings": [
+      "Umurtqalararo teshik"
+    ]
+  },
+  {
+    "latin": "cingulum membri superioris",
+    "uz": "Yuqori oyoq-qo‘l kamari",
+    "providedMeanings": [
+      "Yuqori oyoq-qo‘l kamari"
+    ]
+  },
+  {
+    "latin": "clavicula",
+    "uz": "O‘mrov suyagi",
+    "providedMeanings": [
+      "O‘mrov suyagi"
+    ]
+  },
+  {
+    "latin": "extremitas sternalis claviculae",
+    "uz": "O‘mrov suyagining to‘sh uchi",
+    "providedMeanings": [
+      "O‘mrov suyagining to‘sh uchi"
+    ]
+  },
+  {
+    "latin": "extremitas acromialis claviculae",
+    "uz": "O‘mrov suyagining akromial uchi",
+    "providedMeanings": [
+      "O‘mrov suyagining akromial uchi"
+    ]
+  },
+  {
+    "latin": "corpus claviculae",
+    "uz": "O‘mrov suyagi tanasi",
+    "providedMeanings": [
+      "O‘mrov suyagi tanasi"
+    ]
+  },
+  {
+    "latin": "tuberculum conoideum",
+    "uz": "Konussimon do‘mboqcha",
+    "providedMeanings": [
+      "Konussimon do‘mboqcha"
+    ]
+  },
+  {
+    "latin": "linea trapezoidea",
+    "uz": "Trapetsiyasimon chiziq",
+    "providedMeanings": [
+      "Trapetsiyasimon chiziq"
+    ]
+  },
+  {
+    "latin": "sulcus musculi subclavii",
+    "uz": "O‘mrovosti mushagi egati",
+    "providedMeanings": [
+      "O‘mrovosti mushagi egati"
+    ]
+  },
+  {
+    "latin": "scapula",
+    "uz": "Kurak suyagi",
+    "providedMeanings": [
+      "Kurak suyagi"
+    ]
+  },
+  {
+    "latin": "spina scapulae",
+    "uz": "Kurak suyagining qirrasi",
+    "providedMeanings": [
+      "Kurak suyagining qirrasi"
+    ]
+  },
+  {
+    "latin": "acromion",
+    "uz": "Akromion, kurak o‘simtasi",
+    "providedMeanings": [
+      "Akromion, kurak o‘simtasi"
+    ]
+  },
+  {
+    "latin": "processus coracoideus",
+    "uz": "Tumshuqsimon o‘simta",
+    "providedMeanings": [
+      "Tumshuqsimon o‘simta"
+    ]
+  },
+  {
+    "latin": "cavitas glenoidalis",
+    "uz": "Bo‘g‘im chuqurchasi",
+    "providedMeanings": [
+      "Bo‘g‘im chuqurchasi"
+    ]
+  },
+  {
+    "latin": "collum scapulae",
+    "uz": "Kurak suyagining bo‘yni",
+    "providedMeanings": [
+      "Kurak suyagining bo‘yni"
+    ]
+  },
+  {
+    "latin": "fossa supraspinata",
+    "uz": "Qirra usti chuqurchasi",
+    "providedMeanings": [
+      "Qirra usti chuqurchasi"
+    ]
+  },
+  {
+    "latin": "fossa infraspinata",
+    "uz": "Qirra osti chuqurchasi",
+    "providedMeanings": [
+      "Qirra osti chuqurchasi"
+    ]
+  },
+  {
+    "latin": "fossa subscapularis",
+    "uz": "Kurakosti chuqurchasi",
+    "providedMeanings": [
+      "Kurakosti chuqurchasi"
+    ]
+  },
+  {
+    "latin": "angulus superior scapulae",
+    "uz": "Kurakning yuqori burchagi",
+    "providedMeanings": [
+      "Kurakning yuqori burchagi"
+    ]
+  },
+  {
+    "latin": "angulus inferior scapulae",
+    "uz": "Kurakning pastki burchagi",
+    "providedMeanings": [
+      "Kurakning pastki burchagi"
+    ]
+  },
+  {
+    "latin": "margo medialis scapulae",
+    "uz": "Kurakning ichki cheti",
+    "providedMeanings": [
+      "Kurakning ichki cheti"
+    ]
+  },
+  {
+    "latin": "humerus",
+    "uz": "Yelka suyagi",
+    "providedMeanings": [
+      "Yelka suyagi"
+    ]
+  },
+  {
+    "latin": "caput humeri",
+    "uz": "Yelka suyagining boshi",
+    "providedMeanings": [
+      "Yelka suyagining boshi"
+    ]
+  },
+  {
+    "latin": "collum anatomicum humeri",
+    "uz": "Yelka suyagining anatomik bo‘yni",
+    "providedMeanings": [
+      "Yelka suyagining anatomik bo‘yni"
+    ]
+  },
+  {
+    "latin": "collum chirurgicum humeri",
+    "uz": "Yelka suyagining jarrohlik bo‘yni",
+    "providedMeanings": [
+      "Yelka suyagining jarrohlik bo‘yni"
+    ]
+  },
+  {
+    "latin": "tuberculum majus humeri",
+    "uz": "Katta do‘mboq",
+    "providedMeanings": [
+      "Katta do‘mboq"
+    ]
+  },
+  {
+    "latin": "tuberculum minus humeri",
+    "uz": "Kichik do‘mboq",
+    "providedMeanings": [
+      "Kichik do‘mboq"
+    ]
+  },
+  {
+    "latin": "sulcus intertubercularis",
+    "uz": "Do‘mboqlararo egat",
+    "providedMeanings": [
+      "Do‘mboqlararo egat"
+    ]
+  },
+  {
+    "latin": "tuberositas deltoidea",
+    "uz": "Deltasimon g‘adir-budurlik",
+    "providedMeanings": [
+      "Deltasimon g‘adir-budurlik"
+    ]
+  },
+  {
+    "latin": "sulcus nervi radialis",
+    "uz": "Bilak nervi egati",
+    "providedMeanings": [
+      "Bilak nervi egati"
+    ]
+  },
+  {
+    "latin": "capitulum humeri",
+    "uz": "Yelka suyagining kichik bo‘g‘im boshi",
+    "providedMeanings": [
+      "Yelka suyagining kichik bo‘g‘im boshi"
+    ]
+  },
+  {
+    "latin": "trochlea humeri",
+    "uz": "Yelka suyagining g‘altaksimon yuzasi",
+    "providedMeanings": [
+      "Yelka suyagining g‘altaksimon yuzasi"
+    ]
+  },
+  {
+    "latin": "epicondylus medialis humeri",
+    "uz": "Ichki do‘nglik",
+    "providedMeanings": [
+      "Ichki do‘nglik"
+    ]
+  },
+  {
+    "latin": "epicondylus lateralis humeri",
+    "uz": "Tashqi do‘nglik",
+    "providedMeanings": [
+      "Tashqi do‘nglik"
+    ]
+  },
+  {
+    "latin": "olecranon",
+    "uz": "Tirsak o‘simtasi",
+    "providedMeanings": [
+      "Tirsak o‘simtasi"
+    ]
+  },
+  {
+    "latin": "ulna",
+    "uz": "Tirsak suyagi",
+    "providedMeanings": [
+      "Tirsak suyagi"
+    ]
+  },
+  {
+    "latin": "incisura trochlearis ulnae",
+    "uz": "Tirsak suyagining g‘altaksimon o‘ymasi",
+    "providedMeanings": [
+      "Tirsak suyagining g‘altaksimon o‘ymasi"
+    ]
+  },
+  {
+    "latin": "processus coronoideus ulnae",
+    "uz": "Tirsak suyagining toj o‘simtasi",
+    "providedMeanings": [
+      "Tirsak suyagining toj o‘simtasi"
+    ]
+  },
+  {
+    "latin": "incisura radialis ulnae",
+    "uz": "Tirsak suyagining bilak suyagi o‘ymasi",
+    "providedMeanings": [
+      "Tirsak suyagining bilak suyagi o‘ymasi"
+    ]
+  },
+  {
+    "latin": "radius",
+    "uz": "Bilak suyagi",
+    "providedMeanings": [
+      "Bilak suyagi"
+    ]
+  },
+  {
+    "latin": "caput radii",
+    "uz": "Bilak suyagining boshi",
+    "providedMeanings": [
+      "Bilak suyagining boshi"
+    ]
+  },
+  {
+    "latin": "carpus",
+    "uz": "Bilakuzuk suyaklari",
+    "providedMeanings": [
+      "Bilakuzuk suyaklari"
+    ]
+  },
+  {
+    "latin": "os scaphoideum",
+    "uz": "Qayiqsimon suyak",
+    "providedMeanings": [
+      "Qayiqsimon suyak"
+    ]
+  },
+  {
+    "latin": "os lunatum",
+    "uz": "Yarimoysimon suyak",
+    "providedMeanings": [
+      "Yarimoysimon suyak"
+    ]
+  },
+  {
+    "latin": "os triquetrum",
+    "uz": "Uch qirrali suyak",
+    "providedMeanings": [
+      "Uch qirrali suyak"
+    ]
+  },
+  {
+    "latin": "os pisiforme",
+    "uz": "No‘xatsimon suyak",
+    "providedMeanings": [
+      "No‘xatsimon suyak"
+    ]
+  },
+  {
+    "latin": "os trapezium",
+    "uz": "Trapetsiya suyagi",
+    "providedMeanings": [
+      "Trapetsiya suyagi"
+    ]
+  },
+  {
+    "latin": "os trapezoideum",
+    "uz": "Trapetsiyasimon suyak",
+    "providedMeanings": [
+      "Trapetsiyasimon suyak"
+    ]
+  },
+  {
+    "latin": "os capitatum",
+    "uz": "Boshchali suyak",
+    "providedMeanings": [
+      "Boshchali suyak"
+    ]
+  },
+  {
+    "latin": "os hamatum",
+    "uz": "Ilmoqli suyak",
+    "providedMeanings": [
+      "Ilmoqli suyak"
+    ]
+  },
+  {
+    "latin": "metacarpus",
+    "uz": "Kaft suyaklari",
+    "providedMeanings": [
+      "Kaft suyaklari"
+    ]
+  },
+  {
+    "latin": "os metacarpale i",
+    "uz": "Birinchi kaft suyagi",
+    "providedMeanings": [
+      "Birinchi kaft suyagi"
+    ]
+  },
+  {
+    "latin": "os metacarpale ii",
+    "uz": "Ikkinchi kaft suyagi",
+    "providedMeanings": [
+      "Ikkinchi kaft suyagi"
+    ]
+  },
+  {
+    "latin": "os metacarpale iii",
+    "uz": "Uchinchi kaft suyagi",
+    "providedMeanings": [
+      "Uchinchi kaft suyagi"
+    ]
+  },
+  {
+    "latin": "os metacarpale iv",
+    "uz": "To‘rtinchi kaft suyagi",
+    "providedMeanings": [
+      "To‘rtinchi kaft suyagi"
+    ]
+  },
+  {
+    "latin": "os metacarpale v",
+    "uz": "Beshinchi kaft suyagi",
+    "providedMeanings": [
+      "Beshinchi kaft suyagi"
+    ]
+  },
+  {
+    "latin": "phalanx proximalis",
+    "uz": "Barmoqning proksimal falangasi",
+    "providedMeanings": [
+      "Barmoqning proksimal falangasi"
+    ]
+  },
+  {
+    "latin": "phalanx media",
+    "uz": "Barmoqning o‘rta falangasi",
+    "providedMeanings": [
+      "Barmoqning o‘rta falangasi"
+    ]
+  },
+  {
+    "latin": "phalanx distalis",
+    "uz": "Barmoqning distal falangasi",
+    "providedMeanings": [
+      "Barmoqning distal falangasi"
+    ]
+  },
+  {
+    "latin": "tuberositas phalangis distalis",
+    "uz": "Distal falanganing g‘adir-budur yuzasi",
+    "providedMeanings": [
+      "Distal falanganing g‘adir-budur yuzasi"
+    ]
+  },
+  {
+    "latin": "articulatio carpometacarpalis",
+    "uz": "Bilakuzuk-kaft bo‘g‘imi",
+    "providedMeanings": [
+      "Bilakuzuk-kaft bo‘g‘imi"
+    ]
+  },
+  {
+    "latin": "cingulum membri inferioris",
+    "uz": "Pastki oyoq kamari",
+    "providedMeanings": [
+      "Pastki oyoq kamari"
+    ]
+  },
+  {
+    "latin": "os coxae",
+    "uz": "Chanoq suyagi",
+    "providedMeanings": [
+      "Chanoq suyagi"
+    ]
+  },
+  {
+    "latin": "os ilium",
+    "uz": "Yonbosh suyagi",
+    "providedMeanings": [
+      "Yonbosh suyagi"
+    ]
+  },
+  {
+    "latin": "os ischii",
+    "uz": "O‘tirg‘ich suyagi",
+    "providedMeanings": [
+      "O‘tirg‘ich suyagi"
+    ]
+  },
+  {
+    "latin": "os pubis",
+    "uz": "Qov suyagi",
+    "providedMeanings": [
+      "Qov suyagi"
+    ]
+  },
+  {
+    "latin": "acetabulum",
+    "uz": "Chanoq kosasi",
+    "providedMeanings": [
+      "Chanoq kosasi"
+    ]
+  },
+  {
+    "latin": "foramen obturatum",
+    "uz": "Yopqich teshik",
+    "providedMeanings": [
+      "Yopqich teshik"
+    ]
+  },
+  {
+    "latin": "crista iliaca",
+    "uz": "Yonbosh qirrasi",
+    "providedMeanings": [
+      "Yonbosh qirrasi"
+    ]
+  },
+  {
+    "latin": "spina iliaca anterior superior",
+    "uz": "Oldingi yuqori yonbosh o‘sig‘i",
+    "providedMeanings": [
+      "Oldingi yuqori yonbosh o‘sig‘i"
+    ]
+  },
+  {
+    "latin": "spina iliaca anterior inferior",
+    "uz": "Oldingi pastki yonbosh o‘sig‘i",
+    "providedMeanings": [
+      "Oldingi pastki yonbosh o‘sig‘i"
+    ]
+  },
+  {
+    "latin": "spina iliaca posterior superior",
+    "uz": "Orqa yuqori yonbosh o‘sig‘i",
+    "providedMeanings": [
+      "Orqa yuqori yonbosh o‘sig‘i"
+    ]
+  },
+  {
+    "latin": "spina iliaca posterior inferior",
+    "uz": "Orqa pastki yonbosh o‘sig‘i",
+    "providedMeanings": [
+      "Orqa pastki yonbosh o‘sig‘i"
+    ]
+  },
+  {
+    "latin": "fossa iliaca",
+    "uz": "Yonbosh chuqurchasi",
+    "providedMeanings": [
+      "Yonbosh chuqurchasi"
+    ]
+  },
+  {
+    "latin": "linea arcuata",
+    "uz": "Yoysimon chiziq",
+    "providedMeanings": [
+      "Yoysimon chiziq"
+    ]
+  },
+  {
+    "latin": "tuber ischiadicum",
+    "uz": "O‘tirg‘ich do‘mbog‘i",
+    "providedMeanings": [
+      "O‘tirg‘ich do‘mbog‘i"
+    ]
+  },
+  {
+    "latin": "spina ischiadica",
+    "uz": "O‘tirg‘ich o‘sig‘i",
+    "providedMeanings": [
+      "O‘tirg‘ich o‘sig‘i"
+    ]
+  },
+  {
+    "latin": "ramus superior ossis pubis",
+    "uz": "Qov suyagining yuqori shoxi",
+    "providedMeanings": [
+      "Qov suyagining yuqori shoxi"
+    ]
+  },
+  {
+    "latin": "ramus inferior ossis pubis",
+    "uz": "Qov suyagining pastki shoxi",
+    "providedMeanings": [
+      "Qov suyagining pastki shoxi"
+    ]
+  },
+  {
+    "latin": "symphysis pubica",
+    "uz": "Qov simfizi",
+    "providedMeanings": [
+      "Qov simfizi"
+    ]
+  },
+  {
+    "latin": "linea terminalis",
+    "uz": "Chanoq kirish chegarasini belgilovchi chiziq",
+    "providedMeanings": [
+      "Chanoq kirish chegarasini belgilovchi chiziq"
+    ]
+  },
+  {
+    "latin": "femur",
+    "uz": "Son suyagi",
+    "providedMeanings": [
+      "Son suyagi"
+    ]
+  },
+  {
+    "latin": "caput femoris",
+    "uz": "Son suyagining boshi",
+    "providedMeanings": [
+      "Son suyagining boshi"
+    ]
+  },
+  {
+    "latin": "fovea capitis femoris",
+    "uz": "Son suyagi boshining chuqurchasi",
+    "providedMeanings": [
+      "Son suyagi boshining chuqurchasi"
+    ]
+  },
+  {
+    "latin": "collum femoris",
+    "uz": "Son suyagining bo‘yni",
+    "providedMeanings": [
+      "Son suyagining bo‘yni"
+    ]
+  },
+  {
+    "latin": "trochanter major",
+    "uz": "Katta ko‘st",
+    "providedMeanings": [
+      "Katta ko‘st"
+    ]
+  },
+  {
+    "latin": "trochanter minor",
+    "uz": "Kichik ko‘st",
+    "providedMeanings": [
+      "Kichik ko‘st"
+    ]
+  },
+  {
+    "latin": "linea intertrochanterica",
+    "uz": "Ko‘stlararo chiziq",
+    "providedMeanings": [
+      "Ko‘stlararo chiziq"
+    ]
+  },
+  {
+    "latin": "crista intertrochanterica",
+    "uz": "Ko‘stlararo qirra",
+    "providedMeanings": [
+      "Ko‘stlararo qirra"
+    ]
+  },
+  {
+    "latin": "linea aspera",
+    "uz": "G‘adir-budur chiziq",
+    "providedMeanings": [
+      "G‘adir-budur chiziq"
+    ]
+  },
+  {
+    "latin": "condylus medialis femoris",
+    "uz": "Son suyagining ichki do‘ngligi",
+    "providedMeanings": [
+      "Son suyagining ichki do‘ngligi"
+    ]
+  },
+  {
+    "latin": "condylus lateralis femoris",
+    "uz": "Son suyagining tashqi do‘ngligi",
+    "providedMeanings": [
+      "Son suyagining tashqi do‘ngligi"
+    ]
+  },
+  {
+    "latin": "patella",
+    "uz": "Tizza qopqog‘i",
+    "providedMeanings": [
+      "Tizza qopqog‘i"
+    ]
+  },
+  {
+    "latin": "tibia",
+    "uz": "Katta boldir suyagi",
+    "providedMeanings": [
+      "Katta boldir suyagi"
+    ]
+  },
+  {
+    "latin": "condylus medialis tibiae",
+    "uz": "Katta boldir suyagining ichki do‘ngligi",
+    "providedMeanings": [
+      "Katta boldir suyagining ichki do‘ngligi"
+    ]
+  },
+  {
+    "latin": "condylus lateralis tibiae",
+    "uz": "Katta boldir suyagining tashqi do‘ngligi",
+    "providedMeanings": [
+      "Katta boldir suyagining tashqi do‘ngligi"
+    ]
+  },
+  {
+    "latin": "tuberositas tibiae",
+    "uz": "Katta boldir suyagining g‘adir-budurligi",
+    "providedMeanings": [
+      "Katta boldir suyagining g‘adir-budurligi"
+    ]
+  },
+  {
+    "latin": "fibula",
+    "uz": "Kichik boldir suyagi",
+    "providedMeanings": [
+      "Kichik boldir suyagi"
+    ]
+  },
+  {
+    "latin": "caput fibulae",
+    "uz": "Kichik boldir suyagining boshi",
+    "providedMeanings": [
+      "Kichik boldir suyagining boshi"
+    ]
+  },
+  {
+    "latin": "malleolus medialis",
+    "uz": "Ichki to‘piq",
+    "providedMeanings": [
+      "Ichki to‘piq"
+    ]
+  },
+  {
+    "latin": "malleolus lateralis",
+    "uz": "Tashqi to‘piq",
+    "providedMeanings": [
+      "Tashqi to‘piq"
+    ]
+  },
+  {
+    "latin": "ossa pedis",
+    "uz": "Oyoq panjasi suyaklari",
+    "providedMeanings": [
+      "Oyoq panjasi suyaklari"
+    ]
+  },
+  {
+    "latin": "tarsus",
+    "uz": "Oyoq kaftining orqa suyaklari",
+    "providedMeanings": [
+      "Oyoq kaftining orqa suyaklari"
+    ]
+  },
+  {
+    "latin": "talus",
+    "uz": "Oshiq suyagi",
+    "providedMeanings": [
+      "Oshiq suyagi"
+    ]
+  },
+  {
+    "latin": "caput tali",
+    "uz": "Oshiq suyagining boshi",
+    "providedMeanings": [
+      "Oshiq suyagining boshi"
+    ]
+  },
+  {
+    "latin": "collum tali",
+    "uz": "Oshiq suyagining bo‘yni",
+    "providedMeanings": [
+      "Oshiq suyagining bo‘yni"
+    ]
+  },
+  {
+    "latin": "corpus tali",
+    "uz": "Oshiq suyagining tanasi",
+    "providedMeanings": [
+      "Oshiq suyagining tanasi"
+    ]
+  },
+  {
+    "latin": "trochlea tali",
+    "uz": "Oshiq suyagining g‘altaksimon yuzasi",
+    "providedMeanings": [
+      "Oshiq suyagining g‘altaksimon yuzasi"
+    ]
+  },
+  {
+    "latin": "calcaneus",
+    "uz": "Tovon suyagi",
+    "providedMeanings": [
+      "Tovon suyagi"
+    ]
+  },
+  {
+    "latin": "tuber calcanei",
+    "uz": "Tovon suyagining do‘mbog‘i",
+    "providedMeanings": [
+      "Tovon suyagining do‘mbog‘i"
+    ]
+  },
+  {
+    "latin": "sustentaculum tali",
+    "uz": "Oshiq suyagini tutib turuvchi o‘simta",
+    "providedMeanings": [
+      "Oshiq suyagini tutib turuvchi o‘simta"
+    ]
+  },
+  {
+    "latin": "os naviculare",
+    "uz": "Qayiqsimon suyak",
+    "providedMeanings": [
+      "Qayiqsimon suyak"
+    ]
+  },
+  {
+    "latin": "os cuboideum",
+    "uz": "Kubsimon suyak",
+    "providedMeanings": [
+      "Kubsimon suyak"
+    ]
+  },
+  {
+    "latin": "os cuneiforme mediale",
+    "uz": "Ichki ponasimon suyak",
+    "providedMeanings": [
+      "Ichki ponasimon suyak"
+    ]
+  },
+  {
+    "latin": "os cuneiforme intermedium",
+    "uz": "Oraliq ponasimon suyak",
+    "providedMeanings": [
+      "Oraliq ponasimon suyak"
+    ]
+  },
+  {
+    "latin": "os cuneiforme laterale",
+    "uz": "Tashqi ponasimon suyak",
+    "providedMeanings": [
+      "Tashqi ponasimon suyak"
+    ]
+  },
+  {
+    "latin": "metatarsus",
+    "uz": "Oyoq kaftining oldingi suyaklari",
+    "providedMeanings": [
+      "Oyoq kaftining oldingi suyaklari"
+    ]
+  },
+  {
+    "latin": "os metatarsale i",
+    "uz": "Birinchi oyoq kafti suyagi",
+    "providedMeanings": [
+      "Birinchi oyoq kafti suyagi"
+    ]
+  },
+  {
+    "latin": "os metatarsale ii",
+    "uz": "Ikkinchi oyoq kafti suyagi",
+    "providedMeanings": [
+      "Ikkinchi oyoq kafti suyagi"
+    ]
+  },
+  {
+    "latin": "os metatarsale iii",
+    "uz": "Uchinchi oyoq kafti suyagi",
+    "providedMeanings": [
+      "Uchinchi oyoq kafti suyagi"
+    ]
+  },
+  {
+    "latin": "os metatarsale iv",
+    "uz": "To‘rtinchi oyoq kafti suyagi",
+    "providedMeanings": [
+      "To‘rtinchi oyoq kafti suyagi"
+    ]
+  },
+  {
+    "latin": "os metatarsale v",
+    "uz": "Beshinchi oyoq kafti suyagi",
+    "providedMeanings": [
+      "Beshinchi oyoq kafti suyagi"
+    ]
+  },
+  {
+    "latin": "phalanx proximalis pedis",
+    "uz": "Oyoq barmog‘ining proksimal falangasi",
+    "providedMeanings": [
+      "Oyoq barmog‘ining proksimal falangasi"
+    ]
+  },
+  {
+    "latin": "phalanx media pedis",
+    "uz": "Oyoq barmog‘ining o‘rta falangasi",
+    "providedMeanings": [
+      "Oyoq barmog‘ining o‘rta falangasi"
+    ]
+  },
+  {
+    "latin": "phalanx distalis pedis",
+    "uz": "Oyoq barmog‘ining distal falangasi",
+    "providedMeanings": [
+      "Oyoq barmog‘ining distal falangasi"
+    ]
+  },
+  {
+    "latin": "os sesamoideum",
+    "uz": "Kunjutsimon suyak",
+    "providedMeanings": [
+      "Kunjutsimon suyak"
+    ]
+  },
+  {
+    "latin": "thorax osseus",
+    "uz": "Suyakli ko‘krak qafasi",
+    "providedMeanings": [
+      "Suyakli ko‘krak qafasi"
+    ]
+  },
+  {
+    "latin": "sternum",
+    "uz": "To‘sh suyagi",
+    "providedMeanings": [
+      "To‘sh suyagi"
+    ]
+  },
+  {
+    "latin": "manubrium sterni",
+    "uz": "To‘sh suyagining dastasi",
+    "providedMeanings": [
+      "To‘sh suyagining dastasi"
+    ]
+  },
+  {
+    "latin": "corpus sterni",
+    "uz": "To‘sh suyagining tanasi",
+    "providedMeanings": [
+      "To‘sh suyagining tanasi"
+    ]
+  },
+  {
+    "latin": "processus xiphoideus",
+    "uz": "Xanjarsimon o‘simta",
+    "providedMeanings": [
+      "Xanjarsimon o‘simta"
+    ]
+  },
+  {
+    "latin": "angulus sterni",
+    "uz": "To‘sh burchagi",
+    "providedMeanings": [
+      "To‘sh burchagi"
+    ]
+  },
+  {
+    "latin": "incisura jugularis",
+    "uz": "To‘shning bo‘yinturuq o‘ymasi",
+    "providedMeanings": [
+      "To‘shning bo‘yinturuq o‘ymasi"
+    ]
+  },
+  {
+    "latin": "incisura clavicularis",
+    "uz": "O‘mrov o‘ymasi",
+    "providedMeanings": [
+      "O‘mrov o‘ymasi"
+    ]
+  },
+  {
+    "latin": "costa",
+    "uz": "Qovurg‘a",
+    "providedMeanings": [
+      "Qovurg‘a"
+    ]
+  },
+  {
+    "latin": "costae verae",
+    "uz": "Haqiqiy qovurg‘alar",
+    "providedMeanings": [
+      "Haqiqiy qovurg‘alar"
+    ]
+  },
+  {
+    "latin": "costae spuriae",
+    "uz": "Soxta qovurg‘alar",
+    "providedMeanings": [
+      "Soxta qovurg‘alar"
+    ]
+  },
+  {
+    "latin": "costae fluctuantes",
+    "uz": "Erkin qovurg‘alar",
+    "providedMeanings": [
+      "Erkin qovurg‘alar"
+    ]
+  },
+  {
+    "latin": "caput costae",
+    "uz": "Qovurg‘a boshi",
+    "providedMeanings": [
+      "Qovurg‘a boshi"
+    ]
+  },
+  {
+    "latin": "collum costae",
+    "uz": "Qovurg‘a bo‘yni",
+    "providedMeanings": [
+      "Qovurg‘a bo‘yni"
+    ]
+  },
+  {
+    "latin": "tuberculum costae",
+    "uz": "Qovurg‘a do‘mboqchasi",
+    "providedMeanings": [
+      "Qovurg‘a do‘mboqchasi"
+    ]
+  },
+  {
+    "latin": "corpus costae",
+    "uz": "Qovurg‘a tanasi",
+    "providedMeanings": [
+      "Qovurg‘a tanasi"
+    ]
+  },
+  {
+    "latin": "angulus costae",
+    "uz": "Qovurg‘a burchagi",
+    "providedMeanings": [
+      "Qovurg‘a burchagi"
+    ]
+  },
+  {
+    "latin": "sulcus costae",
+    "uz": "Qovurg‘a egati",
+    "providedMeanings": [
+      "Qovurg‘a egati"
+    ]
+  },
+  {
+    "latin": "cartilago costalis",
+    "uz": "Qovurg‘a tog‘ayi",
+    "providedMeanings": [
+      "Qovurg‘a tog‘ayi"
+    ]
+  },
+  {
+    "latin": "arcus costalis",
+    "uz": "Qovurg‘a ravog‘i",
+    "providedMeanings": [
+      "Qovurg‘a ravog‘i"
+    ]
+  },
+  {
+    "latin": "os compactum",
+    "uz": "Zich suyak moddasi",
+    "providedMeanings": [
+      "Zich suyak moddasi"
+    ]
+  },
+  {
+    "latin": "os spongiosum",
+    "uz": "G‘ovak suyak moddasi",
+    "providedMeanings": [
+      "G‘ovak suyak moddasi"
+    ]
+  },
+  {
+    "latin": "cavitas medullaris",
+    "uz": "Suyak iligi bo‘shlig‘i",
+    "providedMeanings": [
+      "Suyak iligi bo‘shlig‘i"
+    ]
+  },
+  {
+    "latin": "medulla ossium",
+    "uz": "Suyak iligi",
+    "providedMeanings": [
+      "Suyak iligi"
+    ]
+  },
+  {
+    "latin": "medulla ossium rubra",
+    "uz": "Qizil suyak iligi",
+    "providedMeanings": [
+      "Qizil suyak iligi"
+    ]
+  },
+  {
+    "latin": "medulla ossium flava",
+    "uz": "Sariq suyak iligi",
+    "providedMeanings": [
+      "Sariq suyak iligi"
+    ]
+  },
+  {
+    "latin": "periosteum",
+    "uz": "Suyak usti pardasi",
+    "providedMeanings": [
+      "Suyak usti pardasi"
+    ]
+  },
+  {
+    "latin": "endosteum",
+    "uz": "Suyak ichki yuzasini qoplovchi parda",
+    "providedMeanings": [
+      "Suyak ichki yuzasini qoplovchi parda"
+    ]
+  },
+  {
+    "latin": "lamella ossea",
+    "uz": "Suyak plastinkasi",
+    "providedMeanings": [
+      "Suyak plastinkasi"
+    ]
+  },
+  {
+    "latin": "osteonum",
+    "uz": "Osteon",
+    "providedMeanings": [
+      "Osteon"
+    ]
+  },
+  {
+    "latin": "canalis centralis osteoni",
+    "uz": "Osteonning markaziy kanali",
+    "providedMeanings": [
+      "Osteonning markaziy kanali"
+    ]
+  },
+  {
+    "latin": "trabecula ossea",
+    "uz": "Suyak trabekulasi",
+    "providedMeanings": [
+      "Suyak trabekulasi"
+    ]
+  },
+  {
+    "latin": "substantia corticalis",
+    "uz": "Suyakning tashqi zich qavati",
+    "providedMeanings": [
+      "Suyakning tashqi zich qavati"
+    ]
+  },
+  {
+    "latin": "substantia trabecularis",
+    "uz": "Suyakning trabekulyar moddasi",
+    "providedMeanings": [
+      "Suyakning trabekulyar moddasi"
+    ]
+  },
+  {
+    "latin": "foramen nutricium",
+    "uz": "Suyakni oziqlantiruvchi teshik",
+    "providedMeanings": [
+      "Suyakni oziqlantiruvchi teshik"
+    ]
+  },
+  {
+    "latin": "canalis nutricius",
+    "uz": "Oziqlantiruvchi kanal",
+    "providedMeanings": [
+      "Oziqlantiruvchi kanal"
+    ]
+  },
+  {
+    "latin": "arteria nutricia",
+    "uz": "Oziqlantiruvchi arteriya",
+    "providedMeanings": [
+      "Oziqlantiruvchi arteriya"
+    ]
+  },
+  {
+    "latin": "vena nutricia",
+    "uz": "Oziqlantiruvchi vena",
+    "providedMeanings": [
+      "Oziqlantiruvchi vena"
+    ]
+  },
+  {
+    "latin": "cartilago epiphysialis",
+    "uz": "Epifiz tog‘ayi",
+    "providedMeanings": [
+      "Epifiz tog‘ayi"
+    ]
+  },
+  {
+    "latin": "linea epiphysialis",
+    "uz": "Epifiz chizig‘i",
+    "providedMeanings": [
+      "Epifiz chizig‘i"
+    ]
+  },
+  {
+    "latin": "ossificatio",
+    "uz": "Suyaklanish",
+    "providedMeanings": [
+      "Suyaklanish"
+    ]
+  },
+  {
+    "latin": "ossificatio intramembranacea",
+    "uz": "Membrana ichida suyaklanish",
+    "providedMeanings": [
+      "Membrana ichida suyaklanish"
+    ]
+  },
+  {
+    "latin": "ossificatio endochondralis",
+    "uz": "Tog‘ay o‘rnida suyaklanish",
+    "providedMeanings": [
+      "Tog‘ay o‘rnida suyaklanish"
+    ]
+  },
+  {
+    "latin": "centrum ossificationis",
+    "uz": "Suyaklanish markazi",
+    "providedMeanings": [
+      "Suyaklanish markazi"
+    ]
+  },
+  {
+    "latin": "epiphysis",
+    "uz": "Uzun suyakning uch qismi",
+    "providedMeanings": [
+      "Uzun suyakning uch qismi"
+    ]
+  },
+  {
+    "latin": "diaphysis",
+    "uz": "Uzun suyakning tanasi",
+    "providedMeanings": [
+      "Uzun suyakning tanasi"
+    ]
+  },
+  {
+    "latin": "metaphysis",
+    "uz": "Epifiz va diafiz oralig‘i",
+    "providedMeanings": [
+      "Epifiz va diafiz oralig‘i"
+    ]
+  },
+  {
+    "latin": "apophysis",
+    "uz": "Suyakning ikkilamchi o‘simtasi",
+    "providedMeanings": [
+      "Suyakning ikkilamchi o‘simtasi"
+    ]
+  },
+  {
+    "latin": "synostosis",
+    "uz": "Suyaklarning suyak to‘qimasi bilan birikishi",
+    "providedMeanings": [
+      "Suyaklarning suyak to‘qimasi bilan birikishi"
+    ]
+  },
+  {
+    "latin": "synchondrosis",
+    "uz": "Tog‘ay orqali birikish",
+    "providedMeanings": [
+      "Tog‘ay orqali birikish"
+    ]
+  },
+  {
+    "latin": "syndesmosis",
+    "uz": "Fibroz to‘qima orqali birikish",
+    "providedMeanings": [
+      "Fibroz to‘qima orqali birikish"
+    ]
+  },
+  {
+    "latin": "sutura serrata",
+    "uz": "Tishsimon chok",
+    "providedMeanings": [
+      "Tishsimon chok"
+    ]
+  },
+  {
+    "latin": "sutura plana",
+    "uz": "Tekis chok",
+    "providedMeanings": [
+      "Tekis chok"
+    ]
+  },
+  {
+    "latin": "sutura squamosa",
+    "uz": "Tangachasimon chok",
+    "providedMeanings": [
+      "Tangachasimon chok"
+    ]
+  },
+  {
+    "latin": "fonticulus anterior",
+    "uz": "Oldingi liqildoq",
+    "providedMeanings": [
+      "Oldingi liqildoq"
+    ]
+  },
+  {
+    "latin": "fonticulus posterior",
+    "uz": "Orqa liqildoq",
+    "providedMeanings": [
+      "Orqa liqildoq"
+    ]
+  },
+  {
+    "latin": "fonticulus sphenoidalis",
+    "uz": "Ponasimon liqildoq",
+    "providedMeanings": [
+      "Ponasimon liqildoq"
+    ]
+  },
+  {
+    "latin": "fonticulus mastoideus",
+    "uz": "So‘rg‘ichsimon liqildoq",
+    "providedMeanings": [
+      "So‘rg‘ichsimon liqildoq"
+    ]
+  },
+  {
+    "latin": "cartilago synchondrotica",
+    "uz": "Sinxondroz tog‘ayi",
+    "providedMeanings": [
+      "Sinxondroz tog‘ayi"
+    ]
+  },
+  {
+    "latin": "os longum",
+    "uz": "Uzun suyak",
+    "providedMeanings": [
+      "Uzun suyak"
+    ]
+  },
+  {
+    "latin": "os breve",
+    "uz": "Kalta suyak",
+    "providedMeanings": [
+      "Kalta suyak"
+    ]
+  },
+  {
+    "latin": "os planum",
+    "uz": "Yassi suyak",
+    "providedMeanings": [
+      "Yassi suyak"
+    ]
+  },
+  {
+    "latin": "os irregulare",
+    "uz": "Noto‘g‘ri shaklli suyak",
+    "providedMeanings": [
+      "Noto‘g‘ri shaklli suyak"
+    ]
+  },
+  {
+    "latin": "os pneumaticum",
+    "uz": "Havo saqlovchi bo‘shliqlari bo‘lgan suyak",
+    "providedMeanings": [
+      "Havo saqlovchi bo‘shliqlari bo‘lgan suyak"
+    ]
+  },
+  {
+    "latin": "fractura ossis",
+    "uz": "Suyak sinishi",
+    "providedMeanings": [
+      "Suyak sinishi"
+    ]
+  },
+  {
+    "latin": "fissura ossis",
+    "uz": "Suyakdagi yoriq",
+    "providedMeanings": [
+      "Suyakdagi yoriq"
+    ]
+  },
+  {
+    "latin": "callus osseus",
+    "uz": "Suyak qadog‘i",
+    "providedMeanings": [
+      "Suyak qadog‘i"
+    ]
+  },
+  {
+    "latin": "osteoporosis",
+    "uz": "Suyak zichligining kamayishi bilan kechuvchi kasallik",
+    "providedMeanings": [
+      "Suyak zichligining kamayishi bilan kechuvchi kasallik"
+    ]
+  },
+  {
+    "latin": "osteomalacia",
+    "uz": "Suyak mineralizatsiyasining buzilishi",
+    "providedMeanings": [
+      "Suyak mineralizatsiyasining buzilishi"
+    ]
+  },
+  {
+    "latin": "osteomyelitis",
+    "uz": "Suyak va suyak iligining yallig‘lanishi",
+    "providedMeanings": [
+      "Suyak va suyak iligining yallig‘lanishi"
+    ]
+  },
+  {
+    "latin": "osteonecrosis",
+    "uz": "Suyak to‘qimasining nekrozi",
+    "providedMeanings": [
+      "Suyak to‘qimasining nekrozi"
+    ]
+  },
+  {
+    "latin": "periostitis",
+    "uz": "Suyak usti pardasining yallig‘lanishi",
+    "providedMeanings": [
+      "Suyak usti pardasining yallig‘lanishi"
+    ]
+  },
+  {
+    "latin": "exostosis",
+    "uz": "Suyak yuzasida ortiqcha suyak o‘sishi",
+    "providedMeanings": [
+      "Suyak yuzasida ortiqcha suyak o‘sishi"
+    ]
+  },
+  {
+    "latin": "musculi faciei",
+    "uz": "Yuz mushaklari",
+    "providedMeanings": [
+      "Yuz mushaklari"
+    ]
+  },
+  {
+    "latin": "musculus occipitofrontalis",
+    "uz": "Ensa-peshona mushagi",
+    "providedMeanings": [
+      "Ensa-peshona mushagi"
+    ]
+  },
+  {
+    "latin": "venter frontalis",
+    "uz": "Peshona qorni",
+    "providedMeanings": [
+      "Peshona qorni"
+    ]
+  },
+  {
+    "latin": "venter occipitalis",
+    "uz": "Ensa qorni",
+    "providedMeanings": [
+      "Ensa qorni"
+    ]
+  },
+  {
+    "latin": "musculus temporoparietalis",
+    "uz": "Chakka-tepa mushagi",
+    "providedMeanings": [
+      "Chakka-tepa mushagi"
+    ]
+  },
+  {
+    "latin": "musculus orbicularis oculi",
+    "uz": "Ko‘zning aylana mushagi",
+    "providedMeanings": [
+      "Ko‘zning aylana mushagi"
+    ]
+  },
+  {
+    "latin": "pars orbitalis musculi orbicularis oculi",
+    "uz": "Aylana mushakning orbital qismi",
+    "providedMeanings": [
+      "Aylana mushakning orbital qismi"
+    ]
+  },
+  {
+    "latin": "pars palpebralis musculi orbicularis oculi",
+    "uz": "Aylana mushakning qovoq qismi",
+    "providedMeanings": [
+      "Aylana mushakning qovoq qismi"
+    ]
+  },
+  {
+    "latin": "musculus corrugator supercilii",
+    "uz": "Qoshni chimiruvchi mushak",
+    "providedMeanings": [
+      "Qoshni chimiruvchi mushak"
+    ]
+  },
+  {
+    "latin": "musculus procerus",
+    "uz": "Burun ildizidagi mushak",
+    "providedMeanings": [
+      "Burun ildizidagi mushak"
+    ]
+  },
+  {
+    "latin": "musculus nasalis",
+    "uz": "Burun mushagi",
+    "providedMeanings": [
+      "Burun mushagi"
+    ]
+  },
+  {
+    "latin": "pars transversa musculi nasalis",
+    "uz": "Burun mushagining ko‘ndalang qismi",
+    "providedMeanings": [
+      "Burun mushagining ko‘ndalang qismi"
+    ]
+  },
+  {
+    "latin": "pars alaris musculi nasalis",
+    "uz": "Burun mushagining qanot qismi",
+    "providedMeanings": [
+      "Burun mushagining qanot qismi"
+    ]
+  },
+  {
+    "latin": "musculus depressor septi nasi",
+    "uz": "Burun to‘sig‘ini tushiruvchi mushak",
+    "providedMeanings": [
+      "Burun to‘sig‘ini tushiruvchi mushak"
+    ]
+  },
+  {
+    "latin": "musculus levator labii superioris",
+    "uz": "Yuqori labni ko‘taruvchi mushak",
+    "providedMeanings": [
+      "Yuqori labni ko‘taruvchi mushak"
+    ]
+  },
+  {
+    "latin": "musculus zygomaticus major",
+    "uz": "Katta yonoq mushagi",
+    "providedMeanings": [
+      "Katta yonoq mushagi"
+    ]
+  },
+  {
+    "latin": "musculus zygomaticus minor",
+    "uz": "Kichik yonoq mushagi",
+    "providedMeanings": [
+      "Kichik yonoq mushagi"
+    ]
+  },
+  {
+    "latin": "musculus risorius",
+    "uz": "Kulish mushagi",
+    "providedMeanings": [
+      "Kulish mushagi"
+    ]
+  },
+  {
+    "latin": "musculus buccinator",
+    "uz": "Lunj mushagi",
+    "providedMeanings": [
+      "Lunj mushagi"
+    ]
+  },
+  {
+    "latin": "musculus orbicularis oris",
+    "uz": "Og‘izning aylana mushagi",
+    "providedMeanings": [
+      "Og‘izning aylana mushagi"
+    ]
+  },
+  {
+    "latin": "musculus levator anguli oris",
+    "uz": "Og‘iz burchagini ko‘taruvchi mushak",
+    "providedMeanings": [
+      "Og‘iz burchagini ko‘taruvchi mushak"
+    ]
+  },
+  {
+    "latin": "musculus depressor anguli oris",
+    "uz": "Og‘iz burchagini tushiruvchi mushak",
+    "providedMeanings": [
+      "Og‘iz burchagini tushiruvchi mushak"
+    ]
+  },
+  {
+    "latin": "musculus depressor labii inferioris",
+    "uz": "Pastki labni tushiruvchi mushak",
+    "providedMeanings": [
+      "Pastki labni tushiruvchi mushak"
+    ]
+  },
+  {
+    "latin": "musculus mentalis",
+    "uz": "Iyak mushagi",
+    "providedMeanings": [
+      "Iyak mushagi"
+    ]
+  },
+  {
+    "latin": "musculus levator labii superioris alaeque nasi",
+    "uz": "Yuqori lab va burun qanotini ko‘taruvchi mushak",
+    "providedMeanings": [
+      "Yuqori lab va burun qanotini ko‘taruvchi mushak"
+    ]
+  },
+  {
+    "latin": "musculus platysma",
+    "uz": "Bo‘yinning teri osti mushagi",
+    "providedMeanings": [
+      "Bo‘yinning teri osti mushagi"
+    ]
+  },
+  {
+    "latin": "musculus auricularis anterior",
+    "uz": "Quloqning oldingi mushagi",
+    "providedMeanings": [
+      "Quloqning oldingi mushagi"
+    ]
+  },
+  {
+    "latin": "musculus auricularis superior",
+    "uz": "Quloqning yuqori mushagi",
+    "providedMeanings": [
+      "Quloqning yuqori mushagi"
+    ]
+  },
+  {
+    "latin": "musculus auricularis posterior",
+    "uz": "Quloqning orqa mushagi",
+    "providedMeanings": [
+      "Quloqning orqa mushagi"
+    ]
+  },
+  {
+    "latin": "musculus depressor supercilii",
+    "uz": "Qoshni tushiruvchi mushak",
+    "providedMeanings": [
+      "Qoshni tushiruvchi mushak"
+    ]
+  },
+  {
+    "latin": "musculus masseter",
+    "uz": "Chaynov mushagi",
+    "providedMeanings": [
+      "Chaynov mushagi"
+    ]
+  },
+  {
+    "latin": "pars superficialis musculi masseteris",
+    "uz": "Chaynov mushagining yuzaki qismi",
+    "providedMeanings": [
+      "Chaynov mushagining yuzaki qismi"
+    ]
+  },
+  {
+    "latin": "pars profunda musculi masseteris",
+    "uz": "Chaynov mushagining chuqur qismi",
+    "providedMeanings": [
+      "Chaynov mushagining chuqur qismi"
+    ]
+  },
+  {
+    "latin": "musculus temporalis",
+    "uz": "Chakka mushagi",
+    "providedMeanings": [
+      "Chakka mushagi"
+    ]
+  },
+  {
+    "latin": "musculus pterygoideus medialis",
+    "uz": "Ichki qanotsimon mushak",
+    "providedMeanings": [
+      "Ichki qanotsimon mushak"
+    ]
+  },
+  {
+    "latin": "musculus pterygoideus lateralis",
+    "uz": "Tashqi qanotsimon mushak",
+    "providedMeanings": [
+      "Tashqi qanotsimon mushak"
+    ]
+  },
+  {
+    "latin": "tendo musculi temporalis",
+    "uz": "Chakka mushagining payi",
+    "providedMeanings": [
+      "Chakka mushagining payi"
+    ]
+  },
+  {
+    "latin": "fascia temporalis",
+    "uz": "Chakka fassiyasi",
+    "providedMeanings": [
+      "Chakka fassiyasi"
+    ]
+  },
+  {
+    "latin": "fascia masseterica",
+    "uz": "Chaynov mushagi fassiyasi",
+    "providedMeanings": [
+      "Chaynov mushagi fassiyasi"
+    ]
+  },
+  {
+    "latin": "raphe pterygomandibularis",
+    "uz": "Qanotsimon-pastki jag‘ chok chizig‘i",
+    "providedMeanings": [
+      "Qanotsimon-pastki jag‘ chok chizig‘i"
+    ]
+  },
+  {
+    "latin": "musculus sternocleidomastoideus",
+    "uz": "To‘sh-o‘mrov-so‘rg‘ichsimon mushak",
+    "providedMeanings": [
+      "To‘sh-o‘mrov-so‘rg‘ichsimon mushak"
+    ]
+  },
+  {
+    "latin": "caput sternale musculi sternocleidomastoidei",
+    "uz": "Mushakning to‘sh boshi",
+    "providedMeanings": [
+      "Mushakning to‘sh boshi"
+    ]
+  },
+  {
+    "latin": "caput claviculare musculi sternocleidomastoidei",
+    "uz": "Mushakning o‘mrov boshi",
+    "providedMeanings": [
+      "Mushakning o‘mrov boshi"
+    ]
+  },
+  {
+    "latin": "musculus digastricus",
+    "uz": "Ikki qorinli mushak",
+    "providedMeanings": [
+      "Ikki qorinli mushak"
+    ]
+  },
+  {
+    "latin": "venter anterior musculi digastrici",
+    "uz": "Ikki qorinli mushakning oldingi qorni",
+    "providedMeanings": [
+      "Ikki qorinli mushakning oldingi qorni"
+    ]
+  },
+  {
+    "latin": "venter posterior musculi digastrici",
+    "uz": "Ikki qorinli mushakning orqa qorni",
+    "providedMeanings": [
+      "Ikki qorinli mushakning orqa qorni"
+    ]
+  },
+  {
+    "latin": "musculus stylohyoideus",
+    "uz": "Bigizsimon-tilosti mushagi",
+    "providedMeanings": [
+      "Bigizsimon-tilosti mushagi"
+    ]
+  },
+  {
+    "latin": "musculus mylohyoideus",
+    "uz": "Jag‘-tilosti mushagi",
+    "providedMeanings": [
+      "Jag‘-tilosti mushagi"
+    ]
+  },
+  {
+    "latin": "musculus geniohyoideus",
+    "uz": "Iyak-tilosti mushagi",
+    "providedMeanings": [
+      "Iyak-tilosti mushagi"
+    ]
+  },
+  {
+    "latin": "musculus sternohyoideus",
+    "uz": "To‘sh-tilosti mushagi",
+    "providedMeanings": [
+      "To‘sh-tilosti mushagi"
+    ]
+  },
+  {
+    "latin": "musculus omohyoideus",
+    "uz": "Kurak-tilosti mushagi",
+    "providedMeanings": [
+      "Kurak-tilosti mushagi"
+    ]
+  },
+  {
+    "latin": "venter superior musculi omohyoidei",
+    "uz": "Kurak-tilosti mushagining yuqori qorni",
+    "providedMeanings": [
+      "Kurak-tilosti mushagining yuqori qorni"
+    ]
+  },
+  {
+    "latin": "venter inferior musculi omohyoidei",
+    "uz": "Kurak-tilosti mushagining pastki qorni",
+    "providedMeanings": [
+      "Kurak-tilosti mushagining pastki qorni"
+    ]
+  },
+  {
+    "latin": "musculus sternothyroideus",
+    "uz": "To‘sh-qalqonsimon tog‘ay mushagi",
+    "providedMeanings": [
+      "To‘sh-qalqonsimon tog‘ay mushagi"
+    ]
+  },
+  {
+    "latin": "musculus thyrohyoideus",
+    "uz": "Qalqonsimon tog‘ay-tilosti mushagi",
+    "providedMeanings": [
+      "Qalqonsimon tog‘ay-tilosti mushagi"
+    ]
+  },
+  {
+    "latin": "musculus scalenus anterior",
+    "uz": "Oldingi narvonsimon mushak",
+    "providedMeanings": [
+      "Oldingi narvonsimon mushak"
+    ]
+  },
+  {
+    "latin": "musculus scalenus medius",
+    "uz": "O‘rta narvonsimon mushak",
+    "providedMeanings": [
+      "O‘rta narvonsimon mushak"
+    ]
+  },
+  {
+    "latin": "musculus scalenus posterior",
+    "uz": "Orqa narvonsimon mushak",
+    "providedMeanings": [
+      "Orqa narvonsimon mushak"
+    ]
+  },
+  {
+    "latin": "musculus longus colli",
+    "uz": "Bo‘yinning uzun mushagi",
+    "providedMeanings": [
+      "Bo‘yinning uzun mushagi"
+    ]
+  },
+  {
+    "latin": "musculus longus capitis",
+    "uz": "Boshning uzun mushagi",
+    "providedMeanings": [
+      "Boshning uzun mushagi"
+    ]
+  },
+  {
+    "latin": "musculus rectus capitis anterior",
+    "uz": "Boshning oldingi to‘g‘ri mushagi",
+    "providedMeanings": [
+      "Boshning oldingi to‘g‘ri mushagi"
+    ]
+  },
+  {
+    "latin": "musculus rectus capitis lateralis",
+    "uz": "Boshning yon to‘g‘ri mushagi",
+    "providedMeanings": [
+      "Boshning yon to‘g‘ri mushagi"
+    ]
+  },
+  {
+    "latin": "musculus rectus capitis posterior major",
+    "uz": "Boshning katta orqa to‘g‘ri mushagi",
+    "providedMeanings": [
+      "Boshning katta orqa to‘g‘ri mushagi"
+    ]
+  },
+  {
+    "latin": "musculus rectus capitis posterior minor",
+    "uz": "Boshning kichik orqa to‘g‘ri mushagi",
+    "providedMeanings": [
+      "Boshning kichik orqa to‘g‘ri mushagi"
+    ]
+  },
+  {
+    "latin": "musculus obliquus capitis superior",
+    "uz": "Boshning yuqori qiyshiq mushagi",
+    "providedMeanings": [
+      "Boshning yuqori qiyshiq mushagi"
+    ]
+  },
+  {
+    "latin": "musculus obliquus capitis inferior",
+    "uz": "Boshning pastki qiyshiq mushagi",
+    "providedMeanings": [
+      "Boshning pastki qiyshiq mushagi"
+    ]
+  },
+  {
+    "latin": "musculus semispinalis capitis",
+    "uz": "Boshning yarim tikanli mushagi",
+    "providedMeanings": [
+      "Boshning yarim tikanli mushagi"
+    ]
+  },
+  {
+    "latin": "musculus semispinalis cervicis",
+    "uz": "Bo‘yinning yarim tikanli mushagi",
+    "providedMeanings": [
+      "Bo‘yinning yarim tikanli mushagi"
+    ]
+  },
+  {
+    "latin": "musculus splenius capitis",
+    "uz": "Boshning tasmasimon mushagi",
+    "providedMeanings": [
+      "Boshning tasmasimon mushagi"
+    ]
+  },
+  {
+    "latin": "musculus splenius cervicis",
+    "uz": "Bo‘yinning tasmasimon mushagi",
+    "providedMeanings": [
+      "Bo‘yinning tasmasimon mushagi"
+    ]
+  },
+  {
+    "latin": "musculus iliocostalis cervicis",
+    "uz": "Yonbosh-qovurg‘a mushagining bo‘yin qismi",
+    "providedMeanings": [
+      "Yonbosh-qovurg‘a mushagining bo‘yin qismi"
+    ]
+  },
+  {
+    "latin": "musculus longissimus capitis",
+    "uz": "Boshning eng uzun mushagi",
+    "providedMeanings": [
+      "Boshning eng uzun mushagi"
+    ]
+  },
+  {
+    "latin": "musculus longissimus cervicis",
+    "uz": "Bo‘yinning eng uzun mushagi",
+    "providedMeanings": [
+      "Bo‘yinning eng uzun mushagi"
+    ]
+  },
+  {
+    "latin": "musculus spinalis capitis",
+    "uz": "Boshning tikanli mushagi",
+    "providedMeanings": [
+      "Boshning tikanli mushagi"
+    ]
+  },
+  {
+    "latin": "musculus spinalis cervicis",
+    "uz": "Bo‘yinning tikanli mushagi",
+    "providedMeanings": [
+      "Bo‘yinning tikanli mushagi"
+    ]
+  },
+  {
+    "latin": "musculus trapezius",
+    "uz": "Trapetsiyasimon mushak",
+    "providedMeanings": [
+      "Trapetsiyasimon mushak"
+    ]
+  },
+  {
+    "latin": "musculus latissimus dorsi",
+    "uz": "Orqaning keng mushagi",
+    "providedMeanings": [
+      "Orqaning keng mushagi"
+    ]
+  },
+  {
+    "latin": "musculus levator scapulae",
+    "uz": "Kurakni ko‘taruvchi mushak",
+    "providedMeanings": [
+      "Kurakni ko‘taruvchi mushak"
+    ]
+  },
+  {
+    "latin": "musculus rhomboideus minor",
+    "uz": "Kichik rombsimon mushak",
+    "providedMeanings": [
+      "Kichik rombsimon mushak"
+    ]
+  },
+  {
+    "latin": "musculus rhomboideus major",
+    "uz": "Katta rombsimon mushak",
+    "providedMeanings": [
+      "Katta rombsimon mushak"
+    ]
+  },
+  {
+    "latin": "musculus serratus posterior superior",
+    "uz": "Orqaning yuqori orqa tishsimon mushagi",
+    "providedMeanings": [
+      "Orqaning yuqori orqa tishsimon mushagi"
+    ]
+  },
+  {
+    "latin": "musculus serratus posterior inferior",
+    "uz": "Orqaning pastki orqa tishsimon mushagi",
+    "providedMeanings": [
+      "Orqaning pastki orqa tishsimon mushagi"
+    ]
+  },
+  {
+    "latin": "musculus iliocostalis thoracis",
+    "uz": "Yonbosh-qovurg‘a mushagining ko‘krak qismi",
+    "providedMeanings": [
+      "Yonbosh-qovurg‘a mushagining ko‘krak qismi"
+    ]
+  },
+  {
+    "latin": "musculus iliocostalis lumborum",
+    "uz": "Yonbosh-qovurg‘a mushagining bel qismi",
+    "providedMeanings": [
+      "Yonbosh-qovurg‘a mushagining bel qismi"
+    ]
+  },
+  {
+    "latin": "musculus longissimus thoracis",
+    "uz": "Ko‘krakning eng uzun mushagi",
+    "providedMeanings": [
+      "Ko‘krakning eng uzun mushagi"
+    ]
+  },
+  {
+    "latin": "musculus spinalis thoracis",
+    "uz": "Ko‘krakning tikanli mushagi",
+    "providedMeanings": [
+      "Ko‘krakning tikanli mushagi"
+    ]
+  },
+  {
+    "latin": "musculus multifidus",
+    "uz": "Ko‘p bo‘lakli mushak",
+    "providedMeanings": [
+      "Ko‘p bo‘lakli mushak"
+    ]
+  },
+  {
+    "latin": "musculi rotatores",
+    "uz": "Aylantiruvchi mushaklar",
+    "providedMeanings": [
+      "Aylantiruvchi mushaklar"
+    ]
+  },
+  {
+    "latin": "musculi interspinales",
+    "uz": "Tikanli o‘simtalararo mushaklar",
+    "providedMeanings": [
+      "Tikanli o‘simtalararo mushaklar"
+    ]
+  },
+  {
+    "latin": "musculi intertransversarii",
+    "uz": "Ko‘ndalang o‘simtalararo mushaklar",
+    "providedMeanings": [
+      "Ko‘ndalang o‘simtalararo mushaklar"
+    ]
+  },
+  {
+    "latin": "musculus quadratus lumborum",
+    "uz": "Belning kvadrat mushagi",
+    "providedMeanings": [
+      "Belning kvadrat mushagi"
+    ]
+  },
+  {
+    "latin": "fascia thoracolumbalis",
+    "uz": "Ko‘krak-bel fassiyasi",
+    "providedMeanings": [
+      "Ko‘krak-bel fassiyasi"
+    ]
+  },
+  {
+    "latin": "aponeurosis musculi latissimi dorsi",
+    "uz": "Orqaning keng mushagi aponevrozi",
+    "providedMeanings": [
+      "Orqaning keng mushagi aponevrozi"
+    ]
+  },
+  {
+    "latin": "trigonum auscultationis",
+    "uz": "Auskultatsiya uchburchagi",
+    "providedMeanings": [
+      "Auskultatsiya uchburchagi"
+    ]
+  },
+  {
+    "latin": "trigonum lumbale",
+    "uz": "Bel uchburchagi",
+    "providedMeanings": [
+      "Bel uchburchagi"
+    ]
+  },
+  {
+    "latin": "fascia nuchae",
+    "uz": "Ensa fassiyasi",
+    "providedMeanings": [
+      "Ensa fassiyasi"
+    ]
+  },
+  {
+    "latin": "ligamentum nuchae",
+    "uz": "Ensa boylami",
+    "providedMeanings": [
+      "Ensa boylami"
+    ]
+  },
+  {
+    "latin": "raphe mediana posterior",
+    "uz": "Orqa o‘rta chok chizig‘i",
+    "providedMeanings": [
+      "Orqa o‘rta chok chizig‘i"
+    ]
+  },
+  {
+    "latin": "sulcus paravertebralis",
+    "uz": "Umurtqa yonidagi egat",
+    "providedMeanings": [
+      "Umurtqa yonidagi egat"
+    ]
+  },
+  {
+    "latin": "musculi paravertebrales",
+    "uz": "Umurtqa yonidagi mushaklar",
+    "providedMeanings": [
+      "Umurtqa yonidagi mushaklar"
+    ]
+  }
+]

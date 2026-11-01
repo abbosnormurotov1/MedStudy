@@ -1,0 +1,2211 @@
+Lug’at
+oynasida aynan nechta so’z va ibora borligini aytish shart emas. Shunchaki
+5000+ so’z va iboralar desang bo’ldi. Yana so’zlar beraman ularni ham aytganimday
+qil.
+
+###
+10-bo‘lim. Splanchnologia I — ovqat hazm qilish tizimi 🍽️
+
+### A.
+Ovqat hazm qilish tizimining umumiy terminlari
+
+| №   | Lotincha termin           | O‘zbekcha ma’nosi          |
+
+| --- |
+------------------------- | -------------------------- |
+
+| 961 |
+Splanchnologia            | Ichki a’zolar
+haqidagi fan |
+
+| 962 |
+Systema digestorium       | Ovqat hazm
+qilish tizimi   |
+
+| 963 |
+Tractus digestorius       | Ovqat hazm
+qilish yo‘li    |
+
+| 964 |
+Cavitas oris              | Og‘iz
+bo‘shlig‘i           |
+
+| 965 |
+Vestibulum oris           | Og‘iz
+dahlizi              |
+
+| 966 |
+Rima oris                 | Og‘iz
+tirqishi             |
+
+| 967 |
+Labium superius           | Yuqori
+lab                 |
+
+| 968 |
+Labium inferius           | Pastki
+lab                 |
+
+| 969 |
+Commissura labiorum       | Lablar
+birikadigan burchak |
+
+| 970 |
+Bucca                     | Lunj                       |
+
+| 971 |
+Palatum durum             | Qattiq
+tanglay             |
+
+| 972 |
+Palatum molle             | Yumshoq
+tanglay            |
+
+| 973 |
+Uvula palatina            | Tanglay
+tilchasi           |
+
+| 974 |
+Isthmus faucium           | Halqumga
+o‘tish torligi    |
+
+| 975 |
+Arcus palatoglossus       | Tanglay-til
+ravog‘i        |
+
+| 976 |
+Arcus palatopharyngeus    |
+Tanglay-halqum ravog‘i     |
+
+| 977 |
+Tonsilla palatina         | Tanglay
+murtagi            |
+
+| 978 |
+Gingiva                   | Milk                       |
+
+| 979 |
+Frenulum labii superioris | Yuqori lab yuganchasi      |
+
+| 980 |
+Frenulum labii inferioris | Pastki lab yuganchasi      |
+
+### B.
+Tishlar — Dentes
+
+| №    | Lotincha termin         | O‘zbekcha ma’nosi                             |
+
+| ---- |
+----------------------- | --------------------------------------------- |
+
+| 981  | Dens                    | Tish                                          |
+
+| 982  | Dentes decidui          | Sut tishlari                                  |
+
+| 983  | Dentes permanentes      | Doimiy tishlar                                |
+
+| 984  | Dens incisivus          | Kurak tish                                    |
+
+| 985  | Dens caninus            | Qoziq tish                                    |
+
+| 986  | Dens premolaris         | Kichik oziq tish                              |
+
+| 987  | Dens molaris            | Katta oziq tish                               |
+
+| 988  | Corona dentis           | Tish toji                                     |
+
+| 989  | Collum dentis           | Tish bo‘yni                                   |
+
+| 990  | Radix dentis            | Tish ildizi                                   |
+
+| 991  | Cavitas dentis          | Tish bo‘shlig‘i                               |
+
+| 992  | Pulpa dentis            | Tish pulpasi                                  |
+
+| 993  | Dentinum                | Dentin                                        |
+
+| 994  | Enamelum                | Tish emali                                    |
+
+| 995  | Cementum                | Tish sementi                                  |
+
+| 996  | Apex radicis dentis     | Tish ildizining uchi                          |
+
+| 997  | Canalis radicis dentis  | Tish ildizi kanali                            |
+
+| 998  | Periodontium            | Periodont, tish atrofidagi
+tayanch to‘qimalar |
+
+| 999  | Arcus dentalis superior | Yuqori tish
+ravog‘i                           |
+
+| 1000 |
+Arcus dentalis inferior | Pastki tish ravog‘i                           |
+
+### C. Til
+va so‘lak bezlari — Lingua et glandulae salivariae
+
+| №    | Lotincha termin           | O‘zbekcha ma’nosi                     |
+
+| ---- |
+------------------------- | ------------------------------------- |
+
+| 1001 |
+Lingua                    | Til                                   |
+
+| 1002 |
+Apex linguae              | Til uchi                              |
+
+| 1003 |
+Corpus linguae            | Til
+tanasi                            |
+
+| 1004 |
+Radix linguae             | Til
+ildizi                            |
+
+| 1005 |
+Dorsum linguae            | Til ustki
+yuzasi                      |
+
+| 1006 |
+Sulcus medianus linguae   | Tilning o‘rta
+egati                   |
+
+| 1007 |
+Papillae filiformes       | Ipsimon
+so‘rg‘ichlar                  |
+
+| 1008 |
+Papillae fungiformes      |
+Zamburug‘simon so‘rg‘ichlar           |
+
+| 1009 |
+Papillae vallatae         | O‘ralgan
+devorsimon so‘rg‘ichlar      |
+
+| 1010 |
+Papillae foliatae         | Bargchasimon
+so‘rg‘ichlar             |
+
+| 1011 |
+Frenulum linguae          | Til
+yuganchasi                        |
+
+| 1012 |
+Glandula parotidea        | Quloqoldi
+so‘lak bezi                 |
+
+| 1013 |
+Glandula submandibularis  | Jag‘osti
+so‘lak bezi                  |
+
+| 1014 |
+Glandula sublingualis     | Tilosti
+so‘lak bezi                   |
+
+| 1015 |
+Ductus parotideus         | Quloqoldi
+bezining chiqaruv yo‘li     |
+
+| 1016 |
+Ductus submandibularis    | Jag‘osti
+bezining chiqaruv yo‘li      |
+
+| 1017 |
+Ductus sublingualis major | Tilosti bezining katta chiqaruv yo‘li |
+
+| 1018 |
+Glandulae linguales       | Til
+bezlari                           |
+
+| 1019 |
+Glandulae buccales        | Lunj
+bezlari                          |
+
+| 1020 |
+Saliva                    | So‘lak                                |
+
+### D.
+Halqum va qizilo‘ngach — Pharynx et oesophagus
+
+| №    | Lotincha termin                   | O‘zbekcha ma’nosi                                    |
+
+| ---- |
+--------------------------------- |
+---------------------------------------------------- |
+
+| 1021 |
+Pharynx                           |
+Halqum                                              
+|
+
+| 1022 |
+Pars nasalis pharyngis            |
+Halqumning burun qismi                               |
+
+| 1023 |
+Pars oralis pharyngis             |
+Halqumning og‘iz qismi                               |
+
+| 1024 |
+Pars laryngea pharyngis           |
+Halqumning hiqildoq qismi                            |
+
+| 1025 |
+Fornix pharyngis                  |
+Halqum gumbazi                                       |
+
+| 1026 |
+Ostium pharyngeum tubae auditivae | Eshituv nayining halqum teshigi                      |
+
+| 1027 |
+Oesophagus                        |
+Qizilo‘ngach                                         |
+
+| 1028 |
+Pars cervicalis oesophagi         |
+Qizilo‘ngachning bo‘yin qismi                        |
+
+| 1029 |
+Pars thoracica oesophagi          |
+Qizilo‘ngachning ko‘krak qismi                       |
+
+| 1030 |
+Pars abdominalis oesophagi        |
+Qizilo‘ngachning qorin qismi                         |
+
+| 1031 |
+Tunica mucosa oesophagi           |
+Qizilo‘ngachning shilliq qavati                      |
+
+| 1032 |
+Tunica muscularis oesophagi       |
+Qizilo‘ngachning mushak qavati                       |
+
+| 1033 |
+Tunica adventitia oesophagi       |
+Qizilo‘ngachning tashqi biriktiruvchi to‘qima qavati |
+
+| 1034 |
+Hiatus oesophageus                |
+Qizilo‘ngach teshigi                                 |
+
+| 1035 |
+Ostium cardiacum                  |
+Me’daga kirish teshigi                               |
+
+| 1036 |
+Sphincter oesophagi superior      |
+Qizilo‘ngachning yuqori sfinkteri                    |
+
+| 1037 |
+Sphincter oesophagi inferior      |
+Qizilo‘ngachning pastki sfinkteri                    |
+
+| 1038 |
+Deglutitio                        |
+Yutish                                              
+|
+
+| 1039 |
+Peristalsis                       |
+Peristaltika                                         |
+
+| 1040 |
+Glandulae oesophageae             |
+Qizilo‘ngach bezlari                                 |
+
+### E.
+Me’da — Gaster
+
+| №    | Lotincha termin            | O‘zbekcha ma’nosi        |
+
+| ---- |
+-------------------------- | ------------------------ |
+
+| 1041 |
+Gaster                     | Me’da                    |
+
+| 1042 |
+Ventriculus                | Me’da                    |
+
+| 1043 |
+Cardia                     | Me’daning
+kirish sohasi  |
+
+| 1044 |
+Fundus gastricus           | Me’da
+tubi               |
+
+| 1045 |
+Corpus gastricum           | Me’da
+tanasi             |
+
+| 1046 |
+Pars pylorica              | Me’daning
+pilorik qismi  |
+
+| 1047 |
+Antrum pyloricum           | Pilorik
+antrum           |
+
+| 1048 |
+Canalis pyloricus          | Pilorik
+kanal            |
+
+| 1049 |
+Pylorus                    | Me’da
+chiqish qismi      |
+
+| 1050 |
+Curvatura major            | Katta
+egrilik            |
+
+| 1051 |
+Curvatura minor            | Kichik
+egrilik           |
+
+| 1052 |
+Paries anterior            | Oldingi
+devor            |
+
+| 1053 |
+Paries posterior           | Orqa
+devor               |
+
+| 1054 |
+Plicae gastricae           | Me’da
+burmalari          |
+
+| 1055 |
+Tunica mucosa gastrica     | Me’da
+shilliq qavati     |
+
+| 1056 |
+Tunica submucosa gastrica  | Me’da
+shilliqosti qavati |
+
+| 1057 |
+Tunica muscularis gastrica | Me’da mushak qavati      |
+
+| 1058 |
+Tunica serosa gastrica     | Me’da seroz
+qavati       |
+
+| 1059 |
+Glandulae gastricae        | Me’da
+bezlari            |
+
+| 1060 |
+Mucus gastricus            | Me’da
+shilliqi           |
+
+###
+11-bo‘lim. Splanchnologia II — ichaklar, jigar va oshqozonosti bezi
+
+### A.
+Ingichka ichak — Intestinum tenue
+
+| №    | Lotincha termin             | O‘zbekcha ma’nosi                      |
+
+| ---- |
+--------------------------- | -------------------------------------- |
+
+| 1061 |
+Intestinum tenue            | Ingichka
+ichak                         |
+
+| 1062 |
+Duodenum                    | O‘n ikki
+barmoq ichak                  |
+
+| 1063 |
+Pars superior duodeni       | O‘n ikki
+barmoq ichakning yuqori qismi |
+
+| 1064 |
+Pars descendens duodeni     | Tushuvchi
+qismi                        |
+
+| 1065 |
+Pars horizontalis duodeni   | Gorizontal
+qismi                       |
+
+| 1066 |
+Pars ascendens duodeni      |
+Ko‘tariluvchi qismi                    |
+
+| 1067 |
+Flexura duodeni superior    | Yuqori o‘n
+ikki barmoq ichak bukilmasi |
+
+| 1068 |
+Flexura duodenojejunalis    | O‘n ikki
+barmoq-och ichak bukilmasi    |
+
+| 1069 |
+Jejunum                     | Och
+ichak                              |
+
+| 1070 |
+Ileum                       | Yonbosh
+ichak                          |
+
+| 1071 |
+Plicae circulares           | Aylanma
+burmalar                       |
+
+| 1072 |
+Villi intestinales          | Ichak
+vorsinkalari                     |
+
+| 1073 |
+Microvilli                  |
+Mikrovorsinkalar                       |
+
+| 1074 |
+Cryptae intestinales        | Ichak
+kriptalari                       |
+
+| 1075 |
+Glandulae intestinales      | Ichak
+bezlari                          |
+
+| 1076 |
+Noduli lymphoidei aggregati | Yig‘ilgan limfoid tugunchalar          |
+
+| 1077 |
+Peyeri placas               | Peyer
+pilakchalari                     |
+
+| 1078 |
+Mesenterium                 | Ichak
+tutqichi                         |
+
+| 1079 |
+Radix mesenterii            | Ichak
+tutqichining ildizi              |
+
+| 1080 |
+Tunica muscularis intestini | Ichakning mushak qavati                |
+
+### B.
+Yo‘g‘on ichak — Intestinum crassum
+
+| №    | Lotincha termin         | O‘zbekcha ma’nosi                            |
+
+| ---- |
+----------------------- | -------------------------------------------- |
+
+| 1081 |
+Intestinum crassum      | Yo‘g‘on
+ichak                                |
+
+| 1082 |
+Caecum                  | Ko‘r ichak                                   |
+
+| 1083 |
+Appendix vermiformis    |
+Chuvalchangsimon o‘simta                    
+|
+
+| 1084 |
+Colon ascendens         | Ko‘tariluvchi
+chambar ichak                  |
+
+| 1085 |
+Flexura coli dextra     | O‘ng chambar
+ichak bukilmasi                 |
+
+| 1086 |
+Colon transversum       | Ko‘ndalang
+chambar ichak                     |
+
+| 1087 |
+Flexura coli sinistra   | Chap chambar
+ichak bukilmasi                 |
+
+| 1088 |
+Colon descendens        | Tushuvchi
+chambar ichak                      |
+
+| 1089 |
+Colon sigmoideum        | Sigmasimon
+ichak                             |
+
+| 1090 |
+Rectum                  | To‘g‘ri
+ichak                                |
+
+| 1091 |
+Canalis analis          | Anal kanal                                   |
+
+| 1092 |
+Anus                    | Orqa chiqaruv
+teshigi                        |
+
+| 1093 |
+Taeniae coli            | Chambar
+ichakning uzunasiga mushak tasmalari |
+
+| 1094 |
+Haustra coli            | Chambar ichak
+xaltachalari                   |
+
+| 1095 |
+Appendices epiploicae   | Yog‘li
+o‘simtalar                            |
+
+| 1096 |
+Plicae semilunares coli | Chambar ichakning yarimoysimon burmalari     |
+
+| 1097 |
+Ampulla recti           | To‘g‘ri ichak
+ampulasi                       |
+
+| 1098 |
+Valvulae anales         | Anal
+klapanlar                               |
+
+| 1099 |
+Sphincter ani internus  | Ichki anal
+sfinkter                          |
+
+| 1100 |
+Sphincter ani externus  | Tashqi anal
+sfinkter                         |
+
+### C.
+Jigar — Hepar
+
+| №    | Lotincha termin                  | O‘zbekcha ma’nosi            |
+
+| ---- |
+-------------------------------- | ---------------------------- |
+
+| 1101 |
+Hepar                            |
+Jigar                        |
+
+| 1102 |
+Facies diaphragmatica hepatis    |
+Jigarning diafragmal yuzasi  |
+
+| 1103 |
+Facies visceralis hepatis        |
+Jigarning visseral yuzasi    |
+
+| 1104 |
+Lobus hepatis dexter             |
+Jigarning o‘ng bo‘lagi       |
+
+| 1105 |
+Lobus hepatis sinister           |
+Jigarning chap bo‘lagi       |
+
+| 1106 |
+Lobus quadratus                  |
+Kvadrat bo‘lak               |
+
+| 1107 |
+Lobus caudatus                   | Dumli
+bo‘lak                 |
+
+| 1108 |
+Porta hepatis                    | Jigar
+darvozasi              |
+
+| 1109 |
+Ligamentum falciforme hepatis    |
+Jigarning o‘roqsimon boylami |
+
+| 1110 |
+Ligamentum teres hepatis         |
+Jigarning yumaloq boylami    |
+
+| 1111 |
+Ligamentum coronarium hepatis    |
+Jigarning toj boylami        |
+
+| 1112 |
+Ligamentum triangulare dextrum   | O‘ng
+uchburchak boylam       |
+
+| 1113 |
+Ligamentum triangulare sinistrum | Chap uchburchak boylam       |
+
+| 1114 |
+Lobulus hepaticus                | Jigar
+bo‘lakchasi            |
+
+| 1115 |
+Hepatocytus                      |
+Gepatotsit                   |
+
+| 1116 |
+Trias portalis                   | Portal
+triada                |
+
+| 1117 |
+Ductus hepaticus dexter          | O‘ng
+jigar yo‘li             |
+
+| 1118 |
+Ductus hepaticus sinister        | Chap
+jigar yo‘li             |
+
+| 1119 |
+Ductus hepaticus communis        | Umumiy
+jigar yo‘li           |
+
+| 1120 |
+Bile                             | O‘t
+suyuqligi                |
+
+### D. O‘t
+pufagi va o‘t yo‘llari
+
+| №    | Lotincha termin                       | O‘zbekcha ma’nosi                       |
+
+| ---- |
+------------------------------------- | ---------------------------------------
+|
+
+| 1121 |
+Vesica biliaris                       |
+O‘t pufagi                              |
+
+| 1122 |
+Fundus vesicae biliaris               |
+O‘t pufagining tubi                     |
+
+| 1123 |
+Corpus vesicae biliaris               |
+O‘t pufagining tanasi                   |
+
+| 1124 |
+Collum vesicae biliaris               |
+O‘t pufagining bo‘yni                   |
+
+| 1125 |
+Ductus cysticus                       |
+Pufak yo‘li                             |
+
+| 1126 |
+Ductus choledochus                    |
+Umumiy o‘t yo‘li                        |
+
+| 1127 |
+Ampulla hepatopancreatica             |
+Jigar-oshqozonosti ampulasi             |
+
+| 1128 |
+Sphincter ampullae hepatopancreaticae | Jigar-oshqozonosti ampulasi
+sfinkteri   |
+
+| 1129 |
+Papilla duodeni major                 |
+Katta o‘n ikki barmoq ichak so‘rg‘ichi  |
+
+| 1130 |
+Papilla duodeni minor                 |
+Kichik o‘n ikki barmoq ichak so‘rg‘ichi |
+
+| 1131 |
+Ductuli biliferi                      |
+O‘tning mayda yo‘llari                  |
+
+| 1132 |
+Canaliculi biliferi                   |
+O‘t kapillyarlari                       |
+
+| 1133 |
+Sinusoidei hepatici                   |
+Jigar sinusoidlari                      |
+
+| 1134 |
+Recessus hepatorenalis                |
+Jigar-buyrak chuqurchasi                |
+
+| 1135 |
+Fossa vesicae biliaris                |
+O‘t pufagi chuqurchasi                  |
+
+### E.
+Oshqozonosti bezi — Pancreas
+
+| №    | Lotincha termin                 | O‘zbekcha ma’nosi                          |
+
+| ---- |
+------------------------------- | ------------------------------------------ |
+
+| 1136 |
+Pancreas                        |
+Oshqozonosti bezi                         
+|
+
+| 1137 |
+Caput pancreatis                |
+Oshqozonosti bezining boshi               
+|
+
+| 1138 |
+Processus uncinatus pancreatis  |
+Oshqozonosti bezining ilmoqsimon o‘simtasi |
+
+| 1139 |
+Collum pancreatis               |
+Oshqozonosti bezining bo‘yni              
+|
+
+| 1140 |
+Corpus pancreatis               |
+Oshqozonosti bezining tanasi              
+|
+
+| 1141 |
+Cauda pancreatis                |
+Oshqozonosti bezining dumi                
+|
+
+| 1142 |
+Ductus pancreaticus             |
+Oshqozonosti bezining asosiy yo‘li        
+|
+
+| 1143 |
+Ductus pancreaticus accessorius | Qo‘shimcha oshqozonosti bezi yo‘li         |
+
+| 1144 |
+Acini pancreatici               |
+Oshqozonosti bezining atsinalari          
+|
+
+| 1145 |
+Insulae pancreaticae            |
+Oshqozonosti bezi orolchalari             
+|
+
+| 1146 |
+Insulae Langerhans              |
+Langergans orolchalari                    
+|
+
+| 1147 |
+Cellulae alphae                 | Alfa
+hujayralar                            |
+
+| 1148 |
+Cellulae beta                   | Beta
+hujayralar                            |
+
+| 1149 |
+Cellulae delta                  | Delta
+hujayralar                           |
+
+| 1150 |
+Pars exocrina pancreatis        | Bezning
+ekzokrin qismi                     |
+
+### F.
+Qorin pardasi va ichak tutqichlari
+
+| №    | Lotincha termin            | O‘zbekcha ma’nosi                   |
+
+| ---- |
+-------------------------- | ----------------------------------- |
+
+| 1151 |
+Peritoneum                 | Qorin
+pardasi                       |
+
+| 1152 |
+Peritoneum parietale       | Qorin
+pardasining devoriy qismi     |
+
+| 1153 |
+Peritoneum viscerale       | Qorin
+pardasining a’zoviy qismi     |
+
+| 1154 |
+Cavitas peritonealis       | Qorin parda
+bo‘shlig‘i              |
+
+| 1155 |
+Omentum majus              | Katta
+charvi                        |
+
+| 1156 |
+Omentum minus              | Kichik
+charvi                       |
+
+| 1157 |
+Ligamentum hepatogastricum | Jigar-me’da boylami                 |
+
+| 1158 |
+Ligamentum hepatoduodenale | Jigar-o‘n ikki barmoq ichak boylami |
+
+| 1159 |
+Mesocolon transversum      | Ko‘ndalang
+chambar ichak tutqichi   |
+
+| 1160 |
+Mesocolon sigmoideum       | Sigmasimon
+ichak tutqichi           |
+
+###
+12-bo‘lim. Splanchnologia III — nafas olish tizimi 🫁
+
+### A.
+Nafas olish tizimining umumiy terminlari
+
+| №    | Lotincha termin                | O‘zbekcha ma’nosi         |
+
+| ---- |
+------------------------------ | ------------------------- |
+
+| 1161 |
+Systema respiratorium          | Nafas
+olish tizimi        |
+
+| 1162 |
+Viae respiratoriae             | Nafas
+yo‘llari            |
+
+| 1163 |
+Tractus respiratorius superior | Yuqori nafas yo‘llari     |
+
+| 1164 |
+Tractus respiratorius inferior | Quyi nafas yo‘llari       |
+
+| 1165 |
+Respiratio                     | Nafas
+olish               |
+
+| 1166 |
+Inspiratio                     | Nafas
+olish fazasi        |
+
+| 1167 |
+Expiratio                      | Nafas
+chiqarish fazasi    |
+
+| 1168 |
+Cavitas nasi                   | Burun
+bo‘shlig‘i          |
+
+| 1169 |
+Nares externae                 | Tashqi
+burun teshiklari   |
+
+| 1170 |
+Choanae                        |
+Burunning orqa teshiklari |
+
+| 1171 |
+Septum nasi                    | Burun
+to‘sig‘i            |
+
+| 1172 |
+Cartilago septi nasi           | Burun
+to‘sig‘i tog‘ayi    |
+
+| 1173 |
+Vestibulum nasi                | Burun
+dahlizi             |
+
+| 1174 |
+Concha nasalis superior        | Yuqori
+burun chig‘anog‘i  |
+
+| 1175 |
+Concha nasalis media           | O‘rta
+burun chig‘anog‘i   |
+
+| 1176 |
+Concha nasalis inferior        | Pastki
+burun chig‘anog‘i  |
+
+| 1177 |
+Meatus nasi superior           | Yuqori
+burun yo‘li        |
+
+| 1178 |
+Meatus nasi medius             | O‘rta
+burun yo‘li         |
+
+| 1179 |
+Meatus nasi inferior           | Pastki
+burun yo‘li        |
+
+| 1180 |
+Meatus nasi communis           | Umumiy
+burun yo‘li        |
+
+### B.
+Burun yondosh sinuslari — Sinus paranasales
+
+| №    | Lotincha termin            | O‘zbekcha ma’nosi                |
+
+| ---- |
+-------------------------- | -------------------------------- |
+
+| 1181 |
+Sinus paranasales          | Burun
+yondosh sinuslari          |
+
+| 1182 |
+Sinus frontalis            | Peshona
+sinusi                   |
+
+| 1183 |
+Sinus maxillaris           | Yuqori jag‘
+sinusi               |
+
+| 1184 |
+Sinus sphenoidalis         | Ponasimon
+suyak sinusi           |
+
+| 1185 |
+Cellulae ethmoidales       | G‘alvirsimon
+suyak katakchalari  |
+
+| 1186 |
+Bulla ethmoidalis          | G‘alvirsimon
+suyak bo‘rtig‘i     |
+
+| 1187 |
+Infundibulum ethmoidale    | G‘alvirsimon
+voronka             |
+
+| 1188 |
+Hiatus semilunaris         | Yarimoysimon
+tirqish             |
+
+| 1189 |
+Recessus sphenoethmoidalis | Ponasimon-g‘alvirsimon chuqurcha |
+
+| 1190 |
+Ostium sinus maxillaris    | Yuqori jag‘
+sinusi teshigi       |
+
+| 1191 |
+Mucosa nasi                | Burun
+shilliq qavati             |
+
+| 1192 |
+Regio olfactoria           | Hid bilish
+sohasi                |
+
+| 1193 |
+Regio respiratoria         | Nafas olish
+sohasi               |
+
+| 1194 |
+Plexus venosus nasi        | Burunning
+venoz chigali          |
+
+| 1195 |
+Lamina cribrosa            | G‘alvirsimon
+plastinka           |
+
+### C.
+Halqum va hiqildoq — Pharynx et larynx
+
+| №    | Lotincha termin       | O‘zbekcha ma’nosi                                  |
+
+| ---- |
+--------------------- | -------------------------------------------------- |
+
+| 1196 |
+Larynx                | Hiqildoq                                           |
+
+| 1197 |
+Cartilago thyroidea   | Qalqonsimon
+tog‘ay                                 |
+
+| 1198 |
+Cartilago cricoidea   | Uzuksimon
+tog‘ay                                  
+|
+
+| 1199 |
+Cartilago epiglottica | Hiqildoq usti tog‘ayi                              |
+
+| 1200 |
+Cartilago arytenoidea | Cho‘michsimon tog‘ay                               |
+
+| 1201 |
+Cartilago corniculata | Shoxchasimon tog‘ay                                |
+
+| 1202 |
+Cartilago cuneiformis | Ponasimon tog‘ay                                   |
+
+| 1203 |
+Epiglottis            | Hiqildoq usti
+qopqog‘i                             |
+
+| 1204 |
+Prominentia laryngea  | Hiqildoq
+bo‘rtig‘i                                
+|
+
+| 1205 |
+Aditus laryngis       | Hiqildoq kirish
+teshigi                            |
+
+| 1206 |
+Vestibulum laryngis   | Hiqildoq
+dahlizi                                  
+|
+
+| 1207 |
+Cavitas infraglottica | Ovoz yorig‘i osti bo‘shlig‘i                       |
+
+| 1208 |
+Glottis               | Ovoz apparatining
+yorig‘i va ovoz burmalari sohasi |
+
+| 1209 |
+Plica vocalis         | Ovoz burmasi                                       |
+
+| 1210 |
+Plica vestibularis    | Dahliz
+burmasi                                    
+|
+
+| 1211 |
+Rima glottidis        | Ovoz yorig‘i                                       |
+
+| 1212 |
+Ventriculus laryngis  | Hiqildoq
+qorinchasi                               
+|
+
+| 1213 |
+Membrana thyrohyoidea | Qalqonsimon-tilosti pardasi                        |
+
+| 1214 |
+Ligamentum vocale     | Ovoz boylami                                       |
+
+| 1215 |
+Musculus vocalis      | Ovoz mushagi                                       |
+
+### D.
+Traxeya va bronxlar — Trachea et bronchi
+
+| №    | Lotincha termin                    | O‘zbekcha ma’nosi             |
+
+| ---- |
+---------------------------------- | ----------------------------- |
+
+| 1216 |
+Trachea                            |
+Traxeya                       |
+
+| 1217 |
+Bifurcatio tracheae                |
+Traxeyaning ikkiga bo‘linishi |
+
+| 1218 |
+Carina tracheae                    |
+Traxeya qirrasi               |
+
+| 1219 |
+Cartilagines tracheales            |
+Traxeya tog‘aylari            |
+
+| 1220 |
+Ligamenta anularia                 |
+Halqasimon boylamlar          |
+
+| 1221 |
+Paries membranaceus tracheae       |
+Traxeyaning pardali devori    |
+
+| 1222 |
+Bronchus principalis dexter        | O‘ng
+asosiy bronx             |
+
+| 1223 |
+Bronchus principalis sinister      | Chap
+asosiy bronx             |
+
+| 1224 |
+Bronchus lobaris superior dexter   | O‘ng
+yuqori bo‘lak bronxi     |
+
+| 1225 |
+Bronchus lobaris medius dexter     | O‘ng
+o‘rta bo‘lak bronxi      |
+
+| 1226 |
+Bronchus lobaris inferior dexter   | O‘ng
+pastki bo‘lak bronxi     |
+
+| 1227 |
+Bronchus lobaris superior sinister | Chap yuqori bo‘lak bronxi     |
+
+| 1228 |
+Bronchus lobaris inferior sinister | Chap pastki bo‘lak bronxi     |
+
+| 1229 |
+Bronchus segmentalis               |
+Segmentar bronx               |
+
+| 1230 |
+Bronchioli                         |
+Bronxiolalar                  |
+
+| 1231 |
+Bronchioli terminales              |
+Terminal bronxiolalar         |
+
+| 1232 |
+Bronchioli respiratorii            |
+Respirator bronxiolalar       |
+
+| 1233 |
+Ductus alveolares                  |
+Alveolyar yo‘llar             |
+
+| 1234 |
+Sacculi alveolares                 |
+Alveolyar xaltachalar         |
+
+| 1235 |
+Alveoli pulmonis                   |
+O‘pka alveolalari             |
+
+### E.
+O‘pka — Pulmo
+
+| №    | Lotincha termin               | O‘zbekcha ma’nosi             |
+
+| ---- |
+----------------------------- | ----------------------------- |
+
+| 1236 |
+Pulmo dexter                  | O‘ng
+o‘pka                    |
+
+| 1237 |
+Pulmo sinister                | Chap
+o‘pka                    |
+
+| 1238 |
+Apex pulmonis                 | O‘pka
+uchi                    |
+
+| 1239 |
+Basis pulmonis                | O‘pka
+asosi                   |
+
+| 1240 |
+Facies costalis               |
+Qovurg‘aviy yuza              |
+
+| 1241 |
+Facies mediastinalis          | Ko‘ks
+oralig‘iga qaragan yuza |
+
+| 1242 |
+Facies diaphragmatica         |
+Diafragmal yuza               |
+
+| 1243 |
+Margo anterior pulmonis       | O‘pkaning
+oldingi cheti       |
+
+| 1244 |
+Margo inferior pulmonis       | O‘pkaning
+pastki cheti        |
+
+| 1245 |
+Fissura obliqua pulmonis      | O‘pkaning
+qiyshiq yorig‘i     |
+
+| 1246 |
+Fissura horizontalis pulmonis | O‘pkaning gorizontal yorig‘i  |
+
+| 1247 |
+Lobus superior pulmonis       | O‘pkaning
+yuqori bo‘lagi      |
+
+| 1248 |
+Lobus medius pulmonis dextri  | O‘ng
+o‘pkaning o‘rta bo‘lagi  |
+
+| 1249 |
+Lobus inferior pulmonis       | O‘pkaning
+pastki bo‘lagi      |
+
+| 1250 |
+Hilum pulmonis                | O‘pka
+darvozasi               |
+
+| 1251 |
+Radix pulmonis                | O‘pka
+ildizi                  |
+
+| 1252 |
+Segmentum bronchopulmonale    |
+Bronx-o‘pka segmenti          |
+
+| 1253 |
+Lobulus pulmonis              | O‘pka
+bo‘lakchasi             |
+
+| 1254 |
+Septum interalveolare         |
+Alveolalararo to‘siq          |
+
+| 1255 |
+Membrana alveolocapillaris    |
+Alveola-kapillyar membrana    |
+
+### F.
+Plevra va ko‘krak bo‘shlig‘i
+
+| №    | Lotincha termin               | O‘zbekcha ma’nosi            |
+
+| ---- |
+----------------------------- | ---------------------------- |
+
+| 1256 |
+Pleura                        |
+Plevra                       |
+
+| 1257 |
+Pleura parietalis             | Devorga
+tegishli plevra      |
+
+| 1258 |
+Pleura visceralis             | O‘pkani
+qoplaydigan plevra   |
+
+| 1259 |
+Cavitas pleuralis             | Plevra
+bo‘shlig‘i            |
+
+| 1260 |
+Recessus costodiaphragmaticus | Qovurg‘a-diafragma cho‘ntagi |
+
+###
+13-bo‘lim. Urogenitalia I — siydik tizimi va erkak jinsiy a’zolari 🩺
+
+### A.
+Siydik tizimi — Systema urinarium
+
+| №    | Lotincha termin        | O‘zbekcha ma’nosi           |
+
+| ---- |
+---------------------- | --------------------------- |
+
+| 1261 |
+Systema urinarium      | Siydik
+tizimi               |
+
+| 1262 |
+Ren                    | Buyrak                      |
+
+| 1263 |
+Ren dexter             | O‘ng buyrak                 |
+
+| 1264 |
+Ren sinister           | Chap buyrak                 |
+
+| 1265 |
+Facies anterior renis  | Buyrakning
+oldingi yuzasi   |
+
+| 1266 |
+Facies posterior renis | Buyrakning orqa yuzasi      |
+
+| 1267 |
+Margo lateralis renis  | Buyrakning
+lateral cheti    |
+
+| 1268 |
+Margo medialis renis   | Buyrakning
+medial cheti     |
+
+| 1269 |
+Hilum renale           | Buyrak
+darvozasi            |
+
+| 1270 |
+Sinus renalis          | Buyrak
+sinusi               |
+
+| 1271 |
+Capsula fibrosa renis  | Buyrakning
+fibroz kapsulasi |
+
+| 1272 |
+Cortex renis           | Buyrak
+po‘stlog‘i           |
+
+| 1273 |
+Medulla renis          | Buyrak mag‘iz
+moddasi       |
+
+| 1274 |
+Pyramides renales      | Buyrak
+piramidalari         |
+
+| 1275 |
+Columnae renales       | Buyrak
+ustunlari            |
+
+| 1276 |
+Papilla renalis        | Buyrak
+so‘rg‘ichi           |
+
+| 1277 |
+Calyx renalis minor    | Buyrakning
+kichik kosachasi |
+
+| 1278 |
+Calyx renalis major    | Buyrakning katta
+kosachasi  |
+
+| 1279 |
+Pelvis renalis         | Buyrak jomi                 |
+
+| 1280 |
+Ureter                 | Siydik nayi                 |
+
+### B.
+Nefron va buyrakning mikroskopik tuzilmalari
+
+| №    | Lotincha termin                 | O‘zbekcha ma’nosi                       |
+
+| ---- |
+------------------------------- | --------------------------------------- |
+
+| 1281 |
+Nephron                         |
+Nefron                                  |
+
+| 1282 |
+Corpusculum renale              | Buyrak
+tanachasi                        |
+
+| 1283 |
+Glomerulus                      |
+Kapillyar koptokcha                     |
+
+| 1284 |
+Capsula glomerularis            |
+Koptokcha kapsulasi                     |
+
+| 1285 |
+Capsula glomerularis parietalis | Koptokcha kapsulasining devoriy qavati  |
+
+| 1286 |
+Capsula glomerularis visceralis | Koptokcha kapsulasining visseral qavati |
+
+| 1287 |
+Spatium capsulare               | Kapsula
+bo‘shlig‘i                      |
+
+| 1288 |
+Arteriola afferens              |
+Keltiruvchi arteriola                   |
+
+| 1289 |
+Arteriola efferens              | Olib
+ketuvchi arteriola                 |
+
+| 1290 |
+Tubulus renalis                 | Buyrak
+kanalchasi                       |
+
+| 1291 |
+Tubulus contortus proximalis    |
+Proksimal egri kanalcha                 |
+
+| 1292 |
+Ansa nephroni                   | Nefron
+halqasi                          |
+
+| 1293 |
+Crus descendens ansae nephroni  | Nefron
+halqasining tushuvchi qismi      |
+
+| 1294 |
+Crus ascendens ansae nephroni   | Nefron
+halqasining ko‘tariluvchi qismi  |
+
+| 1295 |
+Tubulus contortus distalis      | Distal
+egri kanalcha                    |
+
+| 1296 |
+Tubulus reuniens                |
+Birlashtiruvchi kanalcha                |
+
+| 1297 |
+Tubulus colligens               |
+Yig‘uvchi kanalcha                      |
+
+| 1298 |
+Ductus papillaris               |
+So‘rg‘ich yo‘li                         |
+
+| 1299 |
+Apparatus juxtaglomerularis     |
+Yuxtaglomerulyar apparat                |
+
+| 1300 |
+Macula densa                    | Zich
+dog‘                               |
+
+### C.
+Siydik yo‘llari va siydik pufagi
+
+| №    | Lotincha termin                     | O‘zbekcha ma’nosi                     |
+
+| ---- |
+----------------------------------- | ------------------------------------- |
+
+| 1301 |
+Ureter dexter                       |
+O‘ng siydik nayi                      |
+
+| 1302 |
+Ureter sinister                     |
+Chap siydik nayi                      |
+
+| 1303 |
+Pars abdominalis ureteris           |
+Siydik nayining qorin qismi           |
+
+| 1304 |
+Pars pelvica ureteris               |
+Siydik nayining chanoq qismi          |
+
+| 1305 |
+Tunica mucosa ureteris              |
+Siydik nayining shilliq qavati        |
+
+| 1306 |
+Tunica muscularis ureteris          |
+Siydik nayining mushak qavati         |
+
+| 1307 |
+Vesica urinaria                     |
+Siydik pufagi                         |
+
+| 1308 |
+Apex vesicae urinariae              |
+Siydik pufagining uchi                |
+
+| 1309 |
+Corpus vesicae urinariae            |
+Siydik pufagining tanasi              |
+
+| 1310 |
+Fundus vesicae urinariae            |
+Siydik pufagining tubi                |
+
+| 1311 |
+Cervix vesicae urinariae            |
+Siydik pufagining bo‘yni              |
+
+| 1312 |
+Trigonum vesicae                    |
+Siydik pufagi uchburchagi             |
+
+| 1313 |
+Ostium ureteris                     |
+Siydik nayi teshigi                   |
+
+| 1314 |
+Ostium urethrae internum            |
+Uretraning ichki teshigi              |
+
+| 1315 |
+Tunica mucosa vesicae urinariae     |
+Siydik pufagining shilliq qavati      |
+
+| 1316 |
+Tunica muscularis vesicae urinariae | Siydik pufagining mushak qavati       |
+
+| 1317 |
+Musculus detrusor vesicae           |
+Siydik pufagini qisqartiruvchi mushak |
+
+| 1318 |
+Urethra                             |
+Siydik chiqarish kanali               |
+
+| 1319 |
+Ostium urethrae externum            |
+Uretraning tashqi teshigi             |
+
+| 1320 |
+Sphincter urethrae externus         |
+Uretraning tashqi sfinkteri           |
+
+### D.
+Erkak jinsiy tizimi — Systema genitale masculinum
+
+| №    | Lotincha termin             | O‘zbekcha ma’nosi                     |
+
+| ---- |
+--------------------------- | ------------------------------------- |
+
+| 1321 |
+Systema genitale masculinum | Erkak jinsiy tizimi                   |
+
+| 1322 |
+Testis                      | Moyak                                 |
+
+| 1323 |
+Testis dexter               | O‘ng
+moyak                            |
+
+| 1324 |
+Testis sinister             | Chap
+moyak                            |
+
+| 1325 |
+Scrotum                     |
+Yorg‘oq                               |
+
+| 1326 |
+Septum scroti               | Yorg‘oq
+to‘sig‘i                      |
+
+| 1327 |
+Tunica vaginalis testis     | Moyakning
+qin pardasi                 |
+
+| 1328 |
+Tunica albuginea testis     | Moyakning
+oq pardasi                  |
+
+| 1329 |
+Mediastinum testis          | Moyak
+mediastinumi                    |
+
+| 1330 |
+Lobuli testis               | Moyak
+bo‘lakchalari                   |
+
+| 1331 |
+Tubuli seminiferi contorti  | Egri urug‘
+kanalchalari               |
+
+| 1332 |
+Tubuli seminiferi recti     | To‘g‘ri
+urug‘ kanalchalari            |
+
+| 1333 |
+Rete testis                 | Moyak
+to‘ri                           |
+
+| 1334 |
+Ductuli efferentes testis   | Moyakning
+olib chiquvchi kanalchalari |
+
+| 1335 |
+Epididymis                  | Moyak
+ortig‘i                         |
+
+| 1336 |
+Caput epididymidis          | Moyak
+ortig‘ining boshi               |
+
+| 1337 |
+Corpus epididymidis         | Moyak
+ortig‘ining tanasi              |
+
+| 1338 |
+Cauda epididymidis          | Moyak
+ortig‘ining dumi                |
+
+| 1339 |
+Ductus deferens             | Urug‘ olib
+chiquvchi nay              |
+
+| 1340 |
+Ampulla ductus deferentis   | Urug‘ olib
+chiquvchi nayning ampulasi |
+
+### E.
+Erkak jinsiy bezlari va tashqi jinsiy a’zolari
+
+| №    | Lotincha termin                        | O‘zbekcha
+ma’nosi                      |
+
+| ---- |
+-------------------------------------- | --------------------------------------
+|
+
+| 1341 |
+Vesicula seminalis                     |
+Urug‘ pufakchasi                       |
+
+| 1342 |
+Ductus excretorius vesiculae seminalis | Urug‘ pufakchasining chiqaruv
+yo‘li    |
+
+| 1343 |
+Ductus ejaculatorius                   |
+Ejakulyator yo‘l                       |
+
+| 1344 |
+Prostata                               |
+Prostata bezi                          |
+
+| 1345 |
+Capsula prostatae                      |
+Prostata kapsulasi                     |
+
+| 1346 |
+Basis prostatae                        |
+Prostata asosi                         |
+
+| 1347 |
+Apex prostatae                         |
+Prostata uchi                          |
+
+| 1348 |
+Lobus dexter prostatae                 |
+Prostata bezining o‘ng bo‘lagi         |
+
+| 1349 |
+Lobus sinister prostatae               |
+Prostata bezining chap bo‘lagi         |
+
+| 1350 |
+Isthmus prostatae                      |
+Prostata bo‘laklari orasidagi tor qism |
+
+| 1351 |
+Glandula bulbourethralis               |
+Bulbouretral bez                       |
+
+| 1352 |
+Penis                                  |
+Jinsiy olat                            |
+
+| 1353 |
+Radix penis                            |
+Jinsiy olat ildizi                     |
+
+| 1354 |
+Corpus penis                           |
+Jinsiy olat tanasi                     |
+
+| 1355 |
+Glans penis                            |
+Jinsiy olat boshchasi                  |
+
+| 1356 |
+Preputium penis                        |
+Jinsiy olatning sunnat terisi          |
+
+| 1357 |
+Corpus cavernosum penis                |
+Jinsiy olatning g‘orsimon tanasi       |
+
+| 1358 |
+Corpus spongiosum penis                |
+Jinsiy olatning g‘ovaksimon tanasi     |
+
+| 1359 |
+Bulbus penis                           |
+Jinsiy olat piyozchasi                 |
+
+| 1360 |
+Fossa navicularis urethrae             |
+Uretraning qayiqsimon chuqurchasi      |
+
+###
+14-bo‘lim. Urogenitalia II — Ayol jinsiy tizimi (1361–1460)
+
+### A.
+Tuxumdonlar — Ovaria
+
+| №    | Lotincha atama             | O‘zbekcha ma’nosi            |
+
+| ---- |
+-------------------------- | ---------------------------- |
+
+| 1361 |
+Systema genitale femininum | Ayol jinsiy tizimi           |
+
+| 1362 |
+Ovarium                    |
+Tuxumdon                     |
+
+| 1363 |
+Cortex ovarii              | Tuxumdon
+po‘stloq moddasi    |
+
+| 1364 |
+Medulla ovarii             | Tuxumdon
+mag‘iz moddasi      |
+
+| 1365 |
+Folliculus ovaricus        | Tuxumdon
+follikulasi         |
+
+| 1366 |
+Folliculus primordialis    | Birlamchi
+zaxira follikula   |
+
+| 1367 |
+Folliculus primarius       | Birlamchi
+follikula          |
+
+| 1368 |
+Folliculus secundarius     | Ikkilamchi
+follikula         |
+
+| 1369 |
+Folliculus maturus         | Yetilgan
+follikula           |
+
+| 1370 |
+Corpus luteum              | Sariq
+tana                   |
+
+| 1371 |
+Corpus albicans            | Oq tana                      |
+
+| 1372 |
+Stroma ovarii              | Tuxumdon
+stromasi            |
+
+| 1373 |
+Tunica albuginea ovarii    | Tuxumdonning
+oqish pardasi   |
+
+| 1374 |
+Hilum ovarii               | Tuxumdon
+darvozasi           |
+
+| 1375 |
+Ligamentum ovarii proprium | Tuxumdonning xususiy boylami |
+
+### B.
+Bachadon naylari — Tubae uterinae
+
+| №    | Lotincha atama                   | O‘zbekcha ma’nosi                                        |
+
+| ---- |
+-------------------------------- |
+-------------------------------------------------------- |
+
+| 1376 |
+Tuba uterina                     |
+Bachadon nayi                                            |
+
+| 1377 |
+Infundibulum tubae uterinae      |
+Bachadon nayining voronkasimon qismi                     |
+
+| 1378 |
+Fimbriae tubae uterinae          |
+Bachadon nayi popuklari                                  |
+
+| 1379 |
+Ostium abdominale tubae uterinae | Bachadon nayining qorin bo‘shlig‘iga
+ochiladigan teshigi |
+
+| 1380 |
+Ampulla tubae uterinae           |
+Bachadon nayining kengaygan qismi                        |
+
+| 1381 |
+Isthmus tubae uterinae           |
+Bachadon nayining tor qismi                              |
+
+| 1382 |
+Pars uterina tubae uterinae      |
+Bachadon nayining bachadon devori ichidagi qismi         |
+
+| 1383 |
+Ostium uterinum tubae uterinae   |
+Bachadon nayining bachadonga ochiladigan teshigi         |
+
+| 1384 |
+Mucosa tubae uterinae            |
+Bachadon nayi shilliq qavati                             |
+
+| 1385 |
+Plicae tubariae                  |
+Bachadon nayi burmalari                                  |
+
+| 1386 |
+Cilia epithelii tubarii          | Nay
+epiteliysi kiprikchalari                             |
+
+| 1387 |
+Mesosalpinx                      |
+Bachadon nayini tutib turuvchi keng boylam qismi         |
+
+### C.
+Bachadon — Uterus
+
+| №    | Lotincha atama                 | O‘zbekcha ma’nosi                                    |
+
+| ---- |
+------------------------------ |
+---------------------------------------------------- |
+
+| 1388 |
+Uterus                         |
+Bachadon                                             |
+
+| 1389 |
+Fundus uteri                   | Bachadon
+tubi                                       
+|
+
+| 1390 |
+Corpus uteri                   | Bachadon
+tanasi                                     
+|
+
+| 1391 |
+Cervix uteri                   | Bachadon
+bo‘yni                                     
+|
+
+| 1392 |
+Isthmus uteri                  | Bachadon
+bo‘yni va tanasi oralig‘idagi tor qism     
+|
+
+| 1393 |
+Cavitas uteri                  | Bachadon
+bo‘shlig‘i                                 
+|
+
+| 1394 |
+Canalis cervicis uteri         | Bachadon
+bo‘yni kanali                              
+|
+
+| 1395 |
+Ostium uteri internum          | Bachadon
+bo‘yni ichki teshigi                       
+|
+
+| 1396 |
+Ostium uteri externum          | Bachadon
+bo‘yni tashqi teshigi                      
+|
+
+| 1397 |
+Paries uteri                   | Bachadon
+devori                                     
+|
+
+| 1398 |
+Endometrium                    |
+Bachadonning ichki shilliq qavati                    |
+
+| 1399 |
+Myometrium                     |
+Bachadonning mushak qavati                           |
+
+| 1400 |
+Perimetrium                    |
+Bachadonning tashqi seroz qavati                     |
+
+| 1401 |
+Plicae palmatae                | Bachadon
+bo‘yni kanalidagi kaftsimon burmalar       
+|
+
+| 1402 |
+Portio vaginalis cervicis      | Bachadon
+bo‘ynining qinga qaragan qismi             
+|
+
+| 1403 |
+Portio supravaginalis cervicis | Bachadon bo‘ynining qindan yuqorida joylashgan
+qismi |
+
+| 1404 |
+Angulus uteri                  | Bachadon
+burchagi                                   
+|
+
+| 1405 |
+Cornu uteri                    | Bachadon
+shoxi                                      
+|
+
+| 1406 |
+Ligamentum teres uteri         |
+Bachadonning yumaloq boylami                         |
+
+| 1407 |
+Ligamentum latum uteri         |
+Bachadonning keng boylami                            |
+
+| 1408 |
+Ligamentum cardinale           |
+Bachadonning kardinal boylami                        |
+
+| 1409 |
+Ligamentum uterosacrale        |
+Bachadon-dumg‘aza boylami                            |
+
+| 1410 |
+Ligamentum pubocervicale       |
+Qov-bachadon bo‘yni boylami                          |
+
+| 1411 |
+Parametrium                    | Bachadon
+atrofidagi biriktiruvchi to‘qima           
+|
+
+| 1412 |
+Flexura uteri                  |
+Bachadonning bukilishi                               |
+
+| 1413 |
+Anteversio uteri               |
+Bachadonning oldinga egilishi                        |
+
+| 1414 |
+Retroversio uteri              |
+Bachadonning orqaga egilishi                         |
+
+### D. Qin
+— Vagina
+
+| №    | Lotincha atama            | O‘zbekcha ma’nosi             |
+
+| ---- |
+------------------------- | ----------------------------- |
+
+| 1415 |
+Vagina                    | Qin                           |
+
+| 1416 |
+Fornix vaginae            | Qin
+gumbazi                   |
+
+| 1417 |
+Fornix vaginae anterior   | Qin
+gumbazining oldingi qismi |
+
+| 1418 |
+Fornix vaginae posterior  | Qin
+gumbazining orqa qismi    |
+
+| 1419 |
+Paries anterior vaginae   | Qinning
+oldingi devori        |
+
+| 1420 |
+Paries posterior vaginae  | Qinning orqa
+devori           |
+
+| 1421 |
+Rugae vaginales           | Qin
+burmalari                 |
+
+| 1422 |
+Columna rugarum anterior  | Oldingi
+burmalar ustuni       |
+
+| 1423 |
+Columna rugarum posterior | Orqa burmalar ustuni          |
+
+| 1424 |
+Tunica mucosa vaginae     | Qin shilliq
+qavati            |
+
+| 1425 |
+Ostium vaginae            | Qin kirish
+teshigi            |
+
+| 1426 |
+Hymen                     | Qizlik
+pardasi                |
+
+### E.
+Tashqi jinsiy a’zolar — Organa genitalia externa feminina
+
+| №    | Lotincha atama                        | O‘zbekcha
+ma’nosi                               |
+
+| ---- |
+------------------------------------- |
+----------------------------------------------- |
+
+| 1427 |
+Vulva                                 |
+Tashqi ayol jinsiy a’zolari majmuasi           
+|
+
+| 1428 |
+Mons pubis                            |
+Qov do‘ngligi                                  
+|
+
+| 1429 |
+Labium majus pudendi                  |
+Katta jinsiy lab                               
+|
+
+| 1430 |
+Labium minus pudendi                  |
+Kichik jinsiy lab                              
+|
+
+| 1431 |
+Rima pudendi                          |
+Jinsiy yoriq                                   
+|
+
+| 1432 |
+Clitoris                              |
+Klitor                                         
+|
+
+| 1433 |
+Corpus clitoridis                     |
+Klitor tanasi                                  
+|
+
+| 1434 |
+Crus clitoridis                       |
+Klitor oyoqchasi                               
+|
+
+| 1435 |
+Glans clitoridis                      |
+Klitor boshchasi                               
+|
+
+| 1436 |
+Praeputium clitoridis                 |
+Klitor qopqog‘i                                
+|
+
+| 1437 |
+Frenulum clitoridis                   |
+Klitor yuganchasi                              
+|
+
+| 1438 |
+Vestibulum vaginae                    |
+Qin dahlizi                                    
+|
+
+| 1439 |
+Bulbus vestibuli                      |
+Dahliz piyozchasi                              
+|
+
+| 1440 |
+Glandula vestibularis major           |
+Katta dahliz bezi                              
+|
+
+| 1441 |
+Glandula vestibularis minor           |
+Kichik dahliz bezi                             
+|
+
+| 1442 |
+Ductus glandulae vestibularis majoris | Katta dahliz bezining chiqaruv
+yo‘li            |
+
+| 1443 |
+Ostium urethrae externum femininum    |
+Ayol siydik chiqarish kanalining tashqi teshigi |
+
+| 1444 |
+Fossa navicularis vestibuli           |
+Qin dahlizining qayiqsimon chuqurchasi         
+|
+
+| 1445 |
+Commissura labiorum anterior          |
+Jinsiy lablarning oldingi bitishuvi            
+|
+
+| 1446 |
+Commissura labiorum posterior         |
+Jinsiy lablarning orqa bitishuvi               
+|
+
+| 1447 |
+Frenulum labiorum pudendi             |
+Jinsiy lablar yuganchasi                       
+|
+
+| 1448 |
+Glandulae paraurethrales              |
+Parauretral bezlar                             
+|
+
+| 1449 |
+Ductus paraurethrales                 |
+Parauretral bezlar yo‘llari                    
+|
+
+| 1450 |
+Corpus spongiosum clitoridis          |
+Klitorning g‘ovaksimon tanasi                  
+|
+
+### F. Sut
+bezlari va homiladorlikka oid tuzilmalar
+
+| №    | Lotincha atama              | O‘zbekcha ma’nosi                    |
+
+| ---- |
+--------------------------- | ------------------------------------ |
+
+| 1451 |
+Mamma                       | Sut
+bezi                             |
+
+| 1452 |
+Glandula mammaria           | Sut
+bezi                             |
+
+| 1453 |
+Papilla mammaria            | Sut bezi
+so‘rg‘ichi                  |
+
+| 1454 |
+Areola mammae               | So‘rg‘ich
+atrofidagi pigmentli halqa |
+
+| 1455 |
+Lobus glandulae mammariae   | Sut
+bezining bo‘lagi                 |
+
+| 1456 |
+Lobulus glandulae mammariae | Sut bezining bo‘lakchasi             |
+
+| 1457 |
+Ductus lactifer             | Sut
+chiqaruvchi yo‘l                 |
+
+| 1458 |
+Sinus lactifer              | Sut
+yo‘lining kengaygan qismi        |
+
+| 1459 |
+Placenta                    |
+Yo‘ldosh                             |
+
+| 1460 |
+Funiculus umbilicalis       | Kindik
+tizimchasi                    |

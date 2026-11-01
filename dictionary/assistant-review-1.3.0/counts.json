@@ -1,0 +1,39 @@
+{
+  "coverage": {
+    "entries": 8318,
+    "bookEntries": 1256,
+    "englishBasedUzbekEntries": 1749,
+    "languages": [
+      "UZ",
+      "RU",
+      "EN"
+    ],
+    "userProvidedUzbekEntries": 3512,
+    "addedUserEntries": 4468,
+    "bookBasedUzbekEntries": 1056,
+    "userProvidedRussianEntries": 4115,
+    "russianOnlyEntries": 0,
+    "englishEntries": 6659,
+    "uzbekEntries": 8318,
+    "uzbekRussianEntries": 1655,
+    "sourceAlignedUzbekEntries": 175,
+    "sourceAlignedRussianEntries": 978,
+    "russianEntries": 8074
+  },
+  "review": {
+    "edition": "1.3.0",
+    "kind": "individual-medical-semantic-review",
+    "expertValidated": false,
+    "sourceRequired": false,
+    "reviewedOriginalEntries": 6991,
+    "reviewedOriginalCells": 11323,
+    "addedUzbekTranslations": 1554,
+    "removedEntries": 1150,
+    "clearedTranslations": 249,
+    "replacedTranslations": 29,
+    "activeReviewedCells": 10460,
+    "ledgerSha256": "f233f7601dc0ae004ec23e71bf91154743420aa07d9bea69ef1c875f5d8606fb",
+    "originalCatalogSha256": "518f4ce437369e82bebceaaaf8ec50f3d62a17f2289a9603b0bec82f78a04656",
+    "reviewDate": "2026-10-29"
+  }
+}

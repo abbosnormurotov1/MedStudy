@@ -1,0 +1,15 @@
+node_modules/
+venv/
+.venv/
+__pycache__/
+build/
+dist/
+.env
+.idea/
+.vscode/
+
+*.mp4
+*.keystore
+*.jks
+local.properties
+.gradle/

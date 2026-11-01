@@ -1,0 +1,2226 @@
+[
+  {
+    "id": "book:adeps",
+    "latin": "adeps",
+    "language": "ru",
+    "before": "жирный",
+    "after": "",
+    "reason": "Noun fat rendered as an adjective"
+  },
+  {
+    "id": "book:adeps suillus",
+    "latin": "adeps suillus",
+    "language": "ru",
+    "before": "грязный",
+    "after": "",
+    "reason": "Lard rendered as dirty"
+  },
+  {
+    "id": "book:adrenalis",
+    "latin": "adrenalis",
+    "language": "ru",
+    "before": "надпочечники",
+    "after": "",
+    "reason": "Adrenal adjective rendered as organ name"
+  },
+  {
+    "id": "book:althaea",
+    "latin": "althaea",
+    "language": "ru",
+    "before": "растение маршмало",
+    "after": "",
+    "reason": "Medicinal marshmallow rendered as confectionery loan"
+  },
+  {
+    "id": "book:ammonium",
+    "latin": "ammonium",
+    "language": "ru",
+    "before": "аммиак; аммиак",
+    "after": "",
+    "reason": "Ammonium distinction lost"
+  },
+  {
+    "id": "book:ammonium anisatum",
+    "latin": "ammonium anisatum",
+    "language": "ru",
+    "before": "Приготовление аммиака-аниса",
+    "after": "",
+    "reason": "Preparation process substituted for medicinal preparation"
+  },
+  {
+    "id": "book:ana",
+    "latin": "ana",
+    "language": "ru",
+    "before": "из каждой; равно",
+    "after": "",
+    "reason": "Prescription equally/of each not correctly expressed"
+  },
+  {
+    "id": "book:arsenicosus",
+    "latin": "arsenicosus",
+    "language": "ru",
+    "before": "арсенал",
+    "after": "",
+    "reason": "Arsenous rendered as arsenal"
+  },
+  {
+    "id": "book:articularis",
+    "latin": "articularis",
+    "language": "ru",
+    "before": "сосудистые",
+    "after": "",
+    "reason": "Articular rendered as vascular"
+  },
+  {
+    "id": "book:axilla",
+    "latin": "axilla",
+    "language": "ru",
+    "before": "аксилия",
+    "after": "",
+    "reason": "Axilla term malformed"
+  },
+  {
+    "id": "book:bene",
+    "latin": "bene",
+    "language": "ru",
+    "before": "Что ж .",
+    "after": "",
+    "reason": "Well rendered as conversational filler"
+  },
+  {
+    "id": "book:benzoicus",
+    "latin": "benzoicus",
+    "language": "ru",
+    "before": "бензой",
+    "after": "",
+    "reason": "Benzoic adjective incomplete"
+  },
+  {
+    "id": "book:benzonaphtolum",
+    "latin": "benzonaphtolum",
+    "language": "ru",
+    "before": "бензонафталь",
+    "after": "",
+    "reason": "Drug name malformed"
+  },
+  {
+    "id": "book:betula",
+    "latin": "betula",
+    "language": "ru",
+    "before": "бедра",
+    "after": "",
+    "reason": "Birch rendered as thighs"
+  },
+  {
+    "id": "book:bicarbonicus",
+    "latin": "bicarbonicus",
+    "language": "ru",
+    "before": "бикарбоновый",
+    "after": "",
+    "reason": "Bicarbonic chemical equivalent uncertain"
+  },
+  {
+    "id": "book:biceps",
+    "latin": "biceps",
+    "language": "ru",
+    "before": "двойные головы",
+    "after": "",
+    "reason": "Biceps adjective malformed"
+  },
+  {
+    "id": "book:bivalens",
+    "latin": "bivalens",
+    "language": "ru",
+    "before": "двойной",
+    "after": "",
+    "reason": "Chemical valence lost"
+  },
+  {
+    "id": "book:biventer",
+    "latin": "biventer",
+    "language": "ru",
+    "before": "двухместные",
+    "after": "",
+    "reason": "Two-bellied rendered as two-seater"
+  },
+  {
+    "id": "book:bolus",
+    "latin": "bolus",
+    "language": "ru",
+    "before": "глина; боль",
+    "after": "",
+    "reason": "Bolus rendered partly as pain"
+  },
+  {
+    "id": "book:bonum",
+    "latin": "bonum",
+    "language": "ru",
+    "before": "Боже мой!",
+    "after": "",
+    "reason": "Good rendered as exclamation"
+  },
+  {
+    "id": "book:boricus",
+    "latin": "boricus",
+    "language": "ru",
+    "before": "борики",
+    "after": "",
+    "reason": "Boric adjective malformed"
+  },
+  {
+    "id": "book:brachium",
+    "latin": "brachium",
+    "language": "ru",
+    "before": "рукой",
+    "after": "",
+    "reason": "Upper arm rendered as entire arm"
+  },
+  {
+    "id": "book:bulbus",
+    "latin": "bulbus",
+    "language": "ru",
+    "before": "лампочка",
+    "after": "",
+    "reason": "Anatomical bulb rendered as lightbulb"
+  },
+  {
+    "id": "book:bursa pastoris",
+    "latin": "bursa pastoris",
+    "language": "ru",
+    "before": "кошелек пастуха",
+    "after": "",
+    "reason": "Medicinal herb rendered as literal wallet"
+  },
+  {
+    "id": "book:calcar",
+    "latin": "calcar",
+    "language": "ru",
+    "before": "сопровождение",
+    "after": "",
+    "reason": "Spur rendered as accompaniment"
+  },
+  {
+    "id": "book:camphora",
+    "latin": "camphora",
+    "language": "ru",
+    "before": "конопля",
+    "after": "",
+    "reason": "Camphor rendered as hemp"
+  },
+  {
+    "id": "book:caninus",
+    "latin": "caninus",
+    "language": "ru",
+    "before": "собака",
+    "after": "",
+    "reason": "Canine adjective rendered as dog noun"
+  },
+  {
+    "id": "book:capitatus",
+    "latin": "capitatus",
+    "language": "ru",
+    "before": "на голове",
+    "after": "",
+    "reason": "Headed rendered as on the head"
+  },
+  {
+    "id": "book:capto",
+    "latin": "capto",
+    "language": "ru",
+    "before": "похвастаться",
+    "after": "",
+    "reason": "Capture rendered as boast"
+  },
+  {
+    "id": "book:carpeus",
+    "latin": "carpeus",
+    "language": "ru",
+    "before": "карпаль",
+    "after": "",
+    "reason": "Carpal adjective truncated"
+  },
+  {
+    "id": "book:causticus",
+    "latin": "causticus",
+    "language": "ru",
+    "before": "кастический",
+    "after": "",
+    "reason": "Caustic adjective malformed"
+  },
+  {
+    "id": "book:cavo",
+    "latin": "cavo",
+    "language": "ru",
+    "before": "к пустоте; к прорыву",
+    "after": "",
+    "reason": "Hollowing verb not translated"
+  },
+  {
+    "id": "book:cellularis",
+    "latin": "cellularis",
+    "language": "ru",
+    "before": "сотовый",
+    "after": "",
+    "reason": "Cellular rendered as honeycomb or mobile"
+  },
+  {
+    "id": "book:cerebralis",
+    "latin": "cerebralis",
+    "language": "ru",
+    "before": "мозг",
+    "after": "",
+    "reason": "Cerebral adjective rendered as noun"
+  },
+  {
+    "id": "book:charta cerata",
+    "latin": "charta cerata",
+    "language": "ru",
+    "before": "васковая бумага",
+    "after": "",
+    "reason": "Waxed adjective misspelled"
+  },
+  {
+    "id": "book:chole",
+    "latin": "chole",
+    "language": "ru",
+    "before": "желчный",
+    "after": "",
+    "reason": "Bile noun rendered as adjective"
+  },
+  {
+    "id": "book:cholera",
+    "latin": "cholera",
+    "language": "ru",
+    "before": "Колера",
+    "after": "",
+    "reason": "Cholera term misspelled"
+  },
+  {
+    "id": "book:chorda",
+    "latin": "chorda",
+    "language": "ru",
+    "before": "проволока",
+    "after": "",
+    "reason": "Anatomical cord rendered as wire"
+  },
+  {
+    "id": "book:clavicularis",
+    "latin": "clavicularis",
+    "language": "ru",
+    "before": "Клявикулярная",
+    "after": "",
+    "reason": "Clavicular adjective malformed"
+  },
+  {
+    "id": "book:coccyx",
+    "latin": "coccyx",
+    "language": "ru",
+    "before": "коксы; хвост",
+    "after": "",
+    "reason": "Coccyx rendered as coke and generic tail"
+  },
+  {
+    "id": "book:colo",
+    "latin": "colo",
+    "language": "ru",
+    "before": "нагрузка; фильтрация",
+    "after": "",
+    "reason": "Filtering verb rendered as load"
+  },
+  {
+    "id": "book:communicans",
+    "latin": "communicans",
+    "language": "ru",
+    "before": "общение",
+    "after": "",
+    "reason": "Communicating adjective rendered as communication"
+  },
+  {
+    "id": "book:consistentia",
+    "latin": "consistentia",
+    "language": "ru",
+    "before": "последовательность",
+    "after": "",
+    "reason": "Consistency rendered as sequence"
+  },
+  {
+    "id": "book:contritus",
+    "latin": "contritus",
+    "language": "ru",
+    "before": "скрученные",
+    "after": "",
+    "reason": "Ground rendered as twisted"
+  },
+  {
+    "id": "book:contundo",
+    "latin": "contundo",
+    "language": "ru",
+    "before": "скручивать; брызгать",
+    "after": "",
+    "reason": "Crushing verb mistranslated"
+  },
+  {
+    "id": "book:convallaria",
+    "latin": "convallaria",
+    "language": "ru",
+    "before": "Лилия долины",
+    "after": "",
+    "reason": "Botanical name not correctly translated"
+  },
+  {
+    "id": "book:corrugator",
+    "latin": "corrugator",
+    "language": "ru",
+    "before": "мышцы длинника",
+    "after": "",
+    "reason": "Corrugator muscle function mistranslated"
+  },
+  {
+    "id": "book:costalis",
+    "latin": "costalis",
+    "language": "ru",
+    "before": "побережье",
+    "after": "",
+    "reason": "Costal rendered as coastline"
+  },
+  {
+    "id": "book:coxa",
+    "latin": "coxa",
+    "language": "ru",
+    "before": "бедра",
+    "after": "",
+    "reason": "Hip equivalent insufficiently precise"
+  },
+  {
+    "id": "book:cutaneus",
+    "latin": "cutaneus",
+    "language": "ru",
+    "before": "кожевой",
+    "after": "",
+    "reason": "Cutaneous adjective malformed"
+  },
+  {
+    "id": "book:dens serotinus",
+    "latin": "dens serotinus",
+    "language": "ru",
+    "before": "Умный зуб",
+    "after": "",
+    "reason": "Wisdom tooth rendered as intelligent tooth"
+  },
+  {
+    "id": "book:digitus",
+    "latin": "digitus",
+    "language": "ru",
+    "before": "палец; цифра",
+    "after": "",
+    "reason": "Finger rendered partly as number"
+  },
+  {
+    "id": "book:doctus",
+    "latin": "doctus",
+    "language": "ru",
+    "before": "учился",
+    "after": "",
+    "reason": "Learned adjective rendered as past verb"
+  },
+  {
+    "id": "book:domesticus",
+    "latin": "domesticus",
+    "language": "ru",
+    "before": "внутренние",
+    "after": "",
+    "reason": "Domestic rendered as internal"
+  },
+  {
+    "id": "book:duco",
+    "latin": "duco",
+    "language": "ru",
+    "before": "вводить",
+    "after": "",
+    "reason": "Leading verb equivalent uncertain"
+  },
+  {
+    "id": "book:durus",
+    "latin": "durus",
+    "language": "ru",
+    "before": "тяжелое",
+    "after": "",
+    "reason": "Hard rendered as heavy"
+  },
+  {
+    "id": "book:ectomia",
+    "latin": "ectomia",
+    "language": "ru",
+    "before": "выделение; удаление",
+    "after": "",
+    "reason": "Excision rendered partly as secretion"
+  },
+  {
+    "id": "book:emplastrum",
+    "latin": "emplastrum",
+    "language": "ru",
+    "before": "гипс",
+    "after": "",
+    "reason": "Medicinal plaster rendered as gypsum"
+  },
+  {
+    "id": "book:epistropheus",
+    "latin": "epistropheus",
+    "language": "ru",
+    "before": "оса; второй шейной позвонок матки",
+    "after": "",
+    "reason": "Axis vertebra rendered as wasp and uterine neck"
+  },
+  {
+    "id": "book:ergotinum",
+    "latin": "ergotinum",
+    "language": "ru",
+    "before": "эргатин",
+    "after": "",
+    "reason": "Drug name misspelled"
+  },
+  {
+    "id": "book:ethmoidalis",
+    "latin": "ethmoidalis",
+    "language": "ru",
+    "before": "этимоидная",
+    "after": "",
+    "reason": "Ethmoidal adjective malformed"
+  },
+  {
+    "id": "book:exacte",
+    "latin": "exacte",
+    "language": "ru",
+    "before": "осторожно",
+    "after": "",
+    "reason": "Exactly rendered as cautiously"
+  },
+  {
+    "id": "book:farfara",
+    "latin": "farfara",
+    "language": "ru",
+    "before": "Кольцфуты",
+    "after": "",
+    "reason": "Botanical name mistranslated"
+  },
+  {
+    "id": "book:fel",
+    "latin": "fel",
+    "language": "ru",
+    "before": "желчный",
+    "after": "",
+    "reason": "Bile noun rendered as adjective"
+  },
+  {
+    "id": "book:filix",
+    "latin": "filix",
+    "language": "ru",
+    "before": "орехи",
+    "after": "",
+    "reason": "Fern rendered as nuts"
+  },
+  {
+    "id": "book:firmus",
+    "latin": "firmus",
+    "language": "ru",
+    "before": "твердость",
+    "after": "",
+    "reason": "Firm adjective not correctly translated"
+  },
+  {
+    "id": "book:foeniculum",
+    "latin": "foeniculum",
+    "language": "ru",
+    "before": "феникль",
+    "after": "",
+    "reason": "Fennel plant name malformed"
+  },
+  {
+    "id": "book:fons",
+    "latin": "fons",
+    "language": "ru",
+    "before": "весна; источник",
+    "after": "",
+    "reason": "Water spring confused with season"
+  },
+  {
+    "id": "book:frangula",
+    "latin": "frangula",
+    "language": "ru",
+    "before": "кукуруза",
+    "after": "",
+    "reason": "Buckthorn rendered as corn"
+  },
+  {
+    "id": "book:frenulum",
+    "latin": "frenulum",
+    "language": "ru",
+    "before": "френлюм",
+    "after": "",
+    "reason": "Frenulum noun malformed"
+  },
+  {
+    "id": "book:fundamentum",
+    "latin": "fundamentum",
+    "language": "ru",
+    "before": "Фонд",
+    "after": "",
+    "reason": "Anatomical foundation rendered as financial fund"
+  },
+  {
+    "id": "book:gastricus",
+    "latin": "gastricus",
+    "language": "ru",
+    "before": "желудок",
+    "after": "",
+    "reason": "Gastric adjective rendered as organ noun"
+  },
+  {
+    "id": "book:gelatinosus",
+    "latin": "gelatinosus",
+    "language": "ru",
+    "before": "джелатинные",
+    "after": "",
+    "reason": "Gelatinous adjective malformed"
+  },
+  {
+    "id": "book:gemma",
+    "latin": "gemma",
+    "language": "ru",
+    "before": "бд",
+    "after": "",
+    "reason": "Bud rendered as meaningless letters"
+  },
+  {
+    "id": "book:glycyrrhiza",
+    "latin": "glycyrrhiza",
+    "language": "ru",
+    "before": "ликерка",
+    "after": "",
+    "reason": "Licorice plant name mistranslated"
+  },
+  {
+    "id": "book:halex",
+    "latin": "halex",
+    "language": "ru",
+    "before": "большой палец",
+    "after": "",
+    "reason": "Big toe not distinguished from thumb"
+  },
+  {
+    "id": "book:helianthus",
+    "latin": "helianthus",
+    "language": "ru",
+    "before": "солнечный цветок",
+    "after": "",
+    "reason": "Sunflower botanical equivalent missing"
+  },
+  {
+    "id": "book:herba",
+    "latin": "herba",
+    "language": "ru",
+    "before": "трава; части воздушных растений",
+    "after": "",
+    "reason": "Aerial plant parts mistranslated"
+  },
+  {
+    "id": "book:his",
+    "latin": "his",
+    "language": "ru",
+    "before": "Это ...",
+    "after": "",
+    "reason": "Latin demonstrative form not adequately translated"
+  },
+  {
+    "id": "book:hyoscyamus",
+    "latin": "hyoscyamus",
+    "language": "ru",
+    "before": "хенбейн",
+    "after": "",
+    "reason": "Henbane plant name left as English loan"
+  },
+  {
+    "id": "book:iaceo",
+    "latin": "iaceo",
+    "language": "ru",
+    "before": "лгать; быть в положении",
+    "after": "",
+    "reason": "Lie in position confused with telling lies"
+  },
+  {
+    "id": "book:ichthyolum",
+    "latin": "ichthyolum",
+    "language": "ru",
+    "before": "иктиол",
+    "after": "",
+    "reason": "Drug name misspelled"
+  },
+  {
+    "id": "book:ieiunum",
+    "latin": "ieiunum",
+    "language": "ru",
+    "before": "ежунум",
+    "after": "",
+    "reason": "Jejunum name unreliable"
+  },
+  {
+    "id": "book:ille",
+    "latin": "ille",
+    "language": "ru",
+    "before": "что",
+    "after": "",
+    "reason": "Demonstrative pronoun mistranslated"
+  },
+  {
+    "id": "book:immobilis",
+    "latin": "immobilis",
+    "language": "ru",
+    "before": "недвижимость",
+    "after": "",
+    "reason": "Immobile rendered as real estate"
+  },
+  {
+    "id": "book:interosseus",
+    "latin": "interosseus",
+    "language": "ru",
+    "before": "межполовые",
+    "after": "",
+    "reason": "Interosseous rendered as intersexual"
+  },
+  {
+    "id": "book:intestinum caecum",
+    "latin": "intestinum caecum",
+    "language": "ru",
+    "before": "глоток",
+    "after": "",
+    "reason": "Caecum rendered as sip"
+  },
+  {
+    "id": "book:inversus",
+    "latin": "inversus",
+    "language": "ru",
+    "before": "обернутые",
+    "after": "",
+    "reason": "Inverted rendered as wrapped"
+  },
+  {
+    "id": "book:iodoformium",
+    "latin": "iodoformium",
+    "language": "ru",
+    "before": "иодообразование",
+    "after": "",
+    "reason": "Iodoform drug rendered as iodine formation"
+  },
+  {
+    "id": "book:isotonicus",
+    "latin": "isotonicus",
+    "language": "ru",
+    "before": "изотоновые",
+    "after": "",
+    "reason": "Isotonic confused with isotones"
+  },
+  {
+    "id": "book:lacrimalis",
+    "latin": "lacrimalis",
+    "language": "ru",
+    "before": "слёзы",
+    "after": "",
+    "reason": "Lacrimal adjective rendered as tears"
+  },
+  {
+    "id": "book:lamella",
+    "latin": "lamella",
+    "language": "ru",
+    "before": "ламелла; маленькая тарелка",
+    "after": "",
+    "reason": "Anatomical plate rendered as dinner plate"
+  },
+  {
+    "id": "book:lapsus linguae",
+    "latin": "lapsus linguae",
+    "language": "ru",
+    "before": "Сдвиг языка",
+    "after": "",
+    "reason": "Speech slip rendered as physical tongue displacement"
+  },
+  {
+    "id": "book:liber",
+    "latin": "liber",
+    "language": "ru",
+    "before": "книга; бесплатное",
+    "after": "",
+    "reason": "Free rendered as free of charge"
+  },
+  {
+    "id": "book:limpidus",
+    "latin": "limpidus",
+    "language": "ru",
+    "before": "прозрачность",
+    "after": "",
+    "reason": "Clear adjective rendered as transparency noun"
+  },
+  {
+    "id": "book:linum",
+    "latin": "linum",
+    "language": "ru",
+    "before": "лось",
+    "after": "",
+    "reason": "Flax rendered as elk"
+  },
+  {
+    "id": "book:liquiritia",
+    "latin": "liquiritia",
+    "language": "ru",
+    "before": "ликерка",
+    "after": "",
+    "reason": "Licorice plant name corrupted"
+  },
+  {
+    "id": "book:maceratio",
+    "latin": "maceratio",
+    "language": "ru",
+    "before": "макреация",
+    "after": "",
+    "reason": "Maceration noun malformed"
+  },
+  {
+    "id": "book:maialis",
+    "latin": "maialis",
+    "language": "ru",
+    "before": "от мая",
+    "after": "",
+    "reason": "May-related adjective not correctly translated"
+  },
+  {
+    "id": "book:mater",
+    "latin": "mater",
+    "language": "ru",
+    "before": "материнская; мембрана менингея",
+    "after": "",
+    "reason": "Mother and meningeal membrane phrase malformed"
+  },
+  {
+    "id": "book:medicatrix",
+    "latin": "medicatrix",
+    "language": "ru",
+    "before": "исцеление",
+    "after": "",
+    "reason": "Healing/healer form not correctly translated"
+  },
+  {
+    "id": "book:medicatus",
+    "latin": "medicatus",
+    "language": "ru",
+    "before": "лекарственные средства",
+    "after": "",
+    "reason": "Medicated rendered as medicines"
+  },
+  {
+    "id": "book:medicina",
+    "latin": "medicina",
+    "language": "ru",
+    "before": "лекарства",
+    "after": "",
+    "reason": "Medicine discipline rendered as medicines"
+  },
+  {
+    "id": "book:mentha",
+    "latin": "mentha",
+    "language": "ru",
+    "before": "метка",
+    "after": "",
+    "reason": "Mint rendered as label"
+  },
+  {
+    "id": "book:mentha piperita",
+    "latin": "mentha piperita",
+    "language": "ru",
+    "before": "пеперовый мир",
+    "after": "",
+    "reason": "Peppermint botanical name corrupted"
+  },
+  {
+    "id": "book:mentholum",
+    "latin": "mentholum",
+    "language": "ru",
+    "before": "мантоль",
+    "after": "",
+    "reason": "Menthol drug name corrupted"
+  },
+  {
+    "id": "book:metacarpalis",
+    "latin": "metacarpalis",
+    "language": "ru",
+    "before": "метакарпаль",
+    "after": "",
+    "reason": "Metacarpal adjective incomplete"
+  },
+  {
+    "id": "book:mucilago",
+    "latin": "mucilago",
+    "language": "ru",
+    "before": "сосуды",
+    "after": "",
+    "reason": "Mucilage rendered as vessels"
+  },
+  {
+    "id": "book:narcosus",
+    "latin": "narcosus",
+    "language": "ru",
+    "before": "наркоз; анестезия",
+    "after": "",
+    "reason": "Narcotic adjective rendered as narcosis noun"
+  },
+  {
+    "id": "book:naris",
+    "latin": "naris",
+    "language": "ru",
+    "before": "носовая дыра",
+    "after": "",
+    "reason": "Nostril rendered in an imprecise nonmedical phrase"
+  },
+  {
+    "id": "book:neuter",
+    "latin": "neuter",
+    "language": "ru",
+    "before": "нейтрализатор",
+    "after": "",
+    "reason": "Neuter mistaken for neutralizer"
+  },
+  {
+    "id": "book:nucha",
+    "latin": "nucha",
+    "language": "ru",
+    "before": "ногтя",
+    "after": "",
+    "reason": "Nape mistaken for nail"
+  },
+  {
+    "id": "book:nux vomica",
+    "latin": "nux vomica",
+    "language": "ru",
+    "before": "нокс вамика",
+    "after": "",
+    "reason": "Drug plant name not correctly rendered"
+  },
+  {
+    "id": "book:oblata",
+    "latin": "oblata",
+    "language": "ru",
+    "before": "лекарственная печень",
+    "after": "",
+    "reason": "Medicinal wafer mistaken for liver"
+  },
+  {
+    "id": "book:oleum",
+    "latin": "oleum",
+    "language": "ru",
+    "before": "нефти",
+    "after": "",
+    "reason": "Medicinal oil mistaken for petroleum"
+  },
+  {
+    "id": "book:oleum ricini",
+    "latin": "oleum Ricini",
+    "language": "ru",
+    "before": "масло кастина",
+    "after": "",
+    "reason": "Castor oil name corrupted"
+  },
+  {
+    "id": "book:oleum jecoris",
+    "latin": "oleum jecoris",
+    "language": "ru",
+    "before": "рыбьего печени",
+    "after": "",
+    "reason": "Oil omitted from liver oil"
+  },
+  {
+    "id": "book:olla",
+    "latin": "olla",
+    "language": "ru",
+    "before": "бутылка",
+    "after": "",
+    "reason": "Pot mistaken for bottle"
+  },
+  {
+    "id": "book:ophthalmicus",
+    "latin": "ophthalmicus",
+    "language": "ru",
+    "before": "офтальмология",
+    "after": "",
+    "reason": "Ophthalmic adjective mistaken for discipline"
+  },
+  {
+    "id": "book:opticus",
+    "latin": "opticus",
+    "language": "ru",
+    "before": "оптика",
+    "after": "",
+    "reason": "Optic adjective mistaken for discipline"
+  },
+  {
+    "id": "book:palatum",
+    "latin": "palatum",
+    "language": "ru",
+    "before": "глоток",
+    "after": "",
+    "reason": "Palate mistaken for sip"
+  },
+  {
+    "id": "book:palpebra",
+    "latin": "palpebra",
+    "language": "ru",
+    "before": "глазная папка",
+    "after": "",
+    "reason": "Eyelid mistaken for eye folder"
+  },
+  {
+    "id": "book:papaver",
+    "latin": "papaver",
+    "language": "ru",
+    "before": "коктейль",
+    "after": "",
+    "reason": "Poppy mistaken for cocktail"
+  },
+  {
+    "id": "book:parathyreoidinum",
+    "latin": "parathyreoidinum",
+    "language": "ru",
+    "before": "паратироидный",
+    "after": "",
+    "reason": "Hormone preparation rendered as adjective"
+  },
+  {
+    "id": "book:pectoralis",
+    "latin": "pectoralis",
+    "language": "ru",
+    "before": "грудная полость",
+    "after": "",
+    "reason": "Pectoral adjective mistaken for cavity"
+  },
+  {
+    "id": "book:per os",
+    "latin": "per os",
+    "language": "ru",
+    "before": "устами",
+    "after": "",
+    "reason": "Administration by mouth mistranslated"
+  },
+  {
+    "id": "book:pituitrinum",
+    "latin": "pituitrinum",
+    "language": "ru",
+    "before": "гипофизрин",
+    "after": "",
+    "reason": "Pituitrin drug name corrupted"
+  },
+  {
+    "id": "book:pix",
+    "latin": "pix",
+    "language": "ru",
+    "before": "кастрюля",
+    "after": "",
+    "reason": "Tar mistaken for pan"
+  },
+  {
+    "id": "book:pix liquida",
+    "latin": "pix liquida",
+    "language": "ru",
+    "before": "жидкий катрань",
+    "after": "",
+    "reason": "Liquid tar term corrupted"
+  },
+  {
+    "id": "book:planta",
+    "latin": "planta",
+    "language": "ru",
+    "before": "солой",
+    "after": "",
+    "reason": "Sole word corrupted"
+  },
+  {
+    "id": "book:praecipitatus",
+    "latin": "praecipitatus",
+    "language": "ru",
+    "before": "оскорбленные",
+    "after": "",
+    "reason": "Precipitated mistaken for insulted"
+  },
+  {
+    "id": "book:pruritus",
+    "latin": "pruritus",
+    "language": "ru",
+    "before": "зубчатка",
+    "after": "",
+    "reason": "Pruritus mistranslated"
+  },
+  {
+    "id": "book:renalis",
+    "latin": "renalis",
+    "language": "ru",
+    "before": "почки",
+    "after": "",
+    "reason": "Renal adjective rendered as noun"
+  },
+  {
+    "id": "book:rheum",
+    "latin": "rheum",
+    "language": "ru",
+    "before": "рехабар",
+    "after": "",
+    "reason": "Rhubarb plant name corrupted"
+  },
+  {
+    "id": "book:ricinus",
+    "latin": "ricinus",
+    "language": "ru",
+    "before": "растение кастинового масла",
+    "after": "",
+    "reason": "Castor plant name corrupted"
+  },
+  {
+    "id": "book:scabies",
+    "latin": "scabies",
+    "language": "ru",
+    "before": "кашель",
+    "after": "",
+    "reason": "Scabies mistaken for cough"
+  },
+  {
+    "id": "book:secale cornutum",
+    "latin": "secale cornutum",
+    "language": "ru",
+    "before": "Эрго",
+    "after": "",
+    "reason": "Ergot mistaken for ergo"
+  },
+  {
+    "id": "book:sexagesimus",
+    "latin": "sexagesimus",
+    "language": "ru",
+    "before": "шестьдесят",
+    "after": "",
+    "reason": "Sixtieth ordinal mistaken for sixty"
+  },
+  {
+    "id": "book:solanum",
+    "latin": "solanum",
+    "language": "ru",
+    "before": "ночная шерсть",
+    "after": "",
+    "reason": "Nightshade mistaken for night wool"
+  },
+  {
+    "id": "book:spermaticus",
+    "latin": "spermaticus",
+    "language": "ru",
+    "before": "сперматозоиды",
+    "after": "",
+    "reason": "Spermatic adjective mistaken for spermatozoa"
+  },
+  {
+    "id": "book:spinalis",
+    "latin": "spinalis",
+    "language": "ru",
+    "before": "позвоночник",
+    "after": "",
+    "reason": "Spinal adjective rendered as vertebral column"
+  },
+  {
+    "id": "book:spinosus",
+    "latin": "spinosus",
+    "language": "ru",
+    "before": "ореховые",
+    "after": "",
+    "reason": "Spinous mistaken for nutty"
+  },
+  {
+    "id": "book:spiritus vini",
+    "latin": "spiritus vini",
+    "language": "ru",
+    "before": "винный напиток",
+    "after": "",
+    "reason": "Wine spirit mistaken for wine beverage"
+  },
+  {
+    "id": "book:spongiosus",
+    "latin": "spongiosus",
+    "language": "ru",
+    "before": "гнойный",
+    "after": "",
+    "reason": "Spongy mistaken for purulent"
+  },
+  {
+    "id": "book:squamosus",
+    "latin": "squamosus",
+    "language": "ru",
+    "before": "плоскость",
+    "after": "",
+    "reason": "Squamous adjective mistaken for plane"
+  },
+  {
+    "id": "book:stannum",
+    "latin": "stannum",
+    "language": "ru",
+    "before": "станок",
+    "after": "",
+    "reason": "Tin mistaken for machine tool"
+  },
+  {
+    "id": "book:subtilis",
+    "latin": "subtilis",
+    "language": "ru",
+    "before": "Прекрасно; тонко",
+    "after": "",
+    "reason": "Fine adjective mistaken for beautifully"
+  },
+  {
+    "id": "book:sudorifer",
+    "latin": "sudorifer",
+    "language": "ru",
+    "before": "связанные с потоком",
+    "after": "",
+    "reason": "Sweat bearing mistaken for flow related"
+  },
+  {
+    "id": "book:sulfuricus",
+    "latin": "sulfuricus",
+    "language": "ru",
+    "before": "сульфировая",
+    "after": "",
+    "reason": "Sulfuric adjective corrupted"
+  },
+  {
+    "id": "book:suppositorim",
+    "latin": "suppositorim",
+    "language": "ru",
+    "before": "подсказки",
+    "after": "",
+    "reason": "Suppository mistaken for hints"
+  },
+  {
+    "id": "book:sura",
+    "latin": "sura",
+    "language": "ru",
+    "before": "тельца",
+    "after": "",
+    "reason": "Calf mistaken for corpuscles"
+  },
+  {
+    "id": "book:tempus",
+    "latin": "tempus",
+    "language": "ru",
+    "before": "храм",
+    "after": "",
+    "reason": "Time or temple region mistaken for religious temple"
+  },
+  {
+    "id": "book:tenue",
+    "latin": "tenue",
+    "language": "ru",
+    "before": "тонкий кишечник",
+    "after": "",
+    "reason": "Thin adjective mistaken for small intestine"
+  },
+  {
+    "id": "book:tenue",
+    "latin": "tenue",
+    "language": "en",
+    "before": "small intestine",
+    "after": "",
+    "reason": "Thin adjective mistaken for small intestine"
+  },
+  {
+    "id": "book:thyreoideus",
+    "latin": "thyreoideus",
+    "language": "ru",
+    "before": "щитовидная железа",
+    "after": "",
+    "reason": "Thyroid adjective rendered as gland noun"
+  },
+  {
+    "id": "book:thyreoidinum",
+    "latin": "thyreoidinum",
+    "language": "ru",
+    "before": "щитовидной железы",
+    "after": "",
+    "reason": "Thyroidin preparation name omitted"
+  },
+  {
+    "id": "book:trigonalis",
+    "latin": "trigonalis",
+    "language": "ru",
+    "before": "треугольник",
+    "after": "",
+    "reason": "Trigonal adjective rendered as triangle noun"
+  },
+  {
+    "id": "book:tuber",
+    "latin": "tuber",
+    "language": "ru",
+    "before": "туберкулез; отек",
+    "after": "",
+    "reason": "Tuberosity mistaken for tuberculosis"
+  },
+  {
+    "id": "book:typhus abdominalis",
+    "latin": "typhus abdominalis",
+    "language": "ru",
+    "before": "лихорадка тифа",
+    "after": "",
+    "reason": "Typhoid fever insufficiently distinguished from typhus"
+  },
+  {
+    "id": "book:typhus exanthematicus",
+    "latin": "typhus exanthematicus",
+    "language": "ru",
+    "before": "эпидемия тифа",
+    "after": "",
+    "reason": "Epidemic typhus mistaken for typhus epidemic event"
+  },
+  {
+    "id": "book:urtica",
+    "latin": "urtica",
+    "language": "ru",
+    "before": "ящерица",
+    "after": "",
+    "reason": "Nettle mistaken for lizard"
+  },
+  {
+    "id": "book:usura",
+    "latin": "usura",
+    "language": "ru",
+    "before": "превышение",
+    "after": "",
+    "reason": "Erosion or use mistaken for excess"
+  },
+  {
+    "id": "book:usura",
+    "latin": "usura",
+    "language": "en",
+    "before": "excess",
+    "after": "",
+    "reason": "Wear or erosion mistaken for excess"
+  },
+  {
+    "id": "book:uva",
+    "latin": "uva",
+    "language": "ru",
+    "before": "виноградные лозы",
+    "after": "",
+    "reason": "Grape mistaken for vines"
+  },
+  {
+    "id": "book:uva ursi",
+    "latin": "uva ursi",
+    "language": "ru",
+    "before": "медведь",
+    "after": "",
+    "reason": "Bearberry mistaken for bear"
+  },
+  {
+    "id": "book:versus",
+    "latin": "versus",
+    "language": "ru",
+    "before": "обернутые",
+    "after": "",
+    "reason": "Direction toward mistaken for wrapped"
+  },
+  {
+    "id": "book:versus",
+    "latin": "versus",
+    "language": "en",
+    "before": "inverted",
+    "after": "",
+    "reason": "Toward direction mistaken for inverted"
+  },
+  {
+    "id": "book:vertebralis",
+    "latin": "vertebralis",
+    "language": "ru",
+    "before": "позвоночник",
+    "after": "",
+    "reason": "Vertebral adjective rendered as column noun"
+  },
+  {
+    "id": "book:verus",
+    "latin": "verus",
+    "language": "ru",
+    "before": "Правда",
+    "after": "",
+    "reason": "True adjective mistaken for truth noun"
+  },
+  {
+    "id": "book:visceralis",
+    "latin": "visceralis",
+    "language": "ru",
+    "before": "во внутренности",
+    "after": "",
+    "reason": "Visceral adjective rendered as adverbial phrase"
+  },
+  {
+    "id": "book:vola",
+    "latin": "vola",
+    "language": "ru",
+    "before": "пальма",
+    "after": "",
+    "reason": "Palm mistaken for palm tree"
+  },
+  {
+    "id": "book:vomicus",
+    "latin": "vomicus",
+    "language": "ru",
+    "before": "эметика",
+    "after": "",
+    "reason": "Emetic adjective rendered as noun"
+  },
+  {
+    "id": "book:amygdala",
+    "latin": "amygdala",
+    "language": "en",
+    "before": "almond",
+    "after": "",
+    "reason": "Anatomical amygdala rendered only as food almond"
+  },
+  {
+    "id": "ta2:2378",
+    "latin": "anulus umbilicalis",
+    "language": "ru",
+    "before": "пуповистое кольцо",
+    "after": "",
+    "reason": "Umbilical adjective corrupted"
+  },
+  {
+    "id": "ta2:4637",
+    "latin": "arteria collateralis media",
+    "language": "ru",
+    "before": "средняя сопутствующая артерия",
+    "after": "",
+    "reason": "Collateral mistaken for concomitant"
+  },
+  {
+    "id": "ta2:4500",
+    "latin": "arteria dorsalis nasi",
+    "language": "ru",
+    "before": "спинная носовая артерия",
+    "after": "",
+    "reason": "Dorsal nasal mistaken for spinal"
+  },
+  {
+    "id": "ta2:4665",
+    "latin": "arteria interossea posterior",
+    "language": "ru",
+    "before": "задняя междозводная артерия",
+    "after": "",
+    "reason": "Interosseous adjective corrupted"
+  },
+  {
+    "id": "ta2:4673",
+    "latin": "arteriae digitales palmares propriae",
+    "language": "ru",
+    "before": "правильные пальмовые цифровые артерии",
+    "after": "",
+    "reason": "Proper palmar digital mistranslated"
+  },
+  {
+    "id": "ta2:4742",
+    "latin": "arteriae digitales plantares propriae",
+    "language": "ru",
+    "before": "правильные плантарные цифровые артерии",
+    "after": "",
+    "reason": "Proper plantar digital mistranslated"
+  },
+  {
+    "id": "ta2:28",
+    "latin": "axialis",
+    "language": "uz",
+    "before": "axial",
+    "after": "O‘qqa oid",
+    "reason": "Untranslated axial"
+  },
+  {
+    "id": "ta2:900",
+    "latin": "basis stapedis",
+    "language": "ru",
+    "before": "основы штанги",
+    "after": "",
+    "reason": "Stapes base mistaken for bar base"
+  },
+  {
+    "id": "ta2:2731",
+    "latin": "bursa ischiadica musculi glutei maximi",
+    "language": "uz",
+    "before": "dumba maximus mushakning o‘tirg‘ich xaltasi",
+    "after": "Katta dumba mushagining o‘tirg‘ich xaltasi",
+    "reason": "Gluteus maximus name incomplete"
+  },
+  {
+    "id": "ta2:3531",
+    "latin": "carunculae hymenales",
+    "language": "uz",
+    "before": "himenal karunkles",
+    "after": "Qizlik pardasining qoldiq so‘rg‘ichchalari",
+    "reason": "Untranslated caruncles"
+  },
+  {
+    "id": "ta2:5636",
+    "latin": "columna fornicis",
+    "language": "ru",
+    "before": "колонка из форникса",
+    "after": "",
+    "reason": "Fornix column mistranslated"
+  },
+  {
+    "id": "book:commissura",
+    "latin": "commissura",
+    "language": "ru",
+    "before": "комиссар; соединение",
+    "after": "",
+    "reason": "Commissure mistaken for commissar"
+  },
+  {
+    "id": "ta2:1297",
+    "latin": "conjugata diagonalis",
+    "language": "uz",
+    "before": "diagonal qo‘shma",
+    "after": "Diagonal konyugata",
+    "reason": "Pelvic conjugate mistaken for compound"
+  },
+  {
+    "id": "ta2:4041",
+    "latin": "conus arteriosus",
+    "language": "ru",
+    "before": "конус артериоз",
+    "after": "",
+    "reason": "Arterial cone phrase untranslated"
+  },
+  {
+    "id": "ta2:5520",
+    "latin": "cornu ammonis",
+    "language": "ru",
+    "before": "Корну аммонис",
+    "after": "",
+    "reason": "Ammon horn merely transliterated"
+  },
+  {
+    "id": "ta2:5635",
+    "latin": "corpus fornicis",
+    "language": "ru",
+    "before": "тело из форникса",
+    "after": "",
+    "reason": "Fornix body untranslated"
+  },
+  {
+    "id": "ta2:5880",
+    "latin": "crus cerebri",
+    "language": "ru",
+    "before": "кросцеребри",
+    "after": "",
+    "reason": "Cerebral crus phrase corrupted"
+  },
+  {
+    "id": "ta2:107",
+    "latin": "crus helicis",
+    "language": "ru",
+    "before": "Крусь геликса",
+    "after": "",
+    "reason": "Helical crus phrase untranslated"
+  },
+  {
+    "id": "ta2:3957",
+    "latin": "crus sinistrum fasciculi atrioventricularis",
+    "language": "ru",
+    "before": "левая бучка ветка",
+    "after": "",
+    "reason": "Left bundle branch phrase corrupted"
+  },
+  {
+    "id": "user:diagnostica",
+    "latin": "diagnostica",
+    "language": "ru",
+    "before": "диагностический",
+    "after": "",
+    "reason": "Diagnostics noun rendered as adjective"
+  },
+  {
+    "id": "user:diagnostica",
+    "latin": "diagnostica",
+    "language": "en",
+    "before": "diagnostic",
+    "after": "",
+    "reason": "Diagnostics noun rendered as adjective"
+  },
+  {
+    "id": "ta2:154",
+    "latin": "digitus anularis",
+    "language": "uz",
+    "before": "halqa finger",
+    "after": "Nomsiz barmoq",
+    "reason": "Untranslated ring finger"
+  },
+  {
+    "id": "ta2:175",
+    "latin": "digitus minimus pedis",
+    "language": "uz",
+    "before": "little oyoq barmog‘i",
+    "after": "Oyoq jimjilog‘i",
+    "reason": "Untranslated little"
+  },
+  {
+    "id": "book:dorsum",
+    "latin": "dorsum",
+    "language": "ru",
+    "before": "назад",
+    "after": "",
+    "reason": "Back noun rendered as backwards"
+  },
+  {
+    "id": "ta2:4093",
+    "latin": "ductus arteriosus",
+    "language": "uz",
+    "before": "nay arteriosus",
+    "after": "Arterial yo‘l",
+    "reason": "Arterial qualifier untranslated"
+  },
+  {
+    "id": "ta2:3476",
+    "latin": "extremitas tubaria ovarii",
+    "language": "uz",
+    "before": "tuxumdonning nay extremiti",
+    "after": "Tuxumdonning nay tomondagi uchi",
+    "reason": "Untranslated extremity"
+  },
+  {
+    "id": "ta2:2376",
+    "latin": "falx inguinalis",
+    "language": "ru",
+    "before": "ингвинальная лось",
+    "after": "",
+    "reason": "Inguinal falx mistaken for elk"
+  },
+  {
+    "id": "ta2:2317",
+    "latin": "fascia pectoralis",
+    "language": "ru",
+    "before": "грудная фаска",
+    "after": "",
+    "reason": "Fascia mistaken for chamfer"
+  },
+  {
+    "id": "ta2:6417",
+    "latin": "fasciculus medialis plexus brachialis",
+    "language": "ru",
+    "before": "средняя нить брахиального плекса",
+    "after": "",
+    "reason": "Medial mistaken for middle thread"
+  },
+  {
+    "id": "ta2:2006",
+    "latin": "fasciculus muscularis",
+    "language": "ru",
+    "before": "мышечная связка",
+    "after": "",
+    "reason": "Muscular fascicle mistaken for ligament"
+  },
+  {
+    "id": "ta2:6897",
+    "latin": "fenestra vestibuli",
+    "language": "ru",
+    "before": "вентиляционное окно",
+    "after": "",
+    "reason": "Vestibular window mistaken for ventilation window"
+  },
+  {
+    "id": "ta2:5414",
+    "latin": "filum terminale internum",
+    "language": "ru",
+    "before": "filum terminale internum",
+    "after": "",
+    "reason": "Entire Latin phrase untranslated"
+  },
+  {
+    "id": "ta2:3038",
+    "latin": "fissura ligamenti teretis",
+    "language": "uz",
+    "before": "ligamentum yumaloq uchun yoriq",
+    "after": "Yumaloq boylam yorig‘i",
+    "reason": "Round ligament phrase incomplete"
+  },
+  {
+    "id": "ta2:3967",
+    "latin": "foramen ovale cordis",
+    "language": "uz",
+    "before": "yurakning teshik ovalesi",
+    "after": "Yurakning oval teshigi",
+    "reason": "Oval opening qualifier untranslated"
+  },
+  {
+    "id": "ta2:1034",
+    "latin": "foramen transversarium",
+    "language": "uz",
+    "before": "teshik transversarium",
+    "after": "Ko‘ndalang teshik",
+    "reason": "Transverse qualifier untranslated"
+  },
+  {
+    "id": "ta2:2787",
+    "latin": "frenulum labii inferioris",
+    "language": "ru",
+    "before": "frenulum нижней губы",
+    "after": "",
+    "reason": "Untranslated frenulum"
+  },
+  {
+    "id": "book:fundus",
+    "latin": "fundus",
+    "language": "ru",
+    "before": "дно; фонду",
+    "after": "",
+    "reason": "Fundus contains unrelated fund meaning"
+  },
+  {
+    "id": "ta2:1260",
+    "latin": "hamulus ossis hamati",
+    "language": "uz",
+    "before": "hamate suyakning hoogi",
+    "after": "Ilmoqsimon suyak ilmoqchasi",
+    "reason": "Untranslated corrupted hook"
+  },
+  {
+    "id": "book:incisivus",
+    "latin": "incisivus",
+    "language": "ru",
+    "before": "резкие",
+    "after": "",
+    "reason": "Incisive mistaken for sharp"
+  },
+  {
+    "id": "ta2:2906",
+    "latin": "incisura angularis",
+    "language": "uz",
+    "before": "angular insisure",
+    "after": "Burchak o‘ymasi",
+    "reason": "Untranslated angular incisure"
+  },
+  {
+    "id": "ta2:1136",
+    "latin": "incisurae costales",
+    "language": "uz",
+    "before": "qovurg‘a notxesi",
+    "after": "Qovurg‘a o‘ymalari",
+    "reason": "Untranslated notches"
+  },
+  {
+    "id": "ta2:7054",
+    "latin": "lanugo",
+    "language": "ru",
+    "before": "сокращенные волосы",
+    "after": "",
+    "reason": "Lanugo mistaken for shortened hair"
+  },
+  {
+    "id": "ta2:1931",
+    "latin": "ligamentum bifurcatum",
+    "language": "uz",
+    "before": "bifurkate boylam",
+    "after": "Ayrisimon boylam",
+    "reason": "Unadapted English bifurcate"
+  },
+  {
+    "id": "ta2:3839",
+    "latin": "ligamentum cardinale",
+    "language": "ru",
+    "before": "кардиналная связь",
+    "after": "",
+    "reason": "Ligament mistaken for connection"
+  },
+  {
+    "id": "ta2:1725",
+    "latin": "ligamentum costotransversarium",
+    "language": "uz",
+    "before": "kostotransverse boylam",
+    "after": "Qovurg‘a-ko‘ndalang o‘siq boylami",
+    "reason": "Unadapted English transverse"
+  },
+  {
+    "id": "ta2:1726",
+    "latin": "ligamentum costotransversarium superius",
+    "language": "uz",
+    "before": "yuqori kostotransverse boylam",
+    "after": "Yuqori qovurg‘a-ko‘ndalang o‘siq boylami",
+    "reason": "Unadapted English transverse"
+  },
+  {
+    "id": "ta2:1546",
+    "latin": "ligamentum intracapsulare",
+    "language": "ru",
+    "before": "внутрикапсулярная связь",
+    "after": "",
+    "reason": "Ligament mistaken for connection"
+  },
+  {
+    "id": "ta2:1722",
+    "latin": "ligamentum radiatum capitis costae",
+    "language": "uz",
+    "before": "qovurg‘aning boshining radiate boylami",
+    "after": "Qovurg‘a boshchasining nursimon boylami",
+    "reason": "Unadapted English radiate"
+  },
+  {
+    "id": "ta2:5101",
+    "latin": "ligamentum venosum",
+    "language": "uz",
+    "before": "ligamentum venosum",
+    "after": "Venoz boylam",
+    "reason": "Entire Latin phrase untranslated"
+  },
+  {
+    "id": "ta2:5795",
+    "latin": "lobus posterior cerebelli",
+    "language": "ru",
+    "before": "задний лоб мозга",
+    "after": "",
+    "reason": "Cerebellar posterior lobe mistaken for posterior forehead of brain"
+  },
+  {
+    "id": "ta2:6759",
+    "latin": "margo ciliaris iridis",
+    "language": "ru",
+    "before": "силиарная оболочка ириса",
+    "after": "",
+    "reason": "Iris margin mistaken for coat"
+  },
+  {
+    "id": "book:medulla",
+    "latin": "medulla",
+    "language": "ru",
+    "before": "медулла; мозговый мозг",
+    "after": "",
+    "reason": "Medulla definition contains nonsensical brain brain"
+  },
+  {
+    "id": "ta2:2533",
+    "latin": "musculi interossei dorsales manus",
+    "language": "ru",
+    "before": "спинные мышцы рук",
+    "after": "",
+    "reason": "Dorsal interossei mistaken for spinal hand muscles"
+  },
+  {
+    "id": "ta2:2314",
+    "latin": "musculi subcostales",
+    "language": "ru",
+    "before": "подкостные мышцы",
+    "after": "",
+    "reason": "Subcostal mistaken for subosseous"
+  },
+  {
+    "id": "ta2:2475",
+    "latin": "musculus articularis cubiti",
+    "language": "uz",
+    "before": "artikularis kubiti mushak",
+    "after": "Tirsak bo‘g‘imi mushagi",
+    "reason": "Articular muscle name merely transliterated"
+  },
+  {
+    "id": "ta2:2091",
+    "latin": "musculus auricularis posterior",
+    "language": "ru",
+    "before": "задние мышцы слуховой полости",
+    "after": "",
+    "reason": "Posterior auricular muscle mistaken for auditory cavity muscles"
+  },
+  {
+    "id": "ta2:2090",
+    "latin": "musculus auricularis superior",
+    "language": "ru",
+    "before": "верхняя мышца слухового мозга",
+    "after": "",
+    "reason": "Superior auricular muscle mistaken for auditory brain muscle"
+  },
+  {
+    "id": "ta2:2160",
+    "latin": "musculus digastricus",
+    "language": "ru",
+    "before": "пищеварительная мышца",
+    "after": "",
+    "reason": "Digastric mistaken for digestive"
+  },
+  {
+    "id": "ta2:2649",
+    "latin": "musculus fibularis tertius",
+    "language": "uz",
+    "before": "kichik boldir tertius mushak",
+    "after": "Uchinchi kichik boldir mushagi",
+    "reason": "Third qualifier untranslated"
+  },
+  {
+    "id": "ta2:2258",
+    "latin": "musculus iliocostalis lumborum",
+    "language": "ru",
+    "before": "мышцы iliocostalis lumborum",
+    "after": "",
+    "reason": "Entire Latin muscle name untranslated"
+  },
+  {
+    "id": "ta2:2266",
+    "latin": "musculus longissimus capitis",
+    "language": "ru",
+    "before": "мышцы длинного кишечника",
+    "after": "",
+    "reason": "Longissimus capitis mistaken for intestine muscle"
+  },
+  {
+    "id": "ta2:2263",
+    "latin": "musculus longissimus thoracis",
+    "language": "ru",
+    "before": "длинный грудной мышцы",
+    "after": "",
+    "reason": "Longest thoracic muscle name incomplete"
+  },
+  {
+    "id": "ta2:2148",
+    "latin": "musculus longus colli",
+    "language": "ru",
+    "before": "мышцы длинного круга",
+    "after": "",
+    "reason": "Long neck muscle mistaken for long circle muscle"
+  },
+  {
+    "id": "ta2:2087",
+    "latin": "musculus mentalis",
+    "language": "ru",
+    "before": "мышцы мозга",
+    "after": "",
+    "reason": "Mentalis mistaken for brain muscles"
+  },
+  {
+    "id": "ta2:2055",
+    "latin": "musculus occipitofrontalis",
+    "language": "ru",
+    "before": "мышцы occipitofrontalis",
+    "after": "",
+    "reason": "Entire Latin muscle name untranslated"
+  },
+  {
+    "id": "ta2:2681",
+    "latin": "musculus opponens digiti minimi pedis",
+    "language": "uz",
+    "before": "oyoq panjasining opponens barmoq jimjiloq mushagi",
+    "after": "Oyoq jimjilog‘ini qarama-qarshi qo‘yuvchi mushak",
+    "reason": "Opponens action untranslated"
+  },
+  {
+    "id": "ta2:2073",
+    "latin": "musculus orbicularis oris",
+    "language": "ru",
+    "before": "мышцы орбикулярные",
+    "after": "",
+    "reason": "Orbicularis oris target missing"
+  },
+  {
+    "id": "ta2:2113",
+    "latin": "musculus pterygoideus medialis",
+    "language": "ru",
+    "before": "средняя птеригоидная мышца",
+    "after": "",
+    "reason": "Medial mistaken for middle"
+  },
+  {
+    "id": "ta2:2154",
+    "latin": "musculus scalenus posterior",
+    "language": "ru",
+    "before": "спинная мышца скалена",
+    "after": "",
+    "reason": "Posterior scalene mistaken for spinal scalene"
+  },
+  {
+    "id": "ta2:2273",
+    "latin": "musculus splenius capitis",
+    "language": "ru",
+    "before": "мышцы сплиниуса-капита",
+    "after": "",
+    "reason": "Splenius capitis phrase merely transliterated"
+  },
+  {
+    "id": "ta2:2108",
+    "latin": "musculus temporalis",
+    "language": "ru",
+    "before": "временная мышца",
+    "after": "",
+    "reason": "Temporal mistaken for temporary"
+  },
+  {
+    "id": "ta2:2058",
+    "latin": "musculus temporoparietalis",
+    "language": "ru",
+    "before": "мышцы temporoparietalis",
+    "after": "",
+    "reason": "Entire Latin muscle name untranslated"
+  },
+  {
+    "id": "ta2:2080",
+    "latin": "musculus zygomaticus minor",
+    "language": "ru",
+    "before": "Зыгоматический мелкий мышцы",
+    "after": "",
+    "reason": "Minor zygomatic muscle name malformed"
+  },
+  {
+    "id": "ta2:6590",
+    "latin": "nervus plantaris medialis",
+    "language": "ru",
+    "before": "средний плантарный нерв",
+    "after": "",
+    "reason": "Medial mistaken for middle"
+  },
+  {
+    "id": "ta2:5836",
+    "latin": "nucleus dentatus",
+    "language": "ru",
+    "before": "ядре dentate",
+    "after": "",
+    "reason": "Untranslated English dentate"
+  },
+  {
+    "id": "ta2:1686",
+    "latin": "nucleus pulposus",
+    "language": "uz",
+    "before": "yadro pulposus",
+    "after": "Pulpoz yadro",
+    "reason": "Pulposus qualifier untranslated"
+  },
+  {
+    "id": "ta2:2837",
+    "latin": "papillae linguales",
+    "language": "ru",
+    "before": "языковые папилломы",
+    "after": "",
+    "reason": "Lingual papillae mistaken for papillomas"
+  },
+  {
+    "id": "ta2:483",
+    "latin": "paries medialis orbitae",
+    "language": "ru",
+    "before": "средняя стена орбиты",
+    "after": "",
+    "reason": "Medial mistaken for middle"
+  },
+  {
+    "id": "ta2:2064",
+    "latin": "pars alaris musculi nasalis",
+    "language": "ru",
+    "before": "часть мышцы носа",
+    "after": "",
+    "reason": "Alar qualifier omitted"
+  },
+  {
+    "id": "ta2:2070",
+    "latin": "pars orbitalis musculi orbicularis oculi",
+    "language": "ru",
+    "before": "Орбитальная часть орбикуляриса окули",
+    "after": "",
+    "reason": "Muscle phrase merely transliterated"
+  },
+  {
+    "id": "ta2:2067",
+    "latin": "pars palpebralis musculi orbicularis oculi",
+    "language": "ru",
+    "before": "пальпебральная часть орбикулярного глаза",
+    "after": "",
+    "reason": "Orbicularis oculi muscle phrase corrupted"
+  },
+  {
+    "id": "ta2:6872",
+    "latin": "pars tensa membranae tympanicae",
+    "language": "ru",
+    "before": "Парс-тенса темпанской мембраны",
+    "after": "",
+    "reason": "Tense part phrase merely transliterated"
+  },
+  {
+    "id": "ta2:1016",
+    "latin": "pediculus arcus vertebrae",
+    "language": "uz",
+    "before": "umurtqa ravog‘ining pediklesi",
+    "after": "Umurtqa ravog‘ining oyoqchasi",
+    "reason": "Untranslated pedicle"
+  },
+  {
+    "id": "ta2:6938",
+    "latin": "perilympha",
+    "language": "ru",
+    "before": "опасность",
+    "after": "",
+    "reason": "Perilymph mistaken for danger"
+  },
+  {
+    "id": "book:pes",
+    "latin": "pes",
+    "language": "ru",
+    "before": "нога",
+    "after": "",
+    "reason": "Foot specificity lost"
+  },
+  {
+    "id": "ta2:6868",
+    "latin": "porus acusticus externus",
+    "language": "ru",
+    "before": "внешние акустические поры",
+    "after": "",
+    "reason": "Acoustic opening mistaken for pores"
+  },
+  {
+    "id": "ta2:72",
+    "latin": "positio anatomica",
+    "language": "uz",
+    "before": "anatomikal position",
+    "after": "Anatomik holat",
+    "reason": "Untranslated anatomical position"
+  },
+  {
+    "id": "ta2:1471",
+    "latin": "processus lateralis tuberis calcanei",
+    "language": "ru",
+    "before": "боковой процесс кальканеального туберкулеза",
+    "after": "",
+    "reason": "Calcaneal tuber mistaken for tuberculosis"
+  },
+  {
+    "id": "ta2:5176",
+    "latin": "pulpa alba splenis",
+    "language": "ru",
+    "before": "белая целлюлоза",
+    "after": "",
+    "reason": "Splenic pulp mistaken for cellulose"
+  },
+  {
+    "id": "ta2:1549",
+    "latin": "recessus articularis",
+    "language": "ru",
+    "before": "сосудистый перерыв",
+    "after": "",
+    "reason": "Articular recess mistaken for vascular time break"
+  },
+  {
+    "id": "ta2:80",
+    "latin": "rotatio medialis",
+    "language": "uz",
+    "before": "medial rotation",
+    "after": "Ichkariga aylanish",
+    "reason": "Untranslated rotation"
+  },
+  {
+    "id": "ta2:3596",
+    "latin": "septula testis",
+    "language": "uz",
+    "before": "septa moyak",
+    "after": "Moyak to‘siqchalari",
+    "reason": "Testicular septula phrase malformed"
+  },
+  {
+    "id": "ta2:3013",
+    "latin": "sinus anales",
+    "language": "uz",
+    "before": "anus sinuses",
+    "after": "Orqa chiqaruv sinuschalari",
+    "reason": "Unadapted English sinuses"
+  },
+  {
+    "id": "ta2:4027",
+    "latin": "sinus venarum cavarum",
+    "language": "ru",
+    "before": "синусы венозных пузырей",
+    "after": "",
+    "reason": "Vena caval sinus mistaken for venous bladders"
+  },
+  {
+    "id": "ta2:5540",
+    "latin": "stria olfactoria medialis",
+    "language": "ru",
+    "before": "средние обонятельные стрии",
+    "after": "",
+    "reason": "Medial mistaken for middle"
+  },
+  {
+    "id": "ta2:1523",
+    "latin": "sutura plana",
+    "language": "ru",
+    "before": "Плотное швы",
+    "after": "",
+    "reason": "Plane suture mistaken for tight"
+  },
+  {
+    "id": "ta2:5817",
+    "latin": "tonsilla cerebelli",
+    "language": "ru",
+    "before": "миндаль мозга",
+    "after": "",
+    "reason": "Cerebellar tonsil mistaken for almond of brain"
+  },
+  {
+    "id": "ta2:6404",
+    "latin": "truncus inferior plexus brachialis",
+    "language": "ru",
+    "before": "нижний корпус брахиального плекса",
+    "after": "",
+    "reason": "Nerve trunk mistaken for corpus"
+  },
+  {
+    "id": "ta2:1370",
+    "latin": "tuberculum quadratum",
+    "language": "uz",
+    "before": "kvadrate bo‘rtiq",
+    "after": "Kvadrat do‘mboqcha",
+    "reason": "Unadapted English quadrate"
+  },
+  {
+    "id": "ta2:261",
+    "latin": "umbilicus",
+    "language": "ru",
+    "before": "пузырь",
+    "after": "",
+    "reason": "Umbilicus mistaken for bladder"
+  },
+  {
+    "id": "ta2:5014",
+    "latin": "vena ovarica sinistra",
+    "language": "ru",
+    "before": "левая яичная вена",
+    "after": "",
+    "reason": "Ovarian mistaken for egg"
+  },
+  {
+    "id": "ta2:5018",
+    "latin": "vena testicularis dextra",
+    "language": "ru",
+    "before": "правая яичная вена",
+    "after": "",
+    "reason": "Testicular mistaken for egg"
+  },
+  {
+    "id": "ta2:5090",
+    "latin": "venae digitales dorsales pedis",
+    "language": "ru",
+    "before": "спинные цифровые вены ноги",
+    "after": "",
+    "reason": "Digital mistaken for numerical and dorsal foot mistaken for spinal"
+  },
+  {
+    "id": "ta2:2172",
+    "latin": "venter inferior musculi omohyoidei",
+    "language": "ru",
+    "before": "нижний живот омохиоидной мышцы",
+    "after": "",
+    "reason": "Muscle belly mistaken for abdomen"
+  },
+  {
+    "id": "ta2:2163",
+    "latin": "venter posterior musculi digastrici",
+    "language": "ru",
+    "before": "задний живот дигастрической мышцы",
+    "after": "",
+    "reason": "Muscle belly mistaken for abdomen"
+  }
+]

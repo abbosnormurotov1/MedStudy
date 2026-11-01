@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.medstudy.app.DictionaryReview130Test" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-10-29T17:38:39" hostname="59f879db6c79" time="17.856">
+  <properties/>
+  <testcase name="everyMissingUzbekTranslationIsAddedWithoutChangingSuppliedRussian" classname="com.medstudy.app.DictionaryReview130Test" time="16.68"/>
+  <testcase name="rejectedHeadsAreAbsentAndClearedLanguagesAreNotSearchable" classname="com.medstudy.app.DictionaryReview130Test" time="0.293"/>
+  <testcase name="assistantReviewRejectsTamperedTranslationsMetadataAndLanguageAvailability" classname="com.medstudy.app.DictionaryReview130Test" time="0.863"/>
+  <testcase name="badgeFollowsRequestedThresholds" classname="com.medstudy.app.DictionaryReview130Test" time="0.019"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

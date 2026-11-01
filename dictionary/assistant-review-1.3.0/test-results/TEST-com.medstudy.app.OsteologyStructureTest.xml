@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.medstudy.app.OsteologyStructureTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-10-29T17:42:33" hostname="59f879db6c79" time="0.205">
+  <properties/>
+  <testcase name="orderedSpineHierarchyHasAllThreeLanguagesAndKeepsNewResources" classname="com.medstudy.app.OsteologyStructureTest" time="0.085"/>
+  <testcase name="upgradesVersionOneAndOnlyClearsTheRequestedOsteologySection" classname="com.medstudy.app.OsteologyStructureTest" time="0.119"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

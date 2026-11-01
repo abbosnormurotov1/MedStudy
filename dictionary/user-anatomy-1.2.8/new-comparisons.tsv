@@ -1,0 +1,312 @@
+0	Anterior pole	Передний полюс
+1	Posterior pole	Задний полюс
+2	Equator of eyeball	Экватор глазного яблока
+3	Conjunctival fornix	Свод конъюнктивы
+4	Ciliary margin	Ресничный край
+5	Lens	Хрусталик
+6	Lacrimal apparatus	Слёзный аппарат
+7	Lacrimal canaliculi	Слёзные канальцы
+8	Orbital fat body	Жировое тело глазницы
+9	Orbital septum	Глазничная перегородка
+10	Optic foramen	Зрительное отверстие
+11	Membranous ampulla	Перепончатая ампула
+12	Anterior semicircular duct	Передний полукружный проток
+13	Posterior semicircular duct	Задний полукружный проток
+14	Lateral semicircular duct	Латеральный полукружный проток
+15	Organ of Corti	Кортиев орган
+16	Hair cells	Волосковые клетки
+17	Inner hair cells	Внутренние волосковые клетки
+18	Outer hair cells	Наружные волосковые клетки
+19	Ampullary cupula	Ампулярный купол
+20	Otolith	Отолит
+21	Otolithic membrane	Отолитовая мембрана
+22	Otoconia	Отоконии
+23	Vestibular receptor	Вестибулярный рецептор
+24	Mechanoreceptors	Механорецепторы
+25	Superior vestibular ganglion	Верхний вестибулярный узел
+26	Inferior vestibular ganglion	Нижний вестибулярный узел
+27	Vestibulocerebellar tract	Преддверно-мозжечковый путь
+28	Medial longitudinal fasciculus	Медиальный продольный пучок
+29	Vestibulo-ocular reflex	Вестибулоокулярный рефлекс
+30	Vestibulospinal reflex	Вестибулоспинальный рефлекс
+31	Body balance	Равновесие тела
+32	Head position	Положение головы
+33	Angular acceleration	Угловое ускорение
+34	Linear acceleration	Линейное ускорение
+35	Perception of gravity	Восприятие силы тяжести
+36	Nystagmus	Нистагм
+37	Vertigo	Головокружение
+38	Labyrinthitis	Лабиринтит
+39	Inner ear inflammation	Воспаление внутреннего уха
+40	Deafness	Глухота
+41	Olfactory organ	Орган обоняния
+42	Olfactory mucosa	Обонятельная слизистая оболочка
+43	Olfactory epithelium	Обонятельный эпителий
+44	Olfactory cells	Обонятельные клетки
+45	Olfactory receptor	Обонятельный рецептор
+46	Olfactory cilia	Обонятельные реснички
+47	Bowman's olfactory glands	Обонятельные железы Боумена
+48	Olfactory nerves	Обонятельные нервы
+49	Olfactory trigone	Обонятельный треугольник
+50	Olfactory cortex	Обонятельная кора
+51	Primary olfactory area	Первичная обонятельная область
+52	Olfactory brain; rhinencephalon	Обонятельный мозг
+53	Hyposmia; reduced sense of smell	Гипосмия; снижение обоняния
+54	Anosmia; loss of smell	Аносмия; отсутствие обоняния
+55	Organ of taste	Орган вкуса
+56	Margin of tongue	Край языка
+57	Terminal sulcus of tongue	Пограничная борозда языка
+58	Foramen cecum of tongue	Слепое отверстие языка
+59	Taste buds	Вкусовые почки
+60	Taste receptors	Вкусовые рецепторы
+61	Taste cells	Вкусовые клетки
+62	Taste pores	Вкусовые поры
+63	Gustatory cortex	Вкусовая кора
+64	Taste sensitivity	Вкусовая чувствительность
+65	Distal part of adenohypophysis	Дистальная часть аденогипофиза
+66	Tuberal part of pituitary gland	Бугорная часть гипофиза
+67	Glandular part of adenohypophysis	Железистая часть аденогипофиза
+68	Thyroid gland	Щитовидная железа
+69	Thyroid follicles	Фолликулы щитовидной железы
+70	Colloid	Коллоид
+71	Thyrocytes	Тироциты
+72	Parathyroid glands	Околощитовидные железы
+73	Superior parathyroid gland	Верхняя околощитовидная железа
+74	Inferior parathyroid gland	Нижняя околощитовидная железа
+75	Chief cells	Главные клетки
+76	Oxyphil cells	Оксифильные клетки
+77	Pancreatic polypeptide cells	Клетки панкреатического полипептида
+78	Ovarian follicles	Фолликулы яичника
+79	Interstitial cells of testis	Интерстициальные клетки яичка
+80	Endocrine part of placenta	Эндокринная часть плаценты
+81	Thymic corpuscles	Тимусные тельца
+82	Epithelioreticular cells	Эпителиоретикулоциты
+83	Somatotropin; growth hormone	Соматотропин; гормон роста
+84	Thyrotropin; thyroid-stimulating hormone	Тиреотропин; тиреотропный гормон
+85	Cardiovascular system	Сердечно-сосудистая система
+86	Sternocostal surface of heart	Грудино-рёберная поверхность сердца
+87	Diaphragmatic surface of heart	Диафрагмальная поверхность сердца
+88	Right pulmonary surface	Правая лёгочная поверхность
+89	Left pulmonary surface	Левая лёгочная поверхность
+90	Inferior border of heart	Нижний край сердца
+91	Atrioventricular septum	Предсердно-желудочковая перегородка
+92	Pulmonary valve	Клапан лёгочного ствола
+93	Semilunar cusp	Полулунная заслонка
+94	Sinus of pulmonary trunk	Синус лёгочного ствола
+95	Fibrous ring	Фиброзное кольцо
+96	Fibrous skeleton of heart	Фиброзный скелет сердца
+97	Fibrous pericardium	Фиброзный перикард
+98	Visceral layer of serous pericardium	Висцеральная пластинка серозного перикарда
+99	Pericardial cavity	Полость перикарда
+100	Cardiac muscle fibers	Сердечные мышечные волокна
+101	Cardiomyocyte	Кардиомиоцит
+102	Intercalated disc	Вставочный диск
+103	Pulmonary veins	Лёгочные вены
+104	Right superior pulmonary vein	Правая верхняя лёгочная вена
+105	Right inferior pulmonary vein	Правая нижняя лёгочная вена
+106	Left superior pulmonary vein	Левая верхняя лёгочная вена
+107	Left inferior pulmonary vein	Левая нижняя лёгочная вена
+108	Great cardiac vein	Большая вена сердца
+109	Middle cardiac vein	Средняя вена сердца
+110	Small cardiac vein	Малая вена сердца
+111	Coronary anastomosis	Коронарный анастомоз
+112	Myocardial infarction	Инфаркт миокарда
+113	Atrioventricular bundle of His	Предсердно-желудочковый пучок Гиса
+114	Conducting cardiomyocytes	Проводящие кардиомиоциты
+115	Blood vessels	Кровеносные сосуды
+116	Vessel lumen	Просвет сосуда
+117	Tunica intima; inner vascular layer	Внутренняя оболочка сосуда
+118	Tunica media; middle vascular layer	Средняя оболочка сосуда
+119	Tunica adventitia; outer vascular layer	Наружная оболочка сосуда
+120	Endothelium	Эндотелий
+121	Internal elastic membrane	Внутренняя эластическая мембрана
+122	External elastic membrane	Наружная эластическая мембрана
+123	Elastic lamina	Эластическая пластинка
+124	Circular muscle fibers	Циркулярные мышечные волокна
+125	Longitudinal muscle fibers	Продольные мышечные волокна
+126	Vessels of vessels	Сосуды сосудов
+127	Nerves of vessels	Нервы сосудов
+128	Venous anastomosis	Венозный анастомоз
+129	Arterial network	Артериальная сеть
+130	Venous network	Венозная сеть
+131	Venous valve	Венозный клапан
+132	Pulmonary circulation	Малый круг кровообращения
+133	Systemic circulation	Большой круг кровообращения
+134	Microcirculation	Микроциркуляция
+135	Blood pressure	Кровяное давление
+136	Arterial pulse	Артериальный пульс
+137	Blood flow	Кровоток
+138	Hemodynamics	Гемодинамика
+139	Common carotid artery	Общая сонная артерия
+140	Thoracic aorta	Грудная аорта
+141	Lymphocyte	Лимфоцит
+142	Macrophage	Макрофаг
+143	Lymphopoiesis	Лимфопоэз
+144	Lymph node	Лимфатический узел
+145	Splenomegaly	Спленомегалия
+146	Lymph nodes of head	Лимфатические узлы головы
+147	Bronchopulmonary lymph nodes	Бронхолёгочные лимфатические узлы
+148	Intercostal lymph nodes	Межрёберные лимфатические узлы
+149	Phrenic lymph nodes	Диафрагмальные лимфатические узлы
+150	Anterior tibial lymph nodes	Передние большеберцовые лимфатические узлы
+151	Pararectal lymph nodes	Околопрямокишечные лимфатические узлы
+152	Paravesical lymph nodes	Околопузырные лимфатические узлы
+153	Afferent lymphatic vessels	Приносящие лимфатические сосуды
+154	Efferent lymphatic vessels	Выносящие лимфатические сосуды
+155	Lymphatic plexus	Лимфатическое сплетение
+156	Collecting lymphatic vessels	Собирательные лимфатические сосуды
+157	Right lumbar lymphatic trunk	Правый поясничный лимфатический ствол
+158	Left lumbar lymphatic trunk	Левый поясничный лимфатический ствол
+159	Right venous angle	Правый венозный угол
+160	Left venous angle	Левый венозный угол
+161	Lymphatic valves	Клапаны лимфатических сосудов
+162	Lymph movement	Движение лимфы
+163	Lymphatic drainage	Лимфатический дренаж
+164	Lymph flow	Лимфоток
+165	Lymphostasis	Лимфостаз
+166	Lymphedema	Лимфедема
+167	Lymphorrhea	Лимфорея
+168	Lymphangiogenesis	Лимфангиогенез
+169	Lymphangioma	Лимфангиома
+170	Lymphangitis	Лимфангит
+171	Lymphocytosis	Лимфоцитоз
+172	Lymphocytopenia	Лимфоцитопения
+173	Hematopoietic organs	Кроветворные органы
+174	Hematopoietic cells	Кроветворные клетки
+175	Hematopoietic stem cell	Кроветворная стволовая клетка
+176	Erythropoiesis	Эритропоэз
+177	Granulopoiesis	Гранулопоэз
+178	Monocytopoiesis	Моноцитопоэз
+179	Thrombocytopoiesis	Тромбоцитопоэз
+180	Erythroblast	Эритробласт
+181	Reticulocyte	Ретикулоцит
+182	Erythrocyte	Эритроцит
+183	Leukocyte	Лейкоцит
+184	Granulocyte	Гранулоцит
+185	Neutrophil	Нейтрофил
+186	Eosinophil	Эозинофил
+187	Basophil	Базофил
+188	Monocyte	Моноцит
+189	Thrombocyte; platelet	Тромбоцит
+190	Megakaryocyte	Мегакариоцит
+191	Hemoglobin	Гемоглобин
+192	Blood plasma	Плазма крови
+193	Formed elements of blood	Форменные элементы крови
+194	Root of nose	Корень носа
+195	Nostrils	Ноздри
+196	Nasal cavity proper	Собственно полость носа
+197	Cartilaginous nasal septum	Хрящевая часть перегородки носа
+198	Lateral nasal cartilages	Латеральные хрящи носа
+199	Greater alar cartilages	Большие хрящи крыльев носа
+200	Nasopharynx	Носоглотка
+201	Oropharynx	Ротоглотка
+202	Laryngopharynx	Гортаноглотка
+203	Cricothyroid muscle	Перстнещитовидная мышца
+204	Posterior cricoarytenoid muscle	Задняя перстнечерпаловидная мышца
+205	Annular ligaments of trachea	Кольцевые связки трахеи
+206	Middle lobar bronchus	Среднедолевой бронх
+207	Terminal bronchiole	Концевая бронхиола
+208	Respiratory bronchiole	Дыхательная бронхиола
+209	Alveolar duct	Альвеолярный ход
+210	Alveolar sac	Альвеолярный мешочек
+211	Pulmonary alveolus	Лёгочная альвеола
+212	Alveolar wall	Стенка альвеолы
+213	Type I pneumocyte	Пневмоцит I типа
+214	Type II pneumocyte	Пневмоцит II типа
+215	Alveolar macrophage	Альвеолярный макрофаг
+216	Pulmonary surfactant	Лёгочный сурфактант
+217	Respiratory zone	Дыхательная зона
+218	Conducting zone	Воздухоносная зона
+219	Bronchial tree	Бронхиальное дерево
+220	Costal surface of lung	Рёберная поверхность лёгкого
+221	Mediastinal surface of lung	Медиастинальная поверхность лёгкого
+222	Diaphragmatic surface of lung	Диафрагмальная поверхность лёгкого
+223	Posterior border of lung	Задний край лёгкого
+224	Superior lobe of left lung	Верхняя доля левого лёгкого
+225	Pulmonary ligament	Лёгочная связка
+226	Lymphatic hilar region of lung	Область ворот лёгкого для лимфатических сосудов
+227	Oral cavity proper	Собственно полость рта
+228	Teeth	Зубы
+229	Dental cementum	Цемент зуба
+230	Dental alveolus	Зубная альвеола
+231	Dental occlusion	Смыкание зубов
+232	Dental articulation	Контактное соотношение зубов
+233	Minor salivary glands	Малые слюнные железы
+234	Superior pharyngeal constrictor	Верхний констриктор глотки
+235	Middle pharyngeal constrictor	Средний констриктор глотки
+236	Inferior pharyngeal constrictor	Нижний констриктор глотки
+237	Esophageal adventitia	Адвентиция пищевода
+238	Gastric fold	Желудочная складка
+239	Fibrous capsule of liver	Фиброзная капсула печени
+240	Hepatic sinusoid	Печёночный синусоид
+241	Central vein	Центральная вена
+242	Pancreatic acinus	Ацинус поджелудочной железы
+243	Acinar cells	Ацинарные клетки
+244	Centroacinar cells	Центроацинарные клетки
+245	Endocrine part of pancreas	Эндокринная часть поджелудочной железы
+246	Pancreatic enzymes	Ферменты поджелудочной железы
+247	Trypsin	Трипсин
+248	Chymotrypsin	Химотрипсин
+249	Pancreatic amylase	Панкреатическая амилаза
+250	Pancreatic lipase	Панкреатическая липаза
+251	Pancreatic secretion	Панкреатическая секреция
+252	Omental bursa	Сальниковая сумка
+253	Omental foramen	Сальниковое отверстие
+254	Subphrenic recess	Поддиафрагмальный карман
+255	Right paracolic recess	Правый околободочный карман
+256	Left paracolic recess	Левый околободочный карман
+257	Median umbilical fold	Срединная пупочная складка
+258	Lateral umbilical fold	Латеральная пупочная складка
+259	Medial inguinal fossa	Медиальная паховая ямка
+260	Superior duodenal fold	Верхняя дуоденальная складка
+261	Inferior duodenal fold	Нижняя дуоденальная складка
+262	Retroperitoneum	Забрюшинная область
+263	Retroperitoneal organs	Забрюшинные органы
+264	Retroperitoneal fascia	Забрюшинная фасция
+265	Retroperitoneal space	Забрюшинное пространство
+266	Ascites	Асцит
+267	Peritonitis	Перитонит
+268	Hepatitis	Гепатит
+269	Cirrhosis of liver	Цирроз печени
+270	Cholecystitis	Холецистит
+271	Pancreatitis	Панкреатит
+272	Duodenal papillae	Сосочки двенадцатиперстной кишки
+273	Suspensory ligament of duodenum	Подвешивающая связка двенадцатиперстной кишки
+274	Free taenia of colon	Свободная лента ободочной кишки
+275	Omental taenia of colon	Сальниковая лента ободочной кишки
+276	Mesocolic taenia of colon	Брыжеечная лента ободочной кишки
+277	Urogenital system	Мочеполовая система
+278	Superior extremity of kidney	Верхний конец почки
+279	Inferior extremity of kidney	Нижний конец почки
+280	Adipose capsule of kidney	Жировая капсула почки
+281	Renal fascia	Почечная фасция
+282	Renal cortex	Корковое вещество почки
+283	Renal medulla	Мозговое вещество почки
+284	Glomerular capsule	Капсула клубочка
+285	Parietal layer of glomerular capsule	Париетальный листок капсулы клубочка
+286	Visceral layer of glomerular capsule	Висцеральный листок капсулы клубочка
+287	Proximal straight tubule	Проксимальный прямой каналец
+288	Renal collecting tubule	Собирательная почечная трубочка
+289	Glomerular capillaries	Капилляры клубочка
+290	Glomerular filtration	Клубочковая фильтрация
+291	Tubular reabsorption	Канальцевая реабсорбция
+292	Tubular secretion	Канальцевая секреция
+293	Urinary bladder region	Область мочевого пузыря
+294	Neck of urinary bladder	Шейка мочевого пузыря
+295	Internal urethral sphincter	Внутренний сфинктер мочеиспускательного канала
+296	Prepuce of penis	Крайняя плоть полового члена
+297	Male urethra	Мужской мочеиспускательный канал
+298	Membranous part of urethra	Перепончатая часть мочеиспускательного канала
+299	Lesser pelvis	Малый таз
+300	Superior pelvic aperture	Верхняя апертура таза
+301	Inferior pelvic aperture	Нижняя апертура таза
+302	Pelvic fascia	Фасция таза
+303	Topographic anatomy	Топографическая анатомия
+304	Anatomical region	Анатомическая область
+305	Cervical region	Область шеи
+306	Thoracic region	Область груди
+307	Abdominal region	Область живота
+308	Pelvic region	Область таза
+309	Brachial region	Область плеча
+310	Position of viscera	Расположение внутренних органов
+311	Anatomical terminology	Анатомическая терминология

@@ -1,0 +1,1901 @@
+Hozir senga
+beradigan lug’atlar anatomiyaga tegishli to’g’ri lug’atlar. Shularni ilovadagi
+5000 ta lug’at bilan solishtir. Agar oldin qo’shmaganlaring bo’lsa qo’shgin,
+agar oldin bo’lsayu tarjimasi farq qilsa ularni mana Shular bilan almashtir. Chunki
+bular eng to’g’risi. Hozir 500 ta tashayman. Shularni ko’rib tekshirib
+qaytganimday joylashtir:
+
+1-bo‘lim.
+Umumiy anatomik terminlar — 100 ta
+
+| №   | Lotincha         | O‘zbekcha             |
+
+| --- |
+---------------- | --------------------- |
+
+| 1   | Anatomia         | Anatomiya             |
+
+| 2   | Corpus           | Tana                  |
+
+| 3   | Caput            | Bosh                  |
+
+| 4   | Collum           | Bo‘yin                |
+
+| 5   | Truncus          | Gavda                 |
+
+| 6   | Thorax           | Ko‘krak qafasi        |
+
+| 7   | Abdomen          | Qorin                 |
+
+| 8   | Pelvis           | Chanoq                |
+
+| 9   | Dorsum           | Orqa                  |
+
+| 10  | Pectus           | Ko‘krak               |
+
+| 11  | Manus            | Qo‘l panjasi          |
+
+| 12  | Pes              | Oyoq panjasi          |
+
+| 13  | Membrum superius | Yuqori qo‘l           |
+
+| 14  | Membrum inferius | Pastki oyoq           |
+
+| 15  | Extremitas       | Ekstremita, qo‘l-oyoq |
+
+| 16  | Pars             | Qism                  |
+
+| 17  | Regio            | Soha                  |
+
+| 18  | Situs            | Joylashuv             |
+
+| 19  | Forma            | Shakl                 |
+
+| 20  | Structura        | Tuzilish              |
+
+| 21  | Organum          | A’zo                  |
+
+| 22  | Systema          | Tizim                 |
+
+| 23  | Apparatus        | Apparat               |
+
+| 24  | Textus           | To‘qima               |
+
+| 25  | Cellula          | Hujayra               |
+
+| 26  | Cavitas          | Bo‘shliq              |
+
+| 27  | Canalis          | Kanal                 |
+
+| 28  | Foramen          | Teshik                |
+
+| 29  | Fissura          | Yoriq                 |
+
+| 30  | Sulcus           | Egat                  |
+
+| 31  | Fossa            | Chuqurcha             |
+
+| 32  | Fovea            | Kichik chuqurcha      |
+
+| 33  | Incisura         | O‘yiq                 |
+
+| 34  | Sinus            | Bo‘shliq, sinus       |
+
+| 35  | Hiatus           | Tirqish               |
+
+| 36  | Septum           | To‘siq                |
+
+| 37  | Lamina           | Plastinka             |
+
+| 38  | Membrana         | Parda                 |
+
+| 39  | Fascia           | Fassiya               |
+
+| 40  | Ligamentum       | Boylam                |
+
+| 41  | Tendon           | Pay                   |
+
+| 42  | Musculus         | Mushak                |
+
+| 43  | Os               | Suyak                 |
+
+| 44  | Cartilago        | Tog‘ay                |
+
+| 45  | Articulatio      | Bo‘g‘im               |
+
+| 46  | Capsula          | Kapsula               |
+
+| 47  | Bursa            | Xalta                 |
+
+| 48  | Cavum            | Bo‘shliq              |
+
+| 49  | Lumen            | Ichki bo‘shliq        |
+
+| 50  | Paries           | Devor                 |
+
+| 51  | Apex             | Uch                   |
+
+| 52  | Basis            | Asos                  |
+
+| 53  | Fundus           | Tub                   |
+
+| 54  | Margo            | Qirra                 |
+
+| 55  | Facies           | Yuz                   |
+
+| 56  | Angulus          | Burchak               |
+
+| 57  | Ramus            | Shox                  |
+
+| 58  | Corpusculum      | Kichik tana           |
+
+| 59  | Processus        | O‘simta               |
+
+| 60  | Spina            | Tikan, o‘tkir o‘simta |
+
+| 61  | Crista           | Qirra, toj            |
+
+| 62  | Tuberculum       | Bo‘rtmachа            |
+
+| 63  | Tuberositas      | G‘adir-budur bo‘rtma  |
+
+| 64  | Eminentia        | Bo‘rtma               |
+
+| 65  | Condylus         | Bo‘g‘im do‘mbog‘i     |
+
+| 66  | Epicondylus      | Do‘mboq usti          |
+
+| 67  | Trochanter       | Ko‘st                 |
+
+| 68  | Caput ossis      | Suyak boshi           |
+
+| 69  | Collum ossis     | Suyak bo‘yni          |
+
+| 70  | Corpus ossis     | Suyak tanasi          |
+
+| 71  | Dexter           | O‘ng                  |
+
+| 72  | Sinister         | Chap                  |
+
+| 73  | Anterior         | Oldingi               |
+
+| 74  | Posterior        | Orqa                  |
+
+| 75  | Superior         | Yuqoridagi            |
+
+| 76  | Inferior         | Pastdagi              |
+
+| 77  | Medialis         | O‘rta chiziqqa yaqin  |
+
+| 78  | Lateralis        | Yon tomondagi         |
+
+| 79  | Proximalis       | Tanaga yaqin          |
+
+| 80  | Distalis         | Tanadan uzoq          |
+
+| 81  | Superficialis    | Yuzaki                |
+
+| 82  | Profundus        | Chuqur                |
+
+| 83  | Internus         | Ichki                 |
+
+| 84  | Externus         | Tashqi                |
+
+| 85  | Centralis        | Markaziy              |
+
+| 86  | Periphericus     | Periferik             |
+
+| 87  | Cranialis        | Bosh tomondagi        |
+
+| 88  | Caudalis         | Dum tomondagi         |
+
+| 89  | Ventralis        | Qorin tomondagi       |
+
+| 90  | Dorsalis         | Orqa tomondagi        |
+
+| 91  | Sagittalis       | Sagittal              |
+
+| 92  | Frontalis        | Frontal               |
+
+| 93  | Transversus      | Ko‘ndalang            |
+
+| 94  | Longitudinalis   | Uzunasiga yo‘nalgan   |
+
+| 95  | Obliquus         | Qiyshiq               |
+
+| 96  | Rectus           | To‘g‘ri               |
+
+| 97  | Major            | Katta                 |
+
+| 98  | Minor            | Kichik                |
+
+| 99  | Magnus           | Ulkan, katta          |
+
+| 100 |
+Parvus           | Kichik                |
+
+###
+2-bo‘lim. Osteologia — suyaklar anatomiyasi 🦴
+
+### A.
+Umumiy suyak terminlari
+
+| №   | Lotincha termin       | O‘zbekcha ma’nosi            |
+
+| --- |
+--------------------- | ---------------------------- |
+
+| 101 |
+Osteologia            | Suyaklar haqidagi
+fan        |
+
+| 102 |
+Skeleton              | Skelet                       |
+
+| 103 |
+Systema skeletale     | Skelet
+tizimi                |
+
+| 104 | Os
+longum             | Uzun suyak                   |
+
+| 105 | Os
+breve              | Kalta suyak                  |
+
+| 106 | Os
+planum             | Yassi suyak                  |
+
+| 107 | Os
+irregulare         | Noto‘g‘ri shaklli
+suyak      |
+
+| 108 | Os
+pneumaticum        | Havo saqlovchi
+suyak         |
+
+| 109 | Os
+sesamoideum        | Sesamasimon
+suyak            |
+
+| 110 |
+Substantia compacta   | Zich suyak
+moddasi           |
+
+| 111 |
+Substantia spongiosa  | G‘ovak suyak
+moddasi         |
+
+| 112 |
+Medulla ossium        | Suyak
+ko‘migi                |
+
+| 113 |
+Medulla ossium rubra  | Qizil suyak
+ko‘migi          |
+
+| 114 |
+Medulla ossium flava  | Sariq suyak
+ko‘migi          |
+
+| 115 |
+Periosteum            | Suyak usti
+pardasi           |
+
+| 116 |
+Endosteum             | Suyak ichki
+pardasi          |
+
+| 117 |
+Diaphysis             | Suyak tanasining
+o‘rta qismi |
+
+| 118 |
+Epiphysis             | Uzun suyakning
+uch qismi     |
+
+| 119 |
+Metaphysis            | Diafiz va epifiz
+oralig‘i    |
+
+| 120 |
+Cartilago articularis | Bo‘g‘im tog‘ayi              |
+
+### B. Bosh
+skeleti — Cranium
+
+| №   | Lotincha termin         | O‘zbekcha ma’nosi         |
+
+| --- |
+----------------------- | ------------------------- |
+
+| 121 |
+Cranium                 | Bosh
+skeleti              |
+
+| 122 |
+Neurocranium            | Miya
+qutisi               |
+
+| 123 |
+Viscerocranium          | Yuz
+skeleti               |
+
+| 124 | Os
+frontale             | Peshona
+suyagi            |
+
+| 125 | Os
+parietale            | Tepa suyagi               |
+
+| 126 | Os
+temporale            | Chakka suyagi             |
+
+| 127 | Os
+occipitale           | Ensa suyagi               |
+
+| 128 | Os
+sphenoidale          | Ponasimon
+suyak           |
+
+| 129 | Os
+ethmoidale           | G‘alvirsimon
+suyak        |
+
+| 130 | Os
+nasale               | Burun suyagi              |
+
+| 131 | Os
+lacrimale            | Ko‘z yoshi
+suyagi         |
+
+| 132 | Os
+zygomaticum          | Yonoq suyagi              |
+
+| 133 |
+Maxilla                 | Yuqori jag‘
+suyagi        |
+
+| 134 |
+Mandibula               | Pastki jag‘
+suyagi        |
+
+| 135 | Os
+palatinum            | Tanglay
+suyagi            |
+
+| 136 |
+Vomer                   | Dimog‘
+suyagi             |
+
+| 137 |
+Concha nasalis inferior | Pastki burun chig‘anog‘i  |
+
+| 138 | Os
+hyoideum             | Tilosti
+suyagi            |
+
+| 139 |
+Orbita                  | Ko‘z
+kosasi               |
+
+| 140 |
+Cavitas nasi            | Burun
+bo‘shlig‘i          |
+
+| 141 |
+Cavitas cranii          | Bosh miya
+bo‘shlig‘i      |
+
+| 142 |
+Foramen magnum          | Katta ensa
+teshigi        |
+
+| 143 |
+Sella turcica           | Turk egari                |
+
+| 144 |
+Fossa cranii anterior   | Oldingi kalla
+chuqurchasi |
+
+| 145 |
+Fossa cranii media      | O‘rta kalla
+chuqurchasi   |
+
+| 146 |
+Fossa cranii posterior  | Orqa kalla
+chuqurchasi    |
+
+| 147 |
+Arcus zygomaticus       | Yonoq
+ravog‘i             |
+
+| 148 |
+Processus mastoideus    | So‘rg‘ichsimon
+o‘simta    |
+
+| 149 |
+Processus styloideus    | Bigizsimon
+o‘simta        |
+
+| 150 |
+Condylus occipitalis    | Ensa bo‘g‘im
+do‘mbog‘i    |
+
+### C.
+Umurtqa pog‘onasi va ko‘krak qafasi
+
+| №   | Lotincha termin                | O‘zbekcha ma’nosi         |
+
+| --- |
+------------------------------ | ------------------------- |
+
+| 151 |
+Columna vertebralis            | Umurtqa
+pog‘onasi         |
+
+| 152 |
+Vertebra                       |
+Umurtqa                   |
+
+| 153 |
+Vertebra cervicalis            | Bo‘yin
+umurtqasi          |
+
+| 154 |
+Vertebra thoracica             | Ko‘krak
+umurtqasi         |
+
+| 155 |
+Vertebra lumbalis              | Bel
+umurtqasi             |
+
+| 156 | Os
+sacrum                      | Dumg‘aza
+suyagi           |
+
+| 157 | Os
+coccygis                    | Dum
+suyagi                |
+
+| 158 |
+Atlas                          | Birinchi
+bo‘yin umurtqasi |
+
+| 159 |
+Axis                           | Ikkinchi
+bo‘yin umurtqasi |
+
+| 160 |
+Corpus vertebrae               | Umurtqa
+tanasi            |
+
+| 161 |
+Arcus vertebrae                | Umurtqa
+ravog‘i           |
+
+| 162 |
+Foramen vertebrale             | Umurtqa
+teshigi           |
+
+| 163 |
+Canalis vertebralis            | Umurtqa
+kanali            |
+
+| 164 |
+Processus spinosus             | O‘tkir
+o‘simta            |
+
+| 165 |
+Processus transversus          |
+Ko‘ndalang o‘simta        |
+
+| 166 |
+Processus articularis superior | Yuqori bo‘g‘im o‘simtasi  |
+
+| 167 |
+Processus articularis inferior | Pastki bo‘g‘im o‘simtasi  |
+
+| 168 |
+Discus intervertebralis        |
+Umurtqalararo disk        |
+
+| 169 |
+Thorax osseus                  | Suyakli
+ko‘krak qafasi    |
+
+| 170 |
+Sternum                        | To‘sh
+suyagi              |
+
+| 171 |
+Manubrium sterni               | To‘sh
+suyagi dastasi      |
+
+| 172 |
+Corpus sterni                  | To‘sh
+suyagi tanasi       |
+
+| 173 |
+Processus xiphoideus           |
+Xanjarsimon o‘simta       |
+
+| 174 |
+Costa                          |
+Qovurg‘a                  |
+
+| 175 |
+Costae verae                   | Haqiqiy
+qovurg‘alar       |
+
+| 176 |
+Costae spuriae                 | Soxta
+qovurg‘alar         |
+
+| 177 |
+Costae fluctuantes             | Erkin
+qovurg‘alar         |
+
+| 178 |
+Cartilago costalis             | Qovurg‘a
+tog‘ayi          |
+
+| 179 |
+Angulus costae                 | Qovurg‘a
+burchagi         |
+
+| 180 |
+Sulcus costae                  | Qovurg‘a
+egati            |
+
+### D.
+Yuqori qo‘l suyaklari
+
+| №   | Lotincha termin            | O‘zbekcha ma’nosi                  |
+
+| --- |
+-------------------------- | ---------------------------------- |
+
+| 181 |
+Cingulum membri superioris | Yuqori qo‘l kamari                 |
+
+| 182 |
+Clavicula                  | O‘mrov
+suyagi                      |
+
+| 183 |
+Scapula                    | Kurak
+suyagi                       |
+
+| 184 |
+Spina scapulae             | Kurak suyagi
+qirrasi               |
+
+| 185 |
+Acromion                   | Akromion,
+kurak o‘simtasi          |
+
+| 186 |
+Processus coracoideus      | Tumshuqsimon
+o‘simta               |
+
+| 187 |
+Cavitas glenoidalis        | Kurakning
+bo‘g‘im chuqurchasi      |
+
+| 188 |
+Humerus                    | Yelka
+suyagi                       |
+
+| 189 |
+Caput humeri               | Yelka suyagi
+boshi                 |
+
+| 190 |
+Collum chirurgicum         | Jarrohlik
+bo‘yni                   |
+
+| 191 |
+Tuberculum majus           | Katta
+bo‘rtmacha                   |
+
+| 192 |
+Tuberculum minus           | Kichik
+bo‘rtmacha                  |
+
+| 193 |
+Sulcus intertubercularis   |
+Bo‘rtmachalararo egat              |
+
+| 194 |
+Condylus humeri            | Yelka
+suyagining bo‘g‘im do‘mbog‘i |
+
+| 195 |
+Epicondylus medialis       | Ichki
+do‘mboq usti                 |
+
+| 196 |
+Epicondylus lateralis      | Tashqi
+do‘mboq usti                |
+
+| 197 |
+Radius                     | Bilakning
+lateral suyagi           |
+
+| 198 |
+Ulna                       | Bilakning
+medial suyagi            |
+
+| 199 |
+Olecranon                  | Tirsak
+o‘simtasi                   |
+
+| 200 |
+Processus styloideus radii | Radiusning bigizsimon o‘simtasi    |
+
+### E.
+Bilak va qo‘l panjasi
+
+| №   | Lotincha termin           | O‘zbekcha ma’nosi            |
+
+| --- |
+------------------------- | ---------------------------- |
+
+| 201 |
+Ossa carpi                | Bilakuzuk
+suyaklari          |
+
+| 202 | Os
+scaphoideum            | Qayiqsimon
+suyak             |
+
+| 203 | Os
+lunatum                | Yarimoysimon
+suyak           |
+
+| 204 | Os
+triquetrum             | Uch qirrali
+suyak            |
+
+| 205 | Os
+pisiforme              | No‘xatsimon
+suyak            |
+
+| 206 | Os
+trapezium              | Trapetsiyasimon
+suyak        |
+
+| 207 | Os
+trapezoideum           | Kichik
+trapetsiyasimon suyak |
+
+| 208 | Os
+capitatum              | Boshchali
+suyak              |
+
+| 209 | Os
+hamatum                | Ilmoqli
+suyak                |
+
+| 210 |
+Ossa metacarpi            | Kaft
+suyaklari               |
+
+| 211 | Os
+metacarpale I          | Birinchi kaft
+suyagi         |
+
+| 212 |
+Phalanx proximalis        | Proksimal
+falanga            |
+
+| 213 |
+Phalanx media             | O‘rta
+falanga                |
+
+| 214 |
+Phalanx distalis          | Distal
+falanga               |
+
+| 215 |
+Pollex                    | Bosh
+barmoq                  |
+
+| 216 |
+Index                     | Ko‘rsatkich
+barmoq           |
+
+| 217 |
+Digitus medius            | O‘rta
+barmoq                 |
+
+| 218 |
+Digitus annularis         | Nomsiz
+barmoq                |
+
+| 219 |
+Digitus minimus           | Jimjiloq                     |
+
+| 220 |
+Articulatio radiocarpalis | Bilak-kaft bo‘g‘imi          |
+
+### F.
+Chanoq va pastki oyoq suyaklari
+
+| №   | Lotincha termin                | O‘zbekcha ma’nosi                         |
+
+| --- |
+------------------------------ | ----------------------------------------- |
+
+| 221 |
+Cingulum membri inferioris     | Pastki
+oyoq kamari                        |
+
+| 222 | Os
+coxae                       | Chanoq
+suyagi                             |
+
+| 223 |
+Ilium                          | Yonbosh
+suyagi                            |
+
+| 224 |
+Ischium                        |
+O‘tirg‘ich suyagi                        
+|
+
+| 225 |
+Pubis                          | Qov
+suyagi                                |
+
+| 226 |
+Acetabulum                     | Chanoq
+kosasi                             |
+
+| 227 |
+Foramen obturatum              | Yopqich
+teshik                            |
+
+| 228 |
+Crista iliaca                  | Yonbosh
+suyagi qirrasi                    |
+
+| 229 |
+Spina iliaca anterior superior | Oldingi yuqori yonbosh o‘sig‘i            |
+
+| 230 |
+Spina iliaca anterior inferior | Oldingi pastki yonbosh o‘sig‘i            |
+
+| 231 |
+Tuber ischiadicum              |
+O‘tirg‘ich bo‘rtig‘i                     
+|
+
+| 232 |
+Symphysis pubica               | Qov
+simfizi                               |
+
+| 233 |
+Femur                          | Son
+suyagi                                |
+
+| 234 |
+Caput femoris                  | Son
+suyagi boshi                          |
+
+| 235 |
+Collum femoris                 | Son
+suyagi bo‘yni                         |
+
+| 236 |
+Trochanter major               | Katta
+ko‘st                               |
+
+| 237 |
+Trochanter minor               | Kichik
+ko‘st                              |
+
+| 238 |
+Linea aspera                   |
+G‘adir-budur chiziq                      
+|
+
+| 239 |
+Patella                        | Tizza
+qopqog‘i                            |
+
+| 240 |
+Tibia                          | Katta
+boldir suyagi                       |
+
+| 241 |
+Fibula                         | Kichik
+boldir suyagi                      |
+
+| 242 |
+Condylus medialis tibiae       | Katta
+boldir suyagining medial do‘mbog‘i  |
+
+| 243 |
+Condylus lateralis tibiae      | Katta
+boldir suyagining lateral do‘mbog‘i |
+
+| 244 |
+Malleolus medialis             | Ichki
+to‘piq                              |
+
+| 245 |
+Malleolus lateralis            | Tashqi
+to‘piq                             |
+
+| 246 |
+Ossa tarsi                     |
+Tovon-oldi suyaklari                     
+|
+
+| 247 |
+Talus                          | Oshiq
+suyagi                              |
+
+| 248 |
+Calcaneus                      | Tovon
+suyagi                              |
+
+| 249 | Os
+naviculare                  | Qayiqsimon
+suyak                          |
+
+| 250 | Os
+cuboideum                   | Kubsimon
+suyak                            |
+
+| 251 | Os
+cuneiforme mediale          | Medial
+ponasimon suyak                    |
+
+| 252 | Os
+cuneiforme intermedium      | Oraliq
+ponasimon suyak                    |
+
+| 253 | Os
+cuneiforme laterale         | Lateral
+ponasimon suyak                   |
+
+| 254 |
+Ossa metatarsi                 | Oyoq
+kafti suyaklari                      |
+
+| 255 |
+Phalanges digitorum pedis      | Oyoq
+barmoqlari falangalari               |
+
+| 256 |
+Hallux                         | Oyoqning
+bosh barmog‘i                    |
+
+| 257 |
+Arcus longitudinalis pedis     | Oyoqning
+uzunasiga ravoqi                 |
+
+| 258 |
+Arcus transversus pedis        | Oyoqning
+ko‘ndalang ravoqi                |
+
+| 259 |
+Articulatio coxae              |
+Chanoq-son bo‘g‘imi                      
+|
+
+| 260 |
+Articulatio genus              | Tizza
+bo‘g‘imi                            |
+
+###
+3-bo‘lim. Arthrologia — bo‘g‘imlar anatomiyasi 🦴
+
+### A.
+Bo‘g‘imlarning umumiy anatomiyasi
+
+| №   | Lotincha termin            | O‘zbekcha ma’nosi              |
+
+| --- |
+-------------------------- | ------------------------------ |
+
+| 261 |
+Arthrologia                | Bo‘g‘imlar
+haqidagi fan        |
+
+| 262 |
+Juncturae ossium           | Suyaklar
+birikmalari           |
+
+| 263 |
+Articulatio                | Bo‘g‘im                        |
+
+| 264 |
+Articulatio synovialis     | Sinovial
+bo‘g‘im               |
+
+| 265 |
+Junctura fibrosa           | Fibroz
+birikma                 |
+
+| 266 |
+Junctura cartilaginea      | Tog‘ayli
+birikma               |
+
+| 267 |
+Synarthrosis               | Harakatsiz
+birikma             |
+
+| 268 |
+Amphiarthrosis             | Kam
+harakatli birikma          |
+
+| 269 |
+Diarthrosis                | Erkin
+harakatlanuvchi bo‘g‘im  |
+
+| 270 |
+Capsula articularis        | Bo‘g‘im
+kapsulasi              |
+
+| 271 |
+Membrana fibrosa           | Fibroz
+parda                   |
+
+| 272 |
+Membrana synovialis        | Sinovial
+parda                 |
+
+| 273 |
+Cavitas articularis        | Bo‘g‘im
+bo‘shlig‘i             |
+
+| 274 |
+Cartilago articularis      | Bo‘g‘im
+tog‘ayi                |
+
+| 275 |
+Liquor synovialis          | Sinovial
+suyuqlik              |
+
+| 276 |
+Ligamentum                 | Boylam                         |
+
+| 277 |
+Ligamentum extracapsulare  | Kapsuladan
+tashqari boylam     |
+
+| 278 |
+Ligamentum capsulare       | Kapsulyar
+boylam               |
+
+| 279 |
+Ligamentum intracapsulare  | Kapsula
+ichidagi boylam        |
+
+| 280 |
+Discus articularis         | Bo‘g‘im
+diski                  |
+
+| 281 |
+Meniscus articularis       | Bo‘g‘im
+meniski                |
+
+| 282 |
+Labrum articulare          | Bo‘g‘im
+labi                   |
+
+| 283 |
+Bursa synovialis           | Sinovial
+xalta                 |
+
+| 284 |
+Vagina synovialis tendinis | Payning sinovial qini          |
+
+| 285 |
+Plica synovialis           | Sinovial
+burma                 |
+
+| 286 |
+Recessus articularis       | Bo‘g‘im
+cho‘ntagi              |
+
+| 287 | Fat
+pad                    | Yog‘
+yostiqchasi               |
+
+| 288 |
+Superficies articularis    | Bo‘g‘im
+yuzasi                 |
+
+| 289 |
+Contactus articularis      | Bo‘g‘im
+yuzalarining tutashuvi |
+
+| 290 |
+Stabilitas articularis     | Bo‘g‘im
+barqarorligi           |
+
+### B.
+Bo‘g‘imlarning shakli va tasnifi
+
+| №   | Lotincha termin                       | O‘zbekcha ma’nosi                         |
+
+| --- |
+------------------------------------- |
+----------------------------------------- |
+
+| 291 |
+Articulatio plana                     |
+Yassi bo‘g‘im                            
+|
+
+| 292 |
+Articulatio spheroidea                |
+Sharsimon bo‘g‘im                        
+|
+
+| 293 |
+Articulatio cotylica                  |
+Kosasimon bo‘g‘im                        
+|
+
+| 294 |
+Articulatio ellipsoidea               |
+Ellipssimon bo‘g‘im                      
+|
+
+| 295 |
+Articulatio condylaris                |
+Do‘mboqli bo‘g‘im                        
+|
+
+| 296 |
+Articulatio sellaris                  |
+Egarsimon bo‘g‘im                        
+|
+
+| 297 |
+Articulatio ginglymus                 |
+Bloksimon bo‘g‘im                        
+|
+
+| 298 |
+Articulatio trochoidea                |
+Aylanuvchi bo‘g‘im                       
+|
+
+| 299 |
+Articulatio bicondylaris              |
+Ikki do‘mboqli bo‘g‘im                   
+|
+
+| 300 |
+Articulatio composita                 |
+Murakkab bo‘g‘im                         
+|
+
+| 301 |
+Articulatio simplex                   |
+Oddiy bo‘g‘im                            
+|
+
+| 302 |
+Articulatio complexa                  |
+Kompleks bo‘g‘im                         
+|
+
+| 303 |
+Articulatio combinata                 |
+Birgalikda ishlovchi bo‘g‘imlar          
+|
+
+| 304 |
+Articulatio uniaxialis                |
+Bir o‘qli bo‘g‘im                        
+|
+
+| 305 |
+Articulatio biaxialis                 |
+Ikki o‘qli bo‘g‘im                       
+|
+
+| 306 |
+Articulatio multiaxialis              |
+Ko‘p o‘qli bo‘g‘im                       
+|
+
+| 307 |
+Articulatio ellipsoidea radiocarpalis | Ellipssimon bilak-kaft bo‘g‘imi           |
+
+| 308 |
+Articulatio humeri                    |
+Yelka bo‘g‘imi                           
+|
+
+| 309 |
+Articulatio cubiti                    |
+Tirsak bo‘g‘imi                          
+|
+
+| 310 |
+Articulatio radioulnaris proximalis   |
+Proksimal bilak-suyaklararo bo‘g‘im      
+|
+
+| 311 |
+Articulatio radioulnaris distalis     |
+Distal bilak-suyaklararo bo‘g‘im         
+|
+
+| 312 |
+Articulatio mediocarpalis             |
+Bilakuzuk suyaklariaro bo‘g‘im           
+|
+
+| 313 |
+Articulationes carpometacarpales      |
+Bilakuzuk-kaft bo‘g‘imlari               
+|
+
+| 314 |
+Articulationes metacarpophalangeae    |
+Kaft-barmoq bo‘g‘imlari                  
+|
+
+| 315 |
+Articulationes interphalangeae manus  |
+Qo‘l barmoqlari falangalararo bo‘g‘imlari |
+
+| 316 |
+Articulatio sacroiliaca               |
+Dumg‘aza-yonbosh bo‘g‘imi                
+|
+
+| 317 |
+Symphysis pubica                      |
+Qov simfizi                              
+|
+
+| 318 |
+Articulatio coxae                     |
+Chanoq-son bo‘g‘imi                      
+|
+
+| 319 |
+Articulatio genus                     |
+Tizza bo‘g‘imi                           
+|
+
+| 320 |
+Articulatio talocruralis              |
+Oshiq-boldir bo‘g‘imi                    
+|
+
+### C.
+Umurtqa, kalla va ko‘krak qafasi bo‘g‘imlari
+
+| №   | Lotincha termin                         | O‘zbekcha
+ma’nosi                       |
+
+| --- |
+--------------------------------------- |
+--------------------------------------- |
+
+| 321 |
+Articulationes zygapophysiales          |
+Umurtqalararo yoychalar bo‘g‘imlari     |
+
+| 322 |
+Symphysis intervertebralis              |
+Umurtqalararo simfiz                    |
+
+| 323 |
+Articulatio atlantooccipitalis          |
+Atlant-ensa bo‘g‘imi                    |
+
+| 324 |
+Articulatio atlantoaxialis mediana      |
+Atlant-o‘q umurtqa o‘rta bo‘g‘imi       |
+
+| 325 |
+Articulationes atlantoaxiales laterales | Atlant-o‘q umurtqa yon
+bo‘g‘imlari      |
+
+| 326 |
+Articulatio temporomandibularis         |
+Chakka-pastki jag‘ bo‘g‘imi             |
+
+| 327 |
+Sutura coronalis                        |
+Toj chok                                |
+
+| 328 |
+Sutura sagittalis                       |
+Sagittal chok                           |
+
+| 329 |
+Sutura lambdoidea                       |
+Lambdasimon chok                        |
+
+| 330 |
+Sutura squamosa                         |
+Tangachasimon chok                      |
+
+| 331 |
+Synchondrosis sphenooccipitalis         |
+Ponasimon-ensa sinxondrozi              |
+
+| 332 |
+Articulationes sternocostales           |
+To‘sh-qovurg‘a bo‘g‘imlari              |
+
+| 333 |
+Articulationes costovertebrales         |
+Qovurg‘a-umurtqa bo‘g‘imlari            |
+
+| 334 |
+Articulationes costotransversariae      |
+Qovurg‘a-ko‘ndalang o‘simta bo‘g‘imlari |
+
+| 335 |
+Articulatio sternoclavicularis          |
+To‘sh-o‘mrov bo‘g‘imi                   |
+
+| 336 |
+Articulatio acromioclavicularis         |
+Akromion-o‘mrov bo‘g‘imi                |
+
+| 337 |
+Ligamentum longitudinale anterius       |
+Oldingi bo‘ylama boylam                 |
+
+| 338 |
+Ligamentum longitudinale posterius      |
+Orqa bo‘ylama boylam                    |
+
+| 339 |
+Ligamenta flava                         |
+Sariq boylamlar                         |
+
+| 340 |
+Ligamentum supraspinale                 |
+O‘tkir o‘simtalar usti boylami          |
+
+### D.
+Yelka, tirsak, bilak va qo‘l panjasi boylamlari
+
+| №   | Lotincha termin                              | O‘zbekcha
+ma’nosi                                 |
+
+| --- |
+-------------------------------------------- |
+------------------------------------------------- |
+
+| 341 |
+Ligamentum coracoacromiale                  
+| Tumshuqsimon-akromial boylam                      |
+
+| 342 |
+Ligamentum coracoclaviculare                
+| Tumshuqsimon-o‘mrov boylami                       |
+
+| 343 |
+Ligamentum acromioclaviculare               
+| Akromion-o‘mrov boylami                           |
+
+| 344 |
+Ligamentum transversum humeri               
+| Yelkaning ko‘ndalang boylami                      |
+
+| 345 |
+Ligamentum glenohumerale superius           
+| Yuqori glenohumeral boylam                        |
+
+| 346 |
+Ligamentum glenohumerale medium             
+| O‘rta glenohumeral boylam                         |
+
+| 347 |
+Ligamentum glenohumerale inferius           
+| Pastki glenohumeral boylam                        |
+
+| 348 |
+Ligamentum collaterale ulnare               
+| Tirsak tomondagi kollateral boylam                |
+
+| 349 |
+Ligamentum collaterale radiale              
+| Radius tomondagi kollateral boylam                |
+
+| 350 |
+Ligamentum anulare radii                    
+| Radiusning halqasimon boylami                     |
+
+| 351 |
+Ligamentum quadratum                        
+| Kvadrat boylam                                    |
+
+| 352 |
+Membrana interossea antebrachii             
+| Bilak suyaklariaro parda                          |
+
+| 353 |
+Retinaculum flexorum                        
+| Bukuvchi paylar tutqichi                          |
+
+| 354 |
+Retinaculum extensorum                      
+| Yozuvchi paylar tutqichi                          |
+
+| 355 |
+Ligamentum radiocarpale palmare             
+| Kaft tomondagi bilak-kaft boylami                 |
+
+| 356 |
+Ligamentum radiocarpale dorsale             
+| Orqa tomondagi bilak-kaft boylami                 |
+
+| 357 |
+Ligamentum collaterale carpi ulnare         
+| Bilakuzukning tirsak tomondagi kollateral boylami |
+
+| 358 |
+Ligamentum collaterale carpi radiale        
+| Bilakuzukning radius tomondagi kollateral boylami |
+
+| 359 |
+Ligamentum metacarpale transversum profundum | Chuqur ko‘ndalang kaft
+boylami                    |
+
+| 360 |
+Ligamenta collateralia digitorum            
+| Barmoqlarning kollateral boylamlari               |
+
+### E.
+Bo‘g‘im harakatlari — Motus articulares
+
+| Lotincha
+termin | O‘zbekcha ma’nosi                                |
+
+|
+--------------- | ------------------------------------------------ |
+
+|
+Flexio          | Bukilish                                         |
+
+|
+Extensio        | Yozilish                                         |
+
+|
+Abductio        | Tanadan
+uzoqlashtirish                          
+|
+
+|
+Adductio        | Tanaga
+yaqinlashtirish                          
+|
+
+|
+Rotatio         | Aylanish                                         |
+
+|
+Circumductio    | Doira bo‘ylab
+harakat                            |
+
+|
+Pronatio        | Ichkariga burish                                 |
+
+|
+Supinatio       | Tashqariga burish                                |
+
+|
+Elevatio        | Ko‘tarish                                        |
+
+|
+Depressio       | Pastga tushirish                                 |
+
+|
+Protractio      | Oldinga surish                                   |
+
+|
+Retractio       | Orqaga tortish                                   |
+
+|
+Oppositio       | Bosh barmoqni boshqa
+barmoqqa qarshi olib kelish |
+
+|
+Repositio       | Qarama-qarshi holatdan
+qaytarish                 |
+
+|
+Dorsiflexio     | Oyoq panjasini yuqoriga
+bukish                   |
+
+|
+Plantarflexio   | Oyoq panjasini pastga
+bukish                     |
+
+|
+Inversio        | Oyoq kaftini ichkariga
+burish                    |
+
+|
+Eversio         | Oyoq kaftini tashqariga
+burish                   |
+
+|
+Lateroflexio    | Yon tomonga
+bukilish                             |
+
+|
+Anteversio      | Oldinga burilish yoki
+og‘ish                     |
+
+###
+4-bo‘lim. Myologia — mushaklar anatomiyasi 💪
+
+### A.
+Mushaklarga oid umumiy terminlar
+
+| №   | Lotincha termin              | O‘zbekcha ma’nosi                                   |
+
+| --- |
+---------------------------- |
+--------------------------------------------------- |
+
+| 361 |
+Myologia                     | Mushaklar
+haqidagi fan                             
+|
+
+| 362 |
+Musculus                     |
+Mushak                                              |
+
+| 363 |
+Musculus striatus skeletalis | Ko‘ndalang-targ‘il skelet mushagi                   |
+
+| 364 |
+Musculus striatus cardiacus  |
+Ko‘ndalang-targ‘il yurak mushagi                    |
+
+| 365 |
+Textus muscularis laevis     | Silliq
+mushak to‘qimasi                            
+|
+
+| 366 |
+Venter musculi               | Mushak
+qorni                                       
+|
+
+| 367 |
+Origo musculi                | Mushakning
+boshlanish joyi                         
+|
+
+| 368 |
+Insertio musculi             | Mushakning
+birikish joyi                           
+|
+
+| 369 |
+Caput musculi                | Mushak
+boshi                                       
+|
+
+| 370 |
+Cauda musculi                | Mushak
+dumi                                        
+|
+
+| 371 |
+Tendo musculi                | Mushak
+payi                                        
+|
+
+| 372 |
+Aponeurosis                  | Yassi
+pay                                          
+|
+
+| 373 |
+Fascia profunda              | Chuqur
+fassiya                                     
+|
+
+| 374 |
+Fascia superficialis         | Yuzaki
+fassiya                                     
+|
+
+| 375 |
+Epimysium                    | Mushakni
+tashqaridan o‘rovchi biriktiruvchi to‘qima |
+
+| 376 |
+Perimysium                   | Mushak
+tutamlarini o‘rovchi parda                  
+|
+
+| 377 |
+Endomysium                   | Mushak
+tolalarini o‘rovchi parda                   
+|
+
+| 378 |
+Fibra muscularis             | Mushak
+tolasi                                      
+|
+
+| 379 |
+Fasciculus muscularis        | Mushak
+tutami                                      
+|
+
+| 380 |
+Contr actio muscularis       | Mushak
+qisqarishi                                  
+|
+
+### B. Bosh
+mushaklari — Musculi capitis
+
+| №   | Lotincha termin                     | O‘zbekcha ma’nosi                     |
+
+| --- |
+----------------------------------- | ------------------------------------- |
+
+| 381 |
+Musculus masseter                   |
+Chaynov mushagi                       |
+
+| 382 |
+Musculus temporalis                 |
+Chakka mushagi                        |
+
+| 383 |
+Musculus pterygoideus medialis      |
+Ichki qanotsimon mushak               |
+
+| 384 |
+Musculus pterygoideus lateralis     |
+Tashqi qanotsimon mushak              |
+
+| 385 |
+Musculus occipitofrontalis          |
+Ensa-peshona mushagi                  |
+
+| 386 |
+Venter frontalis                    |
+Peshona qorni                         |
+
+| 387 |
+Venter occipitalis                  |
+Ensa qorni                            |
+
+| 388 |
+Musculus orbicularis oculi          |
+Ko‘zning halqasimon mushagi           |
+
+| 389 |
+Musculus corrugator supercilii      |
+Qoshni chimiruvchi mushak             |
+
+| 390 |
+Musculus procerus                   |
+Burun ildizidagi piramidasimon mushak |
+
+| 391 |
+Musculus nasalis                    |
+Burun mushagi                         |
+
+| 392 |
+Musculus orbicularis oris           |
+Og‘izning halqasimon mushagi          |
+
+| 393 |
+Musculus buccinator                 |
+Lunj mushagi                          |
+
+| 394 |
+Musculus zygomaticus major          |
+Katta yonoq mushagi                   |
+
+| 395 |
+Musculus zygomaticus minor          |
+Kichik yonoq mushagi                  |
+
+| 396 |
+Musculus risorius                   |
+Kulgi mushagi                         |
+
+| 397 |
+Musculus levator labii superioris   |
+Yuqori labni ko‘taruvchi mushak       |
+
+| 398 |
+Musculus depressor labii inferioris | Pastki labni tushiruvchi mushak       |
+
+| 399 |
+Musculus mentalis                   |
+Engak mushagi                         |
+
+| 400 |
+Musculus depressor anguli oris      |
+Og‘iz burchagini tushiruvchi mushak   |
+
+### C.
+Bo‘yin mushaklari — Musculi colli
+
+| №   | Lotincha termin                   | O‘zbekcha ma’nosi                  |
+
+| --- |
+--------------------------------- | ---------------------------------- |
+
+| 401 |
+Musculus sternocleidomastoideus   |
+To‘sh-o‘mrov-so‘rg‘ichsimon mushak |
+
+| 402 |
+Musculus platysma                 |
+Bo‘yinning teri osti mushagi       |
+
+| 403 |
+Musculus digastricus              | Ikki
+qorinchali mushak             |
+
+| 404 |
+Musculus stylohyoideus            |
+Bigizsimon-tilosti mushagi         |
+
+| 405 |
+Musculus mylohyoideus             |
+Jag‘-tilosti mushagi               |
+
+| 406 |
+Musculus geniohyoideus            |
+Engak-tilosti mushagi              |
+
+| 407 |
+Musculus sternohyoideus           |
+To‘sh-tilosti mushagi              |
+
+| 408 |
+Musculus omohyoideus              |
+Kurak-tilosti mushagi              |
+
+| 409 |
+Musculus sternothyroideus         |
+To‘sh-qalqonsimon mushak           |
+
+| 410 |
+Musculus thyrohyoideus            |
+Qalqonsimon-tilosti mushagi        |
+
+| 411 |
+Musculus scalenus anterior        |
+Oldingi narvonsimon mushak         |
+
+| 412 |
+Musculus scalenus medius          | O‘rta
+narvonsimon mushak           |
+
+| 413 |
+Musculus scalenus posterior       | Orqa
+narvonsimon mushak            |
+
+| 414 |
+Musculus longus colli             |
+Bo‘yinning uzun mushagi            |
+
+| 415 |
+Musculus longus capitis           |
+Boshning uzun mushagi              |
+
+| 416 |
+Musculus rectus capitis anterior  |
+Boshning oldingi to‘g‘ri mushagi   |
+
+| 417 |
+Musculus rectus capitis lateralis | Boshning lateral to‘g‘ri mushagi   |
+
+| 418 |
+Musculus splenius capitis         |
+Boshning tasmasimon mushagi        |
+
+| 419 |
+Musculus splenius cervicis        |
+Bo‘yinning tasmasimon mushagi      |
+
+| 420 |
+Musculus levator scapulae         |
+Kurakni ko‘taruvchi mushak         |
+
+### D. Orqa
+mushaklari — Musculi dorsi
+
+| №   | Lotincha termin                         | O‘zbekcha
+ma’nosi                      |
+
+| --- |
+--------------------------------------- |
+-------------------------------------- |
+
+| 421 |
+Musculus trapezius                      |
+Trapetsiyasimon mushak                 |
+
+| 422 |
+Musculus latissimus dorsi               |
+Orqaning eng keng mushagi              |
+
+| 423 |
+Musculus rhomboideus major              |
+Katta rombsimon mushak                 |
+
+| 424 |
+Musculus rhomboideus minor              |
+Kichik rombsimon mushak                |
+
+| 425 |
+Musculus serratus posterior superior    |
+Orqaning yuqori orqa tishsimon mushagi |
+
+| 426 |
+Musculus serratus posterior inferior    |
+Orqaning pastki orqa tishsimon mushagi |
+
+| 427 |
+Musculus erector spinae                 |
+Umurtqa pog‘onasini tiklovchi mushak   |
+
+| 428 |
+Musculus iliocostalis                   |
+Yonbosh-qovurg‘a mushagi               |
+
+| 429 |
+Musculus longissimus                    |
+Eng uzun mushak                        |
+
+| 430 |
+Musculus spinalis                       |
+O‘tkir o‘simtalar mushagi              |
+
+| 431 |
+Musculus semispinalis                   |
+Yarim o‘tkir o‘simtalar mushagi        |
+
+| 432 |
+Musculus multifidus                     |
+Ko‘p bo‘lakli mushak                   |
+
+| 433 |
+Musculi rotatores                       |
+Aylantiruvchi mushaklar                |
+
+| 434 |
+Musculi interspinales                   |
+O‘tkir o‘simtalararo mushaklar         |
+
+| 435 |
+Musculi intertransversarii              |
+Ko‘ndalang o‘simtalararo mushaklar     |
+
+| 436 |
+Musculus quadratus lumborum             |
+Belning kvadrat mushagi                |
+
+| 437 |
+Musculus suboccipitalis                 |
+Ensa osti mushagi                      |
+
+| 438 |
+Musculus rectus capitis posterior major | Boshning katta orqa to‘g‘ri
+mushagi    |
+
+| 439 |
+Musculus rectus capitis posterior minor | Boshning kichik orqa to‘g‘ri
+mushagi   |
+
+| 440 |
+Musculus obliquus capitis superior      |
+Boshning yuqori qiyshiq mushagi        |
+
+### E.
+Ko‘krak mushaklari — Musculi thoracis
+
+| №   | Lotincha termin                 | O‘zbekcha ma’nosi                  |
+
+| --- |
+------------------------------- | ---------------------------------- |
+
+| 441 |
+Musculus pectoralis major       | Katta
+ko‘krak mushagi              |
+
+| 442 |
+Musculus pectoralis minor       | Kichik
+ko‘krak mushagi             |
+
+| 443 |
+Musculus subclavius             | O‘mrov
+osti mushagi                |
+
+| 444 |
+Musculus serratus anterior      | Oldingi
+tishsimon mushak           |
+
+| 445 |
+Musculi intercostales externi   | Tashqi
+qovurg‘alararo mushaklar    |
+
+| 446 |
+Musculi intercostales interni   | Ichki
+qovurg‘alararo mushaklar     |
+
+| 447 |
+Musculi intercostales intimi    | Eng
+ichki qovurg‘alararo mushaklar |
+
+| 448 |
+Musculus transversus thoracis   |
+Ko‘krakning ko‘ndalang mushagi     |
+
+| 449 |
+Diaphragma                      |
+Diafragma                          |
+
+| 450 |
+Centrum tendineum diaphragmatis | Diafragmaning pay markazi          |
+
+### F.
+Qorin mushaklari — Musculi abdominis
+
+| №   | Lotincha termin                      | O‘zbekcha ma’nosi                |
+
+| --- |
+------------------------------------ | -------------------------------- |
+
+| 451 |
+Musculus rectus abdominis            |
+Qorinning to‘g‘ri mushagi        |
+
+| 452 |
+Musculus pyramidalis                 |
+Piramidasimon mushak             |
+
+| 453 |
+Musculus obliquus externus abdominis | Qorinning tashqi qiyshiq mushagi |
+
+| 454 |
+Musculus obliquus internus abdominis | Qorinning ichki qiyshiq mushagi  |
+
+| 455 |
+Musculus transversus abdominis       |
+Qorinning ko‘ndalang mushagi     |
+
+| 456 |
+Linea alba                           | Oq
+chiziq                        |
+
+| 457 |
+Linea arcuata                        |
+Yoysimon chiziq                  |
+
+| 458 |
+Vagina musculi recti abdominis       |
+Qorinning to‘g‘ri mushagi qini   |
+
+| 459 |
+Anulus inguinalis superficialis      |
+Chov kanalining yuzaki halqasi   |
+
+| 460 |
+Anulus inguinalis profundus          |
+Chov kanalining chuqur halqasi   |

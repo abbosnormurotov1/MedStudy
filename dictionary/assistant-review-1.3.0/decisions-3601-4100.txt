@@ -1,0 +1,15 @@
+3606|uz,ru|Entire Latin phrase untranslated
+3607|uz,ru|Vinculum term untranslated
+3612|ru|Visceral adjective rendered as adverbial phrase
+3623|ru|Palm mistaken for palm tree
+3625|ru|Emetic adjective rendered as noun
+3632|uz|Untranslated transitional
+3712|ru|Umbilical adjective corrupted
+3811|ru|Collateral mistaken for concomitant
+3818|ru|Dorsal nasal mistaken for spinal
+3840|ru|Interosseous adjective corrupted
+3896|ru|Proper palmar digital mistranslated
+3899|ru|Proper plantar digital mistranslated
+4012|uz|Untranslated axial
+4036|ru|Stapes base mistaken for bar base
+4069|uz|Gluteus maximus name incomplete

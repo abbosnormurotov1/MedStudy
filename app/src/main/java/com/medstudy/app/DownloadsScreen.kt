@@ -1,0 +1,104 @@
+package com.medstudy.app
+
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.outlined.DownloadForOffline
+import androidx.compose.material3.*
+import androidx.compose.runtime.*
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import androidx.work.WorkInfo
+import androidx.work.WorkManager
+import com.medstudy.app.data.ResourceItem
+
+@Composable
+fun rememberLessonWork(): List<WorkInfo> {
+    val context = LocalContext.current
+    val flow = remember(context) { WorkManager.getInstance(context).getWorkInfosByTagFlow(LessonDownloads.TAG) }
+    return flow.collectAsStateWithLifecycle(emptyList()).value
+}
+
+@Composable
+fun LessonDownloadControls(path: String, language: String, work: List<WorkInfo>, downloaded: Boolean) {
+    val context = LocalContext.current
+    val spec = lessonFileSpec(path)
+    fun tr(uz: String, ru: String, en: String) = localized(language, uz, ru, en)
+    val state = work.lessonWork(path)
+    val busy = state?.state?.let { !it.isFinished } == true
+    var startError by remember { mutableStateOf(false) }
+    Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+        if (downloaded) {
+            Text(tr("Yuklangan · ${lessonSize(spec.bytes)} · Internetsiz ochiladi", "Загружено · ${lessonSize(spec.bytes)} · Доступно офлайн", "Downloaded · ${lessonSize(spec.bytes)} · Available offline"), color = MaterialTheme.colorScheme.primary, style = MaterialTheme.typography.labelLarge)
+        } else if (busy) {
+            val percent = ((state?.progress?.getLong("bytes", 0L) ?: 0L) * 100 / spec.bytes).toInt().coerceIn(0, 100)
+            if (state?.state == WorkInfo.State.RUNNING) {
+                LinearProgressIndicator(progress = { percent / 100f }, modifier = Modifier.fillMaxWidth())
+                Text(tr("Yuklanmoqda: $percent%", "Загрузка: $percent%", "Downloading: $percent%"))
+            } else Text(tr("Navbatda · Internet kutilmoqda yoki qayta uriniladi", "В очереди · Ожидание сети или повторной попытки", "Queued · Waiting for network or retry"), style = MaterialTheme.typography.bodySmall)
+            TextButton(onClick = { LessonDownloads.cancel(context, path) }) { Text(tr("Bekor qilish", "Отменить", "Cancel")) }
+        } else {
+            OutlinedButton(onClick = {
+                startError = false
+                try { LessonDownloads.start(context, path) } catch (_: Exception) { startError = true }
+            }, modifier = Modifier.fillMaxWidth()) {
+                Text(tr("Yuklab olish · ${lessonSize(spec.bytes)}", "Скачать · ${lessonSize(spec.bytes)}", "Download · ${lessonSize(spec.bytes)}"))
+            }
+            if (startError || state?.state == WorkInfo.State.FAILED) Text(
+                tr("Yuklab bo‘lmadi. Internetni tekshirib, qayta urinib ko‘ring.", "Не удалось скачать. Проверьте интернет и повторите.", "Download failed. Check your connection and retry."),
+                color = MaterialTheme.colorScheme.error, style = MaterialTheme.typography.bodySmall)
+        }
+    }
+}
+
+@Composable
+fun DownloadsScreen(resources: List<ResourceItem>, language: String, modifier: Modifier = Modifier, open: (ResourceItem) -> Unit) {
+    val context = LocalContext.current
+    val work = rememberLessonWork()
+    var refresh by remember { mutableIntStateOf(0) }
+    var delete by remember { mutableStateOf<ResourceItem?>(null) }
+    var deleteError by remember { mutableStateOf(false) }
+    fun tr(uz: String, ru: String, en: String) = localized(language, uz, ru, en)
+    val downloadable = resources.filter { r -> lessonFileSpecs.any { it.path == r.assetPath } }
+    // Read on each WorkManager update and after a deletion; partials never appear as completed.
+    val downloaded = remember(work, refresh, downloadable) { downloadable.filter { LessonDownloads.available(context, it.assetPath) != null } }
+    val inQueue = downloadable.filter { r -> work.lessonWork(r.assetPath)?.state?.let { !it.isFinished } == true }
+    val failed = downloadable.filter { r ->
+        work.lessonWork(r.assetPath)?.state == WorkInfo.State.FAILED
+    }
+    val visible = (downloaded + inQueue + failed).distinctBy { it.id }
+    LazyColumn(modifier.fillMaxSize(), contentPadding = PaddingValues(20.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
+        item {
+            Text(tr("Yuklanganlar", "Загрузки", "Downloads"), style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold)
+            Text(tr("${downloaded.size} fayl · ${lessonSize(downloaded.sumOf { lessonFileSpec(it.assetPath).bytes })}", "Файлов: ${downloaded.size} · ${lessonSize(downloaded.sumOf { lessonFileSpec(it.assetPath).bytes })}", "${downloaded.size} files · ${lessonSize(downloaded.sumOf { lessonFileSpec(it.assetPath).bytes })}"))
+            Text(tr("Bu qurilmaga yuklangan darslar internetsiz ochiladi.", "Загруженные на это устройство уроки доступны без интернета.", "Lessons downloaded to this device are available offline."), style = MaterialTheme.typography.bodySmall)
+        }
+        if (visible.isEmpty()) item {
+            StudyEmptyState(Icons.Outlined.DownloadForOffline, tr("Hozircha yuklangan fayl yo‘q", "Пока нет загрузок", "No downloads yet"),
+                tr("Kerakli darsni ochib, «Yuklab olish»ni bosing. U shu yerda paydo bo‘ladi.", "Откройте урок и нажмите «Скачать». Он появится здесь.", "Open a lesson and tap Download. It will appear here."))
+        }
+        if (deleteError) item { Text(tr("Faylni o‘chirib bo‘lmadi. Qayta urinib ko‘ring.", "Не удалось удалить файл. Повторите.", "Could not delete file. Please retry."), color = MaterialTheme.colorScheme.error) }
+        items(visible, key = { it.id }) { r ->
+            Card(colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface), border = androidx.compose.foundation.BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant.copy(alpha = .5f))) {
+                Column(Modifier.fillMaxWidth().padding(18.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                    Text(localized(language, r.titleUz, r.titleRu, r.titleEn).ifBlank { r.titleUz }, fontWeight = FontWeight.SemiBold)
+                    val local = r in downloaded
+                    LessonDownloadControls(r.assetPath, language, work, local)
+                    if (local) Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        Button(onClick = { open(r) }) { Text(tr("Ochish", "Открыть", "Open")) }
+                        TextButton(onClick = { delete = r }, colors = ButtonDefaults.textButtonColors(contentColor = MaterialTheme.colorScheme.error)) { Text(tr("O‘chirish", "Удалить", "Delete")) }
+                    }
+                }
+            }
+        }
+    }
+    delete?.let { r -> AlertDialog(onDismissRequest = { delete = null },
+        title = { Text(tr("Yuklangan fayl o‘chirilsinmi?", "Удалить загруженный файл?", "Delete downloaded file?")) },
+        text = { Text(tr("Keyin uni yana yuklab olishingiz mumkin.", "Позже файл можно скачать снова.", "You can download it again later.")) },
+        confirmButton = { TextButton(onClick = { deleteError = !LessonDownloads.delete(context, r.assetPath); refresh++; delete = null }) { Text(tr("O‘chirish", "Удалить", "Delete")) } },
+        dismissButton = { TextButton(onClick = { delete = null }) { Text(tr("Bekor qilish", "Отмена", "Cancel")) } }) }
+}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.medstudy.app.SearchNormalizationTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-10-29T17:42:34" hostname="59f879db6c79" time="0.0">
+  <properties/>
+  <testcase name="acceptsUzbekApostropheVariantsAndWhitespace" classname="com.medstudy.app.SearchNormalizationTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,146 @@
+1803|ru|Untranslated English carotid
+1809|uz,ru|Glandular target omitted
+1811|ru|Lesser mistaken for inferior
+1814|ru|Pelvic mistranslated as vine
+1822|ru|Neck mistaken for uterine cervix
+1823|ru|Neck mistaken for uterine cervix
+1824|ru|Neck mistaken for uterine cervix
+1826|ru|Dorsum of foot mistaken for spinal
+1830|ru|Sural mistaken for grey
+1831|ru|Medial mistaken for middle
+1832|ru|Medial mistaken for middle
+1838|ru|Interosseous mistaken for intervascular
+1839|ru|Corrupt interosseous adjective
+1840|ru|Jugular mistaken for vascular
+1841|uz|Untranslated English mixed
+1844|ru|Muscle name not meaningfully translated
+1852|uz|Untranslated English least
+1854|ru|Lesser mistaken for lower
+1856|ru|Temporal mistaken for time
+1857|uz,ru|Tensor muscle target incomplete
+1860|ru|Neuter mistaken for neutralizer
+1873|ru|Axillary mistaken for supporting
+1874|ru|Corrupt axillary adjective
+1875|ru|Axillary mistaken for axial
+1876|ru|Corrupt axillary adjective
+1878|ru|Caval mistaken for equine
+1880|ru|Neck mistaken for uterus
+1882|ru|Neck mistaken for uterine cervix
+1893|ru|Medial mistaken for middle
+1896|ru|Medial mistaken for middle
+1901|ru|Inguinal mistaken for cubital
+1902|ru|Superomedial mistranslated
+1905|ru|Corrupt jugular adjective
+1916|ru|Duodenal component omitted
+1922|ru|Intraglandular mistaken for intracellular
+1927|ru|Popliteal mistaken for insects
+1929|ru|Precaval mistaken for preliminary
+1942|uz,ru|Untranslated fragments and appendix mistaken for application
+1943|uz|Untranslated nodules
+1944|uz,ru|Cerebellar vermis nodule mistranslated
+1948|ru|Inguinal adjective corrupted
+1949|ru|Jugular adjective corrupted
+1950|ru|Jugular adjective corrupted
+1951|ru|Jugular adjective corrupted
+1972|ru|Nape mistaken for nail
+1974|uz|Untranslated English fields
+1977|uz|Untranslated English geniculate
+1979|uz|Untranslated English bodies
+1981|uz|Untranslated English forebrain
+1982|ru|Medial mistaken for middle
+1983|ru|Medial and spinal nerve terminology incorrect
+1987|ru|Pretectal adjective corrupted
+1990|uz|Ventral confused with anterior in thalamic naming
+1991|uz|Ventral confused with anterior in thalamic naming
+1992|uz,ru|Nerve mistaken for nucleus
+1993|uz,ru|Medulla oblongata mistranslated
+1994|uz,ru|Basal nucleus phrase untranslated
+1996|ru|Commissure term corrupted
+1997|uz|Untranslated English cuneate
+2000|ru|Mixed scripts and untranslated adjective
+2003|ru|Medial mistaken for middle
+2004|uz|Untranslated English intercalated
+2006|uz|Unadapted English interstitial
+2012|ru|Raphe nucleus phrase corrupted
+2013|ru|Anterior mistaken for preceding
+2016|uz,ru|Pallid raphe nucleus phrase untranslated
+2020|ru|Nucleus omitted
+2021|uz,ru|Pregeniculate adjective corrupted
+2024|ru|Caudal pontine nucleus mistranslated as confectionery
+2028|ru|Pontine nucleus phrase malformed
+2031|uz,ru|Bed nucleus rendered as sleeping bed
+2035|uz|Unadapted English pedunculopontine
+2039|ru|Tuberal mistaken for tuberculous
+2040|uz,ru|Ventral nucleus mistaken for stomach
+2041|uz|Ventral confused with anterior in thalamic naming
+2042|uz|Ventral confused with anterior in thalamic naming
+2050|ru|Drug plant name not correctly rendered
+2053|ru|Medicinal wafer mistaken for liver
+2056|uz,ru|Obturator muscle mistranslated
+2057|uz,ru|Obturator muscle mistranslated
+2059|ru|Occiput word corrupted
+2063|ru|Medicinal oil mistaken for petroleum
+2065|ru|Castor oil name corrupted
+2066|ru|Oil omitted from liver oil
+2069|ru|Anatomical olive mistaken for olive oil
+2070|ru|Pot mistaken for bottle
+2072|uz|Untranslated English shoulder
+2076|ru|Ophthalmic adjective mistaken for discipline
+2080|ru|Optic adjective mistaken for discipline
+2083|uz|Latin phrase merely transliterated
+2086|ru|Subcommissural mistaken for commission
+2089|uz|Central qualifier untranslated
+2091|uz,ru|Bone name untranslated and Russian phrase lacks bone
+2096|uz|Supernumerary qualifier untranslated
+2101|uz,ru|Gastric cardia mistaken for heart
+2103|ru|Urethra mistaken for urinary flow
+2104|uz,ru|Uterine opening mistaken for bone
+2106|uz,ru|Uterine opening mistaken for bone
+2111|ru|Palate mistaken for sip
+2112|ru|Palm of hand mistaken for palm tree
+2113|ru|Eyelid mistaken for eye folder
+2117|ru|Poppy mistaken for cocktail
+2119|uz,ru|Incisive papilla qualifier mistranslated
+2120|ru|Duodenal adjective corrupted
+2121|uz,ru|Accessory nipple mistranslated
+2122|ru|Dermal papillae mistaken for papillomas
+2126|ru|Hormone preparation rendered as adjective
+2132|uz|Untranslated English labyrinthine
+2136|ru|Thoracic duct mistaken for thoracic wall
+2137|uz|Adductor magnus muscle phrase malformed
+2139|ru|Vaginal fornix mistaken for entire cavity
+2145|ru|Trapezius adjective corrupted
+2147|uz|Untranslated English nonvisual
+2148|uz|Untranslated English cartilaginous
+2149|uz|Untranslated English cartilaginous
+2150|ru|Caudal mistaken for bony
+2151|ru|Brain ventricle mistaken for stomach
+2153|ru|Mixed Latin phrase left untranslated
+2154|ru|Thoracic duct mistaken for thoracic wall
+2157|ru|Costal mistaken for coastal
+2158|ru|Costal and transverse process mistranslated
+2163|ru|Recess mistaken for time break
+2165|uz,ru|Pars distalis phrase untranslated
+2166|ru|Anatomical margin mistaken for financial margin
+2167|ru|Ductus deferens phrase merely transliterated
+2169|uz,ru|Inferior medulla oblongata phrase malformed
+2171|uz,ru|Entire Latin phrase untranslated
+2172|uz,ru|Cartilaginous and glottic terms untranslated
+2174|ru|Urethra mistaken for urinary herb
+2175|ru|Orbicularis oris muscle name corrupted
+2177|ru|Vaginal fornix term corrupted
+2178|ru|Sacrum mistaken for sacred body
+2181|uz|Untranslated English smooth
+2182|uz|Untranslated English free
+2183|uz|Untranslated English free
+2186|ru|Longissimus thoracis muscle phrase malformed
+2187|uz,ru|Untranslated English midfoot and incorrect Russian
+2188|ru|Mediastinal mistaken for middle
+2190|ru|Urethra mistaken for urinary intestine
+2191|ru|Urethra mistaken for urinary stream
+2192|ru|Dura mistaken for length
+2193|uz|Untranslated English mobile
+2196|uz,ru|Untranslated English and corrupt detrusor phrase
+2198|uz|Untranslated English occluded
+2199|ru|Olfactory mistaken for aromatic
+2200|ru|Oral anatomical part mistaken for oral administration route

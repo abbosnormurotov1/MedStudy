@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.medstudy.app.ReminderTimeTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-10-29T17:42:34" hostname="59f879db6c79" time="0.002">
+  <properties/>
+  <testcase name="exactTimeDoesNotCreateImmediateDuplicate" classname="com.medstudy.app.ReminderTimeTest" time="0.001"/>
+  <testcase name="pastTimeMovesToNextDay" classname="com.medstudy.app.ReminderTimeTest" time="0.001"/>
+  <testcase name="monthBoundary" classname="com.medstudy.app.ReminderTimeTest" time="0.0"/>
+  <testcase name="usesChosenTimeInsteadOfHardcoded1900" classname="com.medstudy.app.ReminderTimeTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,10 @@
+{
+  "counts": {
+    "tests": 64,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "catalogSha256": "b1092877a8bcb32a75c293a8a3f293d79351026a25bf33f198657c9669368539",
+  "scope": "Full application suite before final 10 Russian refinements. Final dictionary suite and preservation audit must pass on the delivered catalog."
+}

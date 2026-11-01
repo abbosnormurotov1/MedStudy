@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.medstudy.app.BundledMediaTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-10-29T17:37:46" hostname="59f879db6c79" time="16.406">
+  <properties/>
+  <testcase name="suppliedPdfHasTwelveRenderablePages" classname="com.medstudy.app.BundledMediaTest" time="16.186"/>
+  <testcase name="mediaPositionsPersistAndAreIsolatedBetweenAccounts" classname="com.medstudy.app.BundledMediaTest" time="0.151"/>
+  <testcase name="mediaBytesAreNotPackagedInTheApplication" classname="com.medstudy.app.BundledMediaTest" time="0.069"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "957218198401",
+    "project_id": "medstudy-65fb3",
+    "storage_bucket": "medstudy-65fb3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:957218198401:android:d2ef6d6cd2835eda4a0e80",
+        "android_client_info": {
+          "package_name": "com.medstudy.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDdkgrX7YubkbwkSemfK83zRhfovX13A8E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

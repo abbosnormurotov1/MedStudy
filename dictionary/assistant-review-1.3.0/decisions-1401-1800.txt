@@ -1,0 +1,209 @@
+1403|ru|Speech slip rendered as physical tongue displacement
+1409|uz,ru|Nail bed rendered as sleeping bed
+1415|uz,ru|Levator gland muscle phrase untranslated
+1416|uz,ru|Palatal levator phrase untranslated
+1417|uz,ru|Entire muscle phrase retained in Latin
+1418|uz,ru|Entire muscle phrase retained in Latin
+1421|ru|Free rendered as free of charge
+1423|ru|Dorsum of hand rendered as back/spinal
+1424|ru|Interosseous distinction omitted
+1427|ru|Collateral adjective corrupted
+1430|uz|English interspinous retained
+1431|uz|English intertransverse retained
+1432|ru|Interosseous adjective corrupted
+1433|uz|Palmar and metacarpal distinctions lost in duplicated word
+1435|ru|Dorsal and metatarsal terms corrupted
+1436|ru|Interosseous adjective corrupted
+1437|ru|Collateral rendered as accessory
+1438|uz,ru|Radiate ligament rendered as emission
+1440|uz|English breast retained
+1441|ru|Tarsometatarsal adjective corrupted
+1443|ru|Ligament rendered as generic connection
+1444|ru|Ligament and malleus terms corrupted
+1445|ru|Arcuate adjective corrupted
+1446|ru|Arcuate adjective corrupted
+1447|ru|Ligament rendered as generic connection
+1449|ru|Ligament rendered as generic connection
+1451|ru|Ligament rendered as generic connection
+1453|ru|Interosseous adjective corrupted
+1454|ru|Ligament noun corrupted
+1456|ru|Medial rendered as middle and collateral as accompanying
+1457|uz,ru|English wrist retained and collateral corrupted
+1458|uz,ru|English wrist retained and ligament noun corrupted
+1459|ru|Collateral ligament phrase malformed
+1465|uz|English denticulate retained
+1473|uz,ru|English reflected retained; ligament phrase mistranslated
+1474|ru|Ligament rendered as generic connection
+1475|ru|Interosseous rendered as intervascular
+1477|ru|Malleus noun corrupted
+1478|ru|Puboprostatic adjective corrupted
+1481|ru|Interosseous adjective corrupted
+1482|ru|Puboprostatic ligament phrase corrupted
+1489|ru|Occipital adjective malformed
+1493|ru|Ligament rendered as generic connection
+1497|ru|Proper ligament rendered as correct/right connection
+1499|uz,ru|Radiate ligament rendered as radiation process
+1500|ru|Ligament rendered as generic connection
+1501|ru|Dorsal ligament phrase not adequately translated
+1502|ru|Radiolunate ligament phrase corrupted
+1503|ru|Ligament rendered as generic connection
+1504|uz|English lunate qualifier retained
+1505|ru|Ligament noun corrupted
+1506|ru|Scaphocapitate name corrupted
+1507|ru|Interosseous adjective corrupted
+1508|ru|Scaphotriquetral ligament phrase corrupted
+1512|ru|Splenorenal adjective corrupted
+1518|ru|Suspensory ligament mistranslated
+1519|ru|Ligament rendered as generic connection
+1522|ru|Ligament rendered as generic connection
+1523|ru|Temporal rendered as time related
+1524|ru|Thyrohyoid ligament rendered as thyroid gland
+1526|ru|Ligament rendered as generic connection
+1527|ru|Transverse rendered as advanced
+1529|ru|Ligament rendered as generic connection
+1530|ru|Triquetrohamate name and ligament noun unreliable
+1531|ru|Ligament rendered as generic connection
+1532|ru|Ligament rendered as generic connection
+1533|ru|Ligament rendered as generic connection
+1534|ru|Medial umbilical ligament rendered as generic middle umbilical structure
+1535|ru|Eyelid margin rendered as membrane
+1537|uz,ru|Limen insulae rendered as island name
+1538|ru|Clear adjective rendered as transparency noun
+1539|ru|Arcuate line rendered as meadow line
+1540|uz|English midaxillary retained
+1541|ru|Intercondylar adjective malformed
+1542|uz|Line rendered as zone
+1545|uz,ru|Nuchal line rendered as nocturnal
+1546|ru|Thyroid cartilage confused with thyroid gland
+1550|uz|English pectinate retained
+1552|ru|Medial rendered as middle
+1555|ru|Temporal rendered as time related
+1556|uz|Entire English phrase retained
+1557|ru|Cerebellum qualifier lost
+1560|ru|Flax rendered as elk
+1562|ru|Licorice plant name corrupted
+1566|uz|English lobes retained
+1567|uz|English lobes retained
+1568|ru|Epididymis noun corrupted
+1569|uz|English lobules retained
+1570|uz|English lobules retained
+1571|ru|Cerebellar lobule rendered as cerebral forehead/lobe
+1572|ru|Cerebellar vermis rendered as worms and lobule as forehead
+1573|ru|Cerebellar lobule rendered as cerebral forehead/lobe
+1574|ru|Cerebellar lobule rendered as cerebral forehead/lobe
+1575|ru|Cerebellar vermis rendered as worms
+1576|ru|Cerebellar lobule rendered as cerebral forehead/lobe
+1577|ru|Cerebellar vermis and lobule phrase corrupted
+1578|ru|Lobule rendered as forehead
+1579|uz,ru|Gracile lobule phrase corrupted
+1581|ru|Lobule rendered as forehead
+1582|ru|Lobe rendered as forehead
+1583|ru|Lobe rendered as forehead
+1584|ru|Lobe rendered as forehead
+1586|ru|Lambda name misspelled
+1588|uz|English lunules retained
+1591|ru|Maceration noun malformed
+1593|uz|Latin adjective phrase retained without Uzbek meaning
+1594|uz,ru|Entire Latin phrase retained
+1595|ru|Utricle noun corrupted
+1596|uz,ru|Latin plural phrase retained
+1601|ru|May-related adjective not correctly translated
+1607|ru|Anatomical margin rendered as financial margin
+1610|ru|Falciform margin phrase unreliable
+1611|ru|Parietal bone qualifier lost
+1612|ru|Gingival rendered as skin related
+1615|ru|Inferomedial adjective corrupted
+1616|ru|Margin rendered as membrane
+1621|ru|Occipital bone rendered as generic posterior bone
+1622|ru|Medial and adrenal qualifiers corrupted
+1623|ru|Medial rendered as middle
+1624|ru|Medial rendered as middle
+1625|ru|Anatomical margin rendered as roadside
+1626|ru|Parietal bone rendered as hard bone
+1627|ru|Anatomical margin rendered as financial margin
+1628|ru|Temporal bone rendered as time related
+1631|ru|Pupillary rendered as affectionate
+1632|ru|Parietal bone rendered as hard bone
+1633|ru|Squamous border rendered as turnover
+1634|ru|Adrenal adjective malformed
+1637|ru|Anatomical border rendered as turnover
+1640|ru|Mother and meningeal membrane phrase malformed
+1643|ru|Auditory meatus term not adequately translated
+1644|ru|Nasal meatus term not adequately translated
+1645|ru|Nasal meatus term not adequately translated
+1646|ru|Nasal meatus term not adequately translated
+1647|ru|Nasal meatus term not adequately translated
+1649|ru|Nasal meatus term not adequately translated
+1651|ru|Healing/healer form not correctly translated
+1652|ru|Medicated rendered as medicines
+1653|ru|Medicine discipline rendered as medicines
+1655|ru|Medulla rendered as module
+1666|ru|Temporal rendered as time related
+1667|ru|Cervical spine confused with uterine cervix
+1668|uz|English secondary retained
+1674|ru|Mint rendered as label
+1675|ru|Peppermint botanical name corrupted
+1676|ru|Menthol drug name corrupted
+1680|ru|Mesotympanum noun corrupted
+1681|ru|Metacarpal adjective incomplete
+1689|uz,ru|Modiolus and oral angle not adequately translated
+1700|ru|Mucilage rendered as vessels
+1706|ru|Entire Latin muscle phrase retained
+1707|ru|Intertransverse rendered as inter-advanced
+1708|ru|Intertransverse rendered as inter-advanced
+1709|ru|Entire Latin muscle phrase retained
+1710|uz|English smooth retained
+1713|ru|Soft palate rendered as soft ear
+1714|ru|Cardiac ventricle rendered as stomach
+1715|uz,ru|Pectinate muscle term corrupted
+1716|uz,ru|Pectinate muscle term corrupted
+1718|ru|Spinalis muscle name corrupted
+1719|ru|Splenius muscle name corrupted
+1721|ru|Muscle name not adequately translated
+1722|uz,ru|Pennate muscle term not adequately translated
+1724|ru|Muscle name not adequately translated
+1727|ru|Dartos muscle name corrupted
+1728|ru|Muscle name not adequately translated
+1731|ru|Entire Latin muscle phrase retained
+1733|ru|Interosseous rendered as interangular and thumb omitted
+1736|ru|Helix muscle qualifier omitted
+1737|ru|Multifidus name corrupted
+1738|ru|Entire Latin muscle phrase retained
+1740|uz,ru|Eye qualifier lost and oblique muscle mistranslated
+1741|ru|Oblique rendered as slippery
+1742|uz,ru|Head muscle phrase corrupted
+1745|ru|Orbitalis muscle term not adequately translated
+1746|ru|Palatoglossus muscle term not adequately translated
+1747|ru|Palatopharyngeus term corrupted
+1748|ru|Cardiac ventricle rendered as stomach
+1749|ru|Cardiac ventricle rendered as stomach
+1750|ru|Cardiac ventricle rendered as stomach
+1752|uz|English trigone retained
+1753|ru|Puboperineal muscle phrase malformed
+1754|ru|Pubovaginal muscle phrase malformed
+1755|ru|Pubovesical muscle phrase malformed
+1757|uz|English quadrate retained
+1760|uz,ru|Entire muscle name retained without adequate translation
+1761|ru|Rectus eye muscle rendered as straight bone muscles
+1762|uz,ru|Entire muscle name retained without adequate translation
+1763|uz,ru|Posterior head muscle phrase mistranslated
+1764|ru|Salpingopharyngeal name corrupted
+1765|ru|Entire Latin muscle phrase retained
+1767|ru|Spinalis muscle name corrupted
+1768|ru|Specific sternalis muscle rendered as all chest muscles
+1769|uz|English trigone retained
+1770|ru|Duodenum rendered as twelfth knee
+1771|uz|Eyelid tarsal muscle confused with foot tarsus
+1772|uz|Eyelid tarsal muscle confused with foot tarsus
+1775|uz,ru|Entire Latin muscle phrase retained
+1776|ru|Transverse nuchal muscle rendered as perverted nocturnal muscle
+1777|ru|Transverse rendered as advanced
+1778|ru|Transverse rendered as advanced
+1780|uz,ru|Pennate muscle term corrupted
+1781|ru|Sacral component omitted
+1782|uz,ru|Entire muscle phrase inadequately translated
+1783|ru|Vesicovaginal muscle name not adequately translated
+1784|uz,ru|Striated muscle word corrupted
+1787|ru|Narcotic adjective rendered as narcosis noun
+1788|ru|Nostril rendered in an imprecise nonmedical phrase
+1793|uz,ru|English buttock retained and nonmedical Russian used

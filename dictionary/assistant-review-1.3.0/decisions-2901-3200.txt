@@ -1,0 +1,83 @@
+2904|ru|Medial mistaken for middle
+2906|uz,ru|Right qualifier omitted
+2911|uz,ru|Tensor tympani muscle phrase incomplete
+2921|ru|Neck mistaken for uterine cervix
+2924|ru|Glans qualifier omitted
+2925|uz|Untranslated leg
+2927|ru|Medial mistaken for middle
+2928|uz|Untranslated leg
+2941|ru|Sixtieth ordinal mistaken for sixty
+2957|uz|Unadapted cavernous adjective
+2958|uz|Unadapted cavernous adjective
+2963|uz|Unadapted squamous adjective
+2968|ru|Tarsal mistaken for torso
+2971|uz|Untranslated limbs
+2972|uz|Untranslated limbs
+2973|ru|Nightshade mistaken for night wool
+2978|ru|Digital mistaken for numerical
+2979|ru|Digital mistaken for numerical
+2988|ru|Suprasternal mistaken for above air
+2990|ru|Spermatic adjective mistaken for spermatozoa
+2994|ru|Urethral mistaken for urinary flow
+2997|ru|Urethral mistaken for urinary flow
+3000|uz,ru|Urethrovaginal adjective merely transliterated
+3002|ru|Mental anatomical spine mistaken for psychological spine
+3003|ru|Small bony spine mistaken for vertebral column
+3006|ru|Spinal adjective rendered as vertebral column
+3008|ru|Spinous mistaken for nutty
+3010|ru|Wine spirit mistaken for wine beverage
+3014|ru|Spongy mistaken for purulent
+3016|ru|Squamous adjective mistaken for plane
+3018|ru|Tin mistaken for machine tool
+3026|uz,ru|Hair shaft untranslated and mechanically translated
+3028|ru|Detrusor vesicae phrase corrupted
+3033|ru|Urethra mistaken for urinary net
+3036|ru|Urethra mistaken for urinary net
+3047|uz|Vascular qualifier untranslated
+3050|uz|Untranslated structures
+3063|ru|Fine adjective mistaken for beautifully
+3067|ru|Sweat bearing mistaken for flow related
+3068|uz|Untranslated grooves
+3071|uz|Untranslated grooves
+3072|uz,ru|Grooves untranslated and mistaken for fish
+3073|ru,latin|Temporal mistaken for time and Latin spelling corrupted
+3074|uz,ru|Medulla oblongata phrase corrupted
+3079|uz|Unadapted English medullopontine
+3082|uz|Unadapted English cingulate
+3090|ru|Habenular mistaken for ultraviolet
+3098|uz|Limiting qualifier untranslated
+3100|uz,ru|Medulla oblongata phrase corrupted
+3106|ru|Olfactory mistaken for aromatic
+3108|ru|Groove mistaken for strip
+3110|ru|Groove mistaken for shell
+3112|uz,ru|Medulla oblongata phrase corrupted
+3113|ru|Spinal cord mistaken for vertebral column
+3117|uz,ru|Entire Latin phrase transliterated
+3125|ru|Long flexor muscle phrase left partly Latin
+3126|ru|Long flexor muscle phrase left partly Latin
+3128|ru|Untranslated Latin phrase
+3137|ru|Sulfuric adjective corrupted
+3142|ru|Suppository mistaken for hints
+3145|ru|Calf mistaken for corpuscles
+3146|uz,ru|Dentate suture mistaken for seamstress
+3147|ru|Suture translated as infinitive sewing
+3149|uz,ru|Persistent qualifier omitted and seamstress mistranslation
+3153|uz|Unadapted English incisive
+3154|ru|Internasal mistaken for internal
+3155|ru|Lacrimal conchal mistaken for lacrimal vascular
+3156|ru|Maxillary adjective corrupted
+3157|uz,ru|Unadapted English limbous and seamstress mistranslation
+3158|ru|Occipital suture phrase mistranslated
+3160|ru|Suture translated as infinitive sewing
+3161|ru|Palatine mistaken for palatine brain
+3164|uz|Unadapted English squamous
+3165|ru|Suture mistaken for seamstress
+3166|ru|Suture mistaken for seamstress
+3167|uz|Untranslated sutures
+3172|ru|Xiphisternal adjective corrupted
+3173|ru|Syndesmoses mistaken for syndromes
+3180|ru|Cerebral ventricle mistaken for stomach
+3186|uz,ru|Entire Latin phrase merely transliterated
+3187|uz,ru|Choroid tela untranslated and cerebral ventricle mistaken for stomach
+3188|uz,ru|Choroid tela untranslated and cerebral ventricle mistaken for stomach
+3192|ru|Pharynx mistaken for inguinal brain

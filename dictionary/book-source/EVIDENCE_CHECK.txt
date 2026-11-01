@@ -1,0 +1,4 @@
+All imported Uzbek senses occur in the extracted source paragraph on their cited page after punctuation/whitespace normalization.
+Original PDF SHA256 checked.
+Unique headwords checked.
+This verifies source transcription, not independent medical correctness of the textbook.

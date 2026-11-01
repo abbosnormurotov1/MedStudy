@@ -1,0 +1,6670 @@
+[
+  {
+    "latin": "anatomia",
+    "ru": "Анатомия",
+    "providedMeanings": [
+      "Анатомия"
+    ]
+  },
+  {
+    "latin": "anatomia humana",
+    "ru": "Анатомия человека",
+    "providedMeanings": [
+      "Анатомия человека"
+    ]
+  },
+  {
+    "latin": "terminologia anatomica",
+    "ru": "Анатомическая терминология",
+    "providedMeanings": [
+      "Анатомическая терминология"
+    ]
+  },
+  {
+    "latin": "corpus humanum",
+    "ru": "Тело человека",
+    "providedMeanings": [
+      "Тело человека"
+    ]
+  },
+  {
+    "latin": "caput",
+    "ru": "Голова; Головка; голова",
+    "providedMeanings": [
+      "Голова",
+      "Головка; голова"
+    ]
+  },
+  {
+    "latin": "collum",
+    "ru": "Шея; Шейка",
+    "providedMeanings": [
+      "Шея",
+      "Шейка"
+    ]
+  },
+  {
+    "latin": "truncus",
+    "ru": "Туловище",
+    "providedMeanings": [
+      "Туловище"
+    ]
+  },
+  {
+    "latin": "thorax",
+    "ru": "Грудная клетка",
+    "providedMeanings": [
+      "Грудная клетка"
+    ]
+  },
+  {
+    "latin": "abdomen",
+    "ru": "Живот",
+    "providedMeanings": [
+      "Живот"
+    ]
+  },
+  {
+    "latin": "pelvis",
+    "ru": "Таз",
+    "providedMeanings": [
+      "Таз"
+    ]
+  },
+  {
+    "latin": "membrum superius",
+    "ru": "Верхняя конечность",
+    "providedMeanings": [
+      "Верхняя конечность"
+    ]
+  },
+  {
+    "latin": "membrum inferius",
+    "ru": "Нижняя конечность",
+    "providedMeanings": [
+      "Нижняя конечность"
+    ]
+  },
+  {
+    "latin": "pars dextra",
+    "ru": "Правая часть",
+    "providedMeanings": [
+      "Правая часть"
+    ]
+  },
+  {
+    "latin": "pars sinistra",
+    "ru": "Левая часть",
+    "providedMeanings": [
+      "Левая часть"
+    ]
+  },
+  {
+    "latin": "anterior",
+    "ru": "Передний",
+    "providedMeanings": [
+      "Передний"
+    ]
+  },
+  {
+    "latin": "posterior",
+    "ru": "Задний",
+    "providedMeanings": [
+      "Задний"
+    ]
+  },
+  {
+    "latin": "superior",
+    "ru": "Верхний",
+    "providedMeanings": [
+      "Верхний"
+    ]
+  },
+  {
+    "latin": "inferior",
+    "ru": "Нижний",
+    "providedMeanings": [
+      "Нижний"
+    ]
+  },
+  {
+    "latin": "medialis",
+    "ru": "Медиальный, расположенный ближе к средней линии",
+    "providedMeanings": [
+      "Медиальный, расположенный ближе к средней линии"
+    ]
+  },
+  {
+    "latin": "lateralis",
+    "ru": "Латеральный, расположенный дальше от средней линии",
+    "providedMeanings": [
+      "Латеральный, расположенный дальше от средней линии"
+    ]
+  },
+  {
+    "latin": "proximalis",
+    "ru": "Проксимальный, расположенный ближе к туловищу",
+    "providedMeanings": [
+      "Проксимальный, расположенный ближе к туловищу"
+    ]
+  },
+  {
+    "latin": "distalis",
+    "ru": "Дистальный, расположенный дальше от туловища",
+    "providedMeanings": [
+      "Дистальный, расположенный дальше от туловища"
+    ]
+  },
+  {
+    "latin": "superficialis",
+    "ru": "Поверхностный",
+    "providedMeanings": [
+      "Поверхностный"
+    ]
+  },
+  {
+    "latin": "profundus",
+    "ru": "Глубокий",
+    "providedMeanings": [
+      "Глубокий"
+    ]
+  },
+  {
+    "latin": "internus",
+    "ru": "Внутренний",
+    "providedMeanings": [
+      "Внутренний"
+    ]
+  },
+  {
+    "latin": "externus",
+    "ru": "Наружный",
+    "providedMeanings": [
+      "Наружный"
+    ]
+  },
+  {
+    "latin": "centralis",
+    "ru": "Центральный",
+    "providedMeanings": [
+      "Центральный"
+    ]
+  },
+  {
+    "latin": "periphericus",
+    "ru": "Периферический",
+    "providedMeanings": [
+      "Периферический"
+    ]
+  },
+  {
+    "latin": "longitudinalis",
+    "ru": "Продольный",
+    "providedMeanings": [
+      "Продольный"
+    ]
+  },
+  {
+    "latin": "transversus",
+    "ru": "Поперечный",
+    "providedMeanings": [
+      "Поперечный"
+    ]
+  },
+  {
+    "latin": "sagittalis",
+    "ru": "Сагиттальный",
+    "providedMeanings": [
+      "Сагиттальный"
+    ]
+  },
+  {
+    "latin": "frontalis",
+    "ru": "Фронтальный, лобный",
+    "providedMeanings": [
+      "Фронтальный, лобный"
+    ]
+  },
+  {
+    "latin": "verticalis",
+    "ru": "Вертикальный",
+    "providedMeanings": [
+      "Вертикальный"
+    ]
+  },
+  {
+    "latin": "horizontalis",
+    "ru": "Горизонтальный",
+    "providedMeanings": [
+      "Горизонтальный"
+    ]
+  },
+  {
+    "latin": "medianus",
+    "ru": "Срединный",
+    "providedMeanings": [
+      "Срединный"
+    ]
+  },
+  {
+    "latin": "intermedius",
+    "ru": "Промежуточный",
+    "providedMeanings": [
+      "Промежуточный"
+    ]
+  },
+  {
+    "latin": "interna",
+    "ru": "Внутренняя",
+    "providedMeanings": [
+      "Внутренняя"
+    ]
+  },
+  {
+    "latin": "externa",
+    "ru": "Наружная",
+    "providedMeanings": [
+      "Наружная"
+    ]
+  },
+  {
+    "latin": "dexter",
+    "ru": "Правый",
+    "providedMeanings": [
+      "Правый"
+    ]
+  },
+  {
+    "latin": "sinister",
+    "ru": "Левый",
+    "providedMeanings": [
+      "Левый"
+    ]
+  },
+  {
+    "latin": "magnus",
+    "ru": "Большой",
+    "providedMeanings": [
+      "Большой"
+    ]
+  },
+  {
+    "latin": "parvus",
+    "ru": "Малый",
+    "providedMeanings": [
+      "Малый"
+    ]
+  },
+  {
+    "latin": "major",
+    "ru": "Больший",
+    "providedMeanings": [
+      "Больший"
+    ]
+  },
+  {
+    "latin": "minor",
+    "ru": "Меньший",
+    "providedMeanings": [
+      "Меньший"
+    ]
+  },
+  {
+    "latin": "maximus",
+    "ru": "Наибольший",
+    "providedMeanings": [
+      "Наибольший"
+    ]
+  },
+  {
+    "latin": "minimus",
+    "ru": "Наименьший",
+    "providedMeanings": [
+      "Наименьший"
+    ]
+  },
+  {
+    "latin": "brevis",
+    "ru": "Короткий",
+    "providedMeanings": [
+      "Короткий"
+    ]
+  },
+  {
+    "latin": "longus",
+    "ru": "Длинный",
+    "providedMeanings": [
+      "Длинный"
+    ]
+  },
+  {
+    "latin": "latus",
+    "ru": "Широкий",
+    "providedMeanings": [
+      "Широкий"
+    ]
+  },
+  {
+    "latin": "angustus",
+    "ru": "Узкий",
+    "providedMeanings": [
+      "Узкий"
+    ]
+  },
+  {
+    "latin": "altus",
+    "ru": "Высокий",
+    "providedMeanings": [
+      "Высокий"
+    ]
+  },
+  {
+    "latin": "bassus",
+    "ru": "Низкий",
+    "providedMeanings": [
+      "Низкий"
+    ]
+  },
+  {
+    "latin": "superficies",
+    "ru": "Поверхность",
+    "providedMeanings": [
+      "Поверхность"
+    ]
+  },
+  {
+    "latin": "facies",
+    "ru": "Поверхность",
+    "providedMeanings": [
+      "Поверхность"
+    ]
+  },
+  {
+    "latin": "margo",
+    "ru": "Край",
+    "providedMeanings": [
+      "Край"
+    ]
+  },
+  {
+    "latin": "apex",
+    "ru": "Верхушка",
+    "providedMeanings": [
+      "Верхушка"
+    ]
+  },
+  {
+    "latin": "basis",
+    "ru": "Основание",
+    "providedMeanings": [
+      "Основание"
+    ]
+  },
+  {
+    "latin": "radix",
+    "ru": "Корень",
+    "providedMeanings": [
+      "Корень"
+    ]
+  },
+  {
+    "latin": "corpus",
+    "ru": "Тело",
+    "providedMeanings": [
+      "Тело"
+    ]
+  },
+  {
+    "latin": "cauda",
+    "ru": "Хвост",
+    "providedMeanings": [
+      "Хвост"
+    ]
+  },
+  {
+    "latin": "extremitas",
+    "ru": "Конец; конечная часть",
+    "providedMeanings": [
+      "Конец; конечная часть"
+    ]
+  },
+  {
+    "latin": "pars",
+    "ru": "Часть",
+    "providedMeanings": [
+      "Часть"
+    ]
+  },
+  {
+    "latin": "regio",
+    "ru": "Область",
+    "providedMeanings": [
+      "Область"
+    ]
+  },
+  {
+    "latin": "segmentum",
+    "ru": "Сегмент",
+    "providedMeanings": [
+      "Сегмент"
+    ]
+  },
+  {
+    "latin": "locus",
+    "ru": "Место",
+    "providedMeanings": [
+      "Место"
+    ]
+  },
+  {
+    "latin": "situs",
+    "ru": "Расположение",
+    "providedMeanings": [
+      "Расположение"
+    ]
+  },
+  {
+    "latin": "cavitas",
+    "ru": "Полость",
+    "providedMeanings": [
+      "Полость"
+    ]
+  },
+  {
+    "latin": "canaliculus",
+    "ru": "Каналец",
+    "providedMeanings": [
+      "Каналец"
+    ]
+  },
+  {
+    "latin": "canalis",
+    "ru": "Канал",
+    "providedMeanings": [
+      "Канал"
+    ]
+  },
+  {
+    "latin": "foramen",
+    "ru": "Отверстие",
+    "providedMeanings": [
+      "Отверстие"
+    ]
+  },
+  {
+    "latin": "fissura",
+    "ru": "Щель",
+    "providedMeanings": [
+      "Щель"
+    ]
+  },
+  {
+    "latin": "sulcus",
+    "ru": "Борозда",
+    "providedMeanings": [
+      "Борозда"
+    ]
+  },
+  {
+    "latin": "fossa",
+    "ru": "Ямка",
+    "providedMeanings": [
+      "Ямка"
+    ]
+  },
+  {
+    "latin": "incisura",
+    "ru": "Вырезка",
+    "providedMeanings": [
+      "Вырезка"
+    ]
+  },
+  {
+    "latin": "sinus",
+    "ru": "Пазуха; синус",
+    "providedMeanings": [
+      "Пазуха; синус"
+    ]
+  },
+  {
+    "latin": "meatus",
+    "ru": "Проход; ход",
+    "providedMeanings": [
+      "Проход; ход"
+    ]
+  },
+  {
+    "latin": "apertura",
+    "ru": "Отверстие",
+    "providedMeanings": [
+      "Отверстие"
+    ]
+  },
+  {
+    "latin": "hiatus",
+    "ru": "Расщелина; отверстие",
+    "providedMeanings": [
+      "Расщелина; отверстие"
+    ]
+  },
+  {
+    "latin": "septum",
+    "ru": "Перегородка",
+    "providedMeanings": [
+      "Перегородка"
+    ]
+  },
+  {
+    "latin": "lamina",
+    "ru": "Пластинка",
+    "providedMeanings": [
+      "Пластинка"
+    ]
+  },
+  {
+    "latin": "processus",
+    "ru": "Отросток",
+    "providedMeanings": [
+      "Отросток"
+    ]
+  },
+  {
+    "latin": "tuberculum",
+    "ru": "Бугорок",
+    "providedMeanings": [
+      "Бугорок"
+    ]
+  },
+  {
+    "latin": "tuberositas",
+    "ru": "Бугристость",
+    "providedMeanings": [
+      "Бугристость"
+    ]
+  },
+  {
+    "latin": "crista",
+    "ru": "Гребень",
+    "providedMeanings": [
+      "Гребень"
+    ]
+  },
+  {
+    "latin": "spina",
+    "ru": "Ость",
+    "providedMeanings": [
+      "Ость"
+    ]
+  },
+  {
+    "latin": "linea",
+    "ru": "Линия",
+    "providedMeanings": [
+      "Линия"
+    ]
+  },
+  {
+    "latin": "arcus",
+    "ru": "Дуга",
+    "providedMeanings": [
+      "Дуга"
+    ]
+  },
+  {
+    "latin": "angulus",
+    "ru": "Угол",
+    "providedMeanings": [
+      "Угол"
+    ]
+  },
+  {
+    "latin": "articulatio",
+    "ru": "Сустав",
+    "providedMeanings": [
+      "Сустав"
+    ]
+  },
+  {
+    "latin": "ligamentum",
+    "ru": "Связка",
+    "providedMeanings": [
+      "Связка"
+    ]
+  },
+  {
+    "latin": "membrana",
+    "ru": "Мембрана; оболочка",
+    "providedMeanings": [
+      "Мембрана; оболочка"
+    ]
+  },
+  {
+    "latin": "fascia",
+    "ru": "Фасция",
+    "providedMeanings": [
+      "Фасция"
+    ]
+  },
+  {
+    "latin": "musculus",
+    "ru": "Мышца",
+    "providedMeanings": [
+      "Мышца"
+    ]
+  },
+  {
+    "latin": "tendo",
+    "ru": "Сухожилие",
+    "providedMeanings": [
+      "Сухожилие"
+    ]
+  },
+  {
+    "latin": "nervus",
+    "ru": "Нерв",
+    "providedMeanings": [
+      "Нерв"
+    ]
+  },
+  {
+    "latin": "arteria",
+    "ru": "Артерия",
+    "providedMeanings": [
+      "Артерия"
+    ]
+  },
+  {
+    "latin": "vena",
+    "ru": "Вена",
+    "providedMeanings": [
+      "Вена"
+    ]
+  },
+  {
+    "latin": "vas sanguineum",
+    "ru": "Кровеносный сосуд",
+    "providedMeanings": [
+      "Кровеносный сосуд"
+    ]
+  },
+  {
+    "latin": "systema skeletale",
+    "ru": "Скелетная система",
+    "providedMeanings": [
+      "Скелетная система"
+    ]
+  },
+  {
+    "latin": "skeleton",
+    "ru": "Скелет",
+    "providedMeanings": [
+      "Скелет"
+    ]
+  },
+  {
+    "latin": "os",
+    "ru": "Кость",
+    "providedMeanings": [
+      "Кость"
+    ]
+  },
+  {
+    "latin": "ossa",
+    "ru": "Кости",
+    "providedMeanings": [
+      "Кости"
+    ]
+  },
+  {
+    "latin": "os longum",
+    "ru": "Длинная кость",
+    "providedMeanings": [
+      "Длинная кость"
+    ]
+  },
+  {
+    "latin": "os breve",
+    "ru": "Короткая кость",
+    "providedMeanings": [
+      "Короткая кость"
+    ]
+  },
+  {
+    "latin": "os planum",
+    "ru": "Плоская кость",
+    "providedMeanings": [
+      "Плоская кость"
+    ]
+  },
+  {
+    "latin": "os irregulare",
+    "ru": "Неправильная кость",
+    "providedMeanings": [
+      "Неправильная кость"
+    ]
+  },
+  {
+    "latin": "os sesamoideum",
+    "ru": "Сесамовидная кость",
+    "providedMeanings": [
+      "Сесамовидная кость"
+    ]
+  },
+  {
+    "latin": "os pneumaticum",
+    "ru": "Пневматическая кость",
+    "providedMeanings": [
+      "Пневматическая кость"
+    ]
+  },
+  {
+    "latin": "diaphysis",
+    "ru": "Диафиз",
+    "providedMeanings": [
+      "Диафиз"
+    ]
+  },
+  {
+    "latin": "epiphysis",
+    "ru": "Эпифиз",
+    "providedMeanings": [
+      "Эпифиз"
+    ]
+  },
+  {
+    "latin": "metaphysis",
+    "ru": "Метафиз",
+    "providedMeanings": [
+      "Метафиз"
+    ]
+  },
+  {
+    "latin": "apophysis",
+    "ru": "Апофиз",
+    "providedMeanings": [
+      "Апофиз"
+    ]
+  },
+  {
+    "latin": "cartilago",
+    "ru": "Хрящ",
+    "providedMeanings": [
+      "Хрящ"
+    ]
+  },
+  {
+    "latin": "cartilago articularis",
+    "ru": "Суставной хрящ",
+    "providedMeanings": [
+      "Суставной хрящ"
+    ]
+  },
+  {
+    "latin": "periosteum",
+    "ru": "Надкостница",
+    "providedMeanings": [
+      "Надкостница"
+    ]
+  },
+  {
+    "latin": "endosteum",
+    "ru": "Эндост",
+    "providedMeanings": [
+      "Эндост"
+    ]
+  },
+  {
+    "latin": "substantia compacta",
+    "ru": "Компактное вещество",
+    "providedMeanings": [
+      "Компактное вещество"
+    ]
+  },
+  {
+    "latin": "substantia spongiosa",
+    "ru": "Губчатое вещество",
+    "providedMeanings": [
+      "Губчатое вещество"
+    ]
+  },
+  {
+    "latin": "cavitas medullaris",
+    "ru": "Костномозговая полость",
+    "providedMeanings": [
+      "Костномозговая полость"
+    ]
+  },
+  {
+    "latin": "medulla ossium",
+    "ru": "Костный мозг",
+    "providedMeanings": [
+      "Костный мозг"
+    ]
+  },
+  {
+    "latin": "medulla ossium rubra",
+    "ru": "Красный костный мозг",
+    "providedMeanings": [
+      "Красный костный мозг"
+    ]
+  },
+  {
+    "latin": "medulla ossium flava",
+    "ru": "Жёлтый костный мозг",
+    "providedMeanings": [
+      "Жёлтый костный мозг"
+    ]
+  },
+  {
+    "latin": "lamella ossea",
+    "ru": "Костная пластинка",
+    "providedMeanings": [
+      "Костная пластинка"
+    ]
+  },
+  {
+    "latin": "osteonum",
+    "ru": "Остеон",
+    "providedMeanings": [
+      "Остеон"
+    ]
+  },
+  {
+    "latin": "canalis centralis osteoni",
+    "ru": "Центральный канал остеона",
+    "providedMeanings": [
+      "Центральный канал остеона"
+    ]
+  },
+  {
+    "latin": "canales perforantes",
+    "ru": "Прободающие каналы",
+    "providedMeanings": [
+      "Прободающие каналы"
+    ]
+  },
+  {
+    "latin": "trabecula ossea",
+    "ru": "Костная трабекула",
+    "providedMeanings": [
+      "Костная трабекула"
+    ]
+  },
+  {
+    "latin": "matrix ossea",
+    "ru": "Костный матрикс",
+    "providedMeanings": [
+      "Костный матрикс"
+    ]
+  },
+  {
+    "latin": "osteoblastus",
+    "ru": "Остеобласт",
+    "providedMeanings": [
+      "Остеобласт"
+    ]
+  },
+  {
+    "latin": "osteocytus",
+    "ru": "Остеоцит",
+    "providedMeanings": [
+      "Остеоцит"
+    ]
+  },
+  {
+    "latin": "osteoclastus",
+    "ru": "Остеокласт",
+    "providedMeanings": [
+      "Остеокласт"
+    ]
+  },
+  {
+    "latin": "ossificatio",
+    "ru": "Окостенение",
+    "providedMeanings": [
+      "Окостенение"
+    ]
+  },
+  {
+    "latin": "ossificatio endochondralis",
+    "ru": "Эндохондральное окостенение",
+    "providedMeanings": [
+      "Эндохондральное окостенение"
+    ]
+  },
+  {
+    "latin": "ossificatio intramembranacea",
+    "ru": "Внутримембранное окостенение",
+    "providedMeanings": [
+      "Внутримембранное окостенение"
+    ]
+  },
+  {
+    "latin": "sutura",
+    "ru": "Шов",
+    "providedMeanings": [
+      "Шов"
+    ]
+  },
+  {
+    "latin": "synchondrosis",
+    "ru": "Синхондроз",
+    "providedMeanings": [
+      "Синхондроз"
+    ]
+  },
+  {
+    "latin": "syndesmosis",
+    "ru": "Синдесмоз",
+    "providedMeanings": [
+      "Синдесмоз"
+    ]
+  },
+  {
+    "latin": "synostosis",
+    "ru": "Синостоз",
+    "providedMeanings": [
+      "Синостоз"
+    ]
+  },
+  {
+    "latin": "articulatio fibrosa",
+    "ru": "Фиброзное соединение",
+    "providedMeanings": [
+      "Фиброзное соединение"
+    ]
+  },
+  {
+    "latin": "articulatio cartilaginea",
+    "ru": "Хрящевое соединение",
+    "providedMeanings": [
+      "Хрящевое соединение"
+    ]
+  },
+  {
+    "latin": "articulatio synovialis",
+    "ru": "Синовиальный сустав",
+    "providedMeanings": [
+      "Синовиальный сустав"
+    ]
+  },
+  {
+    "latin": "capsula articularis",
+    "ru": "Суставная капсула",
+    "providedMeanings": [
+      "Суставная капсула"
+    ]
+  },
+  {
+    "latin": "membrana fibrosa",
+    "ru": "Фиброзная мембрана",
+    "providedMeanings": [
+      "Фиброзная мембрана"
+    ]
+  },
+  {
+    "latin": "membrana synovialis",
+    "ru": "Синовиальная мембрана",
+    "providedMeanings": [
+      "Синовиальная мембрана"
+    ]
+  },
+  {
+    "latin": "cavitas articularis",
+    "ru": "Суставная полость",
+    "providedMeanings": [
+      "Суставная полость"
+    ]
+  },
+  {
+    "latin": "liquor synovialis",
+    "ru": "Синовиальная жидкость",
+    "providedMeanings": [
+      "Синовиальная жидкость"
+    ]
+  },
+  {
+    "latin": "ligamentum articulare",
+    "ru": "Суставная связка",
+    "providedMeanings": [
+      "Суставная связка"
+    ]
+  },
+  {
+    "latin": "discus articularis",
+    "ru": "Суставной диск",
+    "providedMeanings": [
+      "Суставной диск"
+    ]
+  },
+  {
+    "latin": "meniscus articularis",
+    "ru": "Суставной мениск",
+    "providedMeanings": [
+      "Суставной мениск"
+    ]
+  },
+  {
+    "latin": "labrum articulare",
+    "ru": "Суставная губа",
+    "providedMeanings": [
+      "Суставная губа"
+    ]
+  },
+  {
+    "latin": "bursa synovialis",
+    "ru": "Синовиальная сумка",
+    "providedMeanings": [
+      "Синовиальная сумка"
+    ]
+  },
+  {
+    "latin": "vagina synovialis tendinis",
+    "ru": "Синовиальное влагалище сухожилия",
+    "providedMeanings": [
+      "Синовиальное влагалище сухожилия"
+    ]
+  },
+  {
+    "latin": "flexio",
+    "ru": "Сгибание",
+    "providedMeanings": [
+      "Сгибание"
+    ]
+  },
+  {
+    "latin": "extensio",
+    "ru": "Разгибание",
+    "providedMeanings": [
+      "Разгибание"
+    ]
+  },
+  {
+    "latin": "abductio",
+    "ru": "Отведение",
+    "providedMeanings": [
+      "Отведение"
+    ]
+  },
+  {
+    "latin": "adductio",
+    "ru": "Приведение",
+    "providedMeanings": [
+      "Приведение"
+    ]
+  },
+  {
+    "latin": "rotatio",
+    "ru": "Вращение",
+    "providedMeanings": [
+      "Вращение"
+    ]
+  },
+  {
+    "latin": "circumductio",
+    "ru": "Круговое движение",
+    "providedMeanings": [
+      "Круговое движение"
+    ]
+  },
+  {
+    "latin": "pronatio",
+    "ru": "Пронация",
+    "providedMeanings": [
+      "Пронация"
+    ]
+  },
+  {
+    "latin": "supinatio",
+    "ru": "Супинация",
+    "providedMeanings": [
+      "Супинация"
+    ]
+  },
+  {
+    "latin": "elevatio",
+    "ru": "Поднимание",
+    "providedMeanings": [
+      "Поднимание"
+    ]
+  },
+  {
+    "latin": "depressio",
+    "ru": "Опускание",
+    "providedMeanings": [
+      "Опускание"
+    ]
+  },
+  {
+    "latin": "protractio",
+    "ru": "Выдвижение вперёд",
+    "providedMeanings": [
+      "Выдвижение вперёд"
+    ]
+  },
+  {
+    "latin": "retractio",
+    "ru": "Отведение назад",
+    "providedMeanings": [
+      "Отведение назад"
+    ]
+  },
+  {
+    "latin": "oppositio",
+    "ru": "Противопоставление",
+    "providedMeanings": [
+      "Противопоставление"
+    ]
+  },
+  {
+    "latin": "repositio",
+    "ru": "Возвращение в исходное положение",
+    "providedMeanings": [
+      "Возвращение в исходное положение"
+    ]
+  },
+  {
+    "latin": "dorsiflexio",
+    "ru": "Тыльное сгибание",
+    "providedMeanings": [
+      "Тыльное сгибание"
+    ]
+  },
+  {
+    "latin": "plantarflexio",
+    "ru": "Подошвенное сгибание",
+    "providedMeanings": [
+      "Подошвенное сгибание"
+    ]
+  },
+  {
+    "latin": "inversio",
+    "ru": "Поворот подошвы внутрь",
+    "providedMeanings": [
+      "Поворот подошвы внутрь"
+    ]
+  },
+  {
+    "latin": "eversio",
+    "ru": "Поворот подошвы наружу",
+    "providedMeanings": [
+      "Поворот подошвы наружу"
+    ]
+  },
+  {
+    "latin": "circumferentia",
+    "ru": "Окружность",
+    "providedMeanings": [
+      "Окружность"
+    ]
+  },
+  {
+    "latin": "diameter",
+    "ru": "Диаметр",
+    "providedMeanings": [
+      "Диаметр"
+    ]
+  },
+  {
+    "latin": "axis",
+    "ru": "Ось; Осевой позвонок",
+    "providedMeanings": [
+      "Ось",
+      "Осевой позвонок"
+    ]
+  },
+  {
+    "latin": "planum sagittale",
+    "ru": "Сагиттальная плоскость",
+    "providedMeanings": [
+      "Сагиттальная плоскость"
+    ]
+  },
+  {
+    "latin": "planum frontale",
+    "ru": "Фронтальная плоскость",
+    "providedMeanings": [
+      "Фронтальная плоскость"
+    ]
+  },
+  {
+    "latin": "planum transversum",
+    "ru": "Поперечная плоскость",
+    "providedMeanings": [
+      "Поперечная плоскость"
+    ]
+  },
+  {
+    "latin": "axis longitudinalis",
+    "ru": "Продольная ось",
+    "providedMeanings": [
+      "Продольная ось"
+    ]
+  },
+  {
+    "latin": "axis transversalis",
+    "ru": "Поперечная ось",
+    "providedMeanings": [
+      "Поперечная ось"
+    ]
+  },
+  {
+    "latin": "axis sagittalis",
+    "ru": "Сагиттальная ось",
+    "providedMeanings": [
+      "Сагиттальная ось"
+    ]
+  },
+  {
+    "latin": "foramen nutricium",
+    "ru": "Питательное отверстие",
+    "providedMeanings": [
+      "Питательное отверстие"
+    ]
+  },
+  {
+    "latin": "arteria nutricia",
+    "ru": "Питательная артерия",
+    "providedMeanings": [
+      "Питательная артерия"
+    ]
+  },
+  {
+    "latin": "vena nutricia",
+    "ru": "Питательная вена",
+    "providedMeanings": [
+      "Питательная вена"
+    ]
+  },
+  {
+    "latin": "fractura ossis",
+    "ru": "Перелом кости",
+    "providedMeanings": [
+      "Перелом кости"
+    ]
+  },
+  {
+    "latin": "fractura aperta",
+    "ru": "Открытый перелом",
+    "providedMeanings": [
+      "Открытый перелом"
+    ]
+  },
+  {
+    "latin": "fractura clausa",
+    "ru": "Закрытый перелом",
+    "providedMeanings": [
+      "Закрытый перелом"
+    ]
+  },
+  {
+    "latin": "callus osseus",
+    "ru": "Костная мозоль",
+    "providedMeanings": [
+      "Костная мозоль"
+    ]
+  },
+  {
+    "latin": "osteoporosis",
+    "ru": "Остеопороз",
+    "providedMeanings": [
+      "Остеопороз"
+    ]
+  },
+  {
+    "latin": "osteomalacia",
+    "ru": "Остеомаляция",
+    "providedMeanings": [
+      "Остеомаляция"
+    ]
+  },
+  {
+    "latin": "osteomyelitis",
+    "ru": "Остеомиелит",
+    "providedMeanings": [
+      "Остеомиелит"
+    ]
+  },
+  {
+    "latin": "osteonecrosis",
+    "ru": "Остеонекроз",
+    "providedMeanings": [
+      "Остеонекроз"
+    ]
+  },
+  {
+    "latin": "deformatio ossea",
+    "ru": "Костная деформация",
+    "providedMeanings": [
+      "Костная деформация"
+    ]
+  },
+  {
+    "latin": "curvatura columnae vertebralis",
+    "ru": "Искривление позвоночника",
+    "providedMeanings": [
+      "Искривление позвоночника"
+    ]
+  },
+  {
+    "latin": "scoliosis",
+    "ru": "Сколиоз",
+    "providedMeanings": [
+      "Сколиоз"
+    ]
+  },
+  {
+    "latin": "kyphosis",
+    "ru": "Кифоз",
+    "providedMeanings": [
+      "Кифоз"
+    ]
+  },
+  {
+    "latin": "lordosis",
+    "ru": "Лордоз",
+    "providedMeanings": [
+      "Лордоз"
+    ]
+  },
+  {
+    "latin": "osteogenesis",
+    "ru": "Костеобразование",
+    "providedMeanings": [
+      "Костеобразование"
+    ]
+  },
+  {
+    "latin": "remodellatio ossea",
+    "ru": "Костное ремоделирование",
+    "providedMeanings": [
+      "Костное ремоделирование"
+    ]
+  },
+  {
+    "latin": "cranium",
+    "ru": "Череп",
+    "providedMeanings": [
+      "Череп"
+    ]
+  },
+  {
+    "latin": "neurocranium",
+    "ru": "Мозговой череп",
+    "providedMeanings": [
+      "Мозговой череп"
+    ]
+  },
+  {
+    "latin": "viscerocranium",
+    "ru": "Лицевой череп",
+    "providedMeanings": [
+      "Лицевой череп"
+    ]
+  },
+  {
+    "latin": "calvaria",
+    "ru": "Свод черепа",
+    "providedMeanings": [
+      "Свод черепа"
+    ]
+  },
+  {
+    "latin": "basis cranii",
+    "ru": "Основание черепа",
+    "providedMeanings": [
+      "Основание черепа"
+    ]
+  },
+  {
+    "latin": "basis cranii externa",
+    "ru": "Наружное основание черепа",
+    "providedMeanings": [
+      "Наружное основание черепа"
+    ]
+  },
+  {
+    "latin": "basis cranii interna",
+    "ru": "Внутреннее основание черепа",
+    "providedMeanings": [
+      "Внутреннее основание черепа"
+    ]
+  },
+  {
+    "latin": "os frontale",
+    "ru": "Лобная кость",
+    "providedMeanings": [
+      "Лобная кость"
+    ]
+  },
+  {
+    "latin": "squama frontalis",
+    "ru": "Чешуя лобной кости",
+    "providedMeanings": [
+      "Чешуя лобной кости"
+    ]
+  },
+  {
+    "latin": "pars orbitalis ossis frontalis",
+    "ru": "Глазничная часть лобной кости",
+    "providedMeanings": [
+      "Глазничная часть лобной кости"
+    ]
+  },
+  {
+    "latin": "pars nasalis ossis frontalis",
+    "ru": "Носовая часть лобной кости",
+    "providedMeanings": [
+      "Носовая часть лобной кости"
+    ]
+  },
+  {
+    "latin": "sinus frontalis",
+    "ru": "Лобная пазуха",
+    "providedMeanings": [
+      "Лобная пазуха"
+    ]
+  },
+  {
+    "latin": "os parietale",
+    "ru": "Теменная кость",
+    "providedMeanings": [
+      "Теменная кость"
+    ]
+  },
+  {
+    "latin": "os temporale",
+    "ru": "Височная кость",
+    "providedMeanings": [
+      "Височная кость"
+    ]
+  },
+  {
+    "latin": "squama temporalis",
+    "ru": "Чешуя височной кости",
+    "providedMeanings": [
+      "Чешуя височной кости"
+    ]
+  },
+  {
+    "latin": "pars petrosa ossis temporalis",
+    "ru": "Каменистая часть височной кости",
+    "providedMeanings": [
+      "Каменистая часть височной кости"
+    ]
+  },
+  {
+    "latin": "pars tympanica ossis temporalis",
+    "ru": "Барабанная часть височной кости",
+    "providedMeanings": [
+      "Барабанная часть височной кости"
+    ]
+  },
+  {
+    "latin": "pars mastoidea ossis temporalis",
+    "ru": "Сосцевидная часть височной кости",
+    "providedMeanings": [
+      "Сосцевидная часть височной кости"
+    ]
+  },
+  {
+    "latin": "processus mastoideus",
+    "ru": "Сосцевидный отросток",
+    "providedMeanings": [
+      "Сосцевидный отросток"
+    ]
+  },
+  {
+    "latin": "processus styloideus",
+    "ru": "Шиловидный отросток",
+    "providedMeanings": [
+      "Шиловидный отросток"
+    ]
+  },
+  {
+    "latin": "processus zygomaticus",
+    "ru": "Скуловой отросток",
+    "providedMeanings": [
+      "Скуловой отросток"
+    ]
+  },
+  {
+    "latin": "fossa mandibularis",
+    "ru": "Нижнечелюстная ямка",
+    "providedMeanings": [
+      "Нижнечелюстная ямка"
+    ]
+  },
+  {
+    "latin": "meatus acusticus externus",
+    "ru": "Наружный слуховой проход",
+    "providedMeanings": [
+      "Наружный слуховой проход"
+    ]
+  },
+  {
+    "latin": "meatus acusticus internus",
+    "ru": "Внутренний слуховой проход",
+    "providedMeanings": [
+      "Внутренний слуховой проход"
+    ]
+  },
+  {
+    "latin": "foramen stylomastoideum",
+    "ru": "Шилососцевидное отверстие",
+    "providedMeanings": [
+      "Шилососцевидное отверстие"
+    ]
+  },
+  {
+    "latin": "os occipitale",
+    "ru": "Затылочная кость",
+    "providedMeanings": [
+      "Затылочная кость"
+    ]
+  },
+  {
+    "latin": "squama occipitalis",
+    "ru": "Чешуя затылочной кости",
+    "providedMeanings": [
+      "Чешуя затылочной кости"
+    ]
+  },
+  {
+    "latin": "pars basilaris ossis occipitalis",
+    "ru": "Базилярная часть затылочной кости",
+    "providedMeanings": [
+      "Базилярная часть затылочной кости"
+    ]
+  },
+  {
+    "latin": "condylus occipitalis",
+    "ru": "Затылочный мыщелок",
+    "providedMeanings": [
+      "Затылочный мыщелок"
+    ]
+  },
+  {
+    "latin": "foramen magnum",
+    "ru": "Большое затылочное отверстие",
+    "providedMeanings": [
+      "Большое затылочное отверстие"
+    ]
+  },
+  {
+    "latin": "clivus",
+    "ru": "Скат",
+    "providedMeanings": [
+      "Скат"
+    ]
+  },
+  {
+    "latin": "protuberantia occipitalis externa",
+    "ru": "Наружный затылочный выступ",
+    "providedMeanings": [
+      "Наружный затылочный выступ"
+    ]
+  },
+  {
+    "latin": "protuberantia occipitalis interna",
+    "ru": "Внутренний затылочный выступ",
+    "providedMeanings": [
+      "Внутренний затылочный выступ"
+    ]
+  },
+  {
+    "latin": "linea nuchalis superior",
+    "ru": "Верхняя выйная линия",
+    "providedMeanings": [
+      "Верхняя выйная линия"
+    ]
+  },
+  {
+    "latin": "linea nuchalis inferior",
+    "ru": "Нижняя выйная линия",
+    "providedMeanings": [
+      "Нижняя выйная линия"
+    ]
+  },
+  {
+    "latin": "os sphenoidale",
+    "ru": "Клиновидная кость",
+    "providedMeanings": [
+      "Клиновидная кость"
+    ]
+  },
+  {
+    "latin": "corpus ossis sphenoidalis",
+    "ru": "Тело клиновидной кости",
+    "providedMeanings": [
+      "Тело клиновидной кости"
+    ]
+  },
+  {
+    "latin": "ala minor ossis sphenoidalis",
+    "ru": "Малое крыло клиновидной кости",
+    "providedMeanings": [
+      "Малое крыло клиновидной кости"
+    ]
+  },
+  {
+    "latin": "ala major ossis sphenoidalis",
+    "ru": "Большое крыло клиновидной кости",
+    "providedMeanings": [
+      "Большое крыло клиновидной кости"
+    ]
+  },
+  {
+    "latin": "processus pterygoideus",
+    "ru": "Крыловидный отросток",
+    "providedMeanings": [
+      "Крыловидный отросток"
+    ]
+  },
+  {
+    "latin": "sella turcica",
+    "ru": "Турецкое седло",
+    "providedMeanings": [
+      "Турецкое седло"
+    ]
+  },
+  {
+    "latin": "fossa hypophysialis",
+    "ru": "Гипофизарная ямка",
+    "providedMeanings": [
+      "Гипофизарная ямка"
+    ]
+  },
+  {
+    "latin": "sinus sphenoidalis",
+    "ru": "Клиновидная пазуха",
+    "providedMeanings": [
+      "Клиновидная пазуха"
+    ]
+  },
+  {
+    "latin": "canalis opticus",
+    "ru": "Зрительный канал",
+    "providedMeanings": [
+      "Зрительный канал"
+    ]
+  },
+  {
+    "latin": "fissura orbitalis superior",
+    "ru": "Верхняя глазничная щель",
+    "providedMeanings": [
+      "Верхняя глазничная щель"
+    ]
+  },
+  {
+    "latin": "foramen rotundum",
+    "ru": "Круглое отверстие",
+    "providedMeanings": [
+      "Круглое отверстие"
+    ]
+  },
+  {
+    "latin": "foramen ovale",
+    "ru": "Овальное отверстие",
+    "providedMeanings": [
+      "Овальное отверстие"
+    ]
+  },
+  {
+    "latin": "foramen spinosum",
+    "ru": "Остистое отверстие",
+    "providedMeanings": [
+      "Остистое отверстие"
+    ]
+  },
+  {
+    "latin": "os ethmoidale",
+    "ru": "Решётчатая кость",
+    "providedMeanings": [
+      "Решётчатая кость"
+    ]
+  },
+  {
+    "latin": "lamina cribrosa",
+    "ru": "Решётчатая пластинка",
+    "providedMeanings": [
+      "Решётчатая пластинка"
+    ]
+  },
+  {
+    "latin": "crista galli",
+    "ru": "Петушиный гребень",
+    "providedMeanings": [
+      "Петушиный гребень"
+    ]
+  },
+  {
+    "latin": "lamina perpendicularis ossis ethmoidalis",
+    "ru": "Перпендикулярная пластинка решётчатой кости",
+    "providedMeanings": [
+      "Перпендикулярная пластинка решётчатой кости"
+    ]
+  },
+  {
+    "latin": "labyrinthus ethmoidalis",
+    "ru": "Решётчатый лабиринт",
+    "providedMeanings": [
+      "Решётчатый лабиринт"
+    ]
+  },
+  {
+    "latin": "cellulae ethmoidales",
+    "ru": "Решётчатые ячейки",
+    "providedMeanings": [
+      "Решётчатые ячейки"
+    ]
+  },
+  {
+    "latin": "concha nasalis superior",
+    "ru": "Верхняя носовая раковина",
+    "providedMeanings": [
+      "Верхняя носовая раковина"
+    ]
+  },
+  {
+    "latin": "concha nasalis media",
+    "ru": "Средняя носовая раковина",
+    "providedMeanings": [
+      "Средняя носовая раковина"
+    ]
+  },
+  {
+    "latin": "os nasale",
+    "ru": "Носовая кость",
+    "providedMeanings": [
+      "Носовая кость"
+    ]
+  },
+  {
+    "latin": "os lacrimale",
+    "ru": "Слёзная кость",
+    "providedMeanings": [
+      "Слёзная кость"
+    ]
+  },
+  {
+    "latin": "os zygomaticum",
+    "ru": "Скуловая кость",
+    "providedMeanings": [
+      "Скуловая кость"
+    ]
+  },
+  {
+    "latin": "maxilla",
+    "ru": "Верхняя челюсть",
+    "providedMeanings": [
+      "Верхняя челюсть"
+    ]
+  },
+  {
+    "latin": "corpus maxillae",
+    "ru": "Тело верхней челюсти",
+    "providedMeanings": [
+      "Тело верхней челюсти"
+    ]
+  },
+  {
+    "latin": "processus frontalis maxillae",
+    "ru": "Лобный отросток верхней челюсти",
+    "providedMeanings": [
+      "Лобный отросток верхней челюсти"
+    ]
+  },
+  {
+    "latin": "processus zygomaticus maxillae",
+    "ru": "Скуловой отросток верхней челюсти",
+    "providedMeanings": [
+      "Скуловой отросток верхней челюсти"
+    ]
+  },
+  {
+    "latin": "processus alveolaris maxillae",
+    "ru": "Альвеолярный отросток верхней челюсти",
+    "providedMeanings": [
+      "Альвеолярный отросток верхней челюсти"
+    ]
+  },
+  {
+    "latin": "processus palatinus maxillae",
+    "ru": "Нёбный отросток верхней челюсти",
+    "providedMeanings": [
+      "Нёбный отросток верхней челюсти"
+    ]
+  },
+  {
+    "latin": "sinus maxillaris",
+    "ru": "Верхнечелюстная пазуха",
+    "providedMeanings": [
+      "Верхнечелюстная пазуха"
+    ]
+  },
+  {
+    "latin": "os palatinum",
+    "ru": "Нёбная кость",
+    "providedMeanings": [
+      "Нёбная кость"
+    ]
+  },
+  {
+    "latin": "lamina horizontalis ossis palatini",
+    "ru": "Горизонтальная пластинка нёбной кости",
+    "providedMeanings": [
+      "Горизонтальная пластинка нёбной кости"
+    ]
+  },
+  {
+    "latin": "lamina perpendicularis ossis palatini",
+    "ru": "Перпендикулярная пластинка нёбной кости",
+    "providedMeanings": [
+      "Перпендикулярная пластинка нёбной кости"
+    ]
+  },
+  {
+    "latin": "vomer",
+    "ru": "Сошник",
+    "providedMeanings": [
+      "Сошник"
+    ]
+  },
+  {
+    "latin": "mandibula",
+    "ru": "Нижняя челюсть",
+    "providedMeanings": [
+      "Нижняя челюсть"
+    ]
+  },
+  {
+    "latin": "corpus mandibulae",
+    "ru": "Тело нижней челюсти",
+    "providedMeanings": [
+      "Тело нижней челюсти"
+    ]
+  },
+  {
+    "latin": "ramus mandibulae",
+    "ru": "Ветвь нижней челюсти",
+    "providedMeanings": [
+      "Ветвь нижней челюсти"
+    ]
+  },
+  {
+    "latin": "angulus mandibulae",
+    "ru": "Угол нижней челюсти",
+    "providedMeanings": [
+      "Угол нижней челюсти"
+    ]
+  },
+  {
+    "latin": "processus condylaris mandibulae",
+    "ru": "Мыщелковый отросток нижней челюсти",
+    "providedMeanings": [
+      "Мыщелковый отросток нижней челюсти"
+    ]
+  },
+  {
+    "latin": "caput mandibulae",
+    "ru": "Головка нижней челюсти",
+    "providedMeanings": [
+      "Головка нижней челюсти"
+    ]
+  },
+  {
+    "latin": "processus coronoideus mandibulae",
+    "ru": "Венечный отросток нижней челюсти",
+    "providedMeanings": [
+      "Венечный отросток нижней челюсти"
+    ]
+  },
+  {
+    "latin": "incisura mandibulae",
+    "ru": "Вырезка нижней челюсти",
+    "providedMeanings": [
+      "Вырезка нижней челюсти"
+    ]
+  },
+  {
+    "latin": "foramen mandibulae",
+    "ru": "Отверстие нижней челюсти",
+    "providedMeanings": [
+      "Отверстие нижней челюсти"
+    ]
+  },
+  {
+    "latin": "foramen mentale",
+    "ru": "Подбородочное отверстие",
+    "providedMeanings": [
+      "Подбородочное отверстие"
+    ]
+  },
+  {
+    "latin": "protuberantia mentalis",
+    "ru": "Подбородочный выступ",
+    "providedMeanings": [
+      "Подбородочный выступ"
+    ]
+  },
+  {
+    "latin": "spina mentalis",
+    "ru": "Подбородочная ость",
+    "providedMeanings": [
+      "Подбородочная ость"
+    ]
+  },
+  {
+    "latin": "linea mylohyoidea",
+    "ru": "Челюстно-подъязычная линия",
+    "providedMeanings": [
+      "Челюстно-подъязычная линия"
+    ]
+  },
+  {
+    "latin": "os hyoideum",
+    "ru": "Подъязычная кость",
+    "providedMeanings": [
+      "Подъязычная кость"
+    ]
+  },
+  {
+    "latin": "corpus ossis hyoidei",
+    "ru": "Тело подъязычной кости",
+    "providedMeanings": [
+      "Тело подъязычной кости"
+    ]
+  },
+  {
+    "latin": "cornu majus ossis hyoidei",
+    "ru": "Большой рог подъязычной кости",
+    "providedMeanings": [
+      "Большой рог подъязычной кости"
+    ]
+  },
+  {
+    "latin": "cornu minus ossis hyoidei",
+    "ru": "Малый рог подъязычной кости",
+    "providedMeanings": [
+      "Малый рог подъязычной кости"
+    ]
+  },
+  {
+    "latin": "sutura coronalis",
+    "ru": "Венечный шов",
+    "providedMeanings": [
+      "Венечный шов"
+    ]
+  },
+  {
+    "latin": "sutura sagittalis",
+    "ru": "Стреловидный шов",
+    "providedMeanings": [
+      "Стреловидный шов"
+    ]
+  },
+  {
+    "latin": "sutura lambdoidea",
+    "ru": "Лямбдовидный шов",
+    "providedMeanings": [
+      "Лямбдовидный шов"
+    ]
+  },
+  {
+    "latin": "sutura squamosa",
+    "ru": "Чешуйчатый шов",
+    "providedMeanings": [
+      "Чешуйчатый шов"
+    ]
+  },
+  {
+    "latin": "fonticulus anterior",
+    "ru": "Передний родничок",
+    "providedMeanings": [
+      "Передний родничок"
+    ]
+  },
+  {
+    "latin": "fonticulus posterior",
+    "ru": "Задний родничок",
+    "providedMeanings": [
+      "Задний родничок"
+    ]
+  },
+  {
+    "latin": "fonticulus sphenoidalis",
+    "ru": "Клиновидный родничок",
+    "providedMeanings": [
+      "Клиновидный родничок"
+    ]
+  },
+  {
+    "latin": "fonticulus mastoideus",
+    "ru": "Сосцевидный родничок",
+    "providedMeanings": [
+      "Сосцевидный родничок"
+    ]
+  },
+  {
+    "latin": "orbita",
+    "ru": "Глазница",
+    "providedMeanings": [
+      "Глазница"
+    ]
+  },
+  {
+    "latin": "cavitas nasi",
+    "ru": "Полость носа",
+    "providedMeanings": [
+      "Полость носа"
+    ]
+  },
+  {
+    "latin": "septum nasi",
+    "ru": "Перегородка носа",
+    "providedMeanings": [
+      "Перегородка носа"
+    ]
+  },
+  {
+    "latin": "choanae",
+    "ru": "Хоаны",
+    "providedMeanings": [
+      "Хоаны"
+    ]
+  },
+  {
+    "latin": "arcus zygomaticus",
+    "ru": "Скуловая дуга",
+    "providedMeanings": [
+      "Скуловая дуга"
+    ]
+  },
+  {
+    "latin": "columna vertebralis",
+    "ru": "Позвоночный столб",
+    "providedMeanings": [
+      "Позвоночный столб"
+    ]
+  },
+  {
+    "latin": "vertebra",
+    "ru": "Позвонок",
+    "providedMeanings": [
+      "Позвонок"
+    ]
+  },
+  {
+    "latin": "vertebrae cervicales",
+    "ru": "Шейные позвонки",
+    "providedMeanings": [
+      "Шейные позвонки"
+    ]
+  },
+  {
+    "latin": "vertebrae thoracicae",
+    "ru": "Грудные позвонки",
+    "providedMeanings": [
+      "Грудные позвонки"
+    ]
+  },
+  {
+    "latin": "vertebrae lumbales",
+    "ru": "Поясничные позвонки",
+    "providedMeanings": [
+      "Поясничные позвонки"
+    ]
+  },
+  {
+    "latin": "os sacrum",
+    "ru": "Крестец",
+    "providedMeanings": [
+      "Крестец"
+    ]
+  },
+  {
+    "latin": "os coccygis",
+    "ru": "Копчик",
+    "providedMeanings": [
+      "Копчик"
+    ]
+  },
+  {
+    "latin": "atlas",
+    "ru": "Атлант",
+    "providedMeanings": [
+      "Атлант"
+    ]
+  },
+  {
+    "latin": "vertebra prominens",
+    "ru": "Выступающий позвонок",
+    "providedMeanings": [
+      "Выступающий позвонок"
+    ]
+  },
+  {
+    "latin": "corpus vertebrae",
+    "ru": "Тело позвонка",
+    "providedMeanings": [
+      "Тело позвонка"
+    ]
+  },
+  {
+    "latin": "arcus vertebrae",
+    "ru": "Дуга позвонка",
+    "providedMeanings": [
+      "Дуга позвонка"
+    ]
+  },
+  {
+    "latin": "foramen vertebrale",
+    "ru": "Позвоночное отверстие",
+    "providedMeanings": [
+      "Позвоночное отверстие"
+    ]
+  },
+  {
+    "latin": "canalis vertebralis",
+    "ru": "Позвоночный канал",
+    "providedMeanings": [
+      "Позвоночный канал"
+    ]
+  },
+  {
+    "latin": "processus spinosus",
+    "ru": "Остистый отросток",
+    "providedMeanings": [
+      "Остистый отросток"
+    ]
+  },
+  {
+    "latin": "processus transversus",
+    "ru": "Поперечный отросток",
+    "providedMeanings": [
+      "Поперечный отросток"
+    ]
+  },
+  {
+    "latin": "processus articularis superior",
+    "ru": "Верхний суставной отросток",
+    "providedMeanings": [
+      "Верхний суставной отросток"
+    ]
+  },
+  {
+    "latin": "processus articularis inferior",
+    "ru": "Нижний суставной отросток",
+    "providedMeanings": [
+      "Нижний суставной отросток"
+    ]
+  },
+  {
+    "latin": "facies articularis superior",
+    "ru": "Верхняя суставная поверхность",
+    "providedMeanings": [
+      "Верхняя суставная поверхность"
+    ]
+  },
+  {
+    "latin": "facies articularis inferior",
+    "ru": "Нижняя суставная поверхность",
+    "providedMeanings": [
+      "Нижняя суставная поверхность"
+    ]
+  },
+  {
+    "latin": "incisura vertebralis superior",
+    "ru": "Верхняя позвоночная вырезка",
+    "providedMeanings": [
+      "Верхняя позвоночная вырезка"
+    ]
+  },
+  {
+    "latin": "incisura vertebralis inferior",
+    "ru": "Нижняя позвоночная вырезка",
+    "providedMeanings": [
+      "Нижняя позвоночная вырезка"
+    ]
+  },
+  {
+    "latin": "foramen intervertebrale",
+    "ru": "Межпозвоночное отверстие",
+    "providedMeanings": [
+      "Межпозвоночное отверстие"
+    ]
+  },
+  {
+    "latin": "pediculus arcus vertebrae",
+    "ru": "Ножка дуги позвонка",
+    "providedMeanings": [
+      "Ножка дуги позвонка"
+    ]
+  },
+  {
+    "latin": "lamina arcus vertebrae",
+    "ru": "Пластинка дуги позвонка",
+    "providedMeanings": [
+      "Пластинка дуги позвонка"
+    ]
+  },
+  {
+    "latin": "processus mamillaris",
+    "ru": "Сосцевидный отросток",
+    "providedMeanings": [
+      "Сосцевидный отросток"
+    ]
+  },
+  {
+    "latin": "processus accessorius",
+    "ru": "Добавочный отросток",
+    "providedMeanings": [
+      "Добавочный отросток"
+    ]
+  },
+  {
+    "latin": "fovea costalis superior",
+    "ru": "Верхняя рёберная ямка",
+    "providedMeanings": [
+      "Верхняя рёберная ямка"
+    ]
+  },
+  {
+    "latin": "fovea costalis inferior",
+    "ru": "Нижняя рёберная ямка",
+    "providedMeanings": [
+      "Нижняя рёберная ямка"
+    ]
+  },
+  {
+    "latin": "fovea costalis processus transversi",
+    "ru": "Рёберная ямка поперечного отростка",
+    "providedMeanings": [
+      "Рёберная ямка поперечного отростка"
+    ]
+  },
+  {
+    "latin": "foramen transversarium",
+    "ru": "Поперечное отверстие",
+    "providedMeanings": [
+      "Поперечное отверстие"
+    ]
+  },
+  {
+    "latin": "tuberculum anterius",
+    "ru": "Передний бугорок",
+    "providedMeanings": [
+      "Передний бугорок"
+    ]
+  },
+  {
+    "latin": "tuberculum posterius",
+    "ru": "Задний бугорок",
+    "providedMeanings": [
+      "Задний бугорок"
+    ]
+  },
+  {
+    "latin": "sulcus nervi spinalis",
+    "ru": "Борозда спинномозгового нерва",
+    "providedMeanings": [
+      "Борозда спинномозгового нерва"
+    ]
+  },
+  {
+    "latin": "dens axis",
+    "ru": "Зуб осевого позвонка",
+    "providedMeanings": [
+      "Зуб осевого позвонка"
+    ]
+  },
+  {
+    "latin": "facies articularis anterior dentis",
+    "ru": "Передняя суставная поверхность зуба",
+    "providedMeanings": [
+      "Передняя суставная поверхность зуба"
+    ]
+  },
+  {
+    "latin": "facies articularis posterior dentis",
+    "ru": "Задняя суставная поверхность зуба",
+    "providedMeanings": [
+      "Задняя суставная поверхность зуба"
+    ]
+  },
+  {
+    "latin": "fovea dentis",
+    "ru": "Ямка зуба",
+    "providedMeanings": [
+      "Ямка зуба"
+    ]
+  },
+  {
+    "latin": "arcus anterior atlantis",
+    "ru": "Передняя дуга атланта",
+    "providedMeanings": [
+      "Передняя дуга атланта"
+    ]
+  },
+  {
+    "latin": "arcus posterior atlantis",
+    "ru": "Задняя дуга атланта",
+    "providedMeanings": [
+      "Задняя дуга атланта"
+    ]
+  },
+  {
+    "latin": "massa lateralis atlantis",
+    "ru": "Латеральная масса атланта",
+    "providedMeanings": [
+      "Латеральная масса атланта"
+    ]
+  },
+  {
+    "latin": "fovea articularis superior atlantis",
+    "ru": "Верхняя суставная ямка атланта",
+    "providedMeanings": [
+      "Верхняя суставная ямка атланта"
+    ]
+  },
+  {
+    "latin": "fovea articularis inferior atlantis",
+    "ru": "Нижняя суставная ямка атланта",
+    "providedMeanings": [
+      "Нижняя суставная ямка атланта"
+    ]
+  },
+  {
+    "latin": "tuberculum anterius atlantis",
+    "ru": "Передний бугорок атланта",
+    "providedMeanings": [
+      "Передний бугорок атланта"
+    ]
+  },
+  {
+    "latin": "tuberculum posterius atlantis",
+    "ru": "Задний бугорок атланта",
+    "providedMeanings": [
+      "Задний бугорок атланта"
+    ]
+  },
+  {
+    "latin": "ligamentum transversum atlantis",
+    "ru": "Поперечная связка атланта",
+    "providedMeanings": [
+      "Поперечная связка атланта"
+    ]
+  },
+  {
+    "latin": "ligamenta alaria",
+    "ru": "Крыловидные связки",
+    "providedMeanings": [
+      "Крыловидные связки"
+    ]
+  },
+  {
+    "latin": "ligamentum apicis dentis",
+    "ru": "Связка верхушки зуба",
+    "providedMeanings": [
+      "Связка верхушки зуба"
+    ]
+  },
+  {
+    "latin": "membrana tectoria",
+    "ru": "Покровная мембрана",
+    "providedMeanings": [
+      "Покровная мембрана"
+    ]
+  },
+  {
+    "latin": "articulatio atlantooccipitalis",
+    "ru": "Атлантозатылочный сустав",
+    "providedMeanings": [
+      "Атлантозатылочный сустав"
+    ]
+  },
+  {
+    "latin": "articulatio atlantoaxialis mediana",
+    "ru": "Срединный атлантоосевой сустав",
+    "providedMeanings": [
+      "Срединный атлантоосевой сустав"
+    ]
+  },
+  {
+    "latin": "articulationes atlantoaxiales laterales",
+    "ru": "Латеральные атлантоосевые суставы",
+    "providedMeanings": [
+      "Латеральные атлантоосевые суставы"
+    ]
+  },
+  {
+    "latin": "articulatio intervertebralis",
+    "ru": "Межпозвоночное соединение",
+    "providedMeanings": [
+      "Межпозвоночное соединение"
+    ]
+  },
+  {
+    "latin": "discus intervertebralis",
+    "ru": "Межпозвоночный диск",
+    "providedMeanings": [
+      "Межпозвоночный диск"
+    ]
+  },
+  {
+    "latin": "anulus fibrosus",
+    "ru": "Фиброзное кольцо",
+    "providedMeanings": [
+      "Фиброзное кольцо"
+    ]
+  },
+  {
+    "latin": "nucleus pulposus",
+    "ru": "Пульпозное ядро",
+    "providedMeanings": [
+      "Пульпозное ядро"
+    ]
+  },
+  {
+    "latin": "ligamentum longitudinale anterius",
+    "ru": "Передняя продольная связка",
+    "providedMeanings": [
+      "Передняя продольная связка"
+    ]
+  },
+  {
+    "latin": "ligamentum longitudinale posterius",
+    "ru": "Задняя продольная связка",
+    "providedMeanings": [
+      "Задняя продольная связка"
+    ]
+  },
+  {
+    "latin": "ligamenta flava",
+    "ru": "Жёлтые связки",
+    "providedMeanings": [
+      "Жёлтые связки"
+    ]
+  },
+  {
+    "latin": "ligamentum interspinale",
+    "ru": "Межостистая связка",
+    "providedMeanings": [
+      "Межостистая связка"
+    ]
+  },
+  {
+    "latin": "ligamentum supraspinale",
+    "ru": "Надостистая связка",
+    "providedMeanings": [
+      "Надостистая связка"
+    ]
+  },
+  {
+    "latin": "ligamentum intertransversarium",
+    "ru": "Межпоперечная связка",
+    "providedMeanings": [
+      "Межпоперечная связка"
+    ]
+  },
+  {
+    "latin": "ligamentum nuchae",
+    "ru": "Выйная связка",
+    "providedMeanings": [
+      "Выйная связка"
+    ]
+  },
+  {
+    "latin": "curvatura cervicalis",
+    "ru": "Шейный изгиб позвоночника",
+    "providedMeanings": [
+      "Шейный изгиб позвоночника"
+    ]
+  },
+  {
+    "latin": "curvatura thoracica",
+    "ru": "Грудной изгиб позвоночника",
+    "providedMeanings": [
+      "Грудной изгиб позвоночника"
+    ]
+  },
+  {
+    "latin": "curvatura lumbalis",
+    "ru": "Поясничный изгиб позвоночника",
+    "providedMeanings": [
+      "Поясничный изгиб позвоночника"
+    ]
+  },
+  {
+    "latin": "curvatura sacralis",
+    "ru": "Крестцовый изгиб позвоночника",
+    "providedMeanings": [
+      "Крестцовый изгиб позвоночника"
+    ]
+  },
+  {
+    "latin": "lordosis cervicalis",
+    "ru": "Шейный лордоз",
+    "providedMeanings": [
+      "Шейный лордоз"
+    ]
+  },
+  {
+    "latin": "kyphosis thoracica",
+    "ru": "Грудной кифоз",
+    "providedMeanings": [
+      "Грудной кифоз"
+    ]
+  },
+  {
+    "latin": "lordosis lumbalis",
+    "ru": "Поясничный лордоз",
+    "providedMeanings": [
+      "Поясничный лордоз"
+    ]
+  },
+  {
+    "latin": "promontorium",
+    "ru": "Мыс крестца",
+    "providedMeanings": [
+      "Мыс крестца"
+    ]
+  },
+  {
+    "latin": "basis ossis sacri",
+    "ru": "Основание крестца",
+    "providedMeanings": [
+      "Основание крестца"
+    ]
+  },
+  {
+    "latin": "apex ossis sacri",
+    "ru": "Верхушка крестца",
+    "providedMeanings": [
+      "Верхушка крестца"
+    ]
+  },
+  {
+    "latin": "facies pelvica ossis sacri",
+    "ru": "Тазовая поверхность крестца",
+    "providedMeanings": [
+      "Тазовая поверхность крестца"
+    ]
+  },
+  {
+    "latin": "facies dorsalis ossis sacri",
+    "ru": "Задняя поверхность крестца",
+    "providedMeanings": [
+      "Задняя поверхность крестца"
+    ]
+  },
+  {
+    "latin": "foramina sacralia anteriora",
+    "ru": "Передние крестцовые отверстия",
+    "providedMeanings": [
+      "Передние крестцовые отверстия"
+    ]
+  },
+  {
+    "latin": "foramina sacralia posteriora",
+    "ru": "Задние крестцовые отверстия",
+    "providedMeanings": [
+      "Задние крестцовые отверстия"
+    ]
+  },
+  {
+    "latin": "canalis sacralis",
+    "ru": "Крестцовый канал",
+    "providedMeanings": [
+      "Крестцовый канал"
+    ]
+  },
+  {
+    "latin": "hiatus sacralis",
+    "ru": "Крестцовая щель",
+    "providedMeanings": [
+      "Крестцовая щель"
+    ]
+  },
+  {
+    "latin": "cornu sacrale",
+    "ru": "Крестцовый рог",
+    "providedMeanings": [
+      "Крестцовый рог"
+    ]
+  },
+  {
+    "latin": "crista sacralis mediana",
+    "ru": "Срединный крестцовый гребень",
+    "providedMeanings": [
+      "Срединный крестцовый гребень"
+    ]
+  },
+  {
+    "latin": "crista sacralis intermedia",
+    "ru": "Промежуточный крестцовый гребень",
+    "providedMeanings": [
+      "Промежуточный крестцовый гребень"
+    ]
+  },
+  {
+    "latin": "crista sacralis lateralis",
+    "ru": "Латеральный крестцовый гребень",
+    "providedMeanings": [
+      "Латеральный крестцовый гребень"
+    ]
+  },
+  {
+    "latin": "facies auricularis ossis sacri",
+    "ru": "Ушковидная поверхность крестца; Ушковидная поверхность крестцовой кости",
+    "providedMeanings": [
+      "Ушковидная поверхность крестца",
+      "Ушковидная поверхность крестцовой кости"
+    ]
+  },
+  {
+    "latin": "linea transversa ossis sacri",
+    "ru": "Поперечная линия крестца",
+    "providedMeanings": [
+      "Поперечная линия крестца"
+    ]
+  },
+  {
+    "latin": "cornu coccygeum",
+    "ru": "Копчиковый рог",
+    "providedMeanings": [
+      "Копчиковый рог"
+    ]
+  },
+  {
+    "latin": "vertebrae coccygeae",
+    "ru": "Копчиковые позвонки",
+    "providedMeanings": [
+      "Копчиковые позвонки"
+    ]
+  },
+  {
+    "latin": "articulatio sacrococcygea",
+    "ru": "Крестцово-копчиковое соединение",
+    "providedMeanings": [
+      "Крестцово-копчиковое соединение"
+    ]
+  },
+  {
+    "latin": "ligamentum sacrococcygeum anterius",
+    "ru": "Передняя крестцово-копчиковая связка",
+    "providedMeanings": [
+      "Передняя крестцово-копчиковая связка"
+    ]
+  },
+  {
+    "latin": "ligamentum sacrococcygeum posterius",
+    "ru": "Задняя крестцово-копчиковая связка",
+    "providedMeanings": [
+      "Задняя крестцово-копчиковая связка"
+    ]
+  },
+  {
+    "latin": "medulla spinalis",
+    "ru": "Спинной мозг",
+    "providedMeanings": [
+      "Спинной мозг"
+    ]
+  },
+  {
+    "latin": "meninges spinales",
+    "ru": "Оболочки спинного мозга",
+    "providedMeanings": [
+      "Оболочки спинного мозга"
+    ]
+  },
+  {
+    "latin": "dura mater spinalis",
+    "ru": "Твёрдая оболочка спинного мозга",
+    "providedMeanings": [
+      "Твёрдая оболочка спинного мозга"
+    ]
+  },
+  {
+    "latin": "arachnoidea mater spinalis",
+    "ru": "Паутинная оболочка спинного мозга",
+    "providedMeanings": [
+      "Паутинная оболочка спинного мозга"
+    ]
+  },
+  {
+    "latin": "pia mater spinalis",
+    "ru": "Мягкая оболочка спинного мозга",
+    "providedMeanings": [
+      "Мягкая оболочка спинного мозга"
+    ]
+  },
+  {
+    "latin": "radix anterior nervi spinalis",
+    "ru": "Передний корешок спинномозгового нерва",
+    "providedMeanings": [
+      "Передний корешок спинномозгового нерва"
+    ]
+  },
+  {
+    "latin": "radix posterior nervi spinalis",
+    "ru": "Задний корешок спинномозгового нерва",
+    "providedMeanings": [
+      "Задний корешок спинномозгового нерва"
+    ]
+  },
+  {
+    "latin": "ganglion spinale",
+    "ru": "Спинномозговой узел",
+    "providedMeanings": [
+      "Спинномозговой узел"
+    ]
+  },
+  {
+    "latin": "nervus spinalis",
+    "ru": "Спинномозговой нерв",
+    "providedMeanings": [
+      "Спинномозговой нерв"
+    ]
+  },
+  {
+    "latin": "cauda equina",
+    "ru": "Конский хвост",
+    "providedMeanings": [
+      "Конский хвост"
+    ]
+  },
+  {
+    "latin": "cavitas thoracis",
+    "ru": "Полость грудной клетки",
+    "providedMeanings": [
+      "Полость грудной клетки"
+    ]
+  },
+  {
+    "latin": "skeleton thoracis",
+    "ru": "Скелет грудной клетки",
+    "providedMeanings": [
+      "Скелет грудной клетки"
+    ]
+  },
+  {
+    "latin": "sternum",
+    "ru": "Грудина",
+    "providedMeanings": [
+      "Грудина"
+    ]
+  },
+  {
+    "latin": "manubrium sterni",
+    "ru": "Рукоятка грудины",
+    "providedMeanings": [
+      "Рукоятка грудины"
+    ]
+  },
+  {
+    "latin": "corpus sterni",
+    "ru": "Тело грудины",
+    "providedMeanings": [
+      "Тело грудины"
+    ]
+  },
+  {
+    "latin": "processus xiphoideus",
+    "ru": "Мечевидный отросток",
+    "providedMeanings": [
+      "Мечевидный отросток"
+    ]
+  },
+  {
+    "latin": "angulus sterni",
+    "ru": "Угол грудины",
+    "providedMeanings": [
+      "Угол грудины"
+    ]
+  },
+  {
+    "latin": "incisura jugularis",
+    "ru": "Яремная вырезка",
+    "providedMeanings": [
+      "Яремная вырезка"
+    ]
+  },
+  {
+    "latin": "incisura clavicularis",
+    "ru": "Ключичная вырезка",
+    "providedMeanings": [
+      "Ключичная вырезка"
+    ]
+  },
+  {
+    "latin": "incisurae costales",
+    "ru": "Рёберные вырезки",
+    "providedMeanings": [
+      "Рёберные вырезки"
+    ]
+  },
+  {
+    "latin": "costa",
+    "ru": "Ребро",
+    "providedMeanings": [
+      "Ребро"
+    ]
+  },
+  {
+    "latin": "costae verae",
+    "ru": "Истинные рёбра",
+    "providedMeanings": [
+      "Истинные рёбра"
+    ]
+  },
+  {
+    "latin": "costae spuriae",
+    "ru": "Ложные рёбра",
+    "providedMeanings": [
+      "Ложные рёбра"
+    ]
+  },
+  {
+    "latin": "costae fluctuantes",
+    "ru": "Колеблющиеся рёбра",
+    "providedMeanings": [
+      "Колеблющиеся рёбра"
+    ]
+  },
+  {
+    "latin": "caput costae",
+    "ru": "Головка ребра",
+    "providedMeanings": [
+      "Головка ребра"
+    ]
+  },
+  {
+    "latin": "collum costae",
+    "ru": "Шейка ребра",
+    "providedMeanings": [
+      "Шейка ребра"
+    ]
+  },
+  {
+    "latin": "corpus costae",
+    "ru": "Тело ребра",
+    "providedMeanings": [
+      "Тело ребра"
+    ]
+  },
+  {
+    "latin": "tuberculum costae",
+    "ru": "Бугорок ребра",
+    "providedMeanings": [
+      "Бугорок ребра"
+    ]
+  },
+  {
+    "latin": "angulus costae",
+    "ru": "Угол ребра",
+    "providedMeanings": [
+      "Угол ребра"
+    ]
+  },
+  {
+    "latin": "sulcus costae",
+    "ru": "Борозда ребра",
+    "providedMeanings": [
+      "Борозда ребра"
+    ]
+  },
+  {
+    "latin": "crista capitis costae",
+    "ru": "Гребень головки ребра",
+    "providedMeanings": [
+      "Гребень головки ребра"
+    ]
+  },
+  {
+    "latin": "facies articularis capitis costae",
+    "ru": "Суставная поверхность головки ребра",
+    "providedMeanings": [
+      "Суставная поверхность головки ребра"
+    ]
+  },
+  {
+    "latin": "facies articularis tuberculi costae",
+    "ru": "Суставная поверхность бугорка ребра",
+    "providedMeanings": [
+      "Суставная поверхность бугорка ребра"
+    ]
+  },
+  {
+    "latin": "extremitas sternalis costae",
+    "ru": "Грудинный конец ребра",
+    "providedMeanings": [
+      "Грудинный конец ребра"
+    ]
+  },
+  {
+    "latin": "extremitas vertebralis costae",
+    "ru": "Позвоночный конец ребра",
+    "providedMeanings": [
+      "Позвоночный конец ребра"
+    ]
+  },
+  {
+    "latin": "cartilago costalis",
+    "ru": "Рёберный хрящ",
+    "providedMeanings": [
+      "Рёберный хрящ"
+    ]
+  },
+  {
+    "latin": "arcus costalis",
+    "ru": "Рёберная дуга",
+    "providedMeanings": [
+      "Рёберная дуга"
+    ]
+  },
+  {
+    "latin": "spatium intercostale",
+    "ru": "Межрёберный промежуток",
+    "providedMeanings": [
+      "Межрёберный промежуток"
+    ]
+  },
+  {
+    "latin": "musculi intercostales externi",
+    "ru": "Наружные межрёберные мышцы",
+    "providedMeanings": [
+      "Наружные межрёберные мышцы"
+    ]
+  },
+  {
+    "latin": "musculi intercostales interni",
+    "ru": "Внутренние межрёберные мышцы",
+    "providedMeanings": [
+      "Внутренние межрёберные мышцы"
+    ]
+  },
+  {
+    "latin": "musculi intercostales intimi",
+    "ru": "Самые внутренние межрёберные мышцы",
+    "providedMeanings": [
+      "Самые внутренние межрёберные мышцы"
+    ]
+  },
+  {
+    "latin": "musculus subcostalis",
+    "ru": "Подрёберная мышца",
+    "providedMeanings": [
+      "Подрёберная мышца"
+    ]
+  },
+  {
+    "latin": "musculus transversus thoracis",
+    "ru": "Поперечная мышца груди",
+    "providedMeanings": [
+      "Поперечная мышца груди"
+    ]
+  },
+  {
+    "latin": "membrana intercostalis externa",
+    "ru": "Наружная межрёберная мембрана",
+    "providedMeanings": [
+      "Наружная межрёберная мембрана"
+    ]
+  },
+  {
+    "latin": "membrana intercostalis interna",
+    "ru": "Внутренняя межрёберная мембрана",
+    "providedMeanings": [
+      "Внутренняя межрёберная мембрана"
+    ]
+  },
+  {
+    "latin": "nervus intercostalis",
+    "ru": "Межрёберный нерв",
+    "providedMeanings": [
+      "Межрёберный нерв"
+    ]
+  },
+  {
+    "latin": "arteria intercostalis posterior",
+    "ru": "Задняя межрёберная артерия",
+    "providedMeanings": [
+      "Задняя межрёберная артерия"
+    ]
+  },
+  {
+    "latin": "arteria intercostalis anterior",
+    "ru": "Передняя межрёберная артерия",
+    "providedMeanings": [
+      "Передняя межрёберная артерия"
+    ]
+  },
+  {
+    "latin": "vena intercostalis",
+    "ru": "Межрёберная вена",
+    "providedMeanings": [
+      "Межрёберная вена"
+    ]
+  },
+  {
+    "latin": "sulcus costochondralis",
+    "ru": "Рёберно-хрящевой желоб",
+    "providedMeanings": [
+      "Рёберно-хрящевой желоб"
+    ]
+  },
+  {
+    "latin": "articulatio sternocostalis",
+    "ru": "Грудино-рёберный сустав",
+    "providedMeanings": [
+      "Грудино-рёберный сустав"
+    ]
+  },
+  {
+    "latin": "articulatio costovertebralis",
+    "ru": "Рёберно-позвоночный сустав",
+    "providedMeanings": [
+      "Рёберно-позвоночный сустав"
+    ]
+  },
+  {
+    "latin": "articulatio costotransversaria",
+    "ru": "Рёберно-поперечный сустав",
+    "providedMeanings": [
+      "Рёберно-поперечный сустав"
+    ]
+  },
+  {
+    "latin": "articulatio interchondralis",
+    "ru": "Межхрящевой сустав",
+    "providedMeanings": [
+      "Межхрящевой сустав"
+    ]
+  },
+  {
+    "latin": "ligamentum radiatum capitis costae",
+    "ru": "Лучистая связка головки ребра",
+    "providedMeanings": [
+      "Лучистая связка головки ребра"
+    ]
+  },
+  {
+    "latin": "ligamentum costotransversarium",
+    "ru": "Рёберно-поперечная связка",
+    "providedMeanings": [
+      "Рёберно-поперечная связка"
+    ]
+  },
+  {
+    "latin": "ligamentum costotransversarium laterale",
+    "ru": "Латеральная рёберно-поперечная связка",
+    "providedMeanings": [
+      "Латеральная рёберно-поперечная связка"
+    ]
+  },
+  {
+    "latin": "ligamentum costotransversarium superius",
+    "ru": "Верхняя рёберно-поперечная связка",
+    "providedMeanings": [
+      "Верхняя рёберно-поперечная связка"
+    ]
+  },
+  {
+    "latin": "ligamentum sternocostale radiatum",
+    "ru": "Лучистая грудино-рёберная связка",
+    "providedMeanings": [
+      "Лучистая грудино-рёберная связка"
+    ]
+  },
+  {
+    "latin": "apertura thoracis superior",
+    "ru": "Верхняя апертура грудной клетки",
+    "providedMeanings": [
+      "Верхняя апертура грудной клетки"
+    ]
+  },
+  {
+    "latin": "apertura thoracis inferior",
+    "ru": "Нижняя апертура грудной клетки",
+    "providedMeanings": [
+      "Нижняя апертура грудной клетки"
+    ]
+  },
+  {
+    "latin": "diaphragma",
+    "ru": "Диафрагма",
+    "providedMeanings": [
+      "Диафрагма"
+    ]
+  },
+  {
+    "latin": "centrum tendineum diaphragmatis",
+    "ru": "Сухожильный центр диафрагмы",
+    "providedMeanings": [
+      "Сухожильный центр диафрагмы"
+    ]
+  },
+  {
+    "latin": "pars sternalis diaphragmatis",
+    "ru": "Грудинная часть диафрагмы",
+    "providedMeanings": [
+      "Грудинная часть диафрагмы"
+    ]
+  },
+  {
+    "latin": "pars costalis diaphragmatis",
+    "ru": "Рёберная часть диафрагмы",
+    "providedMeanings": [
+      "Рёберная часть диафрагмы"
+    ]
+  },
+  {
+    "latin": "pars lumbalis diaphragmatis",
+    "ru": "Поясничная часть диафрагмы",
+    "providedMeanings": [
+      "Поясничная часть диафрагмы"
+    ]
+  },
+  {
+    "latin": "crus dextrum diaphragmatis",
+    "ru": "Правая ножка диафрагмы",
+    "providedMeanings": [
+      "Правая ножка диафрагмы"
+    ]
+  },
+  {
+    "latin": "crus sinistrum diaphragmatis",
+    "ru": "Левая ножка диафрагмы",
+    "providedMeanings": [
+      "Левая ножка диафрагмы"
+    ]
+  },
+  {
+    "latin": "hiatus aorticus",
+    "ru": "Аортальное отверстие",
+    "providedMeanings": [
+      "Аортальное отверстие"
+    ]
+  },
+  {
+    "latin": "hiatus oesophageus",
+    "ru": "Пищеводное отверстие",
+    "providedMeanings": [
+      "Пищеводное отверстие"
+    ]
+  },
+  {
+    "latin": "foramen venae cavae",
+    "ru": "Отверстие нижней полой вены",
+    "providedMeanings": [
+      "Отверстие нижней полой вены"
+    ]
+  },
+  {
+    "latin": "ligamentum arcuatum medianum",
+    "ru": "Срединная дугообразная связка",
+    "providedMeanings": [
+      "Срединная дугообразная связка"
+    ]
+  },
+  {
+    "latin": "ligamentum arcuatum mediale",
+    "ru": "Медиальная дугообразная связка",
+    "providedMeanings": [
+      "Медиальная дугообразная связка"
+    ]
+  },
+  {
+    "latin": "ligamentum arcuatum laterale",
+    "ru": "Латеральная дугообразная связка",
+    "providedMeanings": [
+      "Латеральная дугообразная связка"
+    ]
+  },
+  {
+    "latin": "musculus levator costae",
+    "ru": "Мышца, поднимающая ребро",
+    "providedMeanings": [
+      "Мышца, поднимающая ребро"
+    ]
+  },
+  {
+    "latin": "musculi levatores costarum breves",
+    "ru": "Короткие мышцы, поднимающие рёбра",
+    "providedMeanings": [
+      "Короткие мышцы, поднимающие рёбра"
+    ]
+  },
+  {
+    "latin": "musculi levatores costarum longi",
+    "ru": "Длинные мышцы, поднимающие рёбра",
+    "providedMeanings": [
+      "Длинные мышцы, поднимающие рёбра"
+    ]
+  },
+  {
+    "latin": "musculus serratus posterior superior",
+    "ru": "Верхняя задняя зубчатая мышца",
+    "providedMeanings": [
+      "Верхняя задняя зубчатая мышца"
+    ]
+  },
+  {
+    "latin": "musculus serratus posterior inferior",
+    "ru": "Нижняя задняя зубчатая мышца",
+    "providedMeanings": [
+      "Нижняя задняя зубчатая мышца"
+    ]
+  },
+  {
+    "latin": "musculus transversus abdominis",
+    "ru": "Поперечная мышца живота",
+    "providedMeanings": [
+      "Поперечная мышца живота"
+    ]
+  },
+  {
+    "latin": "musculus rectus abdominis",
+    "ru": "Прямая мышца живота",
+    "providedMeanings": [
+      "Прямая мышца живота"
+    ]
+  },
+  {
+    "latin": "musculus obliquus externus abdominis",
+    "ru": "Наружная косая мышца живота",
+    "providedMeanings": [
+      "Наружная косая мышца живота"
+    ]
+  },
+  {
+    "latin": "musculus obliquus internus abdominis",
+    "ru": "Внутренняя косая мышца живота",
+    "providedMeanings": [
+      "Внутренняя косая мышца живота"
+    ]
+  },
+  {
+    "latin": "linea alba",
+    "ru": "Белая линия живота",
+    "providedMeanings": [
+      "Белая линия живота"
+    ]
+  },
+  {
+    "latin": "linea semilunaris",
+    "ru": "Полулунная линия",
+    "providedMeanings": [
+      "Полулунная линия"
+    ]
+  },
+  {
+    "latin": "vagina musculi recti abdominis",
+    "ru": "Влагалище прямой мышцы живота",
+    "providedMeanings": [
+      "Влагалище прямой мышцы живота"
+    ]
+  },
+  {
+    "latin": "linea arcuata",
+    "ru": "Дугообразная линия",
+    "providedMeanings": [
+      "Дугообразная линия"
+    ]
+  },
+  {
+    "latin": "anulus inguinalis profundus",
+    "ru": "Глубокое паховое кольцо",
+    "providedMeanings": [
+      "Глубокое паховое кольцо"
+    ]
+  },
+  {
+    "latin": "anulus inguinalis superficialis",
+    "ru": "Поверхностное паховое кольцо",
+    "providedMeanings": [
+      "Поверхностное паховое кольцо"
+    ]
+  },
+  {
+    "latin": "canalis inguinalis",
+    "ru": "Паховый канал",
+    "providedMeanings": [
+      "Паховый канал"
+    ]
+  },
+  {
+    "latin": "ligamentum inguinale",
+    "ru": "Паховая связка",
+    "providedMeanings": [
+      "Паховая связка"
+    ]
+  },
+  {
+    "latin": "ligamentum lacunare",
+    "ru": "Лакунарная связка",
+    "providedMeanings": [
+      "Лакунарная связка"
+    ]
+  },
+  {
+    "latin": "ligamentum pectineum",
+    "ru": "Гребенчатая связка",
+    "providedMeanings": [
+      "Гребенчатая связка"
+    ]
+  },
+  {
+    "latin": "fascia thoracica",
+    "ru": "Грудная фасция",
+    "providedMeanings": [
+      "Грудная фасция"
+    ]
+  },
+  {
+    "latin": "fascia endothoracica",
+    "ru": "Внутригрудная фасция",
+    "providedMeanings": [
+      "Внутригрудная фасция"
+    ]
+  },
+  {
+    "latin": "pleura parietalis",
+    "ru": "Париетальная плевра",
+    "providedMeanings": [
+      "Париетальная плевра"
+    ]
+  },
+  {
+    "latin": "pleura visceralis",
+    "ru": "Висцеральная плевра",
+    "providedMeanings": [
+      "Висцеральная плевра"
+    ]
+  },
+  {
+    "latin": "recessus costodiaphragmaticus",
+    "ru": "Рёберно-диафрагмальный синус",
+    "providedMeanings": [
+      "Рёберно-диафрагмальный синус"
+    ]
+  },
+  {
+    "latin": "recessus costomediastinalis",
+    "ru": "Рёберно-средостенный синус",
+    "providedMeanings": [
+      "Рёберно-средостенный синус"
+    ]
+  },
+  {
+    "latin": "mediastinum",
+    "ru": "Средостение",
+    "providedMeanings": [
+      "Средостение"
+    ]
+  },
+  {
+    "latin": "mediastinum superius",
+    "ru": "Верхнее средостение",
+    "providedMeanings": [
+      "Верхнее средостение"
+    ]
+  },
+  {
+    "latin": "mediastinum inferius",
+    "ru": "Нижнее средостение",
+    "providedMeanings": [
+      "Нижнее средостение"
+    ]
+  },
+  {
+    "latin": "mediastinum anterius",
+    "ru": "Переднее средостение",
+    "providedMeanings": [
+      "Переднее средостение"
+    ]
+  },
+  {
+    "latin": "mediastinum medium",
+    "ru": "Среднее средостение",
+    "providedMeanings": [
+      "Среднее средостение"
+    ]
+  },
+  {
+    "latin": "mediastinum posterius",
+    "ru": "Заднее средостение",
+    "providedMeanings": [
+      "Заднее средостение"
+    ]
+  },
+  {
+    "latin": "thymus",
+    "ru": "Вилочковая железа",
+    "providedMeanings": [
+      "Вилочковая железа"
+    ]
+  },
+  {
+    "latin": "trachea",
+    "ru": "Трахея",
+    "providedMeanings": [
+      "Трахея"
+    ]
+  },
+  {
+    "latin": "bronchus principalis",
+    "ru": "Главный бронх",
+    "providedMeanings": [
+      "Главный бронх"
+    ]
+  },
+  {
+    "latin": "pulmo",
+    "ru": "Лёгкое",
+    "providedMeanings": [
+      "Лёгкое"
+    ]
+  },
+  {
+    "latin": "cingulum membri superioris",
+    "ru": "Пояс верхней конечности",
+    "providedMeanings": [
+      "Пояс верхней конечности"
+    ]
+  },
+  {
+    "latin": "clavicula",
+    "ru": "Ключица",
+    "providedMeanings": [
+      "Ключица"
+    ]
+  },
+  {
+    "latin": "corpus claviculae",
+    "ru": "Тело ключицы",
+    "providedMeanings": [
+      "Тело ключицы"
+    ]
+  },
+  {
+    "latin": "extremitas sternalis claviculae",
+    "ru": "Грудинный конец ключицы",
+    "providedMeanings": [
+      "Грудинный конец ключицы"
+    ]
+  },
+  {
+    "latin": "extremitas acromialis claviculae",
+    "ru": "Акромиальный конец ключицы",
+    "providedMeanings": [
+      "Акромиальный конец ключицы"
+    ]
+  },
+  {
+    "latin": "facies articularis sternalis",
+    "ru": "Грудинная суставная поверхность",
+    "providedMeanings": [
+      "Грудинная суставная поверхность"
+    ]
+  },
+  {
+    "latin": "facies articularis acromialis",
+    "ru": "Акромиальная суставная поверхность",
+    "providedMeanings": [
+      "Акромиальная суставная поверхность"
+    ]
+  },
+  {
+    "latin": "tuberculum conoideum",
+    "ru": "Конический бугорок",
+    "providedMeanings": [
+      "Конический бугорок"
+    ]
+  },
+  {
+    "latin": "linea trapezoidea",
+    "ru": "Трапециевидная линия",
+    "providedMeanings": [
+      "Трапециевидная линия"
+    ]
+  },
+  {
+    "latin": "sulcus musculi subclavii",
+    "ru": "Борозда подключичной мышцы",
+    "providedMeanings": [
+      "Борозда подключичной мышцы"
+    ]
+  },
+  {
+    "latin": "scapula",
+    "ru": "Лопатка",
+    "providedMeanings": [
+      "Лопатка"
+    ]
+  },
+  {
+    "latin": "facies costalis scapulae",
+    "ru": "Рёберная поверхность лопатки",
+    "providedMeanings": [
+      "Рёберная поверхность лопатки"
+    ]
+  },
+  {
+    "latin": "fossa subscapularis",
+    "ru": "Подлопаточная ямка",
+    "providedMeanings": [
+      "Подлопаточная ямка"
+    ]
+  },
+  {
+    "latin": "facies posterior scapulae",
+    "ru": "Задняя поверхность лопатки",
+    "providedMeanings": [
+      "Задняя поверхность лопатки"
+    ]
+  },
+  {
+    "latin": "spina scapulae",
+    "ru": "Ость лопатки",
+    "providedMeanings": [
+      "Ость лопатки"
+    ]
+  },
+  {
+    "latin": "acromion",
+    "ru": "Акромион",
+    "providedMeanings": [
+      "Акромион"
+    ]
+  },
+  {
+    "latin": "processus coracoideus",
+    "ru": "Клювовидный отросток",
+    "providedMeanings": [
+      "Клювовидный отросток"
+    ]
+  },
+  {
+    "latin": "angulus superior scapulae",
+    "ru": "Верхний угол лопатки",
+    "providedMeanings": [
+      "Верхний угол лопатки"
+    ]
+  },
+  {
+    "latin": "angulus inferior scapulae",
+    "ru": "Нижний угол лопатки",
+    "providedMeanings": [
+      "Нижний угол лопатки"
+    ]
+  },
+  {
+    "latin": "angulus lateralis scapulae",
+    "ru": "Латеральный угол лопатки",
+    "providedMeanings": [
+      "Латеральный угол лопатки"
+    ]
+  },
+  {
+    "latin": "margo superior scapulae",
+    "ru": "Верхний край лопатки",
+    "providedMeanings": [
+      "Верхний край лопатки"
+    ]
+  },
+  {
+    "latin": "margo medialis scapulae",
+    "ru": "Медиальный край лопатки",
+    "providedMeanings": [
+      "Медиальный край лопатки"
+    ]
+  },
+  {
+    "latin": "margo lateralis scapulae",
+    "ru": "Латеральный край лопатки",
+    "providedMeanings": [
+      "Латеральный край лопатки"
+    ]
+  },
+  {
+    "latin": "incisura scapulae",
+    "ru": "Вырезка лопатки",
+    "providedMeanings": [
+      "Вырезка лопатки"
+    ]
+  },
+  {
+    "latin": "cavitas glenoidalis",
+    "ru": "Суставная впадина лопатки",
+    "providedMeanings": [
+      "Суставная впадина лопатки"
+    ]
+  },
+  {
+    "latin": "collum scapulae",
+    "ru": "Шейка лопатки",
+    "providedMeanings": [
+      "Шейка лопатки"
+    ]
+  },
+  {
+    "latin": "tuberculum supraglenoidale",
+    "ru": "Надсуставной бугорок",
+    "providedMeanings": [
+      "Надсуставной бугорок"
+    ]
+  },
+  {
+    "latin": "tuberculum infraglenoidale",
+    "ru": "Подсуставной бугорок",
+    "providedMeanings": [
+      "Подсуставной бугорок"
+    ]
+  },
+  {
+    "latin": "fossa supraspinata",
+    "ru": "Надостная ямка",
+    "providedMeanings": [
+      "Надостная ямка"
+    ]
+  },
+  {
+    "latin": "fossa infraspinata",
+    "ru": "Подостная ямка",
+    "providedMeanings": [
+      "Подостная ямка"
+    ]
+  },
+  {
+    "latin": "humerus",
+    "ru": "Плечевая кость",
+    "providedMeanings": [
+      "Плечевая кость"
+    ]
+  },
+  {
+    "latin": "corpus humeri",
+    "ru": "Тело плечевой кости",
+    "providedMeanings": [
+      "Тело плечевой кости"
+    ]
+  },
+  {
+    "latin": "caput humeri",
+    "ru": "Головка плечевой кости",
+    "providedMeanings": [
+      "Головка плечевой кости"
+    ]
+  },
+  {
+    "latin": "collum anatomicum humeri",
+    "ru": "Анатомическая шейка плечевой кости",
+    "providedMeanings": [
+      "Анатомическая шейка плечевой кости"
+    ]
+  },
+  {
+    "latin": "collum chirurgicum humeri",
+    "ru": "Хирургическая шейка плечевой кости",
+    "providedMeanings": [
+      "Хирургическая шейка плечевой кости"
+    ]
+  },
+  {
+    "latin": "tuberculum majus humeri",
+    "ru": "Большой бугорок плечевой кости",
+    "providedMeanings": [
+      "Большой бугорок плечевой кости"
+    ]
+  },
+  {
+    "latin": "tuberculum minus humeri",
+    "ru": "Малый бугорок плечевой кости",
+    "providedMeanings": [
+      "Малый бугорок плечевой кости"
+    ]
+  },
+  {
+    "latin": "sulcus intertubercularis",
+    "ru": "Межбугорковая борозда",
+    "providedMeanings": [
+      "Межбугорковая борозда"
+    ]
+  },
+  {
+    "latin": "crista tuberculi majoris",
+    "ru": "Гребень большого бугорка",
+    "providedMeanings": [
+      "Гребень большого бугорка"
+    ]
+  },
+  {
+    "latin": "crista tuberculi minoris",
+    "ru": "Гребень малого бугорка",
+    "providedMeanings": [
+      "Гребень малого бугорка"
+    ]
+  },
+  {
+    "latin": "tuberositas deltoidea",
+    "ru": "Дельтовидная бугристость",
+    "providedMeanings": [
+      "Дельтовидная бугристость"
+    ]
+  },
+  {
+    "latin": "sulcus nervi radialis",
+    "ru": "Борозда лучевого нерва",
+    "providedMeanings": [
+      "Борозда лучевого нерва"
+    ]
+  },
+  {
+    "latin": "facies anteromedialis humeri",
+    "ru": "Переднемедиальная поверхность плечевой кости",
+    "providedMeanings": [
+      "Переднемедиальная поверхность плечевой кости"
+    ]
+  },
+  {
+    "latin": "facies anterolateralis humeri",
+    "ru": "Переднелатеральная поверхность плечевой кости",
+    "providedMeanings": [
+      "Переднелатеральная поверхность плечевой кости"
+    ]
+  },
+  {
+    "latin": "facies posterior humeri",
+    "ru": "Задняя поверхность плечевой кости",
+    "providedMeanings": [
+      "Задняя поверхность плечевой кости"
+    ]
+  },
+  {
+    "latin": "condylus humeri",
+    "ru": "Мыщелок плечевой кости",
+    "providedMeanings": [
+      "Мыщелок плечевой кости"
+    ]
+  },
+  {
+    "latin": "capitulum humeri",
+    "ru": "Головка мыщелка плечевой кости",
+    "providedMeanings": [
+      "Головка мыщелка плечевой кости"
+    ]
+  },
+  {
+    "latin": "trochlea humeri",
+    "ru": "Блок плечевой кости",
+    "providedMeanings": [
+      "Блок плечевой кости"
+    ]
+  },
+  {
+    "latin": "epicondylus medialis humeri",
+    "ru": "Медиальный надмыщелок плечевой кости",
+    "providedMeanings": [
+      "Медиальный надмыщелок плечевой кости"
+    ]
+  },
+  {
+    "latin": "epicondylus lateralis humeri",
+    "ru": "Латеральный надмыщелок плечевой кости",
+    "providedMeanings": [
+      "Латеральный надмыщелок плечевой кости"
+    ]
+  },
+  {
+    "latin": "fossa radialis",
+    "ru": "Лучевая ямка",
+    "providedMeanings": [
+      "Лучевая ямка"
+    ]
+  },
+  {
+    "latin": "fossa coronoidea",
+    "ru": "Венечная ямка",
+    "providedMeanings": [
+      "Венечная ямка"
+    ]
+  },
+  {
+    "latin": "fossa olecrani",
+    "ru": "Ямка локтевого отростка",
+    "providedMeanings": [
+      "Ямка локтевого отростка"
+    ]
+  },
+  {
+    "latin": "sulcus nervi ulnaris",
+    "ru": "Борозда локтевого нерва",
+    "providedMeanings": [
+      "Борозда локтевого нерва"
+    ]
+  },
+  {
+    "latin": "antebrachium",
+    "ru": "Предплечье",
+    "providedMeanings": [
+      "Предплечье"
+    ]
+  },
+  {
+    "latin": "ulna",
+    "ru": "Локтевая кость",
+    "providedMeanings": [
+      "Локтевая кость"
+    ]
+  },
+  {
+    "latin": "corpus ulnae",
+    "ru": "Тело локтевой кости",
+    "providedMeanings": [
+      "Тело локтевой кости"
+    ]
+  },
+  {
+    "latin": "olecranon",
+    "ru": "Локтевой отросток",
+    "providedMeanings": [
+      "Локтевой отросток"
+    ]
+  },
+  {
+    "latin": "processus coronoideus ulnae",
+    "ru": "Венечный отросток локтевой кости",
+    "providedMeanings": [
+      "Венечный отросток локтевой кости"
+    ]
+  },
+  {
+    "latin": "incisura trochlearis",
+    "ru": "Блоковидная вырезка",
+    "providedMeanings": [
+      "Блоковидная вырезка"
+    ]
+  },
+  {
+    "latin": "incisura radialis ulnae",
+    "ru": "Лучевая вырезка локтевой кости",
+    "providedMeanings": [
+      "Лучевая вырезка локтевой кости"
+    ]
+  },
+  {
+    "latin": "tuberositas ulnae",
+    "ru": "Бугристость локтевой кости",
+    "providedMeanings": [
+      "Бугристость локтевой кости"
+    ]
+  },
+  {
+    "latin": "caput ulnae",
+    "ru": "Головка локтевой кости",
+    "providedMeanings": [
+      "Головка локтевой кости"
+    ]
+  },
+  {
+    "latin": "processus styloideus ulnae",
+    "ru": "Шиловидный отросток локтевой кости",
+    "providedMeanings": [
+      "Шиловидный отросток локтевой кости"
+    ]
+  },
+  {
+    "latin": "margo interosseus ulnae",
+    "ru": "Межкостный край локтевой кости",
+    "providedMeanings": [
+      "Межкостный край локтевой кости"
+    ]
+  },
+  {
+    "latin": "radius",
+    "ru": "Лучевая кость",
+    "providedMeanings": [
+      "Лучевая кость"
+    ]
+  },
+  {
+    "latin": "corpus radii",
+    "ru": "Тело лучевой кости",
+    "providedMeanings": [
+      "Тело лучевой кости"
+    ]
+  },
+  {
+    "latin": "caput radii",
+    "ru": "Головка лучевой кости",
+    "providedMeanings": [
+      "Головка лучевой кости"
+    ]
+  },
+  {
+    "latin": "fovea articularis capitis radii",
+    "ru": "Суставная ямка головки лучевой кости",
+    "providedMeanings": [
+      "Суставная ямка головки лучевой кости"
+    ]
+  },
+  {
+    "latin": "circumferentia articularis radii",
+    "ru": "Суставная окружность лучевой кости",
+    "providedMeanings": [
+      "Суставная окружность лучевой кости"
+    ]
+  },
+  {
+    "latin": "collum radii",
+    "ru": "Шейка лучевой кости",
+    "providedMeanings": [
+      "Шейка лучевой кости"
+    ]
+  },
+  {
+    "latin": "tuberositas radii",
+    "ru": "Бугристость лучевой кости",
+    "providedMeanings": [
+      "Бугристость лучевой кости"
+    ]
+  },
+  {
+    "latin": "incisura ulnaris radii",
+    "ru": "Локтевая вырезка лучевой кости",
+    "providedMeanings": [
+      "Локтевая вырезка лучевой кости"
+    ]
+  },
+  {
+    "latin": "processus styloideus radii",
+    "ru": "Шиловидный отросток лучевой кости",
+    "providedMeanings": [
+      "Шиловидный отросток лучевой кости"
+    ]
+  },
+  {
+    "latin": "tuberculum dorsale radii",
+    "ru": "Тыльный бугорок лучевой кости",
+    "providedMeanings": [
+      "Тыльный бугорок лучевой кости"
+    ]
+  },
+  {
+    "latin": "facies articularis carpalis radii",
+    "ru": "Запястная суставная поверхность лучевой кости",
+    "providedMeanings": [
+      "Запястная суставная поверхность лучевой кости"
+    ]
+  },
+  {
+    "latin": "margo interosseus radii",
+    "ru": "Межкостный край лучевой кости",
+    "providedMeanings": [
+      "Межкостный край лучевой кости"
+    ]
+  },
+  {
+    "latin": "manus",
+    "ru": "Кисть",
+    "providedMeanings": [
+      "Кисть"
+    ]
+  },
+  {
+    "latin": "ossa carpi",
+    "ru": "Кости запястья",
+    "providedMeanings": [
+      "Кости запястья"
+    ]
+  },
+  {
+    "latin": "os scaphoideum",
+    "ru": "Ладьевидная кость",
+    "providedMeanings": [
+      "Ладьевидная кость"
+    ]
+  },
+  {
+    "latin": "os lunatum",
+    "ru": "Полулунная кость",
+    "providedMeanings": [
+      "Полулунная кость"
+    ]
+  },
+  {
+    "latin": "os triquetrum",
+    "ru": "Трёхгранная кость",
+    "providedMeanings": [
+      "Трёхгранная кость"
+    ]
+  },
+  {
+    "latin": "os pisiforme",
+    "ru": "Гороховидная кость",
+    "providedMeanings": [
+      "Гороховидная кость"
+    ]
+  },
+  {
+    "latin": "os trapezium",
+    "ru": "Кость-трапеция",
+    "providedMeanings": [
+      "Кость-трапеция"
+    ]
+  },
+  {
+    "latin": "os trapezoideum",
+    "ru": "Трапециевидная кость",
+    "providedMeanings": [
+      "Трапециевидная кость"
+    ]
+  },
+  {
+    "latin": "os capitatum",
+    "ru": "Головчатая кость",
+    "providedMeanings": [
+      "Головчатая кость"
+    ]
+  },
+  {
+    "latin": "os hamatum",
+    "ru": "Крючковидная кость",
+    "providedMeanings": [
+      "Крючковидная кость"
+    ]
+  },
+  {
+    "latin": "hamulus ossis hamati",
+    "ru": "Крючок крючковидной кости",
+    "providedMeanings": [
+      "Крючок крючковидной кости"
+    ]
+  },
+  {
+    "latin": "ossa metacarpi",
+    "ru": "Пястные кости",
+    "providedMeanings": [
+      "Пястные кости"
+    ]
+  },
+  {
+    "latin": "os metacarpale i",
+    "ru": "Первая пястная кость",
+    "providedMeanings": [
+      "Первая пястная кость"
+    ]
+  },
+  {
+    "latin": "os metacarpale ii",
+    "ru": "Вторая пястная кость",
+    "providedMeanings": [
+      "Вторая пястная кость"
+    ]
+  },
+  {
+    "latin": "os metacarpale iii",
+    "ru": "Третья пястная кость",
+    "providedMeanings": [
+      "Третья пястная кость"
+    ]
+  },
+  {
+    "latin": "os metacarpale iv",
+    "ru": "Четвёртая пястная кость",
+    "providedMeanings": [
+      "Четвёртая пястная кость"
+    ]
+  },
+  {
+    "latin": "os metacarpale v",
+    "ru": "Пятая пястная кость",
+    "providedMeanings": [
+      "Пятая пястная кость"
+    ]
+  },
+  {
+    "latin": "basis ossis metacarpalis",
+    "ru": "Основание пястной кости",
+    "providedMeanings": [
+      "Основание пястной кости"
+    ]
+  },
+  {
+    "latin": "corpus ossis metacarpalis",
+    "ru": "Тело пястной кости",
+    "providedMeanings": [
+      "Тело пястной кости"
+    ]
+  },
+  {
+    "latin": "caput ossis metacarpalis",
+    "ru": "Головка пястной кости",
+    "providedMeanings": [
+      "Головка пястной кости"
+    ]
+  },
+  {
+    "latin": "phalanges digitorum manus",
+    "ru": "Фаланги пальцев кисти",
+    "providedMeanings": [
+      "Фаланги пальцев кисти"
+    ]
+  },
+  {
+    "latin": "phalanx proximalis",
+    "ru": "Проксимальная фаланга",
+    "providedMeanings": [
+      "Проксимальная фаланга"
+    ]
+  },
+  {
+    "latin": "phalanx media",
+    "ru": "Средняя фаланга",
+    "providedMeanings": [
+      "Средняя фаланга"
+    ]
+  },
+  {
+    "latin": "phalanx distalis",
+    "ru": "Дистальная фаланга",
+    "providedMeanings": [
+      "Дистальная фаланга"
+    ]
+  },
+  {
+    "latin": "phalanx proximalis pollicis",
+    "ru": "Проксимальная фаланга большого пальца кисти",
+    "providedMeanings": [
+      "Проксимальная фаланга большого пальца кисти"
+    ]
+  },
+  {
+    "latin": "phalanx distalis pollicis",
+    "ru": "Дистальная фаланга большого пальца кисти",
+    "providedMeanings": [
+      "Дистальная фаланга большого пальца кисти"
+    ]
+  },
+  {
+    "latin": "tuberositas phalangis distalis",
+    "ru": "Бугристость дистальной фаланги",
+    "providedMeanings": [
+      "Бугристость дистальной фаланги"
+    ]
+  },
+  {
+    "latin": "ossa sesamoidea manus",
+    "ru": "Сесамовидные кости кисти",
+    "providedMeanings": [
+      "Сесамовидные кости кисти"
+    ]
+  },
+  {
+    "latin": "articulatio membri superioris",
+    "ru": "Сустав верхней конечности",
+    "providedMeanings": [
+      "Сустав верхней конечности"
+    ]
+  },
+  {
+    "latin": "articulatio sternoclavicularis",
+    "ru": "Грудино-ключичный сустав",
+    "providedMeanings": [
+      "Грудино-ключичный сустав"
+    ]
+  },
+  {
+    "latin": "ligamentum sternoclaviculare anterius",
+    "ru": "Передняя грудино-ключичная связка",
+    "providedMeanings": [
+      "Передняя грудино-ключичная связка"
+    ]
+  },
+  {
+    "latin": "ligamentum sternoclaviculare posterius",
+    "ru": "Задняя грудино-ключичная связка",
+    "providedMeanings": [
+      "Задняя грудино-ключичная связка"
+    ]
+  },
+  {
+    "latin": "ligamentum interclaviculare",
+    "ru": "Межключичная связка",
+    "providedMeanings": [
+      "Межключичная связка"
+    ]
+  },
+  {
+    "latin": "ligamentum costoclaviculare",
+    "ru": "Рёберно-ключичная связка",
+    "providedMeanings": [
+      "Рёберно-ключичная связка"
+    ]
+  },
+  {
+    "latin": "articulatio acromioclavicularis",
+    "ru": "Акромиально-ключичный сустав",
+    "providedMeanings": [
+      "Акромиально-ключичный сустав"
+    ]
+  },
+  {
+    "latin": "ligamentum acromioclaviculare",
+    "ru": "Акромиально-ключичная связка",
+    "providedMeanings": [
+      "Акромиально-ключичная связка"
+    ]
+  },
+  {
+    "latin": "ligamentum coracoclaviculare",
+    "ru": "Клювовидно-ключичная связка",
+    "providedMeanings": [
+      "Клювовидно-ключичная связка"
+    ]
+  },
+  {
+    "latin": "ligamentum conoideum",
+    "ru": "Коническая связка",
+    "providedMeanings": [
+      "Коническая связка"
+    ]
+  },
+  {
+    "latin": "ligamentum trapezoideum",
+    "ru": "Трапециевидная связка",
+    "providedMeanings": [
+      "Трапециевидная связка"
+    ]
+  },
+  {
+    "latin": "articulatio humeri",
+    "ru": "Плечевой сустав",
+    "providedMeanings": [
+      "Плечевой сустав"
+    ]
+  },
+  {
+    "latin": "labrum glenoidale",
+    "ru": "Суставная губа лопатки",
+    "providedMeanings": [
+      "Суставная губа лопатки"
+    ]
+  },
+  {
+    "latin": "ligamentum coracohumerale",
+    "ru": "Клювовидно-плечевая связка",
+    "providedMeanings": [
+      "Клювовидно-плечевая связка"
+    ]
+  },
+  {
+    "latin": "ligamentum glenohumerale superius",
+    "ru": "Верхняя суставно-плечевая связка",
+    "providedMeanings": [
+      "Верхняя суставно-плечевая связка"
+    ]
+  },
+  {
+    "latin": "ligamentum glenohumerale medium",
+    "ru": "Средняя суставно-плечевая связка",
+    "providedMeanings": [
+      "Средняя суставно-плечевая связка"
+    ]
+  },
+  {
+    "latin": "ligamentum glenohumerale inferius",
+    "ru": "Нижняя суставно-плечевая связка",
+    "providedMeanings": [
+      "Нижняя суставно-плечевая связка"
+    ]
+  },
+  {
+    "latin": "ligamentum transversum humeri",
+    "ru": "Поперечная связка плечевой кости",
+    "providedMeanings": [
+      "Поперечная связка плечевой кости"
+    ]
+  },
+  {
+    "latin": "bursa subacromialis",
+    "ru": "Подакромиальная сумка",
+    "providedMeanings": [
+      "Подакромиальная сумка"
+    ]
+  },
+  {
+    "latin": "bursa subdeltoidea",
+    "ru": "Поддельтовидная сумка",
+    "providedMeanings": [
+      "Поддельтовидная сумка"
+    ]
+  },
+  {
+    "latin": "bursa subscapularis",
+    "ru": "Подлопаточная сумка",
+    "providedMeanings": [
+      "Подлопаточная сумка"
+    ]
+  },
+  {
+    "latin": "articulatio cubiti",
+    "ru": "Локтевой сустав",
+    "providedMeanings": [
+      "Локтевой сустав"
+    ]
+  },
+  {
+    "latin": "articulatio humeroulnaris",
+    "ru": "Плечелоктевой сустав",
+    "providedMeanings": [
+      "Плечелоктевой сустав"
+    ]
+  },
+  {
+    "latin": "articulatio humeroradialis",
+    "ru": "Плечелучевой сустав",
+    "providedMeanings": [
+      "Плечелучевой сустав"
+    ]
+  },
+  {
+    "latin": "articulatio radioulnaris proximalis",
+    "ru": "Проксимальный лучелоктевой сустав",
+    "providedMeanings": [
+      "Проксимальный лучелоктевой сустав"
+    ]
+  },
+  {
+    "latin": "ligamentum anulare radii",
+    "ru": "Кольцевая связка лучевой кости",
+    "providedMeanings": [
+      "Кольцевая связка лучевой кости"
+    ]
+  },
+  {
+    "latin": "ligamentum collaterale ulnare",
+    "ru": "Локтевая коллатеральная связка",
+    "providedMeanings": [
+      "Локтевая коллатеральная связка"
+    ]
+  },
+  {
+    "latin": "ligamentum collaterale radiale",
+    "ru": "Лучевая коллатеральная связка",
+    "providedMeanings": [
+      "Лучевая коллатеральная связка"
+    ]
+  },
+  {
+    "latin": "ligamentum quadratum",
+    "ru": "Квадратная связка",
+    "providedMeanings": [
+      "Квадратная связка"
+    ]
+  },
+  {
+    "latin": "articulatio radioulnaris distalis",
+    "ru": "Дистальный лучелоктевой сустав",
+    "providedMeanings": [
+      "Дистальный лучелоктевой сустав"
+    ]
+  },
+  {
+    "latin": "discus articularis radioulnaris",
+    "ru": "Суставной диск лучелоктевого сустава",
+    "providedMeanings": [
+      "Суставной диск лучелоктевого сустава"
+    ]
+  },
+  {
+    "latin": "membrana interossea antebrachii",
+    "ru": "Межкостная перепонка предплечья",
+    "providedMeanings": [
+      "Межкостная перепонка предплечья"
+    ]
+  },
+  {
+    "latin": "articulatio radiocarpalis",
+    "ru": "Лучезапястный сустав",
+    "providedMeanings": [
+      "Лучезапястный сустав"
+    ]
+  },
+  {
+    "latin": "ligamentum radiocarpale palmare",
+    "ru": "Ладонная лучезапястная связка",
+    "providedMeanings": [
+      "Ладонная лучезапястная связка"
+    ]
+  },
+  {
+    "latin": "ligamentum radiocarpale dorsale",
+    "ru": "Тыльная лучезапястная связка",
+    "providedMeanings": [
+      "Тыльная лучезапястная связка"
+    ]
+  },
+  {
+    "latin": "ligamentum collaterale carpi ulnare",
+    "ru": "Локтевая коллатеральная связка запястья",
+    "providedMeanings": [
+      "Локтевая коллатеральная связка запястья"
+    ]
+  },
+  {
+    "latin": "ligamentum collaterale carpi radiale",
+    "ru": "Лучевая коллатеральная связка запястья",
+    "providedMeanings": [
+      "Лучевая коллатеральная связка запястья"
+    ]
+  },
+  {
+    "latin": "articulatio mediocarpalis",
+    "ru": "Среднезапястный сустав",
+    "providedMeanings": [
+      "Среднезапястный сустав"
+    ]
+  },
+  {
+    "latin": "articulationes intercarpales",
+    "ru": "Межзапястные суставы",
+    "providedMeanings": [
+      "Межзапястные суставы"
+    ]
+  },
+  {
+    "latin": "ligamenta intercarpalia palmaria",
+    "ru": "Ладонные межзапястные связки",
+    "providedMeanings": [
+      "Ладонные межзапястные связки"
+    ]
+  },
+  {
+    "latin": "ligamenta intercarpalia dorsalia",
+    "ru": "Тыльные межзапястные связки",
+    "providedMeanings": [
+      "Тыльные межзапястные связки"
+    ]
+  },
+  {
+    "latin": "ligamenta intercarpalia interossea",
+    "ru": "Межкостные межзапястные связки",
+    "providedMeanings": [
+      "Межкостные межзапястные связки"
+    ]
+  },
+  {
+    "latin": "articulatio ossis pisiformis",
+    "ru": "Сустав гороховидной кости",
+    "providedMeanings": [
+      "Сустав гороховидной кости"
+    ]
+  },
+  {
+    "latin": "ligamentum pisohamatum",
+    "ru": "Гороховидно-крючковидная связка",
+    "providedMeanings": [
+      "Гороховидно-крючковидная связка"
+    ]
+  },
+  {
+    "latin": "ligamentum pisometacarpeum",
+    "ru": "Гороховидно-пястная связка",
+    "providedMeanings": [
+      "Гороховидно-пястная связка"
+    ]
+  },
+  {
+    "latin": "articulationes carpometacarpales",
+    "ru": "Запястно-пястные суставы",
+    "providedMeanings": [
+      "Запястно-пястные суставы"
+    ]
+  },
+  {
+    "latin": "articulatio carpometacarpalis pollicis",
+    "ru": "Запястно-пястный сустав большого пальца",
+    "providedMeanings": [
+      "Запястно-пястный сустав большого пальца"
+    ]
+  },
+  {
+    "latin": "articulationes carpometacarpales ii–v",
+    "ru": "Запястно-пястные суставы II–V",
+    "providedMeanings": [
+      "Запястно-пястные суставы II–V"
+    ]
+  },
+  {
+    "latin": "ligamenta carpometacarpalia palmaria",
+    "ru": "Ладонные запястно-пястные связки",
+    "providedMeanings": [
+      "Ладонные запястно-пястные связки"
+    ]
+  },
+  {
+    "latin": "ligamenta carpometacarpalia dorsalia",
+    "ru": "Тыльные запястно-пястные связки",
+    "providedMeanings": [
+      "Тыльные запястно-пястные связки"
+    ]
+  },
+  {
+    "latin": "articulationes intermetacarpales",
+    "ru": "Межпястные суставы",
+    "providedMeanings": [
+      "Межпястные суставы"
+    ]
+  },
+  {
+    "latin": "ligamenta metacarpalia palmaria",
+    "ru": "Ладонные пястные связки",
+    "providedMeanings": [
+      "Ладонные пястные связки"
+    ]
+  },
+  {
+    "latin": "ligamenta metacarpalia dorsalia",
+    "ru": "Тыльные пястные связки",
+    "providedMeanings": [
+      "Тыльные пястные связки"
+    ]
+  },
+  {
+    "latin": "ligamenta metacarpalia interossea",
+    "ru": "Межкостные пястные связки",
+    "providedMeanings": [
+      "Межкостные пястные связки"
+    ]
+  },
+  {
+    "latin": "ligamentum metacarpale transversum profundum",
+    "ru": "Глубокая поперечная пястная связка",
+    "providedMeanings": [
+      "Глубокая поперечная пястная связка"
+    ]
+  },
+  {
+    "latin": "articulationes metacarpophalangeae",
+    "ru": "Пястно-фаланговые суставы",
+    "providedMeanings": [
+      "Пястно-фаланговые суставы"
+    ]
+  },
+  {
+    "latin": "ligamenta collateralia",
+    "ru": "Коллатеральные связки",
+    "providedMeanings": [
+      "Коллатеральные связки"
+    ]
+  },
+  {
+    "latin": "ligamenta palmaria",
+    "ru": "Ладонные связки",
+    "providedMeanings": [
+      "Ладонные связки"
+    ]
+  },
+  {
+    "latin": "articulationes interphalangeae manus",
+    "ru": "Межфаланговые суставы кисти",
+    "providedMeanings": [
+      "Межфаланговые суставы кисти"
+    ]
+  },
+  {
+    "latin": "articulatio interphalangea proximalis",
+    "ru": "Проксимальный межфаланговый сустав",
+    "providedMeanings": [
+      "Проксимальный межфаланговый сустав"
+    ]
+  },
+  {
+    "latin": "articulatio interphalangea distalis",
+    "ru": "Дистальный межфаланговый сустав",
+    "providedMeanings": [
+      "Дистальный межфаланговый сустав"
+    ]
+  },
+  {
+    "latin": "ligamenta collateralia articulationum interphalangealium",
+    "ru": "Коллатеральные связки межфаланговых суставов",
+    "providedMeanings": [
+      "Коллатеральные связки межфаланговых суставов"
+    ]
+  },
+  {
+    "latin": "retinaculum flexorum",
+    "ru": "Удерживатель сгибателей",
+    "providedMeanings": [
+      "Удерживатель сгибателей"
+    ]
+  },
+  {
+    "latin": "retinaculum extensorum",
+    "ru": "Удерживатель разгибателей",
+    "providedMeanings": [
+      "Удерживатель разгибателей"
+    ]
+  },
+  {
+    "latin": "canalis carpi",
+    "ru": "Канал запястья",
+    "providedMeanings": [
+      "Канал запястья"
+    ]
+  },
+  {
+    "latin": "sulcus carpi",
+    "ru": "Борозда запястья",
+    "providedMeanings": [
+      "Борозда запястья"
+    ]
+  },
+  {
+    "latin": "aponeurosis palmaris",
+    "ru": "Ладонный апоневроз",
+    "providedMeanings": [
+      "Ладонный апоневроз"
+    ]
+  },
+  {
+    "latin": "fascia dorsalis manus",
+    "ru": "Тыльная фасция кисти",
+    "providedMeanings": [
+      "Тыльная фасция кисти"
+    ]
+  },
+  {
+    "latin": "fascia palmaris",
+    "ru": "Ладонная фасция",
+    "providedMeanings": [
+      "Ладонная фасция"
+    ]
+  },
+  {
+    "latin": "vaginae synoviales tendinum manus",
+    "ru": "Синовиальные влагалища сухожилий кисти",
+    "providedMeanings": [
+      "Синовиальные влагалища сухожилий кисти"
+    ]
+  },
+  {
+    "latin": "vagina synovialis communis tendinum flexorum",
+    "ru": "Общее синовиальное влагалище сухожилий сгибателей",
+    "providedMeanings": [
+      "Общее синовиальное влагалище сухожилий сгибателей"
+    ]
+  },
+  {
+    "latin": "vagina synovialis tendinis flexoris pollicis longi",
+    "ru": "Синовиальное влагалище сухожилия длинного сгибателя большого пальца",
+    "providedMeanings": [
+      "Синовиальное влагалище сухожилия длинного сгибателя большого пальца"
+    ]
+  },
+  {
+    "latin": "vaginae synoviales tendinum extensorum",
+    "ru": "Синовиальные влагалища сухожилий разгибателей",
+    "providedMeanings": [
+      "Синовиальные влагалища сухожилий разгибателей"
+    ]
+  },
+  {
+    "latin": "tendines musculorum flexorum",
+    "ru": "Сухожилия мышц-сгибателей",
+    "providedMeanings": [
+      "Сухожилия мышц-сгибателей"
+    ]
+  },
+  {
+    "latin": "tendines musculorum extensorum",
+    "ru": "Сухожилия мышц-разгибателей",
+    "providedMeanings": [
+      "Сухожилия мышц-разгибателей"
+    ]
+  },
+  {
+    "latin": "digiti manus",
+    "ru": "Пальцы кисти",
+    "providedMeanings": [
+      "Пальцы кисти"
+    ]
+  },
+  {
+    "latin": "pollex",
+    "ru": "Большой палец кисти",
+    "providedMeanings": [
+      "Большой палец кисти"
+    ]
+  },
+  {
+    "latin": "index",
+    "ru": "Указательный палец",
+    "providedMeanings": [
+      "Указательный палец"
+    ]
+  },
+  {
+    "latin": "digitus medius",
+    "ru": "Средний палец",
+    "providedMeanings": [
+      "Средний палец"
+    ]
+  },
+  {
+    "latin": "digitus anularis",
+    "ru": "Безымянный палец",
+    "providedMeanings": [
+      "Безымянный палец"
+    ]
+  },
+  {
+    "latin": "digitus minimus",
+    "ru": "Мизинец",
+    "providedMeanings": [
+      "Мизинец"
+    ]
+  },
+  {
+    "latin": "palma manus",
+    "ru": "Ладонь",
+    "providedMeanings": [
+      "Ладонь"
+    ]
+  },
+  {
+    "latin": "dorsum manus",
+    "ru": "Тыл кисти",
+    "providedMeanings": [
+      "Тыл кисти"
+    ]
+  },
+  {
+    "latin": "regio carpalis",
+    "ru": "Область запястья",
+    "providedMeanings": [
+      "Область запястья"
+    ]
+  },
+  {
+    "latin": "regio metacarpalis",
+    "ru": "Пястная область",
+    "providedMeanings": [
+      "Пястная область"
+    ]
+  },
+  {
+    "latin": "regio digitalis manus",
+    "ru": "Область пальцев кисти",
+    "providedMeanings": [
+      "Область пальцев кисти"
+    ]
+  },
+  {
+    "latin": "eminentia thenaris",
+    "ru": "Возвышение большого пальца",
+    "providedMeanings": [
+      "Возвышение большого пальца"
+    ]
+  },
+  {
+    "latin": "eminentia hypothenaris",
+    "ru": "Возвышение мизинца",
+    "providedMeanings": [
+      "Возвышение мизинца"
+    ]
+  },
+  {
+    "latin": "arcus palmaris superficialis",
+    "ru": "Поверхностная ладонная дуга",
+    "providedMeanings": [
+      "Поверхностная ладонная дуга"
+    ]
+  },
+  {
+    "latin": "arcus palmaris profundus",
+    "ru": "Глубокая ладонная дуга",
+    "providedMeanings": [
+      "Глубокая ладонная дуга"
+    ]
+  },
+  {
+    "latin": "articulatio sellaris",
+    "ru": "Седловидный сустав",
+    "providedMeanings": [
+      "Седловидный сустав"
+    ]
+  },
+  {
+    "latin": "articulatio plana",
+    "ru": "Плоский сустав",
+    "providedMeanings": [
+      "Плоский сустав"
+    ]
+  },
+  {
+    "latin": "articulatio spheroidea",
+    "ru": "Шаровидный сустав",
+    "providedMeanings": [
+      "Шаровидный сустав"
+    ]
+  },
+  {
+    "latin": "cingulum membri inferioris",
+    "ru": "Пояс нижней конечности",
+    "providedMeanings": [
+      "Пояс нижней конечности"
+    ]
+  },
+  {
+    "latin": "os coxae",
+    "ru": "Тазовая кость",
+    "providedMeanings": [
+      "Тазовая кость"
+    ]
+  },
+  {
+    "latin": "os ilium",
+    "ru": "Подвздошная кость",
+    "providedMeanings": [
+      "Подвздошная кость"
+    ]
+  },
+  {
+    "latin": "corpus ossis ilii",
+    "ru": "Тело подвздошной кости",
+    "providedMeanings": [
+      "Тело подвздошной кости"
+    ]
+  },
+  {
+    "latin": "ala ossis ilii",
+    "ru": "Крыло подвздошной кости",
+    "providedMeanings": [
+      "Крыло подвздошной кости"
+    ]
+  },
+  {
+    "latin": "crista iliaca",
+    "ru": "Подвздошный гребень",
+    "providedMeanings": [
+      "Подвздошный гребень"
+    ]
+  },
+  {
+    "latin": "spina iliaca anterior superior",
+    "ru": "Передняя верхняя подвздошная ость",
+    "providedMeanings": [
+      "Передняя верхняя подвздошная ость"
+    ]
+  },
+  {
+    "latin": "spina iliaca anterior inferior",
+    "ru": "Передняя нижняя подвздошная ость",
+    "providedMeanings": [
+      "Передняя нижняя подвздошная ость"
+    ]
+  },
+  {
+    "latin": "spina iliaca posterior superior",
+    "ru": "Задняя верхняя подвздошная ость",
+    "providedMeanings": [
+      "Задняя верхняя подвздошная ость"
+    ]
+  },
+  {
+    "latin": "spina iliaca posterior inferior",
+    "ru": "Задняя нижняя подвздошная ость",
+    "providedMeanings": [
+      "Задняя нижняя подвздошная ость"
+    ]
+  },
+  {
+    "latin": "fossa iliaca",
+    "ru": "Подвздошная ямка",
+    "providedMeanings": [
+      "Подвздошная ямка"
+    ]
+  },
+  {
+    "latin": "facies glutea",
+    "ru": "Ягодичная поверхность",
+    "providedMeanings": [
+      "Ягодичная поверхность"
+    ]
+  },
+  {
+    "latin": "linea glutea anterior",
+    "ru": "Передняя ягодичная линия",
+    "providedMeanings": [
+      "Передняя ягодичная линия"
+    ]
+  },
+  {
+    "latin": "linea glutea posterior",
+    "ru": "Задняя ягодичная линия",
+    "providedMeanings": [
+      "Задняя ягодичная линия"
+    ]
+  },
+  {
+    "latin": "linea glutea inferior",
+    "ru": "Нижняя ягодичная линия",
+    "providedMeanings": [
+      "Нижняя ягодичная линия"
+    ]
+  },
+  {
+    "latin": "facies auricularis",
+    "ru": "Ушковидная поверхность",
+    "providedMeanings": [
+      "Ушковидная поверхность"
+    ]
+  },
+  {
+    "latin": "tuberositas iliaca",
+    "ru": "Подвздошная бугристость",
+    "providedMeanings": [
+      "Подвздошная бугристость"
+    ]
+  },
+  {
+    "latin": "os ischii",
+    "ru": "Седалищная кость",
+    "providedMeanings": [
+      "Седалищная кость"
+    ]
+  },
+  {
+    "latin": "corpus ossis ischii",
+    "ru": "Тело седалищной кости",
+    "providedMeanings": [
+      "Тело седалищной кости"
+    ]
+  },
+  {
+    "latin": "ramus ossis ischii",
+    "ru": "Ветвь седалищной кости",
+    "providedMeanings": [
+      "Ветвь седалищной кости"
+    ]
+  },
+  {
+    "latin": "tuber ischiadicum",
+    "ru": "Седалищный бугор",
+    "providedMeanings": [
+      "Седалищный бугор"
+    ]
+  },
+  {
+    "latin": "spina ischiadica",
+    "ru": "Седалищная ость",
+    "providedMeanings": [
+      "Седалищная ость"
+    ]
+  },
+  {
+    "latin": "incisura ischiadica major",
+    "ru": "Большая седалищная вырезка",
+    "providedMeanings": [
+      "Большая седалищная вырезка"
+    ]
+  },
+  {
+    "latin": "incisura ischiadica minor",
+    "ru": "Малая седалищная вырезка",
+    "providedMeanings": [
+      "Малая седалищная вырезка"
+    ]
+  },
+  {
+    "latin": "os pubis",
+    "ru": "Лобковая кость",
+    "providedMeanings": [
+      "Лобковая кость"
+    ]
+  },
+  {
+    "latin": "corpus ossis pubis",
+    "ru": "Тело лобковой кости",
+    "providedMeanings": [
+      "Тело лобковой кости"
+    ]
+  },
+  {
+    "latin": "ramus superior ossis pubis",
+    "ru": "Верхняя ветвь лобковой кости",
+    "providedMeanings": [
+      "Верхняя ветвь лобковой кости"
+    ]
+  },
+  {
+    "latin": "ramus inferior ossis pubis",
+    "ru": "Нижняя ветвь лобковой кости",
+    "providedMeanings": [
+      "Нижняя ветвь лобковой кости"
+    ]
+  },
+  {
+    "latin": "pecten ossis pubis",
+    "ru": "Гребень лобковой кости",
+    "providedMeanings": [
+      "Гребень лобковой кости"
+    ]
+  },
+  {
+    "latin": "tuberculum pubicum",
+    "ru": "Лобковый бугорок",
+    "providedMeanings": [
+      "Лобковый бугорок"
+    ]
+  },
+  {
+    "latin": "facies symphysialis",
+    "ru": "Симфизиальная поверхность",
+    "providedMeanings": [
+      "Симфизиальная поверхность"
+    ]
+  },
+  {
+    "latin": "foramen obturatum",
+    "ru": "Запирательное отверстие",
+    "providedMeanings": [
+      "Запирательное отверстие"
+    ]
+  },
+  {
+    "latin": "acetabulum",
+    "ru": "Вертлужная впадина",
+    "providedMeanings": [
+      "Вертлужная впадина"
+    ]
+  },
+  {
+    "latin": "limbus acetabuli",
+    "ru": "Край вертлужной впадины",
+    "providedMeanings": [
+      "Край вертлужной впадины"
+    ]
+  },
+  {
+    "latin": "facies lunata acetabuli",
+    "ru": "Полулунная поверхность вертлужной впадины",
+    "providedMeanings": [
+      "Полулунная поверхность вертлужной впадины"
+    ]
+  },
+  {
+    "latin": "fossa acetabuli",
+    "ru": "Ямка вертлужной впадины",
+    "providedMeanings": [
+      "Ямка вертлужной впадины"
+    ]
+  },
+  {
+    "latin": "incisura acetabuli",
+    "ru": "Вырезка вертлужной впадины",
+    "providedMeanings": [
+      "Вырезка вертлужной впадины"
+    ]
+  },
+  {
+    "latin": "femur",
+    "ru": "Бедренная кость",
+    "providedMeanings": [
+      "Бедренная кость"
+    ]
+  },
+  {
+    "latin": "corpus femoris",
+    "ru": "Тело бедренной кости",
+    "providedMeanings": [
+      "Тело бедренной кости"
+    ]
+  },
+  {
+    "latin": "caput femoris",
+    "ru": "Головка бедренной кости",
+    "providedMeanings": [
+      "Головка бедренной кости"
+    ]
+  },
+  {
+    "latin": "fovea capitis femoris",
+    "ru": "Ямка головки бедренной кости",
+    "providedMeanings": [
+      "Ямка головки бедренной кости"
+    ]
+  },
+  {
+    "latin": "collum femoris",
+    "ru": "Шейка бедренной кости",
+    "providedMeanings": [
+      "Шейка бедренной кости"
+    ]
+  },
+  {
+    "latin": "trochanter major",
+    "ru": "Большой вертел",
+    "providedMeanings": [
+      "Большой вертел"
+    ]
+  },
+  {
+    "latin": "trochanter minor",
+    "ru": "Малый вертел",
+    "providedMeanings": [
+      "Малый вертел"
+    ]
+  },
+  {
+    "latin": "fossa trochanterica",
+    "ru": "Вертельная ямка",
+    "providedMeanings": [
+      "Вертельная ямка"
+    ]
+  },
+  {
+    "latin": "linea intertrochanterica",
+    "ru": "Межвертельная линия",
+    "providedMeanings": [
+      "Межвертельная линия"
+    ]
+  },
+  {
+    "latin": "crista intertrochanterica",
+    "ru": "Межвертельный гребень",
+    "providedMeanings": [
+      "Межвертельный гребень"
+    ]
+  },
+  {
+    "latin": "tuberculum quadratum",
+    "ru": "Квадратный бугорок",
+    "providedMeanings": [
+      "Квадратный бугорок"
+    ]
+  },
+  {
+    "latin": "linea pectinea",
+    "ru": "Гребенчатая линия",
+    "providedMeanings": [
+      "Гребенчатая линия"
+    ]
+  },
+  {
+    "latin": "linea aspera",
+    "ru": "Шероховатая линия",
+    "providedMeanings": [
+      "Шероховатая линия"
+    ]
+  },
+  {
+    "latin": "labium mediale lineae asperae",
+    "ru": "Медиальная губа шероховатой линии",
+    "providedMeanings": [
+      "Медиальная губа шероховатой линии"
+    ]
+  },
+  {
+    "latin": "labium laterale lineae asperae",
+    "ru": "Латеральная губа шероховатой линии",
+    "providedMeanings": [
+      "Латеральная губа шероховатой линии"
+    ]
+  },
+  {
+    "latin": "tuberositas glutea",
+    "ru": "Ягодичная бугристость",
+    "providedMeanings": [
+      "Ягодичная бугристость"
+    ]
+  },
+  {
+    "latin": "facies poplitea",
+    "ru": "Подколенная поверхность",
+    "providedMeanings": [
+      "Подколенная поверхность"
+    ]
+  },
+  {
+    "latin": "condylus medialis femoris",
+    "ru": "Медиальный мыщелок бедренной кости",
+    "providedMeanings": [
+      "Медиальный мыщелок бедренной кости"
+    ]
+  },
+  {
+    "latin": "condylus lateralis femoris",
+    "ru": "Латеральный мыщелок бедренной кости",
+    "providedMeanings": [
+      "Латеральный мыщелок бедренной кости"
+    ]
+  },
+  {
+    "latin": "epicondylus medialis femoris",
+    "ru": "Медиальный надмыщелок бедренной кости",
+    "providedMeanings": [
+      "Медиальный надмыщелок бедренной кости"
+    ]
+  },
+  {
+    "latin": "epicondylus lateralis femoris",
+    "ru": "Латеральный надмыщелок бедренной кости",
+    "providedMeanings": [
+      "Латеральный надмыщелок бедренной кости"
+    ]
+  },
+  {
+    "latin": "fossa intercondylaris",
+    "ru": "Межмыщелковая ямка",
+    "providedMeanings": [
+      "Межмыщелковая ямка"
+    ]
+  },
+  {
+    "latin": "facies patellaris",
+    "ru": "Надколенниковая поверхность",
+    "providedMeanings": [
+      "Надколенниковая поверхность"
+    ]
+  },
+  {
+    "latin": "patella",
+    "ru": "Надколенник",
+    "providedMeanings": [
+      "Надколенник"
+    ]
+  },
+  {
+    "latin": "basis patellae",
+    "ru": "Основание надколенника",
+    "providedMeanings": [
+      "Основание надколенника"
+    ]
+  },
+  {
+    "latin": "apex patellae",
+    "ru": "Верхушка надколенника",
+    "providedMeanings": [
+      "Верхушка надколенника"
+    ]
+  },
+  {
+    "latin": "facies anterior patellae",
+    "ru": "Передняя поверхность надколенника",
+    "providedMeanings": [
+      "Передняя поверхность надколенника"
+    ]
+  },
+  {
+    "latin": "facies articularis patellae",
+    "ru": "Суставная поверхность надколенника",
+    "providedMeanings": [
+      "Суставная поверхность надколенника"
+    ]
+  },
+  {
+    "latin": "tibia",
+    "ru": "Большеберцовая кость",
+    "providedMeanings": [
+      "Большеберцовая кость"
+    ]
+  },
+  {
+    "latin": "corpus tibiae",
+    "ru": "Тело большеберцовой кости",
+    "providedMeanings": [
+      "Тело большеберцовой кости"
+    ]
+  },
+  {
+    "latin": "condylus medialis tibiae",
+    "ru": "Медиальный мыщелок большеберцовой кости",
+    "providedMeanings": [
+      "Медиальный мыщелок большеберцовой кости"
+    ]
+  },
+  {
+    "latin": "condylus lateralis tibiae",
+    "ru": "Латеральный мыщелок большеберцовой кости",
+    "providedMeanings": [
+      "Латеральный мыщелок большеберцовой кости"
+    ]
+  },
+  {
+    "latin": "eminentia intercondylaris",
+    "ru": "Межмыщелковое возвышение",
+    "providedMeanings": [
+      "Межмыщелковое возвышение"
+    ]
+  },
+  {
+    "latin": "tuberculum intercondylare mediale",
+    "ru": "Медиальный межмыщелковый бугорок",
+    "providedMeanings": [
+      "Медиальный межмыщелковый бугорок"
+    ]
+  },
+  {
+    "latin": "tuberculum intercondylare laterale",
+    "ru": "Латеральный межмыщелковый бугорок",
+    "providedMeanings": [
+      "Латеральный межмыщелковый бугорок"
+    ]
+  },
+  {
+    "latin": "area intercondylaris anterior",
+    "ru": "Переднее межмыщелковое поле",
+    "providedMeanings": [
+      "Переднее межмыщелковое поле"
+    ]
+  },
+  {
+    "latin": "area intercondylaris posterior",
+    "ru": "Заднее межмыщелковое поле",
+    "providedMeanings": [
+      "Заднее межмыщелковое поле"
+    ]
+  },
+  {
+    "latin": "tuberositas tibiae",
+    "ru": "Бугристость большеберцовой кости",
+    "providedMeanings": [
+      "Бугристость большеберцовой кости"
+    ]
+  },
+  {
+    "latin": "margo anterior tibiae",
+    "ru": "Передний край большеберцовой кости",
+    "providedMeanings": [
+      "Передний край большеберцовой кости"
+    ]
+  },
+  {
+    "latin": "margo interosseus tibiae",
+    "ru": "Межкостный край большеберцовой кости",
+    "providedMeanings": [
+      "Межкостный край большеберцовой кости"
+    ]
+  },
+  {
+    "latin": "facies medialis tibiae",
+    "ru": "Медиальная поверхность большеберцовой кости",
+    "providedMeanings": [
+      "Медиальная поверхность большеберцовой кости"
+    ]
+  },
+  {
+    "latin": "facies lateralis tibiae",
+    "ru": "Латеральная поверхность большеберцовой кости",
+    "providedMeanings": [
+      "Латеральная поверхность большеберцовой кости"
+    ]
+  },
+  {
+    "latin": "facies posterior tibiae",
+    "ru": "Задняя поверхность большеберцовой кости",
+    "providedMeanings": [
+      "Задняя поверхность большеберцовой кости"
+    ]
+  },
+  {
+    "latin": "linea musculi solei",
+    "ru": "Линия камбаловидной мышцы",
+    "providedMeanings": [
+      "Линия камбаловидной мышцы"
+    ]
+  },
+  {
+    "latin": "malleolus medialis",
+    "ru": "Медиальная лодыжка",
+    "providedMeanings": [
+      "Медиальная лодыжка"
+    ]
+  },
+  {
+    "latin": "incisura fibularis tibiae",
+    "ru": "Малоберцовая вырезка большеберцовой кости",
+    "providedMeanings": [
+      "Малоберцовая вырезка большеберцовой кости"
+    ]
+  },
+  {
+    "latin": "fibula",
+    "ru": "Малоберцовая кость",
+    "providedMeanings": [
+      "Малоберцовая кость"
+    ]
+  },
+  {
+    "latin": "caput fibulae",
+    "ru": "Головка малоберцовой кости",
+    "providedMeanings": [
+      "Головка малоберцовой кости"
+    ]
+  },
+  {
+    "latin": "apex capitis fibulae",
+    "ru": "Верхушка головки малоберцовой кости",
+    "providedMeanings": [
+      "Верхушка головки малоберцовой кости"
+    ]
+  },
+  {
+    "latin": "collum fibulae",
+    "ru": "Шейка малоберцовой кости",
+    "providedMeanings": [
+      "Шейка малоберцовой кости"
+    ]
+  },
+  {
+    "latin": "corpus fibulae",
+    "ru": "Тело малоберцовой кости",
+    "providedMeanings": [
+      "Тело малоберцовой кости"
+    ]
+  },
+  {
+    "latin": "margo interosseus fibulae",
+    "ru": "Межкостный край малоберцовой кости",
+    "providedMeanings": [
+      "Межкостный край малоберцовой кости"
+    ]
+  },
+  {
+    "latin": "malleolus lateralis",
+    "ru": "Латеральная лодыжка",
+    "providedMeanings": [
+      "Латеральная лодыжка"
+    ]
+  },
+  {
+    "latin": "fossa malleoli lateralis",
+    "ru": "Ямка латеральной лодыжки",
+    "providedMeanings": [
+      "Ямка латеральной лодыжки"
+    ]
+  },
+  {
+    "latin": "facies articularis malleoli lateralis",
+    "ru": "Суставная поверхность латеральной лодыжки",
+    "providedMeanings": [
+      "Суставная поверхность латеральной лодыжки"
+    ]
+  },
+  {
+    "latin": "ossa pedis",
+    "ru": "Кости стопы",
+    "providedMeanings": [
+      "Кости стопы"
+    ]
+  },
+  {
+    "latin": "ossa tarsi",
+    "ru": "Кости предплюсны",
+    "providedMeanings": [
+      "Кости предплюсны"
+    ]
+  },
+  {
+    "latin": "talus",
+    "ru": "Таранная кость",
+    "providedMeanings": [
+      "Таранная кость"
+    ]
+  },
+  {
+    "latin": "caput tali",
+    "ru": "Головка таранной кости",
+    "providedMeanings": [
+      "Головка таранной кости"
+    ]
+  },
+  {
+    "latin": "collum tali",
+    "ru": "Шейка таранной кости",
+    "providedMeanings": [
+      "Шейка таранной кости"
+    ]
+  },
+  {
+    "latin": "corpus tali",
+    "ru": "Тело таранной кости",
+    "providedMeanings": [
+      "Тело таранной кости"
+    ]
+  },
+  {
+    "latin": "facies superior tali",
+    "ru": "Верхняя поверхность таранной кости",
+    "providedMeanings": [
+      "Верхняя поверхность таранной кости"
+    ]
+  },
+  {
+    "latin": "facies inferior tali",
+    "ru": "Нижняя поверхность таранной кости",
+    "providedMeanings": [
+      "Нижняя поверхность таранной кости"
+    ]
+  },
+  {
+    "latin": "facies malleolaris medialis",
+    "ru": "Медиальная лодыжковая поверхность",
+    "providedMeanings": [
+      "Медиальная лодыжковая поверхность"
+    ]
+  },
+  {
+    "latin": "facies malleolaris lateralis",
+    "ru": "Латеральная лодыжковая поверхность",
+    "providedMeanings": [
+      "Латеральная лодыжковая поверхность"
+    ]
+  },
+  {
+    "latin": "trochlea tali",
+    "ru": "Блок таранной кости",
+    "providedMeanings": [
+      "Блок таранной кости"
+    ]
+  },
+  {
+    "latin": "sulcus tali",
+    "ru": "Борозда таранной кости",
+    "providedMeanings": [
+      "Борозда таранной кости"
+    ]
+  },
+  {
+    "latin": "processus posterior tali",
+    "ru": "Задний отросток таранной кости",
+    "providedMeanings": [
+      "Задний отросток таранной кости"
+    ]
+  },
+  {
+    "latin": "tuberculum mediale processus posterioris tali",
+    "ru": "Медиальный бугорок заднего отростка таранной кости",
+    "providedMeanings": [
+      "Медиальный бугорок заднего отростка таранной кости"
+    ]
+  },
+  {
+    "latin": "tuberculum laterale processus posterioris tali",
+    "ru": "Латеральный бугорок заднего отростка таранной кости",
+    "providedMeanings": [
+      "Латеральный бугорок заднего отростка таранной кости"
+    ]
+  },
+  {
+    "latin": "processus lateralis tali",
+    "ru": "Латеральный отросток таранной кости",
+    "providedMeanings": [
+      "Латеральный отросток таранной кости"
+    ]
+  },
+  {
+    "latin": "calcaneus",
+    "ru": "Пяточная кость",
+    "providedMeanings": [
+      "Пяточная кость"
+    ]
+  },
+  {
+    "latin": "tuber calcanei",
+    "ru": "Пяточный бугор",
+    "providedMeanings": [
+      "Пяточный бугор"
+    ]
+  },
+  {
+    "latin": "sustentaculum tali",
+    "ru": "Опора таранной кости",
+    "providedMeanings": [
+      "Опора таранной кости"
+    ]
+  },
+  {
+    "latin": "sulcus calcanei",
+    "ru": "Борозда пяточной кости",
+    "providedMeanings": [
+      "Борозда пяточной кости"
+    ]
+  },
+  {
+    "latin": "facies articularis talaris posterior",
+    "ru": "Задняя таранная суставная поверхность",
+    "providedMeanings": [
+      "Задняя таранная суставная поверхность"
+    ]
+  },
+  {
+    "latin": "facies articularis talaris media",
+    "ru": "Средняя таранная суставная поверхность",
+    "providedMeanings": [
+      "Средняя таранная суставная поверхность"
+    ]
+  },
+  {
+    "latin": "facies articularis talaris anterior",
+    "ru": "Передняя таранная суставная поверхность",
+    "providedMeanings": [
+      "Передняя таранная суставная поверхность"
+    ]
+  },
+  {
+    "latin": "sulcus tendinis musculi flexoris hallucis longi",
+    "ru": "Борозда сухожилия длинного сгибателя большого пальца стопы",
+    "providedMeanings": [
+      "Борозда сухожилия длинного сгибателя большого пальца стопы"
+    ]
+  },
+  {
+    "latin": "processus anterior calcanei",
+    "ru": "Передний отросток пяточной кости",
+    "providedMeanings": [
+      "Передний отросток пяточной кости"
+    ]
+  },
+  {
+    "latin": "os naviculare",
+    "ru": "Ладьевидная кость стопы",
+    "providedMeanings": [
+      "Ладьевидная кость стопы"
+    ]
+  },
+  {
+    "latin": "tuberositas ossis navicularis",
+    "ru": "Бугристость ладьевидной кости",
+    "providedMeanings": [
+      "Бугристость ладьевидной кости"
+    ]
+  },
+  {
+    "latin": "facies articularis talaris ossis navicularis",
+    "ru": "Таранная суставная поверхность ладьевидной кости",
+    "providedMeanings": [
+      "Таранная суставная поверхность ладьевидной кости"
+    ]
+  },
+  {
+    "latin": "ossa cuneiformia",
+    "ru": "Клиновидные кости",
+    "providedMeanings": [
+      "Клиновидные кости"
+    ]
+  },
+  {
+    "latin": "os cuneiforme mediale",
+    "ru": "Медиальная клиновидная кость",
+    "providedMeanings": [
+      "Медиальная клиновидная кость"
+    ]
+  },
+  {
+    "latin": "os cuneiforme intermedium",
+    "ru": "Промежуточная клиновидная кость",
+    "providedMeanings": [
+      "Промежуточная клиновидная кость"
+    ]
+  },
+  {
+    "latin": "os cuneiforme laterale",
+    "ru": "Латеральная клиновидная кость",
+    "providedMeanings": [
+      "Латеральная клиновидная кость"
+    ]
+  },
+  {
+    "latin": "os cuboideum",
+    "ru": "Кубовидная кость",
+    "providedMeanings": [
+      "Кубовидная кость"
+    ]
+  },
+  {
+    "latin": "tuberositas ossis cuboidei",
+    "ru": "Бугристость кубовидной кости",
+    "providedMeanings": [
+      "Бугристость кубовидной кости"
+    ]
+  },
+  {
+    "latin": "sulcus tendinis musculi fibularis longi",
+    "ru": "Борозда сухожилия длинной малоберцовой мышцы",
+    "providedMeanings": [
+      "Борозда сухожилия длинной малоберцовой мышцы"
+    ]
+  },
+  {
+    "latin": "ossa metatarsi",
+    "ru": "Плюсневые кости",
+    "providedMeanings": [
+      "Плюсневые кости"
+    ]
+  },
+  {
+    "latin": "os metatarsale i",
+    "ru": "Первая плюсневая кость",
+    "providedMeanings": [
+      "Первая плюсневая кость"
+    ]
+  },
+  {
+    "latin": "os metatarsale ii",
+    "ru": "Вторая плюсневая кость",
+    "providedMeanings": [
+      "Вторая плюсневая кость"
+    ]
+  },
+  {
+    "latin": "os metatarsale iii",
+    "ru": "Третья плюсневая кость",
+    "providedMeanings": [
+      "Третья плюсневая кость"
+    ]
+  },
+  {
+    "latin": "os metatarsale iv",
+    "ru": "Четвёртая плюсневая кость",
+    "providedMeanings": [
+      "Четвёртая плюсневая кость"
+    ]
+  },
+  {
+    "latin": "os metatarsale v",
+    "ru": "Пятая плюсневая кость",
+    "providedMeanings": [
+      "Пятая плюсневая кость"
+    ]
+  },
+  {
+    "latin": "basis ossis metatarsalis",
+    "ru": "Основание плюсневой кости",
+    "providedMeanings": [
+      "Основание плюсневой кости"
+    ]
+  },
+  {
+    "latin": "corpus ossis metatarsalis",
+    "ru": "Тело плюсневой кости",
+    "providedMeanings": [
+      "Тело плюсневой кости"
+    ]
+  },
+  {
+    "latin": "caput ossis metatarsalis",
+    "ru": "Головка плюсневой кости",
+    "providedMeanings": [
+      "Головка плюсневой кости"
+    ]
+  },
+  {
+    "latin": "tuberositas ossis metatarsalis v",
+    "ru": "Бугристость пятой плюсневой кости",
+    "providedMeanings": [
+      "Бугристость пятой плюсневой кости"
+    ]
+  },
+  {
+    "latin": "ossa sesamoidea pedis",
+    "ru": "Сесамовидные кости стопы",
+    "providedMeanings": [
+      "Сесамовидные кости стопы"
+    ]
+  },
+  {
+    "latin": "phalanges digitorum pedis",
+    "ru": "Фаланги пальцев стопы",
+    "providedMeanings": [
+      "Фаланги пальцев стопы"
+    ]
+  },
+  {
+    "latin": "hallux",
+    "ru": "Большой палец стопы",
+    "providedMeanings": [
+      "Большой палец стопы"
+    ]
+  },
+  {
+    "latin": "digitus secundus pedis",
+    "ru": "Второй палец стопы",
+    "providedMeanings": [
+      "Второй палец стопы"
+    ]
+  },
+  {
+    "latin": "digitus tertius pedis",
+    "ru": "Третий палец стопы",
+    "providedMeanings": [
+      "Третий палец стопы"
+    ]
+  },
+  {
+    "latin": "digitus quartus pedis",
+    "ru": "Четвёртый палец стопы",
+    "providedMeanings": [
+      "Четвёртый палец стопы"
+    ]
+  },
+  {
+    "latin": "digitus minimus pedis",
+    "ru": "Мизинец стопы",
+    "providedMeanings": [
+      "Мизинец стопы"
+    ]
+  },
+  {
+    "latin": "basis phalangis",
+    "ru": "Основание фаланги",
+    "providedMeanings": [
+      "Основание фаланги"
+    ]
+  },
+  {
+    "latin": "corpus phalangis",
+    "ru": "Тело фаланги",
+    "providedMeanings": [
+      "Тело фаланги"
+    ]
+  },
+  {
+    "latin": "caput phalangis",
+    "ru": "Головка фаланги",
+    "providedMeanings": [
+      "Головка фаланги"
+    ]
+  },
+  {
+    "latin": "pedis dorsum",
+    "ru": "Тыл стопы",
+    "providedMeanings": [
+      "Тыл стопы"
+    ]
+  },
+  {
+    "latin": "planta pedis",
+    "ru": "Подошва стопы",
+    "providedMeanings": [
+      "Подошва стопы"
+    ]
+  },
+  {
+    "latin": "tarsus",
+    "ru": "Предплюсна",
+    "providedMeanings": [
+      "Предплюсна"
+    ]
+  },
+  {
+    "latin": "metatarsus",
+    "ru": "Плюсна",
+    "providedMeanings": [
+      "Плюсна"
+    ]
+  },
+  {
+    "latin": "digiti pedis",
+    "ru": "Пальцы стопы",
+    "providedMeanings": [
+      "Пальцы стопы"
+    ]
+  },
+  {
+    "latin": "arcus pedis longitudinalis medialis",
+    "ru": "Медиальный продольный свод стопы",
+    "providedMeanings": [
+      "Медиальный продольный свод стопы"
+    ]
+  },
+  {
+    "latin": "arcus pedis longitudinalis lateralis",
+    "ru": "Латеральный продольный свод стопы",
+    "providedMeanings": [
+      "Латеральный продольный свод стопы"
+    ]
+  },
+  {
+    "latin": "arcus pedis transversus",
+    "ru": "Поперечный свод стопы",
+    "providedMeanings": [
+      "Поперечный свод стопы"
+    ]
+  },
+  {
+    "latin": "articulatio talocruralis",
+    "ru": "Голеностопный сустав",
+    "providedMeanings": [
+      "Голеностопный сустав"
+    ]
+  },
+  {
+    "latin": "articulatio subtalaris",
+    "ru": "Подтаранный сустав",
+    "providedMeanings": [
+      "Подтаранный сустав"
+    ]
+  },
+  {
+    "latin": "articulatio talocalcaneonavicularis",
+    "ru": "Таранно-пяточно-ладьевидный сустав",
+    "providedMeanings": [
+      "Таранно-пяточно-ладьевидный сустав"
+    ]
+  },
+  {
+    "latin": "articulatio calcaneocuboidea",
+    "ru": "Пяточно-кубовидный сустав",
+    "providedMeanings": [
+      "Пяточно-кубовидный сустав"
+    ]
+  },
+  {
+    "latin": "articulatio cuneonavicularis",
+    "ru": "Клиновидно-ладьевидный сустав",
+    "providedMeanings": [
+      "Клиновидно-ладьевидный сустав"
+    ]
+  },
+  {
+    "latin": "articulationes intercuneiformes",
+    "ru": "Межклиновидные суставы",
+    "providedMeanings": [
+      "Межклиновидные суставы"
+    ]
+  },
+  {
+    "latin": "articulatio cuneocuboidea",
+    "ru": "Клиновидно-кубовидный сустав",
+    "providedMeanings": [
+      "Клиновидно-кубовидный сустав"
+    ]
+  },
+  {
+    "latin": "articulationes tarsometatarsales",
+    "ru": "Предплюсне-плюсневые суставы",
+    "providedMeanings": [
+      "Предплюсне-плюсневые суставы"
+    ]
+  },
+  {
+    "latin": "articulationes intermetatarsales",
+    "ru": "Межплюсневые суставы",
+    "providedMeanings": [
+      "Межплюсневые суставы"
+    ]
+  },
+  {
+    "latin": "articulationes metatarsophalangeae",
+    "ru": "Плюснефаланговые суставы",
+    "providedMeanings": [
+      "Плюснефаланговые суставы"
+    ]
+  },
+  {
+    "latin": "articulationes interphalangeae pedis",
+    "ru": "Межфаланговые суставы стопы",
+    "providedMeanings": [
+      "Межфаланговые суставы стопы"
+    ]
+  },
+  {
+    "latin": "ligamentum talocalcaneum interosseum",
+    "ru": "Межкостная таранно-пяточная связка",
+    "providedMeanings": [
+      "Межкостная таранно-пяточная связка"
+    ]
+  },
+  {
+    "latin": "ligamentum talocalcaneum laterale",
+    "ru": "Латеральная таранно-пяточная связка",
+    "providedMeanings": [
+      "Латеральная таранно-пяточная связка"
+    ]
+  },
+  {
+    "latin": "ligamentum talocalcaneum mediale",
+    "ru": "Медиальная таранно-пяточная связка",
+    "providedMeanings": [
+      "Медиальная таранно-пяточная связка"
+    ]
+  },
+  {
+    "latin": "ligamentum calcaneonaviculare plantare",
+    "ru": "Подошвенная пяточно-ладьевидная связка",
+    "providedMeanings": [
+      "Подошвенная пяточно-ладьевидная связка"
+    ]
+  },
+  {
+    "latin": "ligamentum bifurcatum",
+    "ru": "Раздвоенная связка",
+    "providedMeanings": [
+      "Раздвоенная связка"
+    ]
+  },
+  {
+    "latin": "ligamentum calcaneocuboideum plantare",
+    "ru": "Подошвенная пяточно-кубовидная связка",
+    "providedMeanings": [
+      "Подошвенная пяточно-кубовидная связка"
+    ]
+  },
+  {
+    "latin": "ligamentum plantare longum",
+    "ru": "Длинная подошвенная связка",
+    "providedMeanings": [
+      "Длинная подошвенная связка"
+    ]
+  },
+  {
+    "latin": "ligamentum talonaviculare",
+    "ru": "Таранно-ладьевидная связка",
+    "providedMeanings": [
+      "Таранно-ладьевидная связка"
+    ]
+  },
+  {
+    "latin": "ligamentum talofibulare anterius",
+    "ru": "Передняя таранно-малоберцовая связка",
+    "providedMeanings": [
+      "Передняя таранно-малоберцовая связка"
+    ]
+  },
+  {
+    "latin": "ligamentum talofibulare posterius",
+    "ru": "Задняя таранно-малоберцовая связка",
+    "providedMeanings": [
+      "Задняя таранно-малоберцовая связка"
+    ]
+  },
+  {
+    "latin": "ligamentum calcaneofibulare",
+    "ru": "Пяточно-малоберцовая связка",
+    "providedMeanings": [
+      "Пяточно-малоберцовая связка"
+    ]
+  },
+  {
+    "latin": "ligamentum deltoideum",
+    "ru": "Дельтовидная связка",
+    "providedMeanings": [
+      "Дельтовидная связка"
+    ]
+  },
+  {
+    "latin": "pars tibionavicularis",
+    "ru": "Большеберцово-ладьевидная часть",
+    "providedMeanings": [
+      "Большеберцово-ладьевидная часть"
+    ]
+  },
+  {
+    "latin": "pars tibiocalcanea",
+    "ru": "Большеберцово-пяточная часть",
+    "providedMeanings": [
+      "Большеберцово-пяточная часть"
+    ]
+  },
+  {
+    "latin": "pars tibiotalaris anterior",
+    "ru": "Передняя большеберцово-таранная часть",
+    "providedMeanings": [
+      "Передняя большеберцово-таранная часть"
+    ]
+  },
+  {
+    "latin": "pars tibiotalaris posterior",
+    "ru": "Задняя большеберцово-таранная часть",
+    "providedMeanings": [
+      "Задняя большеберцово-таранная часть"
+    ]
+  },
+  {
+    "latin": "ligamenta tarsometatarsalia dorsalia",
+    "ru": "Тыльные предплюсне-плюсневые связки",
+    "providedMeanings": [
+      "Тыльные предплюсне-плюсневые связки"
+    ]
+  },
+  {
+    "latin": "ligamenta tarsometatarsalia plantaria",
+    "ru": "Подошвенные предплюсне-плюсневые связки",
+    "providedMeanings": [
+      "Подошвенные предплюсне-плюсневые связки"
+    ]
+  },
+  {
+    "latin": "ligamenta tarsometatarsalia interossea",
+    "ru": "Межкостные предплюсне-плюсневые связки",
+    "providedMeanings": [
+      "Межкостные предплюсне-плюсневые связки"
+    ]
+  },
+  {
+    "latin": "ligamenta metatarsalia dorsalia",
+    "ru": "Тыльные плюсневые связки",
+    "providedMeanings": [
+      "Тыльные плюсневые связки"
+    ]
+  },
+  {
+    "latin": "ligamenta metatarsalia plantaria",
+    "ru": "Подошвенные плюсневые связки",
+    "providedMeanings": [
+      "Подошвенные плюсневые связки"
+    ]
+  },
+  {
+    "latin": "ligamenta metatarsalia interossea",
+    "ru": "Межкостные плюсневые связки",
+    "providedMeanings": [
+      "Межкостные плюсневые связки"
+    ]
+  },
+  {
+    "latin": "ligamenta plantaria",
+    "ru": "Подошвенные связки",
+    "providedMeanings": [
+      "Подошвенные связки"
+    ]
+  },
+  {
+    "latin": "fascia plantaris",
+    "ru": "Подошвенная фасция",
+    "providedMeanings": [
+      "Подошвенная фасция"
+    ]
+  },
+  {
+    "latin": "aponeurosis plantaris",
+    "ru": "Подошвенный апоневроз",
+    "providedMeanings": [
+      "Подошвенный апоневроз"
+    ]
+  },
+  {
+    "latin": "retinaculum musculorum extensorum superius",
+    "ru": "Верхний удерживатель мышц-разгибателей",
+    "providedMeanings": [
+      "Верхний удерживатель мышц-разгибателей"
+    ]
+  },
+  {
+    "latin": "retinaculum musculorum extensorum inferius",
+    "ru": "Нижний удерживатель мышц-разгибателей",
+    "providedMeanings": [
+      "Нижний удерживатель мышц-разгибателей"
+    ]
+  },
+  {
+    "latin": "articulationes membri inferioris",
+    "ru": "Суставы нижней конечности",
+    "providedMeanings": [
+      "Суставы нижней конечности"
+    ]
+  },
+  {
+    "latin": "articulatio sacroiliaca",
+    "ru": "Крестцово-подвздошный сустав",
+    "providedMeanings": [
+      "Крестцово-подвздошный сустав"
+    ]
+  },
+  {
+    "latin": "ligamentum sacroiliacum anterius",
+    "ru": "Передняя крестцово-подвздошная связка",
+    "providedMeanings": [
+      "Передняя крестцово-подвздошная связка"
+    ]
+  },
+  {
+    "latin": "ligamentum sacroiliacum posterius",
+    "ru": "Задняя крестцово-подвздошная связка",
+    "providedMeanings": [
+      "Задняя крестцово-подвздошная связка"
+    ]
+  },
+  {
+    "latin": "ligamentum sacroiliacum interosseum",
+    "ru": "Межкостная крестцово-подвздошная связка",
+    "providedMeanings": [
+      "Межкостная крестцово-подвздошная связка"
+    ]
+  },
+  {
+    "latin": "ligamentum iliolumbale",
+    "ru": "Подвздошно-поясничная связка",
+    "providedMeanings": [
+      "Подвздошно-поясничная связка"
+    ]
+  },
+  {
+    "latin": "ligamentum sacrotuberale",
+    "ru": "Крестцово-бугорная связка",
+    "providedMeanings": [
+      "Крестцово-бугорная связка"
+    ]
+  },
+  {
+    "latin": "ligamentum sacrospinale",
+    "ru": "Крестцово-остистая связка",
+    "providedMeanings": [
+      "Крестцово-остистая связка"
+    ]
+  },
+  {
+    "latin": "symphysis pubica",
+    "ru": "Лобковый симфиз",
+    "providedMeanings": [
+      "Лобковый симфиз"
+    ]
+  },
+  {
+    "latin": "discus interpubicus",
+    "ru": "Межлобковый диск",
+    "providedMeanings": [
+      "Межлобковый диск"
+    ]
+  },
+  {
+    "latin": "ligamentum pubicum superius",
+    "ru": "Верхняя лобковая связка",
+    "providedMeanings": [
+      "Верхняя лобковая связка"
+    ]
+  },
+  {
+    "latin": "ligamentum arcuatum pubis",
+    "ru": "Дугообразная связка лобка",
+    "providedMeanings": [
+      "Дугообразная связка лобка"
+    ]
+  },
+  {
+    "latin": "articulatio coxae",
+    "ru": "Тазобедренный сустав",
+    "providedMeanings": [
+      "Тазобедренный сустав"
+    ]
+  },
+  {
+    "latin": "labrum acetabulare",
+    "ru": "Вертлужная губа",
+    "providedMeanings": [
+      "Вертлужная губа"
+    ]
+  },
+  {
+    "latin": "ligamentum transversum acetabuli",
+    "ru": "Поперечная связка вертлужной впадины",
+    "providedMeanings": [
+      "Поперечная связка вертлужной впадины"
+    ]
+  },
+  {
+    "latin": "capsula articularis coxae",
+    "ru": "Суставная капсула тазобедренного сустава",
+    "providedMeanings": [
+      "Суставная капсула тазобедренного сустава"
+    ]
+  },
+  {
+    "latin": "ligamentum iliofemorale",
+    "ru": "Подвздошно-бедренная связка",
+    "providedMeanings": [
+      "Подвздошно-бедренная связка"
+    ]
+  },
+  {
+    "latin": "ligamentum pubofemorale",
+    "ru": "Лобково-бедренная связка",
+    "providedMeanings": [
+      "Лобково-бедренная связка"
+    ]
+  },
+  {
+    "latin": "ligamentum ischiofemorale",
+    "ru": "Седалищно-бедренная связка",
+    "providedMeanings": [
+      "Седалищно-бедренная связка"
+    ]
+  },
+  {
+    "latin": "ligamentum capitis femoris",
+    "ru": "Связка головки бедренной кости",
+    "providedMeanings": [
+      "Связка головки бедренной кости"
+    ]
+  },
+  {
+    "latin": "zona orbicularis",
+    "ru": "Круговая зона капсулы тазобедренного сустава",
+    "providedMeanings": [
+      "Круговая зона капсулы тазобедренного сустава"
+    ]
+  },
+  {
+    "latin": "articulatio genus",
+    "ru": "Коленный сустав",
+    "providedMeanings": [
+      "Коленный сустав"
+    ]
+  },
+  {
+    "latin": "facies articularis superior tibiae",
+    "ru": "Верхняя суставная поверхность большеберцовой кости",
+    "providedMeanings": [
+      "Верхняя суставная поверхность большеберцовой кости"
+    ]
+  },
+  {
+    "latin": "meniscus medialis",
+    "ru": "Медиальный мениск",
+    "providedMeanings": [
+      "Медиальный мениск"
+    ]
+  },
+  {
+    "latin": "meniscus lateralis",
+    "ru": "Латеральный мениск",
+    "providedMeanings": [
+      "Латеральный мениск"
+    ]
+  },
+  {
+    "latin": "ligamentum transversum genus",
+    "ru": "Поперечная связка колена",
+    "providedMeanings": [
+      "Поперечная связка колена"
+    ]
+  },
+  {
+    "latin": "ligamentum cruciatum anterius",
+    "ru": "Передняя крестообразная связка",
+    "providedMeanings": [
+      "Передняя крестообразная связка"
+    ]
+  },
+  {
+    "latin": "ligamentum cruciatum posterius",
+    "ru": "Задняя крестообразная связка",
+    "providedMeanings": [
+      "Задняя крестообразная связка"
+    ]
+  },
+  {
+    "latin": "ligamentum patellae",
+    "ru": "Связка надколенника",
+    "providedMeanings": [
+      "Связка надколенника"
+    ]
+  },
+  {
+    "latin": "retinaculum patellae mediale",
+    "ru": "Медиальный удерживатель надколенника",
+    "providedMeanings": [
+      "Медиальный удерживатель надколенника"
+    ]
+  },
+  {
+    "latin": "retinaculum patellae laterale",
+    "ru": "Латеральный удерживатель надколенника",
+    "providedMeanings": [
+      "Латеральный удерживатель надколенника"
+    ]
+  },
+  {
+    "latin": "ligamentum collaterale tibiale",
+    "ru": "Большеберцовая коллатеральная связка",
+    "providedMeanings": [
+      "Большеберцовая коллатеральная связка"
+    ]
+  },
+  {
+    "latin": "ligamentum collaterale fibulare",
+    "ru": "Малоберцовая коллатеральная связка",
+    "providedMeanings": [
+      "Малоберцовая коллатеральная связка"
+    ]
+  },
+  {
+    "latin": "ligamentum popliteum obliquum",
+    "ru": "Косая подколенная связка",
+    "providedMeanings": [
+      "Косая подколенная связка"
+    ]
+  },
+  {
+    "latin": "ligamentum popliteum arcuatum",
+    "ru": "Дугообразная подколенная связка",
+    "providedMeanings": [
+      "Дугообразная подколенная связка"
+    ]
+  },
+  {
+    "latin": "bursa suprapatellaris",
+    "ru": "Наднадколенниковая сумка",
+    "providedMeanings": [
+      "Наднадколенниковая сумка"
+    ]
+  },
+  {
+    "latin": "bursa prepatellaris",
+    "ru": "Преднадколенниковая сумка",
+    "providedMeanings": [
+      "Преднадколенниковая сумка"
+    ]
+  },
+  {
+    "latin": "bursa infrapatellaris profunda",
+    "ru": "Глубокая поднадколенниковая сумка",
+    "providedMeanings": [
+      "Глубокая поднадколенниковая сумка"
+    ]
+  },
+  {
+    "latin": "bursa infrapatellaris subcutanea",
+    "ru": "Подкожная поднадколенниковая сумка",
+    "providedMeanings": [
+      "Подкожная поднадколенниковая сумка"
+    ]
+  },
+  {
+    "latin": "articulatio tibiofibularis",
+    "ru": "Межберцовый сустав",
+    "providedMeanings": [
+      "Межберцовый сустав"
+    ]
+  },
+  {
+    "latin": "articulatio tibiofibularis proximalis",
+    "ru": "Проксимальный межберцовый сустав",
+    "providedMeanings": [
+      "Проксимальный межберцовый сустав"
+    ]
+  },
+  {
+    "latin": "syndesmosis tibiofibularis",
+    "ru": "Межберцовый синдесмоз",
+    "providedMeanings": [
+      "Межберцовый синдесмоз"
+    ]
+  },
+  {
+    "latin": "membrana interossea cruris",
+    "ru": "Межкостная перепонка голени",
+    "providedMeanings": [
+      "Межкостная перепонка голени"
+    ]
+  },
+  {
+    "latin": "ligamentum tibiofibulare anterius",
+    "ru": "Передняя большеберцово-малоберцовая связка",
+    "providedMeanings": [
+      "Передняя большеберцово-малоберцовая связка"
+    ]
+  },
+  {
+    "latin": "ligamentum tibiofibulare posterius",
+    "ru": "Задняя большеберцово-малоберцовая связка",
+    "providedMeanings": [
+      "Задняя большеберцово-малоберцовая связка"
+    ]
+  },
+  {
+    "latin": "ligamentum interosseum tibiofibulare",
+    "ru": "Межкостная большеберцово-малоберцовая связка",
+    "providedMeanings": [
+      "Межкостная большеберцово-малоберцовая связка"
+    ]
+  },
+  {
+    "latin": "capsula articularis articulationis talocruralis",
+    "ru": "Суставная капсула голеностопного сустава",
+    "providedMeanings": [
+      "Суставная капсула голеностопного сустава"
+    ]
+  },
+  {
+    "latin": "articulatio transversa tarsi",
+    "ru": "Поперечный сустав предплюсны",
+    "providedMeanings": [
+      "Поперечный сустав предплюсны"
+    ]
+  },
+  {
+    "latin": "ligamenta cuneonavicularia dorsalia",
+    "ru": "Тыльные клиновидно-ладьевидные связки",
+    "providedMeanings": [
+      "Тыльные клиновидно-ладьевидные связки"
+    ]
+  },
+  {
+    "latin": "ligamenta cuneonavicularia plantaria",
+    "ru": "Подошвенные клиновидно-ладьевидные связки",
+    "providedMeanings": [
+      "Подошвенные клиновидно-ладьевидные связки"
+    ]
+  },
+  {
+    "latin": "ligamenta intercuneiformia dorsalia",
+    "ru": "Тыльные межклиновидные связки",
+    "providedMeanings": [
+      "Тыльные межклиновидные связки"
+    ]
+  },
+  {
+    "latin": "ligamenta intercuneiformia plantaria",
+    "ru": "Подошвенные межклиновидные связки",
+    "providedMeanings": [
+      "Подошвенные межклиновидные связки"
+    ]
+  },
+  {
+    "latin": "ligamenta intercuneiformia interossea",
+    "ru": "Межкостные межклиновидные связки",
+    "providedMeanings": [
+      "Межкостные межклиновидные связки"
+    ]
+  },
+  {
+    "latin": "ligamenta cuneocuboidea dorsalia",
+    "ru": "Тыльные клиновидно-кубовидные связки",
+    "providedMeanings": [
+      "Тыльные клиновидно-кубовидные связки"
+    ]
+  },
+  {
+    "latin": "ligamenta cuneocuboidea plantaria",
+    "ru": "Подошвенные клиновидно-кубовидные связки",
+    "providedMeanings": [
+      "Подошвенные клиновидно-кубовидные связки"
+    ]
+  },
+  {
+    "latin": "ligamentum metatarsale transversum profundum",
+    "ru": "Глубокая поперечная плюсневая связка",
+    "providedMeanings": [
+      "Глубокая поперечная плюсневая связка"
+    ]
+  },
+  {
+    "latin": "ligamenta collateralia articulationum metatarsophalangearum",
+    "ru": "Коллатеральные связки плюснефаланговых суставов",
+    "providedMeanings": [
+      "Коллатеральные связки плюснефаланговых суставов"
+    ]
+  },
+  {
+    "latin": "ligamenta plantaria articulationum metatarsophalangearum",
+    "ru": "Подошвенные связки плюснефаланговых суставов",
+    "providedMeanings": [
+      "Подошвенные связки плюснефаланговых суставов"
+    ]
+  },
+  {
+    "latin": "ligamenta plantaria articulationum interphalangealium",
+    "ru": "Подошвенные связки межфаланговых суставов",
+    "providedMeanings": [
+      "Подошвенные связки межфаланговых суставов"
+    ]
+  },
+  {
+    "latin": "retinaculum musculorum flexorum",
+    "ru": "Удерживатель мышц-сгибателей",
+    "providedMeanings": [
+      "Удерживатель мышц-сгибателей"
+    ]
+  },
+  {
+    "latin": "retinaculum musculorum fibularium superius",
+    "ru": "Верхний удерживатель малоберцовых мышц",
+    "providedMeanings": [
+      "Верхний удерживатель малоберцовых мышц"
+    ]
+  },
+  {
+    "latin": "retinaculum musculorum fibularium inferius",
+    "ru": "Нижний удерживатель малоберцовых мышц",
+    "providedMeanings": [
+      "Нижний удерживатель малоберцовых мышц"
+    ]
+  },
+  {
+    "latin": "fascia cruris",
+    "ru": "Фасция голени",
+    "providedMeanings": [
+      "Фасция голени"
+    ]
+  },
+  {
+    "latin": "fascia dorsalis pedis",
+    "ru": "Тыльная фасция стопы",
+    "providedMeanings": [
+      "Тыльная фасция стопы"
+    ]
+  },
+  {
+    "latin": "bursa tendinis calcanei",
+    "ru": "Сумка сухожилия пяточной мышцы",
+    "providedMeanings": [
+      "Сумка сухожилия пяточной мышцы"
+    ]
+  },
+  {
+    "latin": "bursa retrocalcanea",
+    "ru": "Забуферная пяточная сумка",
+    "providedMeanings": [
+      "Забуферная пяточная сумка"
+    ]
+  }
+]

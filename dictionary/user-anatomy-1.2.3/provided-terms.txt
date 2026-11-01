@@ -1,0 +1,2282 @@
+Qolgan yuboradigan
+so’z va so’z birikmalarini ham xuddi aytganimdek qil. Keyingi yangilanishlarni
+to o’zim aytmagunimcha 1.3.0 qilma. Keyingi yangilanish 1.2.3 bo’ladi. 
+
+###
+5-bo‘lim. Myologia II — qo‘l va oyoq mushaklari 💪
+
+### A.
+Yelka kamari va yelka mushaklari
+
+| №   | Lotincha termin                           | O‘zbekcha
+ma’nosi                          |
+
+| --- |
+----------------------------------------- |
+------------------------------------------ |
+
+| 461 |
+Musculus deltoideus                      
+| Deltasimon mushak                          |
+
+| 462 |
+Musculus supraspinatus                   
+| Qirra usti mushagi                         |
+
+| 463 |
+Musculus infraspinatus                   
+| Qirra osti mushagi                         |
+
+| 464 |
+Musculus teres minor                     
+| Kichik yumaloq mushak                      |
+
+| 465 |
+Musculus teres major                     
+| Katta yumaloq mushak                       |
+
+| 466 |
+Musculus subscapularis                   
+| Kurak osti mushagi                         |
+
+| 467 |
+Musculus coracobrachialis                
+| Tumshuqsimon-yelka mushagi                 |
+
+| 468 |
+Musculus biceps brachii                  
+| Yelkaning ikki boshli mushagi              |
+
+| 469 |
+Caput longum musculi bicipitis brachii   
+| Ikki boshli yelka mushagining uzun boshi   |
+
+| 470 |
+Caput breve musculi bicipitis brachii    
+| Ikki boshli yelka mushagining kalta boshi  |
+
+| 471 |
+Musculus brachialis                      
+| Yelka mushagi                              |
+
+| 472 |
+Musculus triceps brachii                 
+| Yelkaning uch boshli mushagi               |
+
+| 473 |
+Caput longum musculi tricipitis brachii  
+| Uch boshli yelka mushagining uzun boshi    |
+
+| 474 |
+Caput laterale musculi tricipitis brachii | Uch boshli yelka mushagining
+lateral boshi |
+
+| 475 |
+Caput mediale musculi tricipitis brachii 
+| Uch boshli yelka mushagining medial boshi  |
+
+| 476 |
+Musculus anconeus                        
+| Tirsak mushagi                             |
+
+| 477 |
+Musculus articularis humeri              
+| Yelka bo‘g‘imining bo‘g‘im mushagi         |
+
+| 478 |
+Cuff rotatorius                          
+| Yelkani aylantiruvchi mushaklar majmuasi   |
+
+| 479 |
+Tendo musculi supraspinati               
+| Qirra usti mushagining payi                |
+
+| 480 |
+Tendo musculi subscapularis              
+| Kurak osti mushagining payi                |
+
+### B.
+Bilakning oldingi mushaklari — Musculi anteriores antebrachii
+
+| №   | Lotincha termin                         | O‘zbekcha
+ma’nosi                     |
+
+| --- |
+--------------------------------------- | -------------------------------------
+|
+
+| 481 |
+Musculus pronator teres                 |
+Dumaloq pronator mushagi              |
+
+| 482 |
+Musculus flexor carpi radialis          |
+Bilakuzukni bukuvchi radial mushak    |
+
+| 483 |
+Musculus palmaris longus                |
+Uzun kaft mushagi                     |
+
+| 484 |
+Musculus flexor carpi ulnaris           |
+Bilakuzukni bukuvchi ulnar mushak     |
+
+| 485 |
+Musculus flexor digitorum superficialis | Barmoqlarning yuzaki bukuvchi mushagi
+|
+
+| 486 |
+Musculus flexor digitorum profundus     |
+Barmoqlarning chuqur bukuvchi mushagi |
+
+| 487 |
+Musculus flexor pollicis longus         |
+Bosh barmoqning uzun bukuvchi mushagi |
+
+| 488 |
+Musculus pronator quadratus             |
+Kvadrat pronator mushagi              |
+
+| 489 |
+Musculus flexor digitorum brevis        |
+Barmoqlarning kalta bukuvchi mushagi  |
+
+| 490 |
+Tendines musculorum flexorum            |
+Bukuvchi mushaklar paylari            |
+
+### C.
+Bilakning orqa mushaklari — Musculi posteriores antebrachii
+
+| №   | Lotincha termin                            | O‘zbekcha
+ma’nosi                             |
+
+| --- |
+------------------------------------------ |
+--------------------------------------------- |
+
+| 491 |
+Musculus brachioradialis                  
+| Yelka-bilak mushagi                           |
+
+| 492 |
+Musculus extensor carpi radialis longus   
+| Bilakuzukning uzun radial yozuvchi mushagi    |
+
+| 493 |
+Musculus extensor carpi radialis brevis   
+| Bilakuzukning kalta radial yozuvchi mushagi   |
+
+| 494 |
+Musculus extensor digitorum               
+| Barmoqlarni yozuvchi mushak                   |
+
+| 495 |
+Musculus extensor digiti minimi           
+| Jimjiloqni yozuvchi mushak                    |
+
+| 496 |
+Musculus extensor carpi ulnaris           
+| Bilakuzukning ulnar yozuvchi mushagi          |
+
+| 497 |
+Musculus supinator                        
+| Supinator mushak                              |
+
+| 498 |
+Musculus abductor pollicis longus         
+| Bosh barmoqning uzun uzoqlashtiruvchi mushagi |
+
+| 499 |
+Musculus extensor pollicis brevis         
+| Bosh barmoqning kalta yozuvchi mushagi        |
+
+| 500 |
+Musculus extensor pollicis longus         
+| Bosh barmoqning uzun yozuvchi mushagi         |
+
+| 501 |
+Musculus extensor indicis                 
+| Ko‘rsatkich barmoqni yozuvchi mushak          |
+
+| 502 |
+Retinaculum extensorum                    
+| Yozuvchi paylar tutqichi                      |
+
+| 503 |
+Retinaculum flexorum                      
+| Bukuvchi paylar tutqichi                      |
+
+| 504 |
+Tendo musculi extensoris digitorum        
+| Barmoqlarni yozuvchi mushak payi              |
+
+| 505 |
+Tendo musculi flexoris digitorum profundus | Chuqur bukuvchi mushak payi                   |
+
+### D. Qo‘l
+panjasi mushaklari — Musculi manus
+
+| №   | Lotincha termin                      | O‘zbekcha ma’nosi                              |
+
+| --- |
+------------------------------------ |
+---------------------------------------------- |
+
+| 506 |
+Musculus abductor pollicis brevis    |
+Bosh barmoqning kalta uzoqlashtiruvchi mushagi |
+
+| 507 |
+Musculus flexor pollicis brevis      |
+Bosh barmoqning kalta bukuvchi mushagi        
+|
+
+| 508 |
+Musculus opponens pollicis           |
+Bosh barmoqni qarshi qo‘yuvchi mushak         
+|
+
+| 509 |
+Musculus adductor pollicis           |
+Bosh barmoqni yaqinlashtiruvchi mushak        
+|
+
+| 510 |
+Musculus palmaris brevis             |
+Kalta kaft mushagi                            
+|
+
+| 511 |
+Musculus abductor digiti minimi      |
+Jimjiloqni uzoqlashtiruvchi mushak            
+|
+
+| 512 |
+Musculus flexor digiti minimi brevis | Jimjiloqning kalta bukuvchi mushagi            |
+
+| 513 |
+Musculus opponens digiti minimi      |
+Jimjiloqni qarshi qo‘yuvchi mushak            
+|
+
+| 514 |
+Musculi lumbricales manus            |
+Qo‘lning chuvalchangsimon mushaklari          
+|
+
+| 515 |
+Musculi interossei palmares          |
+Kaft tomondagi suyaklararo mushaklar          
+|
+
+| 516 |
+Musculi interossei dorsales manus    |
+Qo‘lning orqa suyaklararo mushaklari          
+|
+
+| 517 |
+Eminentia thenaris                   |
+Bosh barmoq do‘ngligi                         
+|
+
+| 518 |
+Eminentia hypothenaris               |
+Jimjiloq do‘ngligi                            
+|
+
+| 519 |
+Aponeurosis palmaris                 |
+Kaft aponevrozi                               
+|
+
+| 520 |
+Fascia dorsalis manus                |
+Qo‘l panjasining orqa fassiyasi               
+|
+
+### E.
+Chanoq va son mushaklari
+
+| №   | Lotincha termin                | O‘zbekcha ma’nosi                  |
+
+| --- |
+------------------------------ | ---------------------------------- |
+
+| 521 |
+Musculus iliopsoas             |
+Yonbosh-bel mushagi                |
+
+| 522 |
+Musculus psoas major           | Katta
+bel mushagi                  |
+
+| 523 |
+Musculus psoas minor           | Kichik
+bel mushagi                 |
+
+| 524 |
+Musculus iliacus               | Yonbosh
+mushagi                    |
+
+| 525 |
+Musculus gluteus maximus       | Katta
+dumba mushagi                |
+
+| 526 |
+Musculus gluteus medius        | O‘rta
+dumba mushagi                |
+
+| 527 |
+Musculus gluteus minimus       | Kichik
+dumba mushagi               |
+
+| 528 |
+Musculus tensor fasciae latae  | Keng
+fassiyani taranglovchi mushak |
+
+| 529 |
+Musculus piriformis            | Nok
+shaklidagi mushak              |
+
+| 530 |
+Musculus obturatorius internus | Ichki yopqich mushak               |
+
+| 531 |
+Musculus obturatorius externus | Tashqi yopqich mushak              |
+
+| 532 |
+Musculus gemellus superior     | Yuqori
+egizak mushak               |
+
+| 533 |
+Musculus gemellus inferior     | Pastki
+egizak mushak               |
+
+| 534 |
+Musculus quadratus femoris     | Sonning
+kvadrat mushagi            |
+
+| 535 |
+Musculus sartorius             |
+Tikuvchilar mushagi                |
+
+| 536 |
+Musculus rectus femoris        | Sonning
+to‘g‘ri mushagi            |
+
+| 537 |
+Musculus vastus lateralis      | Keng
+lateral mushak                |
+
+| 538 |
+Musculus vastus medialis       | Keng
+medial mushak                 |
+
+| 539 |
+Musculus vastus intermedius    | Oraliq
+keng mushak                 |
+
+| 540 |
+Musculus quadriceps femoris    | Sonning
+to‘rt boshli mushagi       |
+
+### F.
+Sonning medial va orqa mushaklari
+
+| №   | Lotincha termin                | O‘zbekcha ma’nosi              |
+
+| --- |
+------------------------------ | ------------------------------ |
+
+| 541 |
+Musculus pectineus             |
+Taroqsimon mushak              |
+
+| 542 |
+Musculus adductor longus       | Uzun
+yaqinlashtiruvchi mushak  |
+
+| 543 |
+Musculus adductor brevis       | Kalta
+yaqinlashtiruvchi mushak |
+
+| 544 |
+Musculus adductor magnus       | Katta
+yaqinlashtiruvchi mushak |
+
+| 545 |
+Musculus gracilis              | Nozik
+mushak                   |
+
+| 546 |
+Musculus obturatorius externus | Tashqi yopqich mushak          |
+
+| 547 |
+Musculus biceps femoris        | Sonning
+ikki boshli mushagi    |
+
+| 548 |
+Musculus semitendinosus        | Yarim
+payli mushak             |
+
+| 549 |
+Musculus semimembranosus       | Yarim
+pardali mushak           |
+
+| 550 |
+Musculus articularis genus     | Tizza
+bo‘g‘imi mushagi         |
+
+### G.
+Boldir va oyoq panjasi mushaklari
+
+| №   | Lotincha termin                    | O‘zbekcha ma’nosi                            |
+
+| --- |
+---------------------------------- |
+-------------------------------------------- |
+
+| 551 |
+Musculus tibialis anterior         |
+Oldingi katta boldir mushagi                
+|
+
+| 552 |
+Musculus extensor hallucis longus  | Oyoq
+bosh barmog‘ining uzun yozuvchi mushagi |
+
+| 553 |
+Musculus extensor digitorum longus | Oyoq barmoqlarining uzun yozuvchi
+mushagi    |
+
+| 554 |
+Musculus fibularis longus          | Uzun
+kichik boldir mushagi                   |
+
+| 555 |
+Musculus fibularis brevis          |
+Kalta kichik boldir mushagi                 
+|
+
+| 556 |
+Musculus gastrocnemius             | Ikki
+qorinchali boldir mushagi               |
+
+| 557 |
+Musculus soleus                    |
+Kambalasimon mushak                         
+|
+
+| 558 |
+Musculus plantaris                 | Oyoq
+kafti mushagi                           |
+
+| 559 |
+Tendo calcaneus                    |
+Tovon payi (Axill payi)                     
+|
+
+| 560 |
+Musculus tibialis posterior        | Orqa
+katta boldir mushagi                    |
+
+###
+6-bo‘lim. Angiologia — yurak va qon tomirlari ❤️
+
+### A.
+Yurakning umumiy anatomiyasi — Anatomia cordis
+
+| №   | Lotincha termin                     | O‘zbekcha ma’nosi                   |
+
+| --- |
+----------------------------------- | ----------------------------------- |
+
+| 561 |
+Angiologia                          | Qon
+va limfa tomirlari haqidagi fan |
+
+| 562 |
+Cor                                 |
+Yurak                               |
+
+| 563 |
+Basis cordis                        |
+Yurak asosi                         |
+
+| 564 |
+Apex cordis                         |
+Yurak uchi                          |
+
+| 565 |
+Facies sternocostalis               |
+To‘sh-qovurg‘a yuzasi               |
+
+| 566 |
+Facies diaphragmatica               |
+Diafragmal yuza                     |
+
+| 567 |
+Facies pulmonalis                   |
+O‘pka yuzasi                        |
+
+| 568 |
+Sulcus coronarius                   | Toj
+egati                           |
+
+| 569 |
+Sulcus interventricularis anterior  |
+Oldingi qorinchalararo egat         |
+
+| 570 |
+Sulcus interventricularis posterior | Orqa qorinchalararo egat            |
+
+| 571 |
+Atrium dextrum                      |
+O‘ng bo‘lmacha                      |
+
+| 572 |
+Atrium sinistrum                    |
+Chap bo‘lmacha                      |
+
+| 573 |
+Ventriculus dexter                  |
+O‘ng qorincha                       |
+
+| 574 |
+Ventriculus sinister                |
+Chap qorincha                       |
+
+| 575 |
+Septum interatriale                 |
+Bo‘lmachalararo to‘siq              |
+
+| 576 |
+Septum interventriculare            |
+Qorinchalararo to‘siq               |
+
+| 577 |
+Auricula dextra                     |
+O‘ng yurak quloqchasi               |
+
+| 578 |
+Auricula sinistra                   |
+Chap yurak quloqchasi               |
+
+| 579 |
+Myocardium                          |
+Yurak mushak qavati                 |
+
+| 580 |
+Endocardium                         |
+Yurakning ichki qavati              |
+
+| 581 |
+Epicardium                          |
+Yurakning tashqi seroz qavati       |
+
+| 582 |
+Pericardium                         |
+Yurak xaltasi                       |
+
+| 583 |
+Cavitas pericardialis               |
+Perikard bo‘shlig‘i                 |
+
+| 584 |
+Trabeculae carneae                  |
+Go‘shtdor trabekulalar              |
+
+| 585 |
+Musculi papillares                  |
+So‘rg‘ichsimon mushaklar            |
+
+### B.
+Yurak klapanlari va ichki tuzilmalari
+
+| №   | Lotincha termin                    | O‘zbekcha ma’nosi               |
+
+| --- |
+---------------------------------- | ------------------------------- |
+
+| 586 |
+Valva tricuspidalis                | Uch
+tavaqali klapan             |
+
+| 587 |
+Valva mitralis                     |
+Mitral, ikki tavaqali klapan    |
+
+| 588 |
+Valva aortae                       |
+Aorta klapani                   |
+
+| 589 |
+Valva trunci pulmonalis            |
+O‘pka poyasi klapani            |
+
+| 590 |
+Valvulae semilunares               |
+Yarimoysimon klapan tavaqalari  |
+
+| 591 |
+Chordae tendineae                  | Pay
+ipchalari                   |
+
+| 592 |
+Ostium atrioventriculare dextrum   | O‘ng
+bo‘lmacha-qorincha teshigi |
+
+| 593 |
+Ostium atrioventriculare sinistrum | Chap bo‘lmacha-qorincha teshigi |
+
+| 594 |
+Ostium aortae                      |
+Aorta teshigi                   |
+
+| 595 |
+Ostium trunci pulmonalis           |
+O‘pka poyasi teshigi            |
+
+| 596 |
+Fossa ovalis                       | Oval
+chuqurcha                  |
+
+| 597 |
+Crista terminalis                  |
+Terminal qirra                  |
+
+| 598 |
+Musculi pectinati                  |
+Taroqsimon mushaklar            |
+
+| 599 |
+Trabecula septomarginalis          |
+Septomarginal trabekula         |
+
+| 600 |
+Conus arteriosus                   |
+Arterial konus                  |
+
+### C.
+Yurakning o‘tkazuvchi tizimi va toj tomirlari
+
+| №   | Lotincha termin                             | O‘zbekcha
+ma’nosi                          |
+
+| --- |
+------------------------------------------- |
+------------------------------------------ |
+
+| 601 | Nod
+us sinuatrialis                         |
+Sinoatrial tugun                          
+|
+
+| 602 |
+Nodus atrioventricularis                   
+| Atrioventrikulyar tugun                    |
+
+| 603 |
+Fasciculus atrioventricularis              
+| Atrioventrikulyar tutam                    |
+
+| 604 |
+Crus dextrum fasciculi atrioventricularis  
+| Atrioventrikulyar tutamning o‘ng oyoqchasi |
+
+| 605 |
+Crus sinistrum fasciculi atrioventricularis | Atrioventrikulyar tutamning chap
+oyoqchasi |
+
+| 606 |
+Fibrae Purkinje                            
+| Purkinye tolalari                          |
+
+| 607 |
+Arteria coronaria dextra                   
+| O‘ng toj arteriyasi                        |
+
+| 608 |
+Arteria coronaria sinistra                 
+| Chap toj arteriyasi                        |
+
+| 609 |
+Ramus interventricularis anterior          
+| Oldingi qorinchalararo tarmoq              |
+
+| 610 |
+Ramus circumflexus                         
+| Aylanib o‘tuvchi tarmoq                    |
+
+| 611 |
+Vena cordis magna                          
+| Yurakning katta venasi                     |
+
+| 612 |
+Vena cordis media                          
+| Yurakning o‘rta venasi                     |
+
+| 613 |
+Vena cordis parva                          
+| Yurakning kichik venasi                    |
+
+| 614 |
+Sinus coronarius                           
+| Toj venoz sinusi                           |
+
+| 615 |
+Venae cordis minimae                       
+| Yurakning eng kichik venalari              |
+
+### D.
+Yirik arteriyalar — Arteriae
+
+| №   | Lotincha termin                   | O‘zbekcha ma’nosi           |
+
+| --- |
+--------------------------------- | --------------------------- |
+
+| 616 |
+Arteria                           |
+Arteriya                    |
+
+| 617 |
+Aorta                             |
+Aorta                       |
+
+| 618 |
+Aorta ascendens                   |
+Ko‘tariluvchi aorta         |
+
+| 619 |
+Arcus aortae                      | Aorta
+ravog‘i               |
+
+| 620 |
+Aorta descendens                  |
+Tushuvchi aorta             |
+
+| 621 |
+Truncus brachiocephalicus         |
+Yelka-bosh poyasi           |
+
+| 622 |
+Arteria carotis communis dextra   | O‘ng
+umumiy uyqu arteriyasi |
+
+| 623 |
+Arteria carotis communis sinistra | Chap umumiy uyqu arteriyasi |
+
+| 624 |
+Arteria carotis interna           | Ichki
+uyqu arteriyasi       |
+
+| 625 |
+Arteria carotis externa           |
+Tashqi uyqu arteriyasi      |
+
+| 626 |
+Arteria subclavia                 |
+O‘mrov osti arteriyasi      |
+
+| 627 |
+Arteria vertebralis               |
+Umurtqa arteriyasi          |
+
+| 628 |
+Arteria axillaris                 |
+Qo‘ltiq arteriyasi          |
+
+| 629 |
+Arteria brachialis                | Yelka
+arteriyasi            |
+
+| 630 |
+Arteria radialis                  |
+Bilakning radial arteriyasi |
+
+| 631 |
+Arteria ulnaris                   |
+Bilakning ulnar arteriyasi  |
+
+| 632 |
+Arcus palmaris superficialis      |
+Yuzaki kaft ravog‘i         |
+
+| 633 |
+Arcus palmaris profundus          |
+Chuqur kaft ravog‘i         |
+
+| 634 |
+Truncus pulmonalis                | O‘pka
+poyasi                |
+
+| 635 |
+Arteria pulmonalis dextra         | O‘ng
+o‘pka arteriyasi       |
+
+### E.
+Qorin, chanoq va oyoq arteriyalari
+
+| №   | Lotincha termin              | O‘zbekcha ma’nosi                  |
+
+| --- |
+---------------------------- | ---------------------------------- |
+
+| 636 |
+Arteria pulmonalis sinistra  | Chap o‘pka
+arteriyasi              |
+
+| 637 |
+Aorta abdominalis            | Qorin
+aortasi                      |
+
+| 638 |
+Truncus coeliacus            | Qorin
+poyasi                       |
+
+| 639 |
+Arteria gastrica sinistra    | Chap me’da
+arteriyasi              |
+
+| 640 |
+Arteria hepatica communis    | Umumiy
+jigar arteriyasi            |
+
+| 641 |
+Arteria splenica             | Taloq
+arteriyasi                   |
+
+| 642 |
+Arteria mesenterica superior | Yuqori tutqich arteriyasi          |
+
+| 643 |
+Arteria mesenterica inferior | Pastki tutqich arteriyasi          |
+
+| 644 |
+Arteria renalis              | Buyrak
+arteriyasi                  |
+
+| 645 |
+Arteria iliaca communis      | Umumiy
+yonbosh arteriyasi          |
+
+| 646 |
+Arteria iliaca interna       | Ichki
+yonbosh arteriyasi           |
+
+| 647 |
+Arteria iliaca externa       | Tashqi
+yonbosh arteriyasi          |
+
+| 648 |
+Arteria femoralis            | Son
+arteriyasi                     |
+
+| 649 |
+Arteria profunda femoris     | Sonning
+chuqur arteriyasi          |
+
+| 650 |
+Arteria poplitea             | Tizza osti
+arteriyasi              |
+
+| 651 |
+Arteria tibialis anterior    | Oldingi
+katta boldir arteriyasi    |
+
+| 652 |
+Arteria tibialis posterior   | Orqa katta
+boldir arteriyasi       |
+
+| 653 |
+Arteria fibularis            | Kichik
+boldir arteriyasi           |
+
+| 654 |
+Arteria dorsalis pedis       | Oyoq
+panjasining orqa arteriyasi   |
+
+| 655 |
+Arteriae digitales plantares | Oyoq kaftining barmoq arteriyalari |
+
+### F.
+Venalar va limfa tomirlari
+
+| №   | Lotincha termin        | O‘zbekcha ma’nosi       |
+
+| --- |
+---------------------- | ----------------------- |
+
+| 656 |
+Vena cava superior     | Yuqori kovak
+vena       |
+
+| 657 |
+Vena cava inferior     | Pastki kovak
+vena       |
+
+| 658 |
+Vena jugularis interna | Ichki bo‘yinturuq vena 
+|
+
+| 659 |
+Vena jugularis externa | Tashqi bo‘yinturuq vena |
+
+| 660 |
+Vena subclavia         | O‘mrov osti
+vena        |
+
+###
+7-bo‘lim. Angiologia II — venalar va limfa tizimi 🩸
+
+### A.
+Yuqori kovak vena tizimi va bosh-bo‘yin venalari
+
+| №   | Lotincha termin                | O‘zbekcha ma’nosi         |
+
+| --- |
+------------------------------ | ------------------------- |
+
+| 661 |
+Vena brachiocephalica dextra   | O‘ng
+yelka-bosh venasi    |
+
+| 662 |
+Vena brachiocephalica sinistra | Chap yelka-bosh venasi    |
+
+| 663 |
+Vena cava superior             | Yuqori
+kovak vena         |
+
+| 664 |
+Vena azygos                    | Toq
+vena                  |
+
+| 665 |
+Vena hemiazygos                | Yarim
+toq vena            |
+
+| 666 |
+Vena hemiazygos accessoria     |
+Qo‘shimcha yarim toq vena |
+
+| 667 |
+Vena vertebralis               | Umurtqa
+venasi            |
+
+| 668 |
+Vena cervicalis profunda       | Chuqur
+bo‘yin venasi      |
+
+| 669 |
+Vena facialis                  | Yuz
+venasi                |
+
+| 670 |
+Vena temporalis superficialis  | Yuzaki
+chakka venasi      |
+
+| 671 |
+Vena maxillaris                | Yuqori
+jag‘ venasi        |
+
+| 672 |
+Vena retromandibularis         | Pastki
+jag‘ orti venasi   |
+
+| 673 |
+Vena ophthalmica superior      | Yuqori
+ko‘z venasi        |
+
+| 674 |
+Vena ophthalmica inferior      | Pastki
+ko‘z venasi        |
+
+| 675 |
+Sinus sagittalis superior      | Yuqori
+sagittal sinus     |
+
+| 676 |
+Sinus sagittalis inferior      | Pastki
+sagittal sinus     |
+
+| 677 |
+Sinus rectus                   | To‘g‘ri
+sinus             |
+
+| 678 |
+Sinus transversus              |
+Ko‘ndalang sinus          |
+
+| 679 |
+Sinus sigmoideus               | S
+shaklidagi sinus        |
+
+| 680 |
+Sinus cavernosus               |
+G‘orsimon sinus           |
+
+### B.
+Yuqori ekstremita venalari
+
+| №   | Lotincha termin             | O‘zbekcha ma’nosi                |
+
+| --- |
+--------------------------- | -------------------------------- |
+
+| 681 |
+Vena axillaris              | Qo‘ltiq
+venasi                   |
+
+| 682 |
+Vena brachialis             | Yelka
+venasi                     |
+
+| 683 |
+Vena radialis               | Radial
+vena                      |
+
+| 684 |
+Vena ulnaris                | Ulnar
+vena                       |
+
+| 685 |
+Vena cephalica              | Tashqi teri
+osti vena            |
+
+| 686 |
+Vena basilica               | Ichki teri
+osti vena             |
+
+| 687 |
+Vena mediana cubiti         | Tirsakning
+o‘rta venasi          |
+
+| 688 |
+Vena mediana antebrachii    | Bilakning
+o‘rta venasi           |
+
+| 689 |
+Venae digitales palmares    | Kaft
+barmoqlarining venalari     |
+
+| 690 |
+Venae metacarpales dorsales | Kaft suyaklarining orqa venalari |
+
+### C.
+Pastki kovak vena tizimi va oyoq venalari
+
+| №   | Lotincha termin                | O‘zbekcha ma’nosi                   |
+
+| --- |
+------------------------------ | ----------------------------------- |
+
+| 691 |
+Vena cava inferior             | Pastki
+kovak vena                   |
+
+| 692 |
+Vena iliaca communis           | Umumiy
+yonbosh venasi               |
+
+| 693 |
+Vena iliaca interna            | Ichki
+yonbosh venasi                |
+
+| 694 |
+Vena iliaca externa            | Tashqi
+yonbosh venasi               |
+
+| 695 |
+Vena femoralis                 | Son
+venasi                          |
+
+| 696 |
+Vena profunda femoris          | Sonning
+chuqur venasi               |
+
+| 697 |
+Vena poplitea                  | Tizza
+osti venasi                   |
+
+| 698 |
+Vena tibialis anterior         | Oldingi
+katta boldir venasi         |
+
+| 699 |
+Vena tibialis posterior        | Orqa
+katta boldir venasi            |
+
+| 700 |
+Vena fibularis                 | Kichik
+boldir venasi                |
+
+| 701 |
+Vena saphena magna             | Katta
+teri osti venasi              |
+
+| 702 |
+Vena saphena parva             | Kichik
+teri osti venasi             |
+
+| 703 |
+Venae digitales dorsales pedis | Oyoq barmoqlarining orqa venalari   |
+
+| 704 |
+Arcus venosus dorsalis pedis   | Oyoq
+panjasining orqa venoz ravog‘i |
+
+| 705 |
+Venae plantares                | Oyoq
+kafti venalari                 |
+
+### D.
+Portal venoz tizim — Systema portae hepatis
+
+| №   | Lotincha termin           | O‘zbekcha ma’nosi              |
+
+| --- |
+------------------------- | ------------------------------ |
+
+| 706 |
+Vena portae hepatis       | Jigar darvoza
+venasi           |
+
+| 707 |
+Vena mesenterica superior | Yuqori tutqich venasi          |
+
+| 708 |
+Vena mesenterica inferior | Pastki tutqich venasi          |
+
+| 709 |
+Vena splenica             | Taloq
+venasi                   |
+
+| 710 |
+Vena gastrica sinistra    | Chap me’da
+venasi              |
+
+| 711 |
+Vena gastrica dextra      | O‘ng me’da
+venasi              |
+
+| 712 |
+Vena cystica              | O‘t pufagi
+venasi              |
+
+| 713 |
+Venae paraumbilicales     | Kindik atrofi
+venalari         |
+
+| 714 |
+Vena hepatica dextra      | O‘ng jigar
+venasi              |
+
+| 715 |
+Vena hepatica media       | O‘rta jigar
+venasi             |
+
+| 716 |
+Vena hepatica sinistra    | Chap jigar
+venasi              |
+
+| 717 |
+Sinusoidei hepatici       | Jigar
+sinusoidlari             |
+
+| 718 |
+Venula                    | Venula,
+kichik vena            |
+
+| 719 |
+Venulae postcapillares    | Kapillyardan
+keyingi venulalar |
+
+| 720 |
+Vena centralis hepatis    | Jigar
+markaziy venasi          |
+
+### E.
+Limfa tizimining umumiy terminlari — Systema lymphaticum
+
+| №   | Lotincha termin           | O‘zbekcha ma’nosi                     |
+
+| --- |
+------------------------- | ------------------------------------- |
+
+| 721 |
+Systema lymphaticum       | Limfa
+tizimi                          |
+
+| 722 |
+Lympha                    | Limfa                                 |
+
+| 723 | Vas
+lymphaticum           | Limfa tomiri                          |
+
+| 724 |
+Capillare lymphaticum     | Limfa
+kapillyari                      |
+
+| 725 | Vas
+lymphaticum afferens  | Limfani tugunga
+olib keluvchi tomir   |
+
+| 726 | Vas
+lymphaticum efferens  | Limfani tugundan
+olib chiquvchi tomir |
+
+| 727 |
+Nodus lymphaticus         | Limfa
+tuguni                          |
+
+| 728 |
+Capsula nodi lymphatici   | Limfa tuguni
+kapsulasi                |
+
+| 729 |
+Cortex nodi lymphatici    | Limfa
+tugunining po‘stloq qismi       |
+
+| 730 |
+Medulla nodi lymphatici   | Limfa
+tugunining mag‘iz qismi         |
+
+| 731 |
+Hilum nodi lymphatici     | Limfa
+tugunining darvozasi            |
+
+| 732 |
+Sinus lymphaticus         | Limfa
+sinusi                          |
+
+| 733 |
+Truncus lymphaticus       | Limfa
+poyasi                          |
+
+| 734 |
+Ductus thoracicus         | Ko‘krak limfa
+yo‘li                   |
+
+| 735 |
+Ductus lymphaticus dexter | O‘ng limfa yo‘li                      |
+
+### F.
+Limfa poyalari va limfoid a’zolar
+
+| №   | Lotincha termin              | O‘zbekcha ma’nosi                 |
+
+| --- |
+---------------------------- | --------------------------------- |
+
+| 736 |
+Truncus jugularis            |
+Bo‘yinturuq limfa poyasi          |
+
+| 737 |
+Truncus subclavius           | O‘mrov
+osti limfa poyasi          |
+
+| 738 |
+Truncus bronchomediastinalis | Bronx-ko‘ks oralig‘i limfa poyasi |
+
+| 739 |
+Truncus intestinalis         | Ichak
+limfa poyasi                |
+
+| 740 |
+Truncus lumbalis             | Bel limfa
+poyasi                  |
+
+| 741 |
+Cisterna chyli               | Limfa
+sisternasi                  |
+
+| 742 |
+Tonsilla palatina            | Tanglay
+murtagi                   |
+
+| 743 |
+Tonsilla pharyngealis        | Halqum
+murtagi                    |
+
+| 744 |
+Tonsilla lingualis           | Til
+murtagi                       |
+
+| 745 |
+Thymus                       | Ayrisimon
+bez                     |
+
+| 746 |
+Splen                        | Taloq                             |
+
+| 747 |
+Pulpa alba splenis           | Taloqning
+oq pulpa qismi          |
+
+| 748 |
+Pulpa rubra splenis          | Taloqning
+qizil pulpa qismi       |
+
+| 749 |
+Folliculus lymphaticus       | Limfatik
+follikula                |
+
+| 750 |
+Aggregata lymphoidea         | Limfoid
+to‘plamlar                |
+
+### G.
+Asosiy limfa tugunlari guruhlari
+
+| №   | Lotincha termin                    | O‘zbekcha ma’nosi              |
+
+| --- |
+---------------------------------- | ------------------------------ |
+
+| 751 |
+Nodi lymphatici cervicales         |
+Bo‘yin limfa tugunlari         |
+
+| 752 |
+Nodi lymphatici submandibulares    |
+Jag‘osti limfa tugunlari       |
+
+| 753 |
+Nodi lymphatici submentales        |
+Engakosti limfa tugunlari      |
+
+| 754 |
+Nodi lymphatici axillares          |
+Qo‘ltiq limfa tugunlari        |
+
+| 755 |
+Nodi lymphatici pectorales         |
+Ko‘krak limfa tugunlari        |
+
+| 756 |
+Nodi lymphatici tracheobronchiales | Traxeya-bronx limfa tugunlari  |
+
+| 757 |
+Nodi lymphatici mediastinales      |
+Ko‘ks oralig‘i limfa tugunlari |
+
+| 758 |
+Nodi lymphatici mesenterici        |
+Tutqich limfa tugunlari        |
+
+| 759 |
+Nodi lymphatici iliaci             |
+Yonbosh limfa tugunlari        |
+
+| 760 |
+Nodi lymphatici inguinales         | Chov
+limfa tugunlari           |
+
+###
+8-bo‘lim. Neurologia I — markaziy nerv tizimi 🧠
+
+### A. Nerv
+tizimining umumiy anatomiyasi
+
+| №   | Lotincha termin               | O‘zbekcha ma’nosi                                            |
+
+| --- |
+----------------------------- |
+------------------------------------------------------------ |
+
+| 761 |
+Neurologia                    | Nerv
+tizimi haqidagi fan                                     |
+
+| 762 |
+Systema nervosum              | Nerv
+tizimi                                                 
+|
+
+| 763 |
+Systema nervosum centrale     | Markaziy
+nerv tizimi                                         |
+
+| 764 |
+Systema nervosum periphericum | Periferik nerv tizimi                                        |
+
+| 765 |
+Systema nervosum autonomicum  | Avtonom
+nerv tizimi                                          |
+
+| 766 |
+Encephalon                    | Bosh
+miya                                                   
+|
+
+| 767 |
+Medulla spinalis              | Orqa
+miya                                                   
+|
+
+| 768 |
+Cortex cerebri                | Bosh miya
+po‘stlog‘i                                         |
+
+| 769 |
+Substantia grisea             | Kulrang
+modda                                               
+|
+
+| 770 |
+Substantia alba               | Oq
+modda                                                    
+|
+
+| 771 |
+Neuron                        |
+Neyron                                                      
+|
+
+| 772 |
+Neuroglia                     |
+Neyrogliya                                                  
+|
+
+| 773 |
+Dendritum                     |
+Dendrit                                                     
+|
+
+| 774 |
+Axon                          |
+Akson                                                       
+|
+
+| 775 |
+Synapsis                      |
+Sinaps                                                      
+|
+
+| 776 |
+Ganglion nervosum             | Nerv
+tuguni                                                 
+|
+
+| 777 |
+Nucleus nervosus              | Nerv
+yadrosi                                                
+|
+
+| 778 |
+Tractus nervosus              | Nerv
+yo‘li                                                  
+|
+
+| 779 |
+Fasciculus nervosus           | Nerv
+tutami                                                 
+|
+
+| 780 |
+Commissura                    |
+Komissura, nerv tolalari kesishuvchi yoki bog‘lovchi tuzilma |
+
+### B. Bosh
+miyaning umumiy qismlari
+
+| №   | Lotincha termin                  | O‘zbekcha ma’nosi                                       |
+
+| --- |
+-------------------------------- |
+------------------------------------------------------- |
+
+| 781 |
+Cerebrum                         | Katta
+miya                                              |
+
+| 782 |
+Hemispherium cerebri             | Katta
+miya yarimshari                                   |
+
+| 783 |
+Hemispherium dextrum             | O‘ng
+yarimshar                                          |
+
+| 784 |
+Hemispherium sinistrum           | Chap
+yarimshar                                          |
+
+| 785 |
+Diencephalon                     | Oraliq
+miya                                            
+|
+
+| 786 |
+Mesencephalon                    | O‘rta
+miya                                              |
+
+| 787 |
+Rhombencephalon                  |
+Rombsimon miya                                          |
+
+| 788 |
+Metencephalon                    | Orqa
+miyaning ko‘prik va miyacha hosil qiluvchi bo‘limi |
+
+| 789 |
+Myelencephalon                   |
+Uzunchoq miya rivojlanadigan embrional bo‘lim           |
+
+| 790 |
+Truncus encephali                | Miya
+ustuni                                             |
+
+| 791 |
+Pons                             | Miya
+ko‘prigi                                           |
+
+| 792 |
+Medulla oblongata                |
+Uzunchoq miya                                           |
+
+| 793 |
+Cerebellum                       |
+Miyacha                                                
+|
+
+| 794 |
+Vermis cerebelli                 |
+Miyacha chuvalchangi                                    |
+
+| 795 |
+Pedunculus cerebellaris superior | Miyachaning yuqori oyoqchasi                            |
+
+| 796 |
+Pedunculus cerebellaris medius   |
+Miyachaning o‘rta oyoqchasi                             |
+
+| 797 |
+Pedunculus cerebellaris inferior | Miyachaning pastki oyoqchasi                            |
+
+| 798 |
+Tectum mesencephali              | O‘rta
+miyaning tomi                                     |
+
+| 799 |
+Tegmentum mesencephali           | O‘rta
+miyaning qoplamasi                                |
+
+| 800 |
+Aqueductus mesencephali          | O‘rta
+miya suv yo‘li                                    |
+
+### C.
+Katta miya yarimsharlari va po‘stloq
+
+| №   | Lotincha termin           | O‘zbekcha ma’nosi       |
+
+| --- |
+------------------------- | ----------------------- |
+
+| 801 |
+Lobus frontalis           | Peshona
+bo‘lagi         |
+
+| 802 |
+Lobus parietalis          | Tepa
+bo‘lagi            |
+
+| 803 |
+Lobus temporalis          | Chakka
+bo‘lagi          |
+
+| 804 |
+Lobus occipitalis         | Ensa
+bo‘lagi            |
+
+| 805 |
+Lobus insularis           | Orolcha
+bo‘lagi         |
+
+| 806 |
+Lobus limbicus            | Limbik
+bo‘lak           |
+
+| 807 |
+Sulcus centralis          | Markaziy
+egat           |
+
+| 808 |
+Sulcus lateralis          | Yon egat                |
+
+| 809 |
+Sulcus parietooccipitalis | Tepa-ensa egati         |
+
+| 810 |
+Gyrus precentralis        | Markaz oldi
+pushtasi    |
+
+| 811 |
+Gyrus postcentralis       | Markaz orti
+pushtasi    |
+
+| 812 |
+Gyrus frontalis superior  | Yuqori
+peshona pushtasi |
+
+| 813 |
+Gyrus frontalis medius    | O‘rta peshona
+pushtasi  |
+
+| 814 |
+Gyrus frontalis inferior  | Pastki
+peshona pushtasi |
+
+| 815 |
+Gyrus temporalis superior | Yuqori chakka pushtasi  |
+
+| 816 |
+Gyrus temporalis medius   | O‘rta chakka
+pushtasi   |
+
+| 817 |
+Gyrus temporalis inferior | Pastki chakka pushtasi  |
+
+| 818 |
+Gyrus cinguli             | Belbog‘
+pushtasi        |
+
+| 819 |
+Precuneus                 | Ponasimonoldi
+sohasi    |
+
+| 820 |
+Cuneus                    | Ponasimon
+bo‘lakcha     |
+
+### D.
+Oraliq miya va bazal yadrolar
+
+| №   | Lotincha termin             | O‘zbekcha ma’nosi                           |
+
+| --- |
+--------------------------- | ------------------------------------------- |
+
+| 821 |
+Thalamus                    |
+Talamus                                    
+|
+
+| 822 |
+Hypothalamus                |
+Gipotalamus                                
+|
+
+| 823 |
+Epithalamus                 |
+Epitalamus                                 
+|
+
+| 824 |
+Subthalamus                 |
+Subtalamus                                 
+|
+
+| 825 |
+Corpus pineale              | G‘urrasimon
+bez                             |
+
+| 826 |
+Glandula pinealis           | Epifiz
+bezi                                 |
+
+| 827 |
+Hypophysis                  |
+Gipofiz                                    
+|
+
+| 828 |
+Infundibulum                | Gipofiz
+voronkasi                           |
+
+| 829 |
+Chiasma opticum             | Ko‘ruv
+nervlari kesishmasi                  |
+
+| 830 |
+Corpus geniculatum laterale | Lateral tizzasimon tana                     |
+
+| 831 |
+Corpus geniculatum mediale  | Medial
+tizzasimon tana                      |
+
+| 832 |
+Nucleus caudatus            | Dumli
+yadro                                 |
+
+| 833 |
+Nucleus lentiformis         | Yasmiqsimon
+yadro                           |
+
+| 834 |
+Putamen                     | Putamen,
+yasmiqsimon yadroning tashqi qismi |
+
+| 835 |
+Globus pallidus             | Oqartusimon
+shar                            |
+
+| 836 |
+Claustrum                   | To‘siq                                      |
+
+| 837 |
+Corpus striatum             | Targ‘il
+tana                                |
+
+| 838 |
+Hippocampus                 |
+Gippokamp                                  
+|
+
+| 839 |
+Amygdala                    | Bodomsimon
+tana                             |
+
+| 840 |
+Corpus callosum             | Qadoqsimon
+tana                             |
+
+### E. Miya
+pardalari, qorinchalar va orqa miya
+
+| №   | Lotincha termin                     | O‘zbekcha ma’nosi                     |
+
+| --- |
+----------------------------------- | ------------------------------------- |
+
+| 841 |
+Meninges                            |
+Miya pardalari                        |
+
+| 842 |
+Dura mater encephali                |
+Bosh miyaning qattiq pardasi          |
+
+| 843 |
+Arachnoidea mater                   |
+O‘rgimchaksimon parda                 |
+
+| 844 | Pia
+mater                           | Yumshoq
+parda                         |
+
+| 845 |
+Spatium subarachnoideum             |
+O‘rgimchaksimon parda osti bo‘shlig‘i |
+
+| 846 |
+Liquor cerebrospinalis              |
+Orqa miya suyuqligi                   |
+
+| 847 |
+Ventriculus lateralis               | Yon
+qorincha                          |
+
+| 848 |
+Ventriculus tertius                 |
+Uchinchi qorincha                     |
+
+| 849 |
+Ventriculus quartus                 |
+To‘rtinchi qorincha                   |
+
+| 850 |
+Plexus choroideus                   |
+Tomirli chigal                        |
+
+| 851 |
+Canalis centralis medullae spinalis | Orqa miyaning markaziy kanali         |
+
+| 852 |
+Intumescentia cervicalis            |
+Bo‘yin kengaymasi                     |
+
+| 853 |
+Intumescentia lumbosacralis         |
+Bel-dumg‘aza kengaymasi               |
+
+| 854 |
+Conus medullaris                    |
+Orqa miyaning konussimon uchi         |
+
+| 855 |
+Filum terminale                     |
+Oxirgi ip                             |
+
+| 856 |
+Cauda equina                        | Ot
+dumi                               |
+
+| 857 |
+Fissura mediana anterior            |
+Oldingi o‘rta yoriq                   |
+
+| 858 |
+Sulcus medianus posterior           |
+Orqa o‘rta egat                       |
+
+| 859 |
+Cornu anterius medullae spinalis    |
+Orqa miyaning oldingi shoxi           |
+
+| 860 |
+Cornu posterius medullae spinalis   |
+Orqa miyaning orqa shoxi              |
+
+###
+9-bo‘lim. Neurologia II — bosh miya nervlari va periferik nerv tizimi 🧠
+
+### A. 12
+juft bosh miya nervlari — Nervi craniales
+
+| №   | Lotincha termin            | O‘zbekcha ma’nosi                    |
+
+| --- |
+-------------------------- | ------------------------------------ |
+
+| 861 |
+Nervus olfactorius         | Hid bilish
+nervi (I)                 |
+
+| 862 |
+Nervus opticus             | Ko‘ruv nervi
+(II)                    |
+
+| 863 |
+Nervus oculomotorius       | Ko‘zni
+harakatlantiruvchi nerv (III) |
+
+| 864 |
+Nervus trochlearis         | G‘altak
+nervi (IV)                   |
+
+| 865 |
+Nervus trigeminus          | Uch shoxli
+nerv (V)                  |
+
+| 866 |
+Nervus abducens            |
+Uzoqlashtiruvchi nerv (VI)           |
+
+| 867 |
+Nervus facialis            | Yuz nervi
+(VII)                      |
+
+| 868 |
+Nervus vestibulocochlearis | Dahliz-chig‘anoq nervi (VIII)        |
+
+| 869 |
+Nervus glossopharyngeus    | Til-halqum
+nervi (IX)                |
+
+| 870 |
+Nervus vagus               | Adashgan
+nerv (X)                    |
+
+| 871 |
+Nervus accessorius         | Qo‘shimcha
+nerv (XI)                 |
+
+| 872 |
+Nervus hypoglossus         | Tilosti
+nervi (XII)                  |
+
+### B. Uch
+shoxli nerv va uning tarmoqlari
+
+| №   | Lotincha termin            | O‘zbekcha ma’nosi         |
+
+| --- |
+-------------------------- | ------------------------- |
+
+| 873 |
+Ganglion trigeminale       | Uch shoxli
+nerv tuguni    |
+
+| 874 |
+Nervus ophthalmicus        | Ko‘z nervi
+(V1)           |
+
+| 875 |
+Nervus maxillaris          | Yuqori jag‘
+nervi (V2)    |
+
+| 876 |
+Nervus mandibularis        | Pastki jag‘
+nervi (V3)    |
+
+| 877 |
+Nervus supraorbitalis      | Ko‘z kosasi
+usti nervi    |
+
+| 878 |
+Nervus supratrochlearis    | G‘altak usti
+nervi        |
+
+| 879 |
+Nervus infraorbitalis      | Ko‘z kosasi
+osti nervi    |
+
+| 880 |
+Nervus mentalis            | Engak
+nervi               |
+
+| 881 |
+Nervus alveolaris inferior | Pastki alveolyar nerv     |
+
+| 882 |
+Nervus lingualis           | Til
+nervi                 |
+
+| 883 |
+Nervus buccalis            | Lunj
+nervi                |
+
+| 884 |
+Nervus auriculotemporalis  | Quloq-chakka
+nervi        |
+
+| 885 |
+Nervus nasociliaris        | Burun-ko‘z
+nervi          |
+
+| 886 |
+Ganglion ciliare           | Kipriksimon
+nerv tuguni   |
+
+| 887 |
+Ganglion pterygopalatinum  |
+Qanot-tanglay nerv tuguni |
+
+| 888 |
+Ganglion submandibulare    | Jag‘osti
+nerv tuguni      |
+
+| 889 |
+Ganglion oticum            | Quloq nerv
+tuguni         |
+
+| 890 |
+Chorda tympani             | Nog‘ora
+tori              |
+
+### C. Yuz
+nervi va boshqa bosh miya nervlari
+
+| №   | Lotincha termin                  | O‘zbekcha ma’nosi                   |
+
+| --- |
+-------------------------------- | ----------------------------------- |
+
+| 891 |
+Nervus petrosus major            | Katta
+toshsimon nerv                |
+
+| 892 |
+Nervus stapedius                 | Uzangi
+mushagi nervi                |
+
+| 893 |
+Nervus auricularis posterior     | Orqa
+quloq nervi                    |
+
+| 894 |
+Ramus temporalis nervi facialis  | Yuz
+nervining chakka tarmog‘i       |
+
+| 895 |
+Ramus zygomaticus nervi facialis | Yuz nervining yonoq tarmog‘i        |
+
+| 896 |
+Ramus buccalis nervi facialis    | Yuz
+nervining lunj tarmog‘i         |
+
+| 897 |
+Ramus marginalis mandibulae      | Pastki
+jag‘ cheti tarmog‘i          |
+
+| 898 |
+Ramus colli nervi facialis       | Yuz
+nervining bo‘yin tarmog‘i       |
+
+| 899 |
+Nervus vestibularis              | Dahliz
+nervi                        |
+
+| 900 |
+Nervus cochlearis                |
+Chig‘anoq nervi                     |
+
+| 901 |
+Nervus tympanicus                |
+Nog‘ora nervi                       |
+
+| 902 |
+Nervus laryngeus superior        | Yuqori
+hiqildoq nervi               |
+
+| 903 |
+Nervus laryngeus recurrens       |
+Qaytuvchi hiqildoq nervi            |
+
+| 904 |
+Nervus accessorius spinalis      |
+Qo‘shimcha nervning orqa miya qismi |
+
+| 905 |
+Radix cranialis nervi accessorii | Qo‘shimcha nervning kalla ildizi    |
+
+### D. Orqa
+miya nervlari — Nervi spinales
+
+| №   | Lotincha termin                | O‘zbekcha ma’nosi                    |
+
+| --- |
+------------------------------ | ------------------------------------ |
+
+| 906 |
+Nervus spinalis                | Orqa
+miya nervi                      |
+
+| 907 |
+Radix anterior nervi spinalis  | Orqa
+miya nervining oldingi ildizi   |
+
+| 908 |
+Radix posterior nervi spinalis | Orqa miya nervining orqa ildizi      |
+
+| 909 |
+Ganglion spinale               | Orqa
+miya nervi tuguni               |
+
+| 910 |
+Ramus anterior nervi spinalis  | Orqa
+miya nervining oldingi tarmog‘i |
+
+| 911 |
+Ramus posterior nervi spinalis | Orqa miya nervining orqa tarmog‘i    |
+
+| 912 |
+Ramus communicans albus        | Oq
+biriktiruvchi tarmoq              |
+
+| 913 |
+Ramus communicans griseus      | Kulrang
+biriktiruvchi tarmoq         |
+
+| 914 |
+Nervi cervicales               | Bo‘yin
+nervlari                      |
+
+| 915 |
+Nervi thoracici                | Ko‘krak
+nervlari                     |
+
+| 916 |
+Nervi lumbales                 | Bel
+nervlari                         |
+
+| 917 |
+Nervi sacrales                 | Dumg‘aza
+nervlari                    |
+
+| 918 |
+Nervus coccygeus               | Dum
+nervi                            |
+
+| 919 |
+Nervi intercostales            |
+Qovurg‘alararo nervlar               |
+
+| 920 |
+Nervus subcostalis             |
+Qovurg‘aosti nervi                   |
+
+### E. Nerv
+chigallari — Plexus nervosi
+
+| №   | Lotincha termin                        | O‘zbekcha
+ma’nosi                |
+
+| --- |
+-------------------------------------- | -------------------------------- |
+
+| 921 |
+Plexus cervicalis                      |
+Bo‘yin nerv chigali              |
+
+| 922 |
+Ansa cervicalis                        |
+Bo‘yin nerv halqasi              |
+
+| 923 |
+Nervus phrenicus                       |
+Diafragma nervi                  |
+
+| 924 |
+Plexus brachialis                      |
+Yelka nerv chigali               |
+
+| 925 |
+Truncus superior plexus brachialis     |
+Yelka chigalining yuqori poyasi  |
+
+| 926 |
+Truncus medius plexus brachialis       |
+Yelka chigalining o‘rta poyasi   |
+
+| 927 |
+Truncus inferior plexus brachialis     |
+Yelka chigalining pastki poyasi  |
+
+| 928 |
+Fasciculus lateralis plexus brachialis | Yelka chigalining lateral tutami |
+
+| 929 |
+Fasciculus medialis plexus brachialis  |
+Yelka chigalining medial tutami  |
+
+| 930 |
+Fasciculus posterior plexus brachialis | Yelka chigalining orqa tutami    |
+
+| 931 |
+Nervus axillaris                       |
+Qo‘ltiq nervi                    |
+
+| 932 |
+Nervus musculocutaneus                 |
+Mushak-teri nervi                |
+
+| 933 |
+Nervus medianus                        |
+O‘rta nerv                       |
+
+| 934 |
+Nervus ulnaris                         |
+Tirsak nervi                     |
+
+| 935 |
+Nervus radialis                        |
+Radial nerv                      |
+
+| 936 |
+Plexus lumbalis                        |
+Bel nerv chigali                 |
+
+| 937 |
+Nervus femoralis                       |
+Son nervi                        |
+
+| 938 |
+Nervus obturatorius                    |
+Yopqich nerv                     |
+
+| 939 |
+Plexus sacralis                        |
+Dumg‘aza nerv chigali            |
+
+| 940 |
+Nervus ischiadicus                     |
+O‘tirg‘ich nervi                 |
+
+### F. Oyoq
+nervlari va vegetativ nerv tizimi
+
+| №   | Lotincha termin                  | O‘zbekcha ma’nosi                          |
+
+| --- |
+-------------------------------- | ------------------------------------------ |
+
+| 941 |
+Nervus tibialis                  | Katta
+boldir nervi                         |
+
+| 942 |
+Nervus fibularis communis        | Umumiy
+kichik boldir nervi                 |
+
+| 943 |
+Nervus fibularis superficialis   | Yuzaki
+kichik boldir nervi                 |
+
+| 944 |
+Nervus fibularis profundus       | Chuqur
+kichik boldir nervi                 |
+
+| 945 |
+Nervus suralis                   |
+Boldirning orqa-yon teri nervi            
+|
+
+| 946 |
+Nervus saphenus                  | Teri
+osti nervi                            |
+
+| 947 |
+Nervus plantaris medialis        | Medial
+kaft nervi                          |
+
+| 948 |
+Nervus plantaris lateralis       |
+Lateral kaft nervi                        
+|
+
+| 949 |
+Systema nervosum sympathicum     |
+Simpatik nerv tizimi                      
+|
+
+| 950 |
+Systema nervosum parasympathicum | Parasimpatik nerv tizimi                   |
+
+| 951 |
+Truncus sympathicus              |
+Simpatik poya                             
+|
+
+| 952 |
+Ganglion cervicale superius      | Yuqori
+bo‘yin simpatik tuguni              |
+
+| 953 |
+Ganglion cervicale medium        | O‘rta
+bo‘yin simpatik tuguni               |
+
+| 954 |
+Ganglion cervicale inferius      | Pastki
+bo‘yin simpatik tuguni              |
+
+| 955 |
+Ganglion stellatum               |
+Yulduzsimon nerv tuguni                   
+|
+
+| 956 |
+Plexus cardiacus                 | Yurak
+nerv chigali                         |
+
+| 957 |
+Plexus pulmonalis                | O‘pka
+nerv chigali                         |
+
+| 958 |
+Plexus coeliacus                 | Qorin
+poyasi atrofidagi nerv chigali       |
+
+| 959 |
+Plexus hypogastricus inferior    | Pastki
+gipogastrik nerv chigali            |
+
+| 960 |
+Nervi splanchnici                | Ichki
+a’zolarga boruvchi splanxnik nervlar |

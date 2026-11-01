@@ -1,0 +1,352 @@
+0	infraspinatus muscle	подостная мышца
+1	long head of biceps brachii	длинная головка двуглавой мышцы плеча
+2	triceps brachii muscle	трёхглавая мышца плеча
+3	medial head of triceps brachii	медиальная головка трёхглавой мышцы плеча
+4	articular muscle of shoulder	суставная мышца плеча
+5	rotator cuff	вращательная манжета плеча
+6	tendon of supraspinatus muscle	сухожилие надостной мышцы
+7	tendon of subscapularis muscle	сухожилие подлопаточной мышцы
+8	pronator teres muscle	круглый пронатор
+9	flexor carpi radialis muscle	лучевой сгибатель запястья
+10	flexor carpi ulnaris muscle	локтевой сгибатель запястья
+11	flexor digitorum superficialis muscle	поверхностный сгибатель пальцев
+12	flexor digitorum profundus muscle	глубокий сгибатель пальцев
+13	flexor pollicis longus muscle	длинный сгибатель большого пальца кисти
+14	pronator quadratus muscle	квадратный пронатор
+15	flexor digitorum brevis muscle	короткий сгибатель пальцев
+16	tendons of flexor muscles	сухожилия мышц-сгибателей
+17	brachioradialis muscle	плечелучевая мышца
+18	extensor carpi radialis longus muscle	длинный лучевой разгибатель запястья
+19	extensor carpi radialis brevis muscle	короткий лучевой разгибатель запястья
+20	extensor digitorum muscle	разгибатель пальцев
+21	extensor digiti minimi muscle	разгибатель мизинца
+22	extensor carpi ulnaris muscle	локтевой разгибатель запястья
+23	supinator muscle	супинатор
+24	abductor pollicis longus muscle	длинная мышца, отводящая большой палец кисти
+25	extensor pollicis brevis muscle	короткий разгибатель большого пальца кисти
+26	extensor pollicis longus muscle	длинный разгибатель большого пальца кисти
+27	extensor indicis muscle	разгибатель указательного пальца
+28	tendon of extensor digitorum muscle	сухожилие разгибателя пальцев
+29	tendon of flexor digitorum profundus muscle	сухожилие глубокого сгибателя пальцев
+30	abductor pollicis brevis muscle	короткая мышца, отводящая большой палец кисти
+31	flexor pollicis brevis muscle	короткий сгибатель большого пальца кисти
+32	adductor pollicis muscle	мышца, приводящая большой палец кисти
+33	palmaris brevis muscle	короткая ладонная мышца
+34	abductor digiti minimi muscle	мышца, отводящая мизинец
+35	flexor digiti minimi brevis muscle	короткий сгибатель мизинца
+36	opponens digiti minimi muscle	мышца, противопоставляющая мизинец
+37	palmar interossei muscles	ладонные межкостные мышцы
+38	thenar eminence	возвышение большого пальца кисти
+39	iliopsoas muscle	подвздошно-поясничная мышца
+40	psoas major muscle	большая поясничная мышца
+41	psoas minor muscle	малая поясничная мышца
+42	iliacus muscle	подвздошная мышца
+43	gluteus minimus muscle	малая ягодичная мышца
+44	tensor fasciae latae muscle	мышца, напрягающая широкую фасцию бедра
+45	piriformis muscle	грушевидная мышца
+46	obturator internus muscle	внутренняя запирательная мышца
+47	obturator externus muscle	наружная запирательная мышца
+48	superior gemellus muscle	верхняя близнецовая мышца
+49	sartorius muscle	портняжная мышца
+50	vastus lateralis muscle	латеральная широкая мышца бедра
+51	quadriceps femoris muscle	четырёхглавая мышца бедра
+52	pectineus muscle	гребенчатая мышца
+53	adductor longus muscle	длинная приводящая мышца
+54	adductor brevis muscle	короткая приводящая мышца
+55	adductor magnus muscle	большая приводящая мышца
+56	gracilis muscle	тонкая мышца
+57	semimembranosus muscle	полуперепончатая мышца
+58	extensor hallucis longus muscle	длинный разгибатель большого пальца стопы
+59	extensor digitorum longus muscle	длинный разгибатель пальцев стопы
+60	fibularis longus muscle	длинная малоберцовая мышца
+61	calcaneal tendon; Achilles tendon	пяточное сухожилие; ахиллово сухожилие
+62	angiology	ангиология
+63	base of heart	основание сердца
+64	apex of heart	верхушка сердца
+65	sternocostal surface	грудино-рёберная поверхность
+66	diaphragmatic surface	диафрагмальная поверхность
+67	pulmonary surface	лёгочная поверхность
+68	posterior interventricular sulcus	задняя межжелудочковая борозда
+69	right atrium	правое предсердие
+70	left atrium	левое предсердие
+71	right ventricle	правый желудочек
+72	left ventricle	левый желудочек
+73	right auricle of heart	правое ушко сердца
+74	left auricle of heart	левое ушко сердца
+75	epicardium	эпикард
+76	pericardial cavity	полость перикарда
+77	trabeculae carneae	мясистые трабекулы
+78	papillary muscles	сосочковые мышцы
+79	tricuspid valve	трёхстворчатый клапан
+80	mitral valve	митральный клапан
+81	aortic valve	клапан аорты
+82	pulmonary valve	клапан лёгочного ствола
+83	semilunar cusps	полулунные заслонки
+84	chordae tendineae	сухожильные хорды
+85	right atrioventricular orifice	правое предсердно-желудочковое отверстие
+86	fossa ovalis	овальная ямка
+87	crista terminalis	пограничный гребень
+88	pectinate muscles	гребенчатые мышцы
+89	septomarginal trabecula	перегородочно-краевая трабекула
+90	sinoatrial node	синоатриальный узел
+91	right bundle branch	правая ножка предсердно-желудочкового пучка
+92	Purkinje fibres	волокна Пуркинье
+93	right coronary artery	правая венечная артерия
+94	left coronary artery	левая венечная артерия
+95	anterior interventricular branch	передняя межжелудочковая ветвь
+96	circumflex branch	огибающая ветвь
+97	great cardiac vein	большая вена сердца
+98	middle cardiac vein	средняя вена сердца
+99	small cardiac vein	малая вена сердца
+100	coronary sinus	венечный синус
+101	smallest cardiac veins	наименьшие вены сердца
+102	ascending aorta	восходящая аорта
+103	aortic arch	дуга аорты
+104	descending aorta	нисходящая аорта
+105	brachiocephalic trunk	плечеголовной ствол
+106	right common carotid artery	правая общая сонная артерия
+107	left common carotid artery	левая общая сонная артерия
+108	internal carotid artery	внутренняя сонная артерия
+109	external carotid artery	наружная сонная артерия
+110	subclavian artery	подключичная артерия
+111	vertebral artery	позвоночная артерия
+112	axillary artery	подмышечная артерия
+113	brachial artery	плечевая артерия
+114	radial artery	лучевая артерия
+115	ulnar artery	локтевая артерия
+116	pulmonary trunk	лёгочный ствол
+117	right pulmonary artery	правая лёгочная артерия
+118	left pulmonary artery	левая лёгочная артерия
+119	abdominal aorta	брюшная аорта
+120	coeliac trunk	чревный ствол
+121	common hepatic artery	общая печёночная артерия
+122	superior mesenteric artery	верхняя брыжеечная артерия
+123	inferior mesenteric artery	нижняя брыжеечная артерия
+124	renal artery	почечная артерия
+125	common iliac artery	общая подвздошная артерия
+126	internal iliac artery	внутренняя подвздошная артерия
+127	external iliac artery	наружная подвздошная артерия
+128	femoral artery	бедренная артерия
+129	deep femoral artery	глубокая артерия бедра
+130	popliteal artery	подколенная артерия
+131	anterior tibial artery	передняя большеберцовая артерия
+132	posterior tibial artery	задняя большеберцовая артерия
+133	fibular artery	малоберцовая артерия
+134	dorsalis pedis artery	тыльная артерия стопы
+135	plantar digital arteries	подошвенные пальцевые артерии
+136	superior vena cava	верхняя полая вена
+137	inferior vena cava	нижняя полая вена
+138	internal jugular vein	внутренняя яремная вена
+139	external jugular vein	наружная яремная вена
+140	subclavian vein	подключичная вена
+141	right brachiocephalic vein	правая плечеголовная вена
+142	left brachiocephalic vein	левая плечеголовная вена
+143	azygos vein	непарная вена
+144	hemiazygos vein	полунепарная вена
+145	accessory hemiazygos vein	добавочная полунепарная вена
+146	vertebral vein	позвоночная вена
+147	deep cervical vein	глубокая шейная вена
+148	facial vein	лицевая вена
+149	superficial temporal vein	поверхностная височная вена
+150	maxillary vein	верхнечелюстная вена
+151	retromandibular vein	позадинижнечелюстная вена
+152	superior ophthalmic vein	верхняя глазная вена
+153	inferior ophthalmic vein	нижняя глазная вена
+154	inferior sagittal sinus	нижний сагиттальный синус
+155	transverse sinus	поперечный синус
+156	cavernous sinus	пещеристый синус
+157	axillary vein	подмышечная вена
+158	brachial vein	плечевая вена
+159	radial vein	лучевая вена
+160	ulnar vein	локтевая вена
+161	basilic vein	основная вена
+162	median antebrachial vein	срединная вена предплечья
+163	palmar digital veins	ладонные пальцевые вены
+164	dorsal metacarpal veins	тыльные пястные вены
+165	common iliac vein	общая подвздошная вена
+166	internal iliac vein	внутренняя подвздошная вена
+167	external iliac vein	наружная подвздошная вена
+168	femoral vein	бедренная вена
+169	deep femoral vein	глубокая вена бедра
+170	popliteal vein	подколенная вена
+171	anterior tibial vein	передняя большеберцовая вена
+172	posterior tibial vein	задняя большеберцовая вена
+173	fibular vein	малоберцовая вена
+174	great saphenous vein	большая подкожная вена
+175	plantar veins	подошвенные вены
+176	hepatic portal vein	воротная вена печени
+177	superior mesenteric vein	верхняя брыжеечная вена
+178	inferior mesenteric vein	нижняя брыжеечная вена
+179	splenic vein	селезёночная вена
+180	cystic vein	пузырная вена
+181	paraumbilical veins	околопупочные вены
+182	middle hepatic vein	средняя печёночная вена
+183	hepatic sinusoids	синусоиды печени
+184	postcapillary venules	посткапиллярные венулы
+185	central vein of liver	центральная вена печени
+186	lymphatic system	лимфатическая система
+187	lymph	лимфа
+188	lymphatic vessel	лимфатический сосуд
+189	lymphatic capillary	лимфатический капилляр
+190	afferent lymphatic vessel	приносящий лимфатический сосуд
+191	efferent lymphatic vessel	выносящий лимфатический сосуд
+192	lymph node	лимфатический узел
+193	capsule of lymph node	капсула лимфатического узла
+194	cortex of lymph node	корковое вещество лимфатического узла
+195	medulla of lymph node	мозговое вещество лимфатического узла
+196	hilum of lymph node	ворота лимфатического узла
+197	lymphatic sinus	лимфатический синус
+198	lymphatic trunk	лимфатический ствол
+199	thoracic duct	грудной проток
+200	right lymphatic duct	правый лимфатический проток
+201	jugular lymphatic trunk	яремный лимфатический ствол
+202	subclavian lymphatic trunk	подключичный лимфатический ствол
+203	bronchomediastinal lymphatic trunk	бронхосредостенный лимфатический ствол
+204	intestinal lymphatic trunk	кишечный лимфатический ствол
+205	lumbar lymphatic trunk	поясничный лимфатический ствол
+206	cisterna chyli	млечная цистерна
+207	pharyngeal tonsil	глоточная миндалина
+208	lingual tonsil	язычная миндалина
+209	spleen	селезёнка
+210	red pulp of spleen	красная пульпа селезёнки
+211	lymphatic follicle	лимфатический фолликул
+212	lymphoid aggregates	лимфоидные скопления
+213	cervical lymph nodes	шейные лимфатические узлы
+214	submandibular lymph nodes	поднижнечелюстные лимфатические узлы
+215	submental lymph nodes	подподбородочные лимфатические узлы
+216	axillary lymph nodes	подмышечные лимфатические узлы
+217	pectoral lymph nodes	грудные лимфатические узлы
+218	tracheobronchial lymph nodes	трахеобронхиальные лимфатические узлы
+219	mediastinal lymph nodes	средостенные лимфатические узлы
+220	mesenteric lymph nodes	брыжеечные лимфатические узлы
+221	iliac lymph nodes	подвздошные лимфатические узлы
+222	inguinal lymph nodes	паховые лимфатические узлы
+223	neurology	неврология
+224	nervous system	нервная система
+225	central nervous system	центральная нервная система
+226	peripheral nervous system	периферическая нервная система
+227	autonomic nervous system	вегетативная нервная система
+228	brain	головной мозг
+229	cerebral cortex	кора большого мозга
+230	grey matter	серое вещество
+231	neuron	нейрон
+232	neuroglia	нейроглия
+233	dendrite	дендрит
+234	axon	аксон
+235	synapse	синапс
+236	nerve ganglion	нервный узел
+237	nerve nucleus	нервное ядро
+238	nerve tract	нервный путь
+239	nerve fascicle	нервный пучок
+240	cerebral hemisphere	полушарие большого мозга
+241	right hemisphere	правое полушарие
+242	left hemisphere	левое полушарие
+243	diencephalon	промежуточный мозг
+244	midbrain	средний мозг
+245	rhombencephalon	ромбовидный мозг
+246	metencephalon	задний мозг
+247	myelencephalon	миелэнцефалон
+248	brainstem	ствол мозга
+249	pons	мост мозга
+250	medulla oblongata	продолговатый мозг
+251	vermis of cerebellum	червь мозжечка
+252	tectum of midbrain	крыша среднего мозга
+253	tegmentum of midbrain	покрышка среднего мозга
+254	cerebral aqueduct	водопровод среднего мозга
+255	frontal lobe	лобная доля
+256	parietal lobe	теменная доля
+257	temporal lobe	височная доля
+258	occipital lobe	затылочная доля
+259	insular lobe	островковая доля
+260	limbic lobe	лимбическая доля
+261	lateral sulcus	латеральная борозда
+262	parieto-occipital sulcus	теменно-затылочная борозда
+263	precentral gyrus	предцентральная извилина
+264	inferior frontal gyrus	нижняя лобная извилина
+265	cingulate gyrus	поясная извилина
+266	thalamus	таламус
+267	hypothalamus	гипоталамус
+268	epithalamus	эпиталамус
+269	subthalamus	субталамус
+270	pineal body	шишковидное тело
+271	pineal gland	шишковидная железа
+272	infundibulum of pituitary	воронка гипофиза
+273	optic chiasm	зрительный перекрёст
+274	lateral geniculate body	латеральное коленчатое тело
+275	lentiform nucleus	чечевицеобразное ядро
+276	corpus striatum	полосатое тело
+277	meninges	оболочки мозга
+278	cranial dura mater	твёрдая оболочка головного мозга
+279	arachnoid mater	паутинная оболочка
+280	subarachnoid space	подпаутинное пространство
+281	cerebrospinal fluid	спинномозговая жидкость
+282	lateral ventricle	боковой желудочек
+283	third ventricle	третий желудочек
+284	fourth ventricle	четвёртый желудочек
+285	choroid plexus	сосудистое сплетение
+286	central canal of spinal cord	центральный канал спинного мозга
+287	lumbosacral enlargement	пояснично-крестцовое утолщение
+288	filum terminale	конечная нить
+289	anterior median fissure	передняя срединная щель
+290	posterior median sulcus	задняя срединная борозда
+291	anterior horn of spinal cord	передний рог спинного мозга
+292	olfactory nerve	обонятельный нерв
+293	optic nerve	зрительный нерв
+294	oculomotor nerve	глазодвигательный нерв
+295	trochlear nerve	блоковый нерв
+296	trigeminal nerve	тройничный нерв
+297	abducens nerve	отводящий нерв
+298	facial nerve	лицевой нерв
+299	vestibulocochlear nerve	преддверно-улитковый нерв
+300	glossopharyngeal nerve	языкоглоточный нерв
+301	vagus nerve	блуждающий нерв
+302	accessory nerve	добавочный нерв
+303	hypoglossal nerve	подъязычный нерв
+304	trigeminal ganglion	тройничный узел
+305	ophthalmic nerve	глазной нерв
+306	maxillary nerve	верхнечелюстной нерв
+307	mandibular nerve	нижнечелюстной нерв
+308	supraorbital nerve	надглазничный нерв
+309	infraorbital nerve	подглазничный нерв
+310	lingual nerve	язычный нерв
+311	nasociliary nerve	носоресничный нерв
+312	pterygopalatine ganglion	крылонёбный узел
+313	chorda tympani	барабанная струна
+314	greater petrosal nerve	большой каменистый нерв
+315	temporal branch of facial nerve	височная ветвь лицевого нерва
+316	zygomatic branch of facial nerve	скуловая ветвь лицевого нерва
+317	buccal branch of facial nerve	щёчная ветвь лицевого нерва
+318	marginal mandibular branch	краевая ветвь нижней челюсти
+319	cervical branch of facial nerve	шейная ветвь лицевого нерва
+320	vestibular nerve	преддверный нерв
+321	cochlear nerve	улитковый нерв
+322	tympanic nerve	барабанный нерв
+323	spinal accessory nerve	спинномозговая часть добавочного нерва
+324	cranial root of accessory nerve	черепной корешок добавочного нерва
+325	anterior ramus of spinal nerve	передняя ветвь спинномозгового нерва
+326	posterior ramus of spinal nerve	задняя ветвь спинномозгового нерва
+327	white ramus communicans	белая соединительная ветвь
+328	grey ramus communicans	серая соединительная ветвь
+329	cervical nerves	шейные нервы
+330	thoracic nerves	грудные нервы
+331	lumbar nerves	поясничные нервы
+332	sacral nerves	крестцовые нервы
+333	coccygeal nerve	копчиковый нерв
+334	cervical plexus	шейное сплетение
+335	brachial plexus	плечевое сплетение
+336	lateral cord of brachial plexus	латеральный пучок плечевого сплетения
+337	musculocutaneous nerve	мышечно-кожный нерв
+338	median nerve	срединный нерв
+339	lumbar plexus	поясничное сплетение
+340	femoral nerve	бедренный нерв
+341	sacral plexus	крестцовое сплетение
+342	sciatic nerve	седалищный нерв
+343	common fibular nerve	общий малоберцовый нерв
+344	deep fibular nerve	глубокий малоберцовый нерв
+345	sympathetic nervous system	симпатическая нервная система
+346	parasympathetic nervous system	парасимпатическая нервная система
+347	sympathetic trunk	симпатический ствол
+348	middle cervical ganglion	средний шейный узел
+349	stellate ganglion	звёздчатый узел
+350	coeliac plexus	чревное сплетение
+351	splanchnic nerves	внутренностные нервы

@@ -1,0 +1,110 @@
+302|uz|English great left untranslated
+303|uz,ru|Ball-and-socket joint mistranslated
+323|uz,ru|Cardiac auricle confused with outer ear
+324|uz,ru|Cardiac auricle confused with outer ear
+330|ru|Axilla term malformed
+331|uz|Axis word misspelled
+332|uz|Axis word misspelled
+333|uz|Axis word misspelled
+346|uz|Metacarpal bone qualifier lost
+348|ru|Phalanx noun corrupted
+349|ru|Phalanx noun corrupted
+351|ru|Well rendered as conversational filler
+354|ru|Benzoic adjective incomplete
+355|ru|Drug name malformed
+357|ru|Birch rendered as thighs
+360|ru|Bicarbonic chemical equivalent uncertain
+361|ru|Biceps adjective malformed
+364|uz|English bifurcation form retained
+365|uz|English bifurcation form retained
+370|ru|Chemical valence lost
+371|ru|Two-bellied rendered as two-seater
+372|ru|Bolus rendered partly as pain
+373|ru|Good rendered as exclamation
+376|ru|Boric adjective malformed
+377|ru|Upper arm rendered as entire arm
+386|ru|Apicoposterior qualifier corrupted
+399|ru|Muscle name corrupted
+400|ru|Anatomical bulb rendered as lightbulb
+401|ru|Anatomical bulb rendered as lightbulb
+402|ru|Duodenal word corrupted
+403|ru|Jugular adjective malformed
+404|ru|Jugular adjective malformed
+408|uz,ru|Untranslated internal obturator muscle name
+410|ru|Medicinal herb rendered as literal wallet
+425|ru|Iliacus muscle name unreliable
+427|ru|Gastrocnemius rendered as gastrointestinal
+429|ru|Teres major muscle rendered as main muscles
+430|ru|English muscle phrase retained
+431|uz,ru|Internal obturator bursa phrase corrupted
+434|uz,ru|Gluteus minimus name corrupted
+435|uz,ru|Gluteal muscle and bursae phrase corrupted
+443|ru|Spur rendered as accompaniment
+444|uz,ru|Calcar avis equivalent unreliable
+446|uz|Renal calyx term incomplete
+447|uz,ru|Uncertain calyx equivalent
+448|uz,ru|Uncertain calyx equivalent
+450|ru|Heel rendered as spots
+451|ru|Gustatory rendered as delicious
+452|uz|English chamber fragment retained
+453|uz|English chamber fragment retained
+454|uz,ru|Hindmost chamber rendered as transverse
+455|ru|Camphor rendered as hemp
+456|uz|English plural canals retained
+457|uz|English plural canals retained
+458|uz|English plural canals retained
+459|uz|English plural canals retained
+469|ru|Palatine adjective corrupted
+474|ru|Canine adjective rendered as dog noun
+478|ru|Headed rendered as on the head
+480|ru|Capture rendered as boast
+483|uz,ru|Ulnar wrist extensor distinction lost
+486|ru|Latin muscle words retained
+487|ru|Adductor pollicis equivalent unreliable
+488|ru|Femoral bone phrase corrupted
+491|ru|Phalanx noun corrupted
+492|ru|Latin muscle phrase not adequately translated
+493|ru|Latin muscle words retained
+494|uz,ru|Reflected head phrase mistranslated
+495|ru|Medial rendered as middle
+496|ru|Teres qualifier lost
+498|uz,ru|Rectus femoris head phrase unreliable
+499|ru|Hallucis muscle phrase malformed
+500|uz,ru|Ulnar carpal flexor distinction lost
+509|ru|English words retained
+510|ru|Carpal adjective truncated
+514|ru|Laryngeal rendered as larval
+517|uz|English tail retained
+518|ru|Caustic adjective malformed
+520|uz,ru|Cavernosal body phrase corrupted
+521|uz,ru|Spongiosal body distinction lost
+524|uz|English crown fragment retained
+525|ru|Medial rendered as middle
+528|uz,ru|Oral cavity proper mistranslated
+529|ru|Temporal bone rendered as time related
+531|uz,ru|Tunica vaginalis phrase unreliable
+533|ru|Hollowing verb not translated
+534|uz,ru|Cavum anatomy untranslated
+535|ru|Trigeminal rendered as triangular
+537|uz|English cells retained
+538|uz|English cells retained
+539|uz|English cells retained
+540|uz|English cells retained
+541|ru|Cellular rendered as honeycomb or mobile
+547|ru|Cerebral adjective rendered as noun
+552|ru|Waxed adjective misspelled
+553|ru|Chiasm term corrupted
+557|ru|Choana term corrupted
+558|ru|Bile noun rendered as adjective
+559|ru|Cholera term misspelled
+561|ru|Anatomical cord rendered as wire
+563|uz,ru|Latin chordae phrase retained untranslated
+564|uz,ru|Latin chordae phrase retained untranslated
+565|uz,ru|Latin chordae phrase retained untranslated
+568|uz|English girdle retained
+569|uz|English girdle retained
+577|uz,ru|Articular circumference corrupted
+584|ru|Quadrigeminal rendered as genital
+589|ru|Clavicular adjective malformed
+591|ru|Coccyx rendered as coke and generic tail
+600|uz,ru|Glans penis phrase corrupted

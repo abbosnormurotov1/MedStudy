@@ -1,0 +1,280 @@
+0	Human anatomy	Odam anatomiyasi
+1	Human body	Odam tanasi
+2	Right part	O‘ng qism
+3	Left part	Chap qism
+4	Internal	Ichki
+5	External	Tashqi
+6	Low	Past
+7	Tail	Dum
+8	Blood vessel	Qon tomiri
+9	Bones	Suyaklar
+10	Perforating canals	Teshib o‘tuvchi kanallar
+11	Bone matrix	Suyak matriksi
+12	Osteoblast	Osteoblast
+13	Osteocyte	Osteotsit
+14	Osteoclast	Osteoklast
+15	Suture	Chok
+16	Sagittal plane	Sagittal tekislik
+17	Frontal plane	Frontal tekislik
+18	Transverse plane	Ko‘ndalang tekislik
+19	Longitudinal axis	Bo‘ylama o‘q
+20	Transverse axis	Ko‘ndalang o‘q
+21	Sagittal axis	Sagittal o‘q
+22	Open fracture	Ochiq sinish
+23	Closed fracture	Yopiq sinish
+24	Bone deformity	Suyak deformatsiyasi
+25	Curvature of vertebral column	Umurtqa pog‘onasining egriligi
+26	Kyphosis	Kifoz
+27	Lordosis	Lordoz
+28	Osteogenesis; bone formation	Suyak hosil bo‘lishi
+29	Bone remodeling	Suyakning qayta tuzilishi
+30	Base of skull	Kalla asosi
+31	Temporal squama	Chakka suyagi tangachasi
+32	Mastoid part of temporal bone	Chakka suyagining so‘rg‘ichsimon qismi
+33	Zygomatic process	Yonoq o‘sig‘i
+34	Stylomastoid foramen	Bigiz-so‘rg‘ichsimon teshik
+35	Internal occipital protuberance	Ichki ensa do‘ngligi
+36	Inferior nuchal line	Pastki ensa chizig‘i
+37	Head of mandible	Pastki jag‘ boshchasi
+38	Mental protuberance	Iyak do‘ngligi
+39	Mental spine	Iyak o‘tkir o‘sig‘i
+40	Lesser horn of hyoid bone	Tilosti suyagining kichik shoxi
+41	Cervical vertebrae	Bo‘yin umurtqalari
+42	Thoracic vertebrae	Ko‘krak umurtqalari
+43	Lumbar vertebrae	Bel umurtqalari
+44	Superior articular surface	Yuqori bo‘g‘im yuzasi
+45	Inferior articular surface	Pastki bo‘g‘im yuzasi
+46	Lamina of vertebral arch	Umurtqa ravog‘ining plastinkasi
+47	Mammillary process	So‘rg‘ichsimon o‘siq
+48	Accessory process	Qo‘shimcha o‘siq
+49	Superior costal facet	Yuqori qovurg‘a chuqurchasi
+50	Costal facet of transverse process	Ko‘ndalang o‘siqning qovurg‘a chuqurchasi
+51	Anterior tubercle	Oldingi do‘mboqcha
+52	Posterior tubercle	Orqa do‘mboqcha
+53	Anterior articular surface of dens	Tishsimon o‘siqning oldingi bo‘g‘im yuzasi
+54	Posterior articular surface of dens	Tishsimon o‘siqning orqa bo‘g‘im yuzasi
+55	Facet for dens	Tishsimon o‘siq chuqurchasi
+56	Lateral mass of atlas	Atlantning lateral massasi
+57	Superior articular facet of atlas	Atlantning yuqori bo‘g‘im chuqurchasi
+58	Inferior articular facet of atlas	Atlantning pastki bo‘g‘im chuqurchasi
+59	Posterior tubercle of atlas	Atlantning orqa do‘mboqchasi
+60	Apical ligament of dens	Tishsimon o‘siq uchining boylami
+61	Intervertebral joint	Umurtqalararo birikma
+62	Interspinous ligament	Qirrali o‘siqlararo boylam
+63	Intertransverse ligament	Ko‘ndalang o‘siqlararo boylam
+64	Cervical curvature	Umurtqa pog‘onasining bo‘yin egriligi
+65	Thoracic curvature	Umurtqa pog‘onasining ko‘krak egriligi
+66	Lumbar curvature	Umurtqa pog‘onasining bel egriligi
+67	Sacral curvature	Umurtqa pog‘onasining dumg‘aza egriligi
+68	Cervical lordosis	Bo‘yin lordozi
+69	Thoracic kyphosis	Ko‘krak kifozi
+70	Apex of sacrum	Dumg‘aza suyagi uchi
+71	Dorsal surface of sacrum	Dumg‘aza suyagining orqa yuzasi
+72	Sacral horn	Dumg‘aza shoxi
+73	Intermediate sacral crest	Oraliq dumg‘aza qirrasi
+74	Transverse line of sacrum	Dumg‘azaning ko‘ndalang chizig‘i
+75	Coccygeal vertebrae	Dum umurtqalari
+76	Sacrococcygeal joint	Dumg‘aza-dum birikmasi
+77	Posterior sacrococcygeal ligament	Orqa dumg‘aza-dum boylami
+78	Spinal meninges	Orqa miya pardalari
+79	Spinal dura mater	Orqa miyaning qattiq pardasi
+80	Spinal arachnoid mater	Orqa miyaning to‘r pardasi
+81	Spinal pia mater	Orqa miyaning yumshoq pardasi
+82	Thoracic skeleton	Ko‘krak qafasi skeleti
+83	Articular surface of head of rib	Qovurg‘a boshchasining bo‘g‘im yuzasi
+84	Articular surface of tubercle of rib	Qovurg‘a do‘mboqchasining bo‘g‘im yuzasi
+85	Sternal end of rib	Qovurg‘aning to‘sh uchi
+86	Vertebral end of rib	Qovurg‘aning umurtqa uchi
+87	Subcostal muscle	Qovurg‘aosti mushagi
+88	External intercostal membrane	Tashqi qovurg‘alararo parda
+89	Anterior intercostal artery	Oldingi qovurg‘alararo arteriya
+90	Intercostal vein	Qovurg‘alararo vena
+91	Costochondral groove	Qovurg‘a-tog‘ay egati
+92	Interchondral joint	Tog‘aylararo bo‘g‘im
+93	Lateral costotransverse ligament	Lateral qovurg‘a-ko‘ndalang boylam
+94	Radiate sternocostal ligament	Nursimon to‘sh-qovurg‘a boylami
+95	Superior thoracic aperture	Ko‘krak qafasining yuqori teshigi
+96	Inferior thoracic aperture	Ko‘krak qafasining pastki teshigi
+97	Levator costae muscle	Qovurg‘ani ko‘taruvchi mushak
+98	Short levatores costarum muscles	Qovurg‘alarni ko‘taruvchi kalta mushaklar
+99	Long levatores costarum muscles	Qovurg‘alarni ko‘taruvchi uzun mushaklar
+100	Mediastinum	Ko‘ks oralig‘i
+101	Superior mediastinum	Yuqori ko‘ks oralig‘i
+102	Inferior mediastinum	Pastki ko‘ks oralig‘i
+103	Anterior mediastinum	Oldingi ko‘ks oralig‘i
+104	Middle mediastinum	O‘rta ko‘ks oralig‘i
+105	Posterior mediastinum	Orqa ko‘ks oralig‘i
+106	Lateral angle of scapula	Kurakning lateral burchagi
+107	Superior border of scapula	Kurakning yuqori cheti
+108	Supraglenoid tubercle	Bo‘g‘im chuqurchasi ustidagi do‘mboqcha
+109	Infraglenoid tubercle	Bo‘g‘im chuqurchasi ostidagi do‘mboqcha
+110	Crest of greater tubercle	Katta do‘mboqcha qirrasi
+111	Anteromedial surface of humerus	Yelka suyagining oldingi medial yuzasi
+112	Anterolateral surface of humerus	Yelka suyagining oldingi lateral yuzasi
+113	Radial fossa	Bilak chuqurchasi
+114	Groove for ulnar nerve	Tirsak nervi egati
+115	Ulnar tuberosity	Tirsak suyagi g‘adir-budurligi
+116	Shaft of radius	Bilak suyagi tanasi
+117	Articular facet of head of radius	Bilak suyagi boshchasining bo‘g‘im chuqurchasi
+118	Articular circumference of radius	Bilak suyagining bo‘g‘im aylanasi
+119	Ulnar notch of radius	Bilak suyagining tirsak o‘ymasi
+120	Dorsal tubercle of radius	Bilak suyagining orqa do‘mboqchasi
+121	Carpal articular surface of radius	Bilak suyagining kaftusti bo‘g‘im yuzasi
+122	Base of metacarpal bone	Kaft suyagi asosi
+123	Shaft of metacarpal bone	Kaft suyagi tanasi
+124	Head of metacarpal bone	Kaft suyagi boshchasi
+125	Phalanges of fingers	Qo‘l barmoqlari falangalari
+126	Proximal phalanx of thumb	Bosh barmoqning proksimal falangasi
+127	Distal phalanx of thumb	Bosh barmoqning distal falangasi
+128	Sesamoid bones of hand	Qo‘lning sesamasimon suyaklari
+129	Joint of upper limb	Yuqori qo‘l bo‘g‘imi
+130	Posterior sternoclavicular ligament	Orqa to‘sh-o‘mrov boylami
+131	Conoid ligament	Konussimon boylam
+132	Glenoid labrum	Kurak bo‘g‘im labi
+133	Subacromial bursa	Akromionosti xaltasi
+134	Subscapular bursa	Kurakosti xaltasi
+135	Humeroulnar joint	Yelka-tirsak bo‘g‘imi
+136	Articular disc of radioulnar joint	Bilak-tirsak bo‘g‘imining diski
+137	Palmar intercarpal ligaments	Kaft tomondagi kaftusti suyaklariaro boylamlar
+138	Dorsal intercarpal ligaments	Orqa tomondagi kaftusti suyaklariaro boylamlar
+139	Interosseous intercarpal ligaments	Kaftusti suyaklariaro suyaklararo boylamlar
+140	Pisohamate ligament	No‘xatsimon-ilmoqsimon boylam
+141	Carpometacarpal joint of thumb	Bosh barmoqning kaftusti-kaft bo‘g‘imi
+142	Carpometacarpal joints II–V	II–V kaftusti-kaft bo‘g‘imlari
+143	Palmar carpometacarpal ligaments	Kaft tomondagi kaftusti-kaft boylamlari
+144	Dorsal carpometacarpal ligaments	Orqa tomondagi kaftusti-kaft boylamlari
+145	Intermetacarpal joints	Kaft suyaklariaro bo‘g‘imlar
+146	Palmar metacarpal ligaments	Kaft tomondagi kaft boylamlari
+147	Dorsal metacarpal ligaments	Orqa tomondagi kaft boylamlari
+148	Interosseous metacarpal ligaments	Kaft suyaklariaro boylamlar
+149	Collateral ligaments	Yonlama boylamlar
+150	Palmar ligaments	Kaft boylamlari
+151	Proximal interphalangeal joint	Proksimal falangalararo bo‘g‘im
+152	Distal interphalangeal joint	Distal falangalararo bo‘g‘im
+153	Collateral ligaments of interphalangeal joints	Falangalararo bo‘g‘imlarning yonlama boylamlari
+154	Carpal canal	Kaftusti kanali
+155	Palmar fascia	Kaft fassiyasi
+156	Synovial sheaths of tendons of hand	Qo‘l paylarining sinovial qinlari
+157	Common synovial sheath of flexor tendons	Bukuvchi mushaklar paylarining umumiy sinovial qini
+158	Synovial sheath of flexor pollicis longus tendon	Bosh barmoqni uzun bukuvchi mushak payining sinovial qini
+159	Synovial sheaths of extensor tendons	Yozuvchi mushaklar paylarining sinovial qinlari
+160	Tendons of extensor muscles	Yozuvchi mushaklar paylari
+161	Palm of hand	Qo‘l kafti
+162	Carpal region	Kaftusti sohasi
+163	Metacarpal region	Kaft sohasi
+164	Digital region of hand	Qo‘l barmoqlari sohasi
+165	Body of ilium	Yonbosh suyagi tanasi
+166	Wing of ilium	Yonbosh suyagi qanoti
+167	Gluteal surface	Dumba yuzasi
+168	Posterior gluteal line	Orqa dumba chizig‘i
+169	Auricular surface	Quloqsimon yuza
+170	Body of ischium	Quymich suyagi tanasi
+171	Greater sciatic notch	Katta quymich o‘ymasi
+172	Pecten of pubis	Qov suyagi qirrasi
+173	Symphysial surface	Simfiz yuzasi
+174	Acetabular rim	Quymich kosasi cheti
+175	Lunate surface of acetabulum	Quymich kosasining yarimoysimon yuzasi
+176	Acetabular fossa	Quymich kosasi chuqurchasi
+177	Shaft of femur	Son suyagi tanasi
+178	Trochanteric fossa	Ko‘st chuqurchasi
+179	Medial lip of linea aspera	G‘adir-budur chiziqning medial labi
+180	Gluteal tuberosity	Dumba g‘adir-budurligi
+181	Popliteal surface	Taqim yuzasi
+182	Medial epicondyle of femur	Son suyagining medial bo‘g‘imusti do‘ngligi
+183	Lateral epicondyle of femur	Son suyagining lateral bo‘g‘imusti do‘ngligi
+184	Intercondylar fossa	Bo‘g‘im do‘ngliklariaro chuqurcha
+185	Patellar surface	Tizza qopqog‘i yuzasi
+186	Apex of patella	Tizza qopqog‘i uchi
+187	Anterior surface of patella	Tizza qopqog‘ining oldingi yuzasi
+188	Intercondylar eminence	Bo‘g‘im do‘ngliklariaro tepalik
+189	Anterior intercondylar area	Oldingi bo‘g‘im do‘ngliklariaro maydon
+190	Lateral surface of tibia	Katta boldir suyagining lateral yuzasi
+191	Posterior surface of tibia	Katta boldir suyagining orqa yuzasi
+192	Fibular notch of tibia	Katta boldir suyagining kichik boldir o‘ymasi
+193	Neck of fibula	Kichik boldir suyagi bo‘yni
+194	Interosseous border of fibula	Kichik boldir suyagining suyaklararo cheti
+195	Fossa of lateral malleolus	Lateral to‘piq chuqurchasi
+196	Superior surface of talus	Oshiq suyagining yuqori yuzasi
+197	Inferior surface of talus	Oshiq suyagining pastki yuzasi
+198	Lateral malleolar surface	Lateral to‘piq yuzasi
+199	Sulcus of talus	Oshiq suyagi egati
+200	Posterior process of talus	Oshiq suyagining orqa o‘sig‘i
+201	Medial tubercle of posterior process of talus	Oshiq suyagi orqa o‘sig‘ining medial do‘mboqchasi
+202	Lateral tubercle of posterior process of talus	Oshiq suyagi orqa o‘sig‘ining lateral do‘mboqchasi
+203	Lateral process of talus	Oshiq suyagining lateral o‘sig‘i
+204	Calcaneal sulcus	Tovon suyagi egati
+205	Middle talar articular surface	O‘rta oshiq bo‘g‘im yuzasi
+206	Groove for tendon of flexor hallucis longus	Oyoq bosh barmog‘ini uzun bukuvchi mushak payining egati
+207	Anterior process of calcaneus	Tovon suyagining oldingi o‘sig‘i
+208	Talar articular surface of navicular bone	Qayiqsimon suyakning oshiq bo‘g‘im yuzasi
+209	Cuneiform bones	Ponasimon suyaklar
+210	Tuberosity of cuboid bone	Kubsimon suyak g‘adir-budurligi
+211	Groove for tendon of fibularis longus	Uzun kichik boldir mushagi payining egati
+212	Base of metatarsal bone	Oyoq kafti suyagi asosi
+213	Shaft of metatarsal bone	Oyoq kafti suyagi tanasi
+214	Head of metatarsal bone	Oyoq kafti suyagi boshchasi
+215	Tuberosity of fifth metatarsal bone	Beshinchi oyoq kafti suyagi g‘adir-budurligi
+216	Sesamoid bones of foot	Oyoqning sesamasimon suyaklari
+217	Fourth toe	Oyoqning to‘rtinchi barmog‘i
+218	Base of phalanx	Falanga asosi
+219	Shaft of phalanx	Falanga tanasi
+220	Head of phalanx	Falanga boshchasi
+221	Dorsum of foot	Oyoq panjasining ustki yuzasi
+222	Sole of foot	Oyoq kafti tagi
+223	Toes	Oyoq barmoqlari
+224	Medial longitudinal arch of foot	Oyoq kaftining medial bo‘ylama ravog‘i
+225	Lateral longitudinal arch of foot	Oyoq kaftining lateral bo‘ylama ravog‘i
+226	Transverse arch of foot	Oyoq kaftining ko‘ndalang ravog‘i
+227	Cuneonavicular joint	Ponasimon-qayiqsimon bo‘g‘im
+228	Cuneocuboid joint	Ponasimon-kubsimon bo‘g‘im
+229	Intermetatarsal joints	Oyoq kafti suyaklariaro bo‘g‘imlar
+230	Interosseous talocalcaneal ligament	Suyaklararo oshiq-tovon boylami
+231	Lateral talocalcaneal ligament	Lateral oshiq-tovon boylami
+232	Talonavicular ligament	Oshiq-qayiqsimon boylam
+233	Tibionavicular part	Katta boldir-qayiqsimon qism
+234	Tibiocalcaneal part	Katta boldir-tovon qismi
+235	Anterior tibiotalar part	Oldingi katta boldir-oshiq qismi
+236	Posterior tibiotalar part	Orqa katta boldir-oshiq qismi
+237	Dorsal tarsometatarsal ligaments	Orqa tomondagi tarsometatarsal boylamlar
+238	Plantar tarsometatarsal ligaments	Kaft tagidagi tarsometatarsal boylamlar
+239	Interosseous tarsometatarsal ligaments	Suyaklararo tarsometatarsal boylamlar
+240	Dorsal metatarsal ligaments	Orqa tomondagi oyoq kafti boylamlari
+241	Plantar metatarsal ligaments	Kaft tagidagi oyoq kafti boylamlari
+242	Interosseous metatarsal ligaments	Oyoq kafti suyaklariaro boylamlar
+243	Plantar ligaments	Oyoq kafti tagidagi boylamlar
+244	Joints of lower limb	Pastki oyoq bo‘g‘imlari
+245	Anterior sacroiliac ligament	Oldingi dumg‘aza-yonbosh boylami
+246	Posterior sacroiliac ligament	Orqa dumg‘aza-yonbosh boylami
+247	Interosseous sacroiliac ligament	Suyaklararo dumg‘aza-yonbosh boylami
+248	Iliolumbar ligament	Yonbosh-bel boylami
+249	Superior pubic ligament	Yuqori qov boylami
+250	Arcuate pubic ligament	Yoysimon qov boylami
+251	Acetabular labrum	Quymich kosasi labi
+252	Articular capsule of hip joint	Chanoq-son bo‘g‘imi kapsulasi
+253	Ligament of head of femur	Son suyagi boshchasining boylami
+254	Orbicular zone of hip joint capsule	Chanoq-son bo‘g‘imi kapsulasining aylanma zonasi
+255	Superior articular surface of tibia	Katta boldir suyagining yuqori bo‘g‘im yuzasi
+256	Transverse ligament of knee	Tizzaning ko‘ndalang boylami
+257	Medial patellar retinaculum	Tizza qopqog‘ining medial tutqichi
+258	Lateral patellar retinaculum	Tizza qopqog‘ining lateral tutqichi
+259	Oblique popliteal ligament	Qiyshiq taqim boylami
+260	Suprapatellar bursa	Tizza qopqog‘i ustidagi xalta
+261	Prepatellar bursa	Tizza qopqog‘i oldidagi xalta
+262	Deep infrapatellar bursa	Tizza qopqog‘i ostidagi chuqur xalta
+263	Subcutaneous infrapatellar bursa	Tizza qopqog‘i ostidagi teriosti xaltasi
+264	Tibiofibular joint	Katta va kichik boldir suyaklari bo‘g‘imi
+265	Interosseous membrane of leg	Boldirning suyaklararo pardasi
+266	Posterior tibiofibular ligament	Orqa katta-kichik boldir boylami
+267	Interosseous tibiofibular ligament	Suyaklararo katta-kichik boldir boylami
+268	Articular capsule of ankle joint	Boldir-oshiq bo‘g‘imi kapsulasi
+269	Transverse tarsal joint	Oyoq kafti ustining ko‘ndalang bo‘g‘imi
+270	Plantar intercuneiform ligaments	Kaft tagidagi ponasimon suyaklararo boylamlar
+271	Interosseous intercuneiform ligaments	Ponasimon suyaklararo suyaklararo boylamlar
+272	Dorsal cuneocuboid ligaments	Orqa tomondagi ponasimon-kubsimon boylamlar
+273	Plantar cuneocuboid ligaments	Kaft tagidagi ponasimon-kubsimon boylamlar
+274	Deep transverse metatarsal ligament	Oyoq kaftining chuqur ko‘ndalang boylami
+275	Collateral ligaments of metatarsophalangeal joints	Oyoq kafti-falanga bo‘g‘imlarining yonlama boylamlari
+276	Plantar ligaments of metatarsophalangeal joints	Oyoq kafti-falanga bo‘g‘imlarining kaft tagidagi boylamlari
+277	Plantar ligaments of interphalangeal joints	Falangalararo bo‘g‘imlarning kaft tagidagi boylamlari
+278	Bursa of calcaneal tendon	Tovon payi xaltasi
+279	Retrocalcaneal bursa	Tovon suyagi ortidagi xalta

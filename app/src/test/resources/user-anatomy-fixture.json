@@ -1,0 +1,1894 @@
+[
+  {
+    "latin": "anatomia",
+    "uz": "Anatomiya"
+  },
+  {
+    "latin": "corpus",
+    "uz": "Tana"
+  },
+  {
+    "latin": "caput",
+    "uz": "Bosh"
+  },
+  {
+    "latin": "collum",
+    "uz": "Bo‘yin"
+  },
+  {
+    "latin": "truncus",
+    "uz": "Gavda"
+  },
+  {
+    "latin": "thorax",
+    "uz": "Ko‘krak qafasi"
+  },
+  {
+    "latin": "abdomen",
+    "uz": "Qorin"
+  },
+  {
+    "latin": "pelvis",
+    "uz": "Chanoq"
+  },
+  {
+    "latin": "dorsum",
+    "uz": "Orqa"
+  },
+  {
+    "latin": "pectus",
+    "uz": "Ko‘krak"
+  },
+  {
+    "latin": "manus",
+    "uz": "Qo‘l panjasi"
+  },
+  {
+    "latin": "pes",
+    "uz": "Oyoq panjasi"
+  },
+  {
+    "latin": "membrum superius",
+    "uz": "Yuqori qo‘l"
+  },
+  {
+    "latin": "membrum inferius",
+    "uz": "Pastki oyoq"
+  },
+  {
+    "latin": "extremitas",
+    "uz": "Ekstremita, qo‘l-oyoq"
+  },
+  {
+    "latin": "pars",
+    "uz": "Qism"
+  },
+  {
+    "latin": "regio",
+    "uz": "Soha"
+  },
+  {
+    "latin": "situs",
+    "uz": "Joylashuv"
+  },
+  {
+    "latin": "forma",
+    "uz": "Shakl"
+  },
+  {
+    "latin": "structura",
+    "uz": "Tuzilish"
+  },
+  {
+    "latin": "organum",
+    "uz": "A’zo"
+  },
+  {
+    "latin": "systema",
+    "uz": "Tizim"
+  },
+  {
+    "latin": "apparatus",
+    "uz": "Apparat"
+  },
+  {
+    "latin": "textus",
+    "uz": "To‘qima"
+  },
+  {
+    "latin": "cellula",
+    "uz": "Hujayra"
+  },
+  {
+    "latin": "cavitas",
+    "uz": "Bo‘shliq"
+  },
+  {
+    "latin": "canalis",
+    "uz": "Kanal"
+  },
+  {
+    "latin": "foramen",
+    "uz": "Teshik"
+  },
+  {
+    "latin": "fissura",
+    "uz": "Yoriq"
+  },
+  {
+    "latin": "sulcus",
+    "uz": "Egat"
+  },
+  {
+    "latin": "fossa",
+    "uz": "Chuqurcha"
+  },
+  {
+    "latin": "fovea",
+    "uz": "Kichik chuqurcha"
+  },
+  {
+    "latin": "incisura",
+    "uz": "O‘yiq"
+  },
+  {
+    "latin": "sinus",
+    "uz": "Bo‘shliq, sinus"
+  },
+  {
+    "latin": "hiatus",
+    "uz": "Tirqish"
+  },
+  {
+    "latin": "septum",
+    "uz": "To‘siq"
+  },
+  {
+    "latin": "lamina",
+    "uz": "Plastinka"
+  },
+  {
+    "latin": "membrana",
+    "uz": "Parda"
+  },
+  {
+    "latin": "fascia",
+    "uz": "Fassiya"
+  },
+  {
+    "latin": "ligamentum",
+    "uz": "Boylam"
+  },
+  {
+    "latin": "tendo",
+    "uz": "Pay"
+  },
+  {
+    "latin": "musculus",
+    "uz": "Mushak"
+  },
+  {
+    "latin": "os",
+    "uz": "Suyak"
+  },
+  {
+    "latin": "cartilago",
+    "uz": "Tog‘ay"
+  },
+  {
+    "latin": "articulatio",
+    "uz": "Bo‘g‘im"
+  },
+  {
+    "latin": "capsula",
+    "uz": "Kapsula"
+  },
+  {
+    "latin": "bursa",
+    "uz": "Xalta"
+  },
+  {
+    "latin": "cavum",
+    "uz": "Bo‘shliq"
+  },
+  {
+    "latin": "lumen",
+    "uz": "Ichki bo‘shliq"
+  },
+  {
+    "latin": "paries",
+    "uz": "Devor"
+  },
+  {
+    "latin": "apex",
+    "uz": "Uch"
+  },
+  {
+    "latin": "basis",
+    "uz": "Asos"
+  },
+  {
+    "latin": "fundus",
+    "uz": "Tub"
+  },
+  {
+    "latin": "margo",
+    "uz": "Qirra"
+  },
+  {
+    "latin": "facies",
+    "uz": "Yuz"
+  },
+  {
+    "latin": "angulus",
+    "uz": "Burchak"
+  },
+  {
+    "latin": "ramus",
+    "uz": "Shox"
+  },
+  {
+    "latin": "corpusculum",
+    "uz": "Kichik tana"
+  },
+  {
+    "latin": "processus",
+    "uz": "O‘simta"
+  },
+  {
+    "latin": "spina",
+    "uz": "Tikan, o‘tkir o‘simta"
+  },
+  {
+    "latin": "crista",
+    "uz": "Qirra, toj"
+  },
+  {
+    "latin": "tuberculum",
+    "uz": "Bo‘rtmacha"
+  },
+  {
+    "latin": "tuberositas",
+    "uz": "G‘adir-budur bo‘rtma"
+  },
+  {
+    "latin": "eminentia",
+    "uz": "Bo‘rtma"
+  },
+  {
+    "latin": "condylus",
+    "uz": "Bo‘g‘im do‘mbog‘i"
+  },
+  {
+    "latin": "epicondylus",
+    "uz": "Do‘mboq usti"
+  },
+  {
+    "latin": "trochanter",
+    "uz": "Ko‘st"
+  },
+  {
+    "latin": "caput ossis",
+    "uz": "Suyak boshi"
+  },
+  {
+    "latin": "collum ossis",
+    "uz": "Suyak bo‘yni"
+  },
+  {
+    "latin": "corpus ossis",
+    "uz": "Suyak tanasi"
+  },
+  {
+    "latin": "dexter",
+    "uz": "O‘ng"
+  },
+  {
+    "latin": "sinister",
+    "uz": "Chap"
+  },
+  {
+    "latin": "anterior",
+    "uz": "Oldingi"
+  },
+  {
+    "latin": "posterior",
+    "uz": "Orqa"
+  },
+  {
+    "latin": "superior",
+    "uz": "Yuqoridagi"
+  },
+  {
+    "latin": "inferior",
+    "uz": "Pastdagi"
+  },
+  {
+    "latin": "medialis",
+    "uz": "O‘rta chiziqqa yaqin"
+  },
+  {
+    "latin": "lateralis",
+    "uz": "Yon tomondagi"
+  },
+  {
+    "latin": "proximalis",
+    "uz": "Tanaga yaqin"
+  },
+  {
+    "latin": "distalis",
+    "uz": "Tanadan uzoq"
+  },
+  {
+    "latin": "superficialis",
+    "uz": "Yuzaki"
+  },
+  {
+    "latin": "profundus",
+    "uz": "Chuqur"
+  },
+  {
+    "latin": "internus",
+    "uz": "Ichki"
+  },
+  {
+    "latin": "externus",
+    "uz": "Tashqi"
+  },
+  {
+    "latin": "centralis",
+    "uz": "Markaziy"
+  },
+  {
+    "latin": "periphericus",
+    "uz": "Periferik"
+  },
+  {
+    "latin": "cranialis",
+    "uz": "Bosh tomondagi"
+  },
+  {
+    "latin": "caudalis",
+    "uz": "Dum tomondagi"
+  },
+  {
+    "latin": "ventralis",
+    "uz": "Qorin tomondagi"
+  },
+  {
+    "latin": "dorsalis",
+    "uz": "Orqa tomondagi"
+  },
+  {
+    "latin": "sagittalis",
+    "uz": "Sagittal"
+  },
+  {
+    "latin": "frontalis",
+    "uz": "Frontal"
+  },
+  {
+    "latin": "transversus",
+    "uz": "Ko‘ndalang"
+  },
+  {
+    "latin": "longitudinalis",
+    "uz": "Uzunasiga yo‘nalgan"
+  },
+  {
+    "latin": "obliquus",
+    "uz": "Qiyshiq"
+  },
+  {
+    "latin": "rectus",
+    "uz": "To‘g‘ri"
+  },
+  {
+    "latin": "major",
+    "uz": "Katta"
+  },
+  {
+    "latin": "minor",
+    "uz": "Kichik"
+  },
+  {
+    "latin": "magnus",
+    "uz": "Ulkan, katta"
+  },
+  {
+    "latin": "parvus",
+    "uz": "Kichik"
+  },
+  {
+    "latin": "osteologia",
+    "uz": "Suyaklar haqidagi fan"
+  },
+  {
+    "latin": "skeleton",
+    "uz": "Skelet"
+  },
+  {
+    "latin": "systema skeletale",
+    "uz": "Skelet tizimi"
+  },
+  {
+    "latin": "os longum",
+    "uz": "Uzun suyak"
+  },
+  {
+    "latin": "os breve",
+    "uz": "Kalta suyak"
+  },
+  {
+    "latin": "os planum",
+    "uz": "Yassi suyak"
+  },
+  {
+    "latin": "os irregulare",
+    "uz": "Noto‘g‘ri shaklli suyak"
+  },
+  {
+    "latin": "os pneumaticum",
+    "uz": "Havo saqlovchi suyak"
+  },
+  {
+    "latin": "os sesamoideum",
+    "uz": "Sesamasimon suyak"
+  },
+  {
+    "latin": "substantia compacta",
+    "uz": "Zich suyak moddasi"
+  },
+  {
+    "latin": "substantia spongiosa",
+    "uz": "G‘ovak suyak moddasi"
+  },
+  {
+    "latin": "medulla ossium",
+    "uz": "Suyak ko‘migi"
+  },
+  {
+    "latin": "medulla ossium rubra",
+    "uz": "Qizil suyak ko‘migi"
+  },
+  {
+    "latin": "medulla ossium flava",
+    "uz": "Sariq suyak ko‘migi"
+  },
+  {
+    "latin": "periosteum",
+    "uz": "Suyak usti pardasi"
+  },
+  {
+    "latin": "endosteum",
+    "uz": "Suyak ichki pardasi"
+  },
+  {
+    "latin": "diaphysis",
+    "uz": "Suyak tanasining o‘rta qismi"
+  },
+  {
+    "latin": "epiphysis",
+    "uz": "Uzun suyakning uch qismi"
+  },
+  {
+    "latin": "metaphysis",
+    "uz": "Diafiz va epifiz oralig‘i"
+  },
+  {
+    "latin": "cartilago articularis",
+    "uz": "Bo‘g‘im tog‘ayi"
+  },
+  {
+    "latin": "cranium",
+    "uz": "Bosh skeleti"
+  },
+  {
+    "latin": "neurocranium",
+    "uz": "Miya qutisi"
+  },
+  {
+    "latin": "viscerocranium",
+    "uz": "Yuz skeleti"
+  },
+  {
+    "latin": "os frontale",
+    "uz": "Peshona suyagi"
+  },
+  {
+    "latin": "os parietale",
+    "uz": "Tepa suyagi"
+  },
+  {
+    "latin": "os temporale",
+    "uz": "Chakka suyagi"
+  },
+  {
+    "latin": "os occipitale",
+    "uz": "Ensa suyagi"
+  },
+  {
+    "latin": "os sphenoidale",
+    "uz": "Ponasimon suyak"
+  },
+  {
+    "latin": "os ethmoidale",
+    "uz": "G‘alvirsimon suyak"
+  },
+  {
+    "latin": "os nasale",
+    "uz": "Burun suyagi"
+  },
+  {
+    "latin": "os lacrimale",
+    "uz": "Ko‘z yoshi suyagi"
+  },
+  {
+    "latin": "os zygomaticum",
+    "uz": "Yonoq suyagi"
+  },
+  {
+    "latin": "maxilla",
+    "uz": "Yuqori jag‘ suyagi"
+  },
+  {
+    "latin": "mandibula",
+    "uz": "Pastki jag‘ suyagi"
+  },
+  {
+    "latin": "os palatinum",
+    "uz": "Tanglay suyagi"
+  },
+  {
+    "latin": "vomer",
+    "uz": "Dimog‘ suyagi"
+  },
+  {
+    "latin": "concha nasalis inferior",
+    "uz": "Pastki burun chig‘anog‘i"
+  },
+  {
+    "latin": "os hyoideum",
+    "uz": "Tilosti suyagi"
+  },
+  {
+    "latin": "orbita",
+    "uz": "Ko‘z kosasi"
+  },
+  {
+    "latin": "cavitas nasi",
+    "uz": "Burun bo‘shlig‘i"
+  },
+  {
+    "latin": "cavitas cranii",
+    "uz": "Bosh miya bo‘shlig‘i"
+  },
+  {
+    "latin": "foramen magnum",
+    "uz": "Katta ensa teshigi"
+  },
+  {
+    "latin": "sella turcica",
+    "uz": "Turk egari"
+  },
+  {
+    "latin": "fossa cranii anterior",
+    "uz": "Oldingi kalla chuqurchasi"
+  },
+  {
+    "latin": "fossa cranii media",
+    "uz": "O‘rta kalla chuqurchasi"
+  },
+  {
+    "latin": "fossa cranii posterior",
+    "uz": "Orqa kalla chuqurchasi"
+  },
+  {
+    "latin": "arcus zygomaticus",
+    "uz": "Yonoq ravog‘i"
+  },
+  {
+    "latin": "processus mastoideus",
+    "uz": "So‘rg‘ichsimon o‘simta"
+  },
+  {
+    "latin": "processus styloideus",
+    "uz": "Bigizsimon o‘simta"
+  },
+  {
+    "latin": "condylus occipitalis",
+    "uz": "Ensa bo‘g‘im do‘mbog‘i"
+  },
+  {
+    "latin": "columna vertebralis",
+    "uz": "Umurtqa pog‘onasi"
+  },
+  {
+    "latin": "vertebra",
+    "uz": "Umurtqa"
+  },
+  {
+    "latin": "vertebra cervicalis",
+    "uz": "Bo‘yin umurtqasi"
+  },
+  {
+    "latin": "vertebra thoracica",
+    "uz": "Ko‘krak umurtqasi"
+  },
+  {
+    "latin": "vertebra lumbalis",
+    "uz": "Bel umurtqasi"
+  },
+  {
+    "latin": "os sacrum",
+    "uz": "Dumg‘aza suyagi"
+  },
+  {
+    "latin": "os coccygis",
+    "uz": "Dum suyagi"
+  },
+  {
+    "latin": "atlas",
+    "uz": "Birinchi bo‘yin umurtqasi"
+  },
+  {
+    "latin": "axis",
+    "uz": "Ikkinchi bo‘yin umurtqasi"
+  },
+  {
+    "latin": "corpus vertebrae",
+    "uz": "Umurtqa tanasi"
+  },
+  {
+    "latin": "arcus vertebrae",
+    "uz": "Umurtqa ravog‘i"
+  },
+  {
+    "latin": "foramen vertebrale",
+    "uz": "Umurtqa teshigi"
+  },
+  {
+    "latin": "canalis vertebralis",
+    "uz": "Umurtqa kanali"
+  },
+  {
+    "latin": "processus spinosus",
+    "uz": "O‘tkir o‘simta"
+  },
+  {
+    "latin": "processus transversus",
+    "uz": "Ko‘ndalang o‘simta"
+  },
+  {
+    "latin": "processus articularis superior",
+    "uz": "Yuqori bo‘g‘im o‘simtasi"
+  },
+  {
+    "latin": "processus articularis inferior",
+    "uz": "Pastki bo‘g‘im o‘simtasi"
+  },
+  {
+    "latin": "discus intervertebralis",
+    "uz": "Umurtqalararo disk"
+  },
+  {
+    "latin": "thorax osseus",
+    "uz": "Suyakli ko‘krak qafasi"
+  },
+  {
+    "latin": "sternum",
+    "uz": "To‘sh suyagi"
+  },
+  {
+    "latin": "manubrium sterni",
+    "uz": "To‘sh suyagi dastasi"
+  },
+  {
+    "latin": "corpus sterni",
+    "uz": "To‘sh suyagi tanasi"
+  },
+  {
+    "latin": "processus xiphoideus",
+    "uz": "Xanjarsimon o‘simta"
+  },
+  {
+    "latin": "costa",
+    "uz": "Qovurg‘a"
+  },
+  {
+    "latin": "costae verae",
+    "uz": "Haqiqiy qovurg‘alar"
+  },
+  {
+    "latin": "costae spuriae",
+    "uz": "Soxta qovurg‘alar"
+  },
+  {
+    "latin": "costae fluctuantes",
+    "uz": "Erkin qovurg‘alar"
+  },
+  {
+    "latin": "cartilago costalis",
+    "uz": "Qovurg‘a tog‘ayi"
+  },
+  {
+    "latin": "angulus costae",
+    "uz": "Qovurg‘a burchagi"
+  },
+  {
+    "latin": "sulcus costae",
+    "uz": "Qovurg‘a egati"
+  },
+  {
+    "latin": "cingulum membri superioris",
+    "uz": "Yuqori qo‘l kamari"
+  },
+  {
+    "latin": "clavicula",
+    "uz": "O‘mrov suyagi"
+  },
+  {
+    "latin": "scapula",
+    "uz": "Kurak suyagi"
+  },
+  {
+    "latin": "spina scapulae",
+    "uz": "Kurak suyagi qirrasi"
+  },
+  {
+    "latin": "acromion",
+    "uz": "Akromion, kurak o‘simtasi"
+  },
+  {
+    "latin": "processus coracoideus",
+    "uz": "Tumshuqsimon o‘simta"
+  },
+  {
+    "latin": "cavitas glenoidalis",
+    "uz": "Kurakning bo‘g‘im chuqurchasi"
+  },
+  {
+    "latin": "humerus",
+    "uz": "Yelka suyagi"
+  },
+  {
+    "latin": "caput humeri",
+    "uz": "Yelka suyagi boshi"
+  },
+  {
+    "latin": "collum chirurgicum",
+    "uz": "Jarrohlik bo‘yni"
+  },
+  {
+    "latin": "tuberculum majus",
+    "uz": "Katta bo‘rtmacha"
+  },
+  {
+    "latin": "tuberculum minus",
+    "uz": "Kichik bo‘rtmacha"
+  },
+  {
+    "latin": "sulcus intertubercularis",
+    "uz": "Bo‘rtmachalararo egat"
+  },
+  {
+    "latin": "condylus humeri",
+    "uz": "Yelka suyagining bo‘g‘im do‘mbog‘i"
+  },
+  {
+    "latin": "epicondylus medialis",
+    "uz": "Ichki do‘mboq usti"
+  },
+  {
+    "latin": "epicondylus lateralis",
+    "uz": "Tashqi do‘mboq usti"
+  },
+  {
+    "latin": "radius",
+    "uz": "Bilakning lateral suyagi"
+  },
+  {
+    "latin": "ulna",
+    "uz": "Bilakning medial suyagi"
+  },
+  {
+    "latin": "olecranon",
+    "uz": "Tirsak o‘simtasi"
+  },
+  {
+    "latin": "processus styloideus radii",
+    "uz": "Radiusning bigizsimon o‘simtasi"
+  },
+  {
+    "latin": "ossa carpi",
+    "uz": "Bilakuzuk suyaklari"
+  },
+  {
+    "latin": "os scaphoideum",
+    "uz": "Qayiqsimon suyak"
+  },
+  {
+    "latin": "os lunatum",
+    "uz": "Yarimoysimon suyak"
+  },
+  {
+    "latin": "os triquetrum",
+    "uz": "Uch qirrali suyak"
+  },
+  {
+    "latin": "os pisiforme",
+    "uz": "No‘xatsimon suyak"
+  },
+  {
+    "latin": "os trapezium",
+    "uz": "Trapetsiyasimon suyak"
+  },
+  {
+    "latin": "os trapezoideum",
+    "uz": "Kichik trapetsiyasimon suyak"
+  },
+  {
+    "latin": "os capitatum",
+    "uz": "Boshchali suyak"
+  },
+  {
+    "latin": "os hamatum",
+    "uz": "Ilmoqli suyak"
+  },
+  {
+    "latin": "ossa metacarpi",
+    "uz": "Kaft suyaklari"
+  },
+  {
+    "latin": "os metacarpale i",
+    "uz": "Birinchi kaft suyagi"
+  },
+  {
+    "latin": "phalanx proximalis",
+    "uz": "Proksimal falanga"
+  },
+  {
+    "latin": "phalanx media",
+    "uz": "O‘rta falanga"
+  },
+  {
+    "latin": "phalanx distalis",
+    "uz": "Distal falanga"
+  },
+  {
+    "latin": "pollex",
+    "uz": "Bosh barmoq"
+  },
+  {
+    "latin": "index",
+    "uz": "Ko‘rsatkich barmoq"
+  },
+  {
+    "latin": "digitus medius",
+    "uz": "O‘rta barmoq"
+  },
+  {
+    "latin": "digitus annularis",
+    "uz": "Nomsiz barmoq"
+  },
+  {
+    "latin": "digitus minimus",
+    "uz": "Jimjiloq"
+  },
+  {
+    "latin": "articulatio radiocarpalis",
+    "uz": "Bilak-kaft bo‘g‘imi"
+  },
+  {
+    "latin": "cingulum membri inferioris",
+    "uz": "Pastki oyoq kamari"
+  },
+  {
+    "latin": "os coxae",
+    "uz": "Chanoq suyagi"
+  },
+  {
+    "latin": "ilium",
+    "uz": "Yonbosh suyagi"
+  },
+  {
+    "latin": "ischium",
+    "uz": "O‘tirg‘ich suyagi"
+  },
+  {
+    "latin": "pubis",
+    "uz": "Qov suyagi"
+  },
+  {
+    "latin": "acetabulum",
+    "uz": "Chanoq kosasi"
+  },
+  {
+    "latin": "foramen obturatum",
+    "uz": "Yopqich teshik"
+  },
+  {
+    "latin": "crista iliaca",
+    "uz": "Yonbosh suyagi qirrasi"
+  },
+  {
+    "latin": "spina iliaca anterior superior",
+    "uz": "Oldingi yuqori yonbosh o‘sig‘i"
+  },
+  {
+    "latin": "spina iliaca anterior inferior",
+    "uz": "Oldingi pastki yonbosh o‘sig‘i"
+  },
+  {
+    "latin": "tuber ischiadicum",
+    "uz": "O‘tirg‘ich bo‘rtig‘i"
+  },
+  {
+    "latin": "symphysis pubica",
+    "uz": "Qov simfizi"
+  },
+  {
+    "latin": "femur",
+    "uz": "Son suyagi"
+  },
+  {
+    "latin": "caput femoris",
+    "uz": "Son suyagi boshi"
+  },
+  {
+    "latin": "collum femoris",
+    "uz": "Son suyagi bo‘yni"
+  },
+  {
+    "latin": "trochanter major",
+    "uz": "Katta ko‘st"
+  },
+  {
+    "latin": "trochanter minor",
+    "uz": "Kichik ko‘st"
+  },
+  {
+    "latin": "linea aspera",
+    "uz": "G‘adir-budur chiziq"
+  },
+  {
+    "latin": "patella",
+    "uz": "Tizza qopqog‘i"
+  },
+  {
+    "latin": "tibia",
+    "uz": "Katta boldir suyagi"
+  },
+  {
+    "latin": "fibula",
+    "uz": "Kichik boldir suyagi"
+  },
+  {
+    "latin": "condylus medialis tibiae",
+    "uz": "Katta boldir suyagining medial do‘mbog‘i"
+  },
+  {
+    "latin": "condylus lateralis tibiae",
+    "uz": "Katta boldir suyagining lateral do‘mbog‘i"
+  },
+  {
+    "latin": "malleolus medialis",
+    "uz": "Ichki to‘piq"
+  },
+  {
+    "latin": "malleolus lateralis",
+    "uz": "Tashqi to‘piq"
+  },
+  {
+    "latin": "ossa tarsi",
+    "uz": "Tovon-oldi suyaklari"
+  },
+  {
+    "latin": "talus",
+    "uz": "Oshiq suyagi"
+  },
+  {
+    "latin": "calcaneus",
+    "uz": "Tovon suyagi"
+  },
+  {
+    "latin": "os naviculare",
+    "uz": "Qayiqsimon suyak"
+  },
+  {
+    "latin": "os cuboideum",
+    "uz": "Kubsimon suyak"
+  },
+  {
+    "latin": "os cuneiforme mediale",
+    "uz": "Medial ponasimon suyak"
+  },
+  {
+    "latin": "os cuneiforme intermedium",
+    "uz": "Oraliq ponasimon suyak"
+  },
+  {
+    "latin": "os cuneiforme laterale",
+    "uz": "Lateral ponasimon suyak"
+  },
+  {
+    "latin": "ossa metatarsi",
+    "uz": "Oyoq kafti suyaklari"
+  },
+  {
+    "latin": "phalanges digitorum pedis",
+    "uz": "Oyoq barmoqlari falangalari"
+  },
+  {
+    "latin": "hallux",
+    "uz": "Oyoqning bosh barmog‘i"
+  },
+  {
+    "latin": "arcus longitudinalis pedis",
+    "uz": "Oyoqning uzunasiga ravoqi"
+  },
+  {
+    "latin": "arcus transversus pedis",
+    "uz": "Oyoqning ko‘ndalang ravoqi"
+  },
+  {
+    "latin": "articulatio coxae",
+    "uz": "Chanoq-son bo‘g‘imi"
+  },
+  {
+    "latin": "articulatio genus",
+    "uz": "Tizza bo‘g‘imi"
+  },
+  {
+    "latin": "arthrologia",
+    "uz": "Bo‘g‘imlar haqidagi fan"
+  },
+  {
+    "latin": "juncturae ossium",
+    "uz": "Suyaklar birikmalari"
+  },
+  {
+    "latin": "articulatio synovialis",
+    "uz": "Sinovial bo‘g‘im"
+  },
+  {
+    "latin": "junctura fibrosa",
+    "uz": "Fibroz birikma"
+  },
+  {
+    "latin": "junctura cartilaginea",
+    "uz": "Tog‘ayli birikma"
+  },
+  {
+    "latin": "synarthrosis",
+    "uz": "Harakatsiz birikma"
+  },
+  {
+    "latin": "amphiarthrosis",
+    "uz": "Kam harakatli birikma"
+  },
+  {
+    "latin": "diarthrosis",
+    "uz": "Erkin harakatlanuvchi bo‘g‘im"
+  },
+  {
+    "latin": "capsula articularis",
+    "uz": "Bo‘g‘im kapsulasi"
+  },
+  {
+    "latin": "membrana fibrosa",
+    "uz": "Fibroz parda"
+  },
+  {
+    "latin": "membrana synovialis",
+    "uz": "Sinovial parda"
+  },
+  {
+    "latin": "cavitas articularis",
+    "uz": "Bo‘g‘im bo‘shlig‘i"
+  },
+  {
+    "latin": "liquor synovialis",
+    "uz": "Sinovial suyuqlik"
+  },
+  {
+    "latin": "ligamentum extracapsulare",
+    "uz": "Kapsuladan tashqari boylam"
+  },
+  {
+    "latin": "ligamentum capsulare",
+    "uz": "Kapsulyar boylam"
+  },
+  {
+    "latin": "ligamentum intracapsulare",
+    "uz": "Kapsula ichidagi boylam"
+  },
+  {
+    "latin": "discus articularis",
+    "uz": "Bo‘g‘im diski"
+  },
+  {
+    "latin": "meniscus articularis",
+    "uz": "Bo‘g‘im meniski"
+  },
+  {
+    "latin": "labrum articulare",
+    "uz": "Bo‘g‘im labi"
+  },
+  {
+    "latin": "bursa synovialis",
+    "uz": "Sinovial xalta"
+  },
+  {
+    "latin": "vagina synovialis tendinis",
+    "uz": "Payning sinovial qini"
+  },
+  {
+    "latin": "plica synovialis",
+    "uz": "Sinovial burma"
+  },
+  {
+    "latin": "recessus articularis",
+    "uz": "Bo‘g‘im cho‘ntagi"
+  },
+  {
+    "latin": "corpus adiposum",
+    "uz": "Yog‘ yostiqchasi"
+  },
+  {
+    "latin": "superficies articularis",
+    "uz": "Bo‘g‘im yuzasi"
+  },
+  {
+    "latin": "contactus articularis",
+    "uz": "Bo‘g‘im yuzalarining tutashuvi"
+  },
+  {
+    "latin": "stabilitas articularis",
+    "uz": "Bo‘g‘im barqarorligi"
+  },
+  {
+    "latin": "articulatio plana",
+    "uz": "Yassi bo‘g‘im"
+  },
+  {
+    "latin": "articulatio spheroidea",
+    "uz": "Sharsimon bo‘g‘im"
+  },
+  {
+    "latin": "articulatio cotylica",
+    "uz": "Kosasimon bo‘g‘im"
+  },
+  {
+    "latin": "articulatio ellipsoidea",
+    "uz": "Ellipssimon bo‘g‘im"
+  },
+  {
+    "latin": "articulatio condylaris",
+    "uz": "Do‘mboqli bo‘g‘im"
+  },
+  {
+    "latin": "articulatio sellaris",
+    "uz": "Egarsimon bo‘g‘im"
+  },
+  {
+    "latin": "articulatio ginglymus",
+    "uz": "Bloksimon bo‘g‘im"
+  },
+  {
+    "latin": "articulatio trochoidea",
+    "uz": "Aylanuvchi bo‘g‘im"
+  },
+  {
+    "latin": "articulatio bicondylaris",
+    "uz": "Ikki do‘mboqli bo‘g‘im"
+  },
+  {
+    "latin": "articulatio composita",
+    "uz": "Murakkab bo‘g‘im"
+  },
+  {
+    "latin": "articulatio simplex",
+    "uz": "Oddiy bo‘g‘im"
+  },
+  {
+    "latin": "articulatio complexa",
+    "uz": "Kompleks bo‘g‘im"
+  },
+  {
+    "latin": "articulatio combinata",
+    "uz": "Birgalikda ishlovchi bo‘g‘imlar"
+  },
+  {
+    "latin": "articulatio uniaxialis",
+    "uz": "Bir o‘qli bo‘g‘im"
+  },
+  {
+    "latin": "articulatio biaxialis",
+    "uz": "Ikki o‘qli bo‘g‘im"
+  },
+  {
+    "latin": "articulatio multiaxialis",
+    "uz": "Ko‘p o‘qli bo‘g‘im"
+  },
+  {
+    "latin": "articulatio ellipsoidea radiocarpalis",
+    "uz": "Ellipssimon bilak-kaft bo‘g‘imi"
+  },
+  {
+    "latin": "articulatio humeri",
+    "uz": "Yelka bo‘g‘imi"
+  },
+  {
+    "latin": "articulatio cubiti",
+    "uz": "Tirsak bo‘g‘imi"
+  },
+  {
+    "latin": "articulatio radioulnaris proximalis",
+    "uz": "Proksimal bilak-suyaklararo bo‘g‘im"
+  },
+  {
+    "latin": "articulatio radioulnaris distalis",
+    "uz": "Distal bilak-suyaklararo bo‘g‘im"
+  },
+  {
+    "latin": "articulatio mediocarpalis",
+    "uz": "Bilakuzuk suyaklariaro bo‘g‘im"
+  },
+  {
+    "latin": "articulationes carpometacarpales",
+    "uz": "Bilakuzuk-kaft bo‘g‘imlari"
+  },
+  {
+    "latin": "articulationes metacarpophalangeae",
+    "uz": "Kaft-barmoq bo‘g‘imlari"
+  },
+  {
+    "latin": "articulationes interphalangeae manus",
+    "uz": "Qo‘l barmoqlari falangalararo bo‘g‘imlari"
+  },
+  {
+    "latin": "articulatio sacroiliaca",
+    "uz": "Dumg‘aza-yonbosh bo‘g‘imi"
+  },
+  {
+    "latin": "articulatio talocruralis",
+    "uz": "Oshiq-boldir bo‘g‘imi"
+  },
+  {
+    "latin": "articulationes zygapophysiales",
+    "uz": "Umurtqalararo yoychalar bo‘g‘imlari"
+  },
+  {
+    "latin": "symphysis intervertebralis",
+    "uz": "Umurtqalararo simfiz"
+  },
+  {
+    "latin": "articulatio atlantooccipitalis",
+    "uz": "Atlant-ensa bo‘g‘imi"
+  },
+  {
+    "latin": "articulatio atlantoaxialis mediana",
+    "uz": "Atlant-o‘q umurtqa o‘rta bo‘g‘imi"
+  },
+  {
+    "latin": "articulationes atlantoaxiales laterales",
+    "uz": "Atlant-o‘q umurtqa yon bo‘g‘imlari"
+  },
+  {
+    "latin": "articulatio temporomandibularis",
+    "uz": "Chakka-pastki jag‘ bo‘g‘imi"
+  },
+  {
+    "latin": "sutura coronalis",
+    "uz": "Toj chok"
+  },
+  {
+    "latin": "sutura sagittalis",
+    "uz": "Sagittal chok"
+  },
+  {
+    "latin": "sutura lambdoidea",
+    "uz": "Lambdasimon chok"
+  },
+  {
+    "latin": "sutura squamosa",
+    "uz": "Tangachasimon chok"
+  },
+  {
+    "latin": "synchondrosis sphenooccipitalis",
+    "uz": "Ponasimon-ensa sinxondrozi"
+  },
+  {
+    "latin": "articulationes sternocostales",
+    "uz": "To‘sh-qovurg‘a bo‘g‘imlari"
+  },
+  {
+    "latin": "articulationes costovertebrales",
+    "uz": "Qovurg‘a-umurtqa bo‘g‘imlari"
+  },
+  {
+    "latin": "articulationes costotransversariae",
+    "uz": "Qovurg‘a-ko‘ndalang o‘simta bo‘g‘imlari"
+  },
+  {
+    "latin": "articulatio sternoclavicularis",
+    "uz": "To‘sh-o‘mrov bo‘g‘imi"
+  },
+  {
+    "latin": "articulatio acromioclavicularis",
+    "uz": "Akromion-o‘mrov bo‘g‘imi"
+  },
+  {
+    "latin": "ligamentum longitudinale anterius",
+    "uz": "Oldingi bo‘ylama boylam"
+  },
+  {
+    "latin": "ligamentum longitudinale posterius",
+    "uz": "Orqa bo‘ylama boylam"
+  },
+  {
+    "latin": "ligamenta flava",
+    "uz": "Sariq boylamlar"
+  },
+  {
+    "latin": "ligamentum supraspinale",
+    "uz": "O‘tkir o‘simtalar usti boylami"
+  },
+  {
+    "latin": "ligamentum coracoacromiale",
+    "uz": "Tumshuqsimon-akromial boylam"
+  },
+  {
+    "latin": "ligamentum coracoclaviculare",
+    "uz": "Tumshuqsimon-o‘mrov boylami"
+  },
+  {
+    "latin": "ligamentum acromioclaviculare",
+    "uz": "Akromion-o‘mrov boylami"
+  },
+  {
+    "latin": "ligamentum transversum humeri",
+    "uz": "Yelkaning ko‘ndalang boylami"
+  },
+  {
+    "latin": "ligamentum glenohumerale superius",
+    "uz": "Yuqori glenohumeral boylam"
+  },
+  {
+    "latin": "ligamentum glenohumerale medium",
+    "uz": "O‘rta glenohumeral boylam"
+  },
+  {
+    "latin": "ligamentum glenohumerale inferius",
+    "uz": "Pastki glenohumeral boylam"
+  },
+  {
+    "latin": "ligamentum collaterale ulnare",
+    "uz": "Tirsak tomondagi kollateral boylam"
+  },
+  {
+    "latin": "ligamentum collaterale radiale",
+    "uz": "Radius tomondagi kollateral boylam"
+  },
+  {
+    "latin": "ligamentum anulare radii",
+    "uz": "Radiusning halqasimon boylami"
+  },
+  {
+    "latin": "ligamentum quadratum",
+    "uz": "Kvadrat boylam"
+  },
+  {
+    "latin": "membrana interossea antebrachii",
+    "uz": "Bilak suyaklariaro parda"
+  },
+  {
+    "latin": "retinaculum flexorum",
+    "uz": "Bukuvchi paylar tutqichi"
+  },
+  {
+    "latin": "retinaculum extensorum",
+    "uz": "Yozuvchi paylar tutqichi"
+  },
+  {
+    "latin": "ligamentum radiocarpale palmare",
+    "uz": "Kaft tomondagi bilak-kaft boylami"
+  },
+  {
+    "latin": "ligamentum radiocarpale dorsale",
+    "uz": "Orqa tomondagi bilak-kaft boylami"
+  },
+  {
+    "latin": "ligamentum collaterale carpi ulnare",
+    "uz": "Bilakuzukning tirsak tomondagi kollateral boylami"
+  },
+  {
+    "latin": "ligamentum collaterale carpi radiale",
+    "uz": "Bilakuzukning radius tomondagi kollateral boylami"
+  },
+  {
+    "latin": "ligamentum metacarpale transversum profundum",
+    "uz": "Chuqur ko‘ndalang kaft boylami"
+  },
+  {
+    "latin": "ligamenta collateralia digitorum",
+    "uz": "Barmoqlarning kollateral boylamlari"
+  },
+  {
+    "latin": "myologia",
+    "uz": "Mushaklar haqidagi fan"
+  },
+  {
+    "latin": "musculus striatus skeletalis",
+    "uz": "Ko‘ndalang-targ‘il skelet mushagi"
+  },
+  {
+    "latin": "musculus striatus cardiacus",
+    "uz": "Ko‘ndalang-targ‘il yurak mushagi"
+  },
+  {
+    "latin": "textus muscularis laevis",
+    "uz": "Silliq mushak to‘qimasi"
+  },
+  {
+    "latin": "venter musculi",
+    "uz": "Mushak qorni"
+  },
+  {
+    "latin": "origo musculi",
+    "uz": "Mushakning boshlanish joyi"
+  },
+  {
+    "latin": "insertio musculi",
+    "uz": "Mushakning birikish joyi"
+  },
+  {
+    "latin": "caput musculi",
+    "uz": "Mushak boshi"
+  },
+  {
+    "latin": "cauda musculi",
+    "uz": "Mushak dumi"
+  },
+  {
+    "latin": "tendo musculi",
+    "uz": "Mushak payi"
+  },
+  {
+    "latin": "aponeurosis",
+    "uz": "Yassi pay"
+  },
+  {
+    "latin": "fascia profunda",
+    "uz": "Chuqur fassiya"
+  },
+  {
+    "latin": "fascia superficialis",
+    "uz": "Yuzaki fassiya"
+  },
+  {
+    "latin": "epimysium",
+    "uz": "Mushakni tashqaridan o‘rovchi biriktiruvchi to‘qima"
+  },
+  {
+    "latin": "perimysium",
+    "uz": "Mushak tutamlarini o‘rovchi parda"
+  },
+  {
+    "latin": "endomysium",
+    "uz": "Mushak tolalarini o‘rovchi parda"
+  },
+  {
+    "latin": "fibra muscularis",
+    "uz": "Mushak tolasi"
+  },
+  {
+    "latin": "fasciculus muscularis",
+    "uz": "Mushak tutami"
+  },
+  {
+    "latin": "contractio muscularis",
+    "uz": "Mushak qisqarishi"
+  },
+  {
+    "latin": "musculus masseter",
+    "uz": "Chaynov mushagi"
+  },
+  {
+    "latin": "musculus temporalis",
+    "uz": "Chakka mushagi"
+  },
+  {
+    "latin": "musculus pterygoideus medialis",
+    "uz": "Ichki qanotsimon mushak"
+  },
+  {
+    "latin": "musculus pterygoideus lateralis",
+    "uz": "Tashqi qanotsimon mushak"
+  },
+  {
+    "latin": "musculus occipitofrontalis",
+    "uz": "Ensa-peshona mushagi"
+  },
+  {
+    "latin": "venter frontalis",
+    "uz": "Peshona qorni"
+  },
+  {
+    "latin": "venter occipitalis",
+    "uz": "Ensa qorni"
+  },
+  {
+    "latin": "musculus orbicularis oculi",
+    "uz": "Ko‘zning halqasimon mushagi"
+  },
+  {
+    "latin": "musculus corrugator supercilii",
+    "uz": "Qoshni chimiruvchi mushak"
+  },
+  {
+    "latin": "musculus procerus",
+    "uz": "Burun ildizidagi piramidasimon mushak"
+  },
+  {
+    "latin": "musculus nasalis",
+    "uz": "Burun mushagi"
+  },
+  {
+    "latin": "musculus orbicularis oris",
+    "uz": "Og‘izning halqasimon mushagi"
+  },
+  {
+    "latin": "musculus buccinator",
+    "uz": "Lunj mushagi"
+  },
+  {
+    "latin": "musculus zygomaticus major",
+    "uz": "Katta yonoq mushagi"
+  },
+  {
+    "latin": "musculus zygomaticus minor",
+    "uz": "Kichik yonoq mushagi"
+  },
+  {
+    "latin": "musculus risorius",
+    "uz": "Kulgi mushagi"
+  },
+  {
+    "latin": "musculus levator labii superioris",
+    "uz": "Yuqori labni ko‘taruvchi mushak"
+  },
+  {
+    "latin": "musculus depressor labii inferioris",
+    "uz": "Pastki labni tushiruvchi mushak"
+  },
+  {
+    "latin": "musculus mentalis",
+    "uz": "Engak mushagi"
+  },
+  {
+    "latin": "musculus depressor anguli oris",
+    "uz": "Og‘iz burchagini tushiruvchi mushak"
+  },
+  {
+    "latin": "musculus sternocleidomastoideus",
+    "uz": "To‘sh-o‘mrov-so‘rg‘ichsimon mushak"
+  },
+  {
+    "latin": "musculus platysma",
+    "uz": "Bo‘yinning teri osti mushagi"
+  },
+  {
+    "latin": "musculus digastricus",
+    "uz": "Ikki qorinchali mushak"
+  },
+  {
+    "latin": "musculus stylohyoideus",
+    "uz": "Bigizsimon-tilosti mushagi"
+  },
+  {
+    "latin": "musculus mylohyoideus",
+    "uz": "Jag‘-tilosti mushagi"
+  },
+  {
+    "latin": "musculus geniohyoideus",
+    "uz": "Engak-tilosti mushagi"
+  },
+  {
+    "latin": "musculus sternohyoideus",
+    "uz": "To‘sh-tilosti mushagi"
+  },
+  {
+    "latin": "musculus omohyoideus",
+    "uz": "Kurak-tilosti mushagi"
+  },
+  {
+    "latin": "musculus sternothyroideus",
+    "uz": "To‘sh-qalqonsimon mushak"
+  },
+  {
+    "latin": "musculus thyrohyoideus",
+    "uz": "Qalqonsimon-tilosti mushagi"
+  },
+  {
+    "latin": "musculus scalenus anterior",
+    "uz": "Oldingi narvonsimon mushak"
+  },
+  {
+    "latin": "musculus scalenus medius",
+    "uz": "O‘rta narvonsimon mushak"
+  },
+  {
+    "latin": "musculus scalenus posterior",
+    "uz": "Orqa narvonsimon mushak"
+  },
+  {
+    "latin": "musculus longus colli",
+    "uz": "Bo‘yinning uzun mushagi"
+  },
+  {
+    "latin": "musculus longus capitis",
+    "uz": "Boshning uzun mushagi"
+  },
+  {
+    "latin": "musculus rectus capitis anterior",
+    "uz": "Boshning oldingi to‘g‘ri mushagi"
+  },
+  {
+    "latin": "musculus rectus capitis lateralis",
+    "uz": "Boshning lateral to‘g‘ri mushagi"
+  },
+  {
+    "latin": "musculus splenius capitis",
+    "uz": "Boshning tasmasimon mushagi"
+  },
+  {
+    "latin": "musculus splenius cervicis",
+    "uz": "Bo‘yinning tasmasimon mushagi"
+  },
+  {
+    "latin": "musculus levator scapulae",
+    "uz": "Kurakni ko‘taruvchi mushak"
+  },
+  {
+    "latin": "musculus trapezius",
+    "uz": "Trapetsiyasimon mushak"
+  },
+  {
+    "latin": "musculus latissimus dorsi",
+    "uz": "Orqaning eng keng mushagi"
+  },
+  {
+    "latin": "musculus rhomboideus major",
+    "uz": "Katta rombsimon mushak"
+  },
+  {
+    "latin": "musculus rhomboideus minor",
+    "uz": "Kichik rombsimon mushak"
+  },
+  {
+    "latin": "musculus serratus posterior superior",
+    "uz": "Orqaning yuqori orqa tishsimon mushagi"
+  },
+  {
+    "latin": "musculus serratus posterior inferior",
+    "uz": "Orqaning pastki orqa tishsimon mushagi"
+  },
+  {
+    "latin": "musculus erector spinae",
+    "uz": "Umurtqa pog‘onasini tiklovchi mushak"
+  },
+  {
+    "latin": "musculus iliocostalis",
+    "uz": "Yonbosh-qovurg‘a mushagi"
+  },
+  {
+    "latin": "musculus longissimus",
+    "uz": "Eng uzun mushak"
+  },
+  {
+    "latin": "musculus spinalis",
+    "uz": "O‘tkir o‘simtalar mushagi"
+  },
+  {
+    "latin": "musculus semispinalis",
+    "uz": "Yarim o‘tkir o‘simtalar mushagi"
+  },
+  {
+    "latin": "musculus multifidus",
+    "uz": "Ko‘p bo‘lakli mushak"
+  },
+  {
+    "latin": "musculi rotatores",
+    "uz": "Aylantiruvchi mushaklar"
+  },
+  {
+    "latin": "musculi interspinales",
+    "uz": "O‘tkir o‘simtalararo mushaklar"
+  },
+  {
+    "latin": "musculi intertransversarii",
+    "uz": "Ko‘ndalang o‘simtalararo mushaklar"
+  },
+  {
+    "latin": "musculus quadratus lumborum",
+    "uz": "Belning kvadrat mushagi"
+  },
+  {
+    "latin": "musculus suboccipitalis",
+    "uz": "Ensa osti mushagi"
+  },
+  {
+    "latin": "musculus rectus capitis posterior major",
+    "uz": "Boshning katta orqa to‘g‘ri mushagi"
+  },
+  {
+    "latin": "musculus rectus capitis posterior minor",
+    "uz": "Boshning kichik orqa to‘g‘ri mushagi"
+  },
+  {
+    "latin": "musculus obliquus capitis superior",
+    "uz": "Boshning yuqori qiyshiq mushagi"
+  },
+  {
+    "latin": "musculus pectoralis major",
+    "uz": "Katta ko‘krak mushagi"
+  },
+  {
+    "latin": "musculus pectoralis minor",
+    "uz": "Kichik ko‘krak mushagi"
+  },
+  {
+    "latin": "musculus subclavius",
+    "uz": "O‘mrov osti mushagi"
+  },
+  {
+    "latin": "musculus serratus anterior",
+    "uz": "Oldingi tishsimon mushak"
+  },
+  {
+    "latin": "musculi intercostales externi",
+    "uz": "Tashqi qovurg‘alararo mushaklar"
+  },
+  {
+    "latin": "musculi intercostales interni",
+    "uz": "Ichki qovurg‘alararo mushaklar"
+  },
+  {
+    "latin": "musculi intercostales intimi",
+    "uz": "Eng ichki qovurg‘alararo mushaklar"
+  },
+  {
+    "latin": "musculus transversus thoracis",
+    "uz": "Ko‘krakning ko‘ndalang mushagi"
+  },
+  {
+    "latin": "diaphragma",
+    "uz": "Diafragma"
+  },
+  {
+    "latin": "centrum tendineum diaphragmatis",
+    "uz": "Diafragmaning pay markazi"
+  },
+  {
+    "latin": "musculus rectus abdominis",
+    "uz": "Qorinning to‘g‘ri mushagi"
+  },
+  {
+    "latin": "musculus pyramidalis",
+    "uz": "Piramidasimon mushak"
+  },
+  {
+    "latin": "musculus obliquus externus abdominis",
+    "uz": "Qorinning tashqi qiyshiq mushagi"
+  },
+  {
+    "latin": "musculus obliquus internus abdominis",
+    "uz": "Qorinning ichki qiyshiq mushagi"
+  },
+  {
+    "latin": "musculus transversus abdominis",
+    "uz": "Qorinning ko‘ndalang mushagi"
+  },
+  {
+    "latin": "linea alba",
+    "uz": "Oq chiziq"
+  },
+  {
+    "latin": "linea arcuata",
+    "uz": "Yoysimon chiziq"
+  },
+  {
+    "latin": "vagina musculi recti abdominis",
+    "uz": "Qorinning to‘g‘ri mushagi qini"
+  },
+  {
+    "latin": "anulus inguinalis superficialis",
+    "uz": "Chov kanalining yuzaki halqasi"
+  },
+  {
+    "latin": "anulus inguinalis profundus",
+    "uz": "Chov kanalining chuqur halqasi"
+  },
+  {
+    "latin": "flexio",
+    "uz": "Bukilish"
+  },
+  {
+    "latin": "extensio",
+    "uz": "Yozilish"
+  },
+  {
+    "latin": "abductio",
+    "uz": "Tanadan uzoqlashtirish"
+  },
+  {
+    "latin": "adductio",
+    "uz": "Tanaga yaqinlashtirish"
+  },
+  {
+    "latin": "rotatio",
+    "uz": "Aylanish"
+  },
+  {
+    "latin": "circumductio",
+    "uz": "Doira bo‘ylab harakat"
+  },
+  {
+    "latin": "pronatio",
+    "uz": "Ichkariga burish"
+  },
+  {
+    "latin": "supinatio",
+    "uz": "Tashqariga burish"
+  },
+  {
+    "latin": "elevatio",
+    "uz": "Ko‘tarish"
+  },
+  {
+    "latin": "depressio",
+    "uz": "Pastga tushirish"
+  },
+  {
+    "latin": "protractio",
+    "uz": "Oldinga surish"
+  },
+  {
+    "latin": "retractio",
+    "uz": "Orqaga tortish"
+  },
+  {
+    "latin": "oppositio",
+    "uz": "Bosh barmoqni boshqa barmoqqa qarshi olib kelish"
+  },
+  {
+    "latin": "repositio",
+    "uz": "Qarama-qarshi holatdan qaytarish"
+  },
+  {
+    "latin": "dorsiflexio",
+    "uz": "Oyoq panjasini yuqoriga bukish"
+  },
+  {
+    "latin": "plantarflexio",
+    "uz": "Oyoq panjasini pastga bukish"
+  },
+  {
+    "latin": "inversio",
+    "uz": "Oyoq kaftini ichkariga burish"
+  },
+  {
+    "latin": "eversio",
+    "uz": "Oyoq kaftini tashqariga burish"
+  },
+  {
+    "latin": "lateroflexio",
+    "uz": "Yon tomonga bukilish"
+  },
+  {
+    "latin": "anteversio",
+    "uz": "Oldinga burilish yoki og‘ish"
+  }
+]

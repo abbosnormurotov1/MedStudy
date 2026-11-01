@@ -1,0 +1,6956 @@
+[
+  {
+    "latin": "systema endocrinum",
+    "ru": "Эндокринная система",
+    "providedMeanings": [
+      "Эндокринная система"
+    ]
+  },
+  {
+    "latin": "glandula endocrina",
+    "ru": "Эндокринная железа",
+    "providedMeanings": [
+      "Эндокринная железа"
+    ]
+  },
+  {
+    "latin": "hypophysis",
+    "ru": "Гипофиз",
+    "providedMeanings": [
+      "Гипофиз"
+    ]
+  },
+  {
+    "latin": "adenohypophysis",
+    "ru": "Аденогипофиз",
+    "providedMeanings": [
+      "Аденогипофиз"
+    ]
+  },
+  {
+    "latin": "neurohypophysis",
+    "ru": "Нейрогипофиз",
+    "providedMeanings": [
+      "Нейрогипофиз"
+    ]
+  },
+  {
+    "latin": "pars distalis adenohypophysis",
+    "ru": "Дистальная часть аденогипофиза",
+    "providedMeanings": [
+      "Дистальная часть аденогипофиза"
+    ]
+  },
+  {
+    "latin": "pars intermedia adenohypophysis",
+    "ru": "Промежуточная часть аденогипофиза",
+    "providedMeanings": [
+      "Промежуточная часть аденогипофиза"
+    ]
+  },
+  {
+    "latin": "pars tuberalis adenohypophysis",
+    "ru": "Бугорная часть аденогипофиза",
+    "providedMeanings": [
+      "Бугорная часть аденогипофиза"
+    ]
+  },
+  {
+    "latin": "pars nervosa",
+    "ru": "Нервная часть гипофиза",
+    "providedMeanings": [
+      "Нервная часть гипофиза"
+    ]
+  },
+  {
+    "latin": "infundibulum hypophysis",
+    "ru": "Воронка гипофиза; Ножка гипофиза",
+    "providedMeanings": [
+      "Воронка гипофиза",
+      "Ножка гипофиза"
+    ]
+  },
+  {
+    "latin": "sella turcica",
+    "ru": "Турецкое седло",
+    "providedMeanings": [
+      "Турецкое седло"
+    ]
+  },
+  {
+    "latin": "fossa hypophysialis",
+    "ru": "Гипофизарная ямка",
+    "providedMeanings": [
+      "Гипофизарная ямка"
+    ]
+  },
+  {
+    "latin": "diaphragma sellae",
+    "ru": "Диафрагма седла",
+    "providedMeanings": [
+      "Диафрагма седла"
+    ]
+  },
+  {
+    "latin": "hypothalamus",
+    "ru": "Гипоталамус",
+    "providedMeanings": [
+      "Гипоталамус"
+    ]
+  },
+  {
+    "latin": "eminentia mediana",
+    "ru": "Срединное возвышение",
+    "providedMeanings": [
+      "Срединное возвышение"
+    ]
+  },
+  {
+    "latin": "nucleus supraopticus",
+    "ru": "Надзрительное ядро",
+    "providedMeanings": [
+      "Надзрительное ядро"
+    ]
+  },
+  {
+    "latin": "nucleus paraventricularis",
+    "ru": "Паравентрикулярное ядро",
+    "providedMeanings": [
+      "Паравентрикулярное ядро"
+    ]
+  },
+  {
+    "latin": "glandula pinealis",
+    "ru": "Шишковидная железа",
+    "providedMeanings": [
+      "Шишковидная железа"
+    ]
+  },
+  {
+    "latin": "corpus pineale",
+    "ru": "Эпифиз",
+    "providedMeanings": [
+      "Эпифиз"
+    ]
+  },
+  {
+    "latin": "recessus pinealis",
+    "ru": "Шишковидное углубление",
+    "providedMeanings": [
+      "Шишковидное углубление"
+    ]
+  },
+  {
+    "latin": "glandula thyroidea",
+    "ru": "Щитовидная железа",
+    "providedMeanings": [
+      "Щитовидная железа"
+    ]
+  },
+  {
+    "latin": "lobus dexter glandulae thyroideae",
+    "ru": "Правая доля щитовидной железы",
+    "providedMeanings": [
+      "Правая доля щитовидной железы"
+    ]
+  },
+  {
+    "latin": "lobus sinister glandulae thyroideae",
+    "ru": "Левая доля щитовидной железы",
+    "providedMeanings": [
+      "Левая доля щитовидной железы"
+    ]
+  },
+  {
+    "latin": "isthmus glandulae thyroideae",
+    "ru": "Перешеек щитовидной железы",
+    "providedMeanings": [
+      "Перешеек щитовидной железы"
+    ]
+  },
+  {
+    "latin": "lobus pyramidalis glandulae thyroideae",
+    "ru": "Пирамидальная доля щитовидной железы",
+    "providedMeanings": [
+      "Пирамидальная доля щитовидной железы"
+    ]
+  },
+  {
+    "latin": "capsula glandulae thyroideae",
+    "ru": "Капсула щитовидной железы",
+    "providedMeanings": [
+      "Капсула щитовидной железы"
+    ]
+  },
+  {
+    "latin": "folliculus thyroideus",
+    "ru": "Фолликул щитовидной железы",
+    "providedMeanings": [
+      "Фолликул щитовидной железы"
+    ]
+  },
+  {
+    "latin": "colloidum",
+    "ru": "Коллоид",
+    "providedMeanings": [
+      "Коллоид"
+    ]
+  },
+  {
+    "latin": "thyrocytus",
+    "ru": "Тироцит",
+    "providedMeanings": [
+      "Тироцит"
+    ]
+  },
+  {
+    "latin": "cellula parafollicularis",
+    "ru": "Парафолликулярная клетка",
+    "providedMeanings": [
+      "Парафолликулярная клетка"
+    ]
+  },
+  {
+    "latin": "glandula parathyroidea",
+    "ru": "Околощитовидная железа",
+    "providedMeanings": [
+      "Околощитовидная железа"
+    ]
+  },
+  {
+    "latin": "glandulae parathyroideae superiores",
+    "ru": "Верхние околощитовидные железы",
+    "providedMeanings": [
+      "Верхние околощитовидные железы"
+    ]
+  },
+  {
+    "latin": "glandulae parathyroideae inferiores",
+    "ru": "Нижние околощитовидные железы",
+    "providedMeanings": [
+      "Нижние околощитовидные железы"
+    ]
+  },
+  {
+    "latin": "cellulae principales glandulae parathyroideae",
+    "ru": "Главные клетки околощитовидной железы",
+    "providedMeanings": [
+      "Главные клетки околощитовидной железы"
+    ]
+  },
+  {
+    "latin": "cellulae oxyphilae",
+    "ru": "Оксифильные клетки",
+    "providedMeanings": [
+      "Оксифильные клетки"
+    ]
+  },
+  {
+    "latin": "glandula suprarenalis",
+    "ru": "Надпочечник",
+    "providedMeanings": [
+      "Надпочечник"
+    ]
+  },
+  {
+    "latin": "cortex glandulae suprarenalis",
+    "ru": "Кора надпочечника",
+    "providedMeanings": [
+      "Кора надпочечника"
+    ]
+  },
+  {
+    "latin": "medulla glandulae suprarenalis",
+    "ru": "Мозговое вещество надпочечника",
+    "providedMeanings": [
+      "Мозговое вещество надпочечника"
+    ]
+  },
+  {
+    "latin": "zona glomerulosa",
+    "ru": "Клубочковая зона",
+    "providedMeanings": [
+      "Клубочковая зона"
+    ]
+  },
+  {
+    "latin": "zona fasciculata",
+    "ru": "Пучковая зона",
+    "providedMeanings": [
+      "Пучковая зона"
+    ]
+  },
+  {
+    "latin": "zona reticularis",
+    "ru": "Сетчатая зона",
+    "providedMeanings": [
+      "Сетчатая зона"
+    ]
+  },
+  {
+    "latin": "cellulae chromaffines",
+    "ru": "Хромаффинные клетки",
+    "providedMeanings": [
+      "Хромаффинные клетки"
+    ]
+  },
+  {
+    "latin": "capsula glandulae suprarenalis",
+    "ru": "Капсула надпочечника",
+    "providedMeanings": [
+      "Капсула надпочечника"
+    ]
+  },
+  {
+    "latin": "insulae pancreaticae",
+    "ru": "Островки поджелудочной железы",
+    "providedMeanings": [
+      "Островки поджелудочной железы"
+    ]
+  },
+  {
+    "latin": "cellulae alphae",
+    "ru": "Альфа-клетки",
+    "providedMeanings": [
+      "Альфа-клетки"
+    ]
+  },
+  {
+    "latin": "cellulae beta",
+    "ru": "Бета-клетки",
+    "providedMeanings": [
+      "Бета-клетки"
+    ]
+  },
+  {
+    "latin": "cellulae delta",
+    "ru": "Дельта-клетки",
+    "providedMeanings": [
+      "Дельта-клетки"
+    ]
+  },
+  {
+    "latin": "cellulae pp",
+    "ru": "PP-клетки",
+    "providedMeanings": [
+      "PP-клетки"
+    ]
+  },
+  {
+    "latin": "thymus",
+    "ru": "Тимус",
+    "providedMeanings": [
+      "Тимус"
+    ]
+  },
+  {
+    "latin": "cortex thymi",
+    "ru": "Корковое вещество тимуса",
+    "providedMeanings": [
+      "Корковое вещество тимуса"
+    ]
+  },
+  {
+    "latin": "medulla thymi",
+    "ru": "Мозговое вещество тимуса",
+    "providedMeanings": [
+      "Мозговое вещество тимуса"
+    ]
+  },
+  {
+    "latin": "corpuscula thymica",
+    "ru": "Тимические тельца",
+    "providedMeanings": [
+      "Тимические тельца"
+    ]
+  },
+  {
+    "latin": "hormona",
+    "ru": "Гормон",
+    "providedMeanings": [
+      "Гормон"
+    ]
+  },
+  {
+    "latin": "hormona peptidica",
+    "ru": "Пептидный гормон",
+    "providedMeanings": [
+      "Пептидный гормон"
+    ]
+  },
+  {
+    "latin": "hormona steroidea",
+    "ru": "Стероидный гормон",
+    "providedMeanings": [
+      "Стероидный гормон"
+    ]
+  },
+  {
+    "latin": "hormona thyroidea",
+    "ru": "Тиреоидный гормон",
+    "providedMeanings": [
+      "Тиреоидный гормон"
+    ]
+  },
+  {
+    "latin": "hormona tropica",
+    "ru": "Тропный гормон",
+    "providedMeanings": [
+      "Тропный гормон"
+    ]
+  },
+  {
+    "latin": "receptor hormonalis",
+    "ru": "Гормональный рецептор",
+    "providedMeanings": [
+      "Гормональный рецептор"
+    ]
+  },
+  {
+    "latin": "feedbackus negativus",
+    "ru": "Отрицательная обратная связь",
+    "providedMeanings": [
+      "Отрицательная обратная связь"
+    ]
+  },
+  {
+    "latin": "feedbackus positivus",
+    "ru": "Положительная обратная связь",
+    "providedMeanings": [
+      "Положительная обратная связь"
+    ]
+  },
+  {
+    "latin": "hormona liberans",
+    "ru": "Рилизинг-гормон",
+    "providedMeanings": [
+      "Рилизинг-гормон"
+    ]
+  },
+  {
+    "latin": "somatoliberinum",
+    "ru": "Соматолиберин",
+    "providedMeanings": [
+      "Соматолиберин"
+    ]
+  },
+  {
+    "latin": "thyreoliberinum",
+    "ru": "Тиреолиберин",
+    "providedMeanings": [
+      "Тиреолиберин"
+    ]
+  },
+  {
+    "latin": "corticoliberinum",
+    "ru": "Кортиколиберин",
+    "providedMeanings": [
+      "Кортиколиберин"
+    ]
+  },
+  {
+    "latin": "gonadoliberinum",
+    "ru": "Гонадолиберин",
+    "providedMeanings": [
+      "Гонадолиберин"
+    ]
+  },
+  {
+    "latin": "dopaminum",
+    "ru": "Дофамин",
+    "providedMeanings": [
+      "Дофамин"
+    ]
+  },
+  {
+    "latin": "somatotropinum",
+    "ru": "Соматотропин",
+    "providedMeanings": [
+      "Соматотропин"
+    ]
+  },
+  {
+    "latin": "prolactinum",
+    "ru": "Пролактин",
+    "providedMeanings": [
+      "Пролактин"
+    ]
+  },
+  {
+    "latin": "thyreotropinum",
+    "ru": "Тиреотропный гормон",
+    "providedMeanings": [
+      "Тиреотропный гормон"
+    ]
+  },
+  {
+    "latin": "corticotropinum",
+    "ru": "Адренокортикотропный гормон",
+    "providedMeanings": [
+      "Адренокортикотропный гормон"
+    ]
+  },
+  {
+    "latin": "folliculotropinum",
+    "ru": "Фолликулостимулирующий гормон",
+    "providedMeanings": [
+      "Фолликулостимулирующий гормон"
+    ]
+  },
+  {
+    "latin": "lutropinum",
+    "ru": "Лютеинизирующий гормон",
+    "providedMeanings": [
+      "Лютеинизирующий гормон"
+    ]
+  },
+  {
+    "latin": "vasopressinum",
+    "ru": "Вазопрессин",
+    "providedMeanings": [
+      "Вазопрессин"
+    ]
+  },
+  {
+    "latin": "oxytocinum",
+    "ru": "Окситоцин",
+    "providedMeanings": [
+      "Окситоцин"
+    ]
+  },
+  {
+    "latin": "thyroxinum",
+    "ru": "Тироксин",
+    "providedMeanings": [
+      "Тироксин"
+    ]
+  },
+  {
+    "latin": "triiodothyroninum",
+    "ru": "Трийодтиронин",
+    "providedMeanings": [
+      "Трийодтиронин"
+    ]
+  },
+  {
+    "latin": "calcitoninum",
+    "ru": "Кальцитонин",
+    "providedMeanings": [
+      "Кальцитонин"
+    ]
+  },
+  {
+    "latin": "parathormonum",
+    "ru": "Паратгормон",
+    "providedMeanings": [
+      "Паратгормон"
+    ]
+  },
+  {
+    "latin": "cortisolum",
+    "ru": "Кортизол",
+    "providedMeanings": [
+      "Кортизол"
+    ]
+  },
+  {
+    "latin": "aldosteronum",
+    "ru": "Альдостерон",
+    "providedMeanings": [
+      "Альдостерон"
+    ]
+  },
+  {
+    "latin": "adrenalinum",
+    "ru": "Адреналин",
+    "providedMeanings": [
+      "Адреналин"
+    ]
+  },
+  {
+    "latin": "noradrenalinum",
+    "ru": "Норадреналин",
+    "providedMeanings": [
+      "Норадреналин"
+    ]
+  },
+  {
+    "latin": "androgena",
+    "ru": "Андрогены",
+    "providedMeanings": [
+      "Андрогены"
+    ]
+  },
+  {
+    "latin": "oestrogena",
+    "ru": "Эстрогены",
+    "providedMeanings": [
+      "Эстрогены"
+    ]
+  },
+  {
+    "latin": "progesteronum",
+    "ru": "Прогестерон",
+    "providedMeanings": [
+      "Прогестерон"
+    ]
+  },
+  {
+    "latin": "melatoninum",
+    "ru": "Мелатонин",
+    "providedMeanings": [
+      "Мелатонин"
+    ]
+  },
+  {
+    "latin": "insulinum",
+    "ru": "Инсулин",
+    "providedMeanings": [
+      "Инсулин"
+    ]
+  },
+  {
+    "latin": "glucagonum",
+    "ru": "Глюкагон",
+    "providedMeanings": [
+      "Глюкагон"
+    ]
+  },
+  {
+    "latin": "somatostatinum",
+    "ru": "Соматостатин",
+    "providedMeanings": [
+      "Соматостатин"
+    ]
+  },
+  {
+    "latin": "polypeptidum pancreaticum",
+    "ru": "Панкреатический полипептид",
+    "providedMeanings": [
+      "Панкреатический полипептид"
+    ]
+  },
+  {
+    "latin": "erythropoietinum",
+    "ru": "Эритропоэтин",
+    "providedMeanings": [
+      "Эритропоэтин"
+    ]
+  },
+  {
+    "latin": "reninum",
+    "ru": "Ренин",
+    "providedMeanings": [
+      "Ренин"
+    ]
+  },
+  {
+    "latin": "leptinum",
+    "ru": "Лептин",
+    "providedMeanings": [
+      "Лептин"
+    ]
+  },
+  {
+    "latin": "ghrelinum",
+    "ru": "Грелин",
+    "providedMeanings": [
+      "Грелин"
+    ]
+  },
+  {
+    "latin": "thymosinum",
+    "ru": "Тимозин",
+    "providedMeanings": [
+      "Тимозин"
+    ]
+  },
+  {
+    "latin": "thymopoietinum",
+    "ru": "Тимопоэтин",
+    "providedMeanings": [
+      "Тимопоэтин"
+    ]
+  },
+  {
+    "latin": "natriureticum atriale peptidum",
+    "ru": "Предсердный натрийуретический пептид",
+    "providedMeanings": [
+      "Предсердный натрийуретический пептид"
+    ]
+  },
+  {
+    "latin": "hormona antidiuretica",
+    "ru": "Антидиуретический гормон",
+    "providedMeanings": [
+      "Антидиуретический гормон"
+    ]
+  },
+  {
+    "latin": "axis hypothalamohypophysialis",
+    "ru": "Гипоталамо-гипофизарная система",
+    "providedMeanings": [
+      "Гипоталамо-гипофизарная система"
+    ]
+  },
+  {
+    "latin": "systema nervosum",
+    "ru": "Нервная система",
+    "providedMeanings": [
+      "Нервная система"
+    ]
+  },
+  {
+    "latin": "systema nervosum centrale",
+    "ru": "Центральная нервная система",
+    "providedMeanings": [
+      "Центральная нервная система"
+    ]
+  },
+  {
+    "latin": "systema nervosum periphericum",
+    "ru": "Периферическая нервная система",
+    "providedMeanings": [
+      "Периферическая нервная система"
+    ]
+  },
+  {
+    "latin": "encephalon",
+    "ru": "Головной мозг",
+    "providedMeanings": [
+      "Головной мозг"
+    ]
+  },
+  {
+    "latin": "medulla spinalis",
+    "ru": "Спинной мозг",
+    "providedMeanings": [
+      "Спинной мозг"
+    ]
+  },
+  {
+    "latin": "cerebrum",
+    "ru": "Большой мозг",
+    "providedMeanings": [
+      "Большой мозг"
+    ]
+  },
+  {
+    "latin": "hemispherium cerebri",
+    "ru": "Полушарие большого мозга",
+    "providedMeanings": [
+      "Полушарие большого мозга"
+    ]
+  },
+  {
+    "latin": "cortex cerebri",
+    "ru": "Кора большого мозга",
+    "providedMeanings": [
+      "Кора большого мозга"
+    ]
+  },
+  {
+    "latin": "substantia grisea",
+    "ru": "Серое вещество",
+    "providedMeanings": [
+      "Серое вещество"
+    ]
+  },
+  {
+    "latin": "substantia alba",
+    "ru": "Белое вещество",
+    "providedMeanings": [
+      "Белое вещество"
+    ]
+  },
+  {
+    "latin": "nucleus nervosus",
+    "ru": "Нервное ядро",
+    "providedMeanings": [
+      "Нервное ядро"
+    ]
+  },
+  {
+    "latin": "ganglion nervosum",
+    "ru": "Нервный узел",
+    "providedMeanings": [
+      "Нервный узел"
+    ]
+  },
+  {
+    "latin": "nervus",
+    "ru": "Нерв",
+    "providedMeanings": [
+      "Нерв"
+    ]
+  },
+  {
+    "latin": "fasciculus nervosus",
+    "ru": "Нервный пучок",
+    "providedMeanings": [
+      "Нервный пучок"
+    ]
+  },
+  {
+    "latin": "fibra nervosa",
+    "ru": "Нервное волокно",
+    "providedMeanings": [
+      "Нервное волокно"
+    ]
+  },
+  {
+    "latin": "neuron",
+    "ru": "Нейрон",
+    "providedMeanings": [
+      "Нейрон"
+    ]
+  },
+  {
+    "latin": "soma neuronis",
+    "ru": "Тело нейрона",
+    "providedMeanings": [
+      "Тело нейрона"
+    ]
+  },
+  {
+    "latin": "dendritum",
+    "ru": "Дендрит",
+    "providedMeanings": [
+      "Дендрит"
+    ]
+  },
+  {
+    "latin": "axon",
+    "ru": "Аксон",
+    "providedMeanings": [
+      "Аксон"
+    ]
+  },
+  {
+    "latin": "synapsis",
+    "ru": "Синапс",
+    "providedMeanings": [
+      "Синапс"
+    ]
+  },
+  {
+    "latin": "neuroglia",
+    "ru": "Нейроглия",
+    "providedMeanings": [
+      "Нейроглия"
+    ]
+  },
+  {
+    "latin": "astrocytus",
+    "ru": "Астроцит",
+    "providedMeanings": [
+      "Астроцит"
+    ]
+  },
+  {
+    "latin": "oligodendrocytus",
+    "ru": "Олигодендроцит",
+    "providedMeanings": [
+      "Олигодендроцит"
+    ]
+  },
+  {
+    "latin": "microgliocytus",
+    "ru": "Микроглиоцит",
+    "providedMeanings": [
+      "Микроглиоцит"
+    ]
+  },
+  {
+    "latin": "cellula ependymalis",
+    "ru": "Эпендимная клетка",
+    "providedMeanings": [
+      "Эпендимная клетка"
+    ]
+  },
+  {
+    "latin": "myelinum",
+    "ru": "Миелин",
+    "providedMeanings": [
+      "Миелин"
+    ]
+  },
+  {
+    "latin": "vagina myelini",
+    "ru": "Миелиновая оболочка",
+    "providedMeanings": [
+      "Миелиновая оболочка"
+    ]
+  },
+  {
+    "latin": "nodulus ranvieri",
+    "ru": "Перехват Ранвье",
+    "providedMeanings": [
+      "Перехват Ранвье"
+    ]
+  },
+  {
+    "latin": "neurotransmissor",
+    "ru": "Нейромедиатор",
+    "providedMeanings": [
+      "Нейромедиатор"
+    ]
+  },
+  {
+    "latin": "impulsus nervosus",
+    "ru": "Нервный импульс",
+    "providedMeanings": [
+      "Нервный импульс"
+    ]
+  },
+  {
+    "latin": "meninges",
+    "ru": "Мозговые оболочки",
+    "providedMeanings": [
+      "Мозговые оболочки"
+    ]
+  },
+  {
+    "latin": "dura mater encephali",
+    "ru": "Твёрдая оболочка головного мозга",
+    "providedMeanings": [
+      "Твёрдая оболочка головного мозга"
+    ]
+  },
+  {
+    "latin": "arachnoidea mater encephali",
+    "ru": "Паутинная оболочка головного мозга",
+    "providedMeanings": [
+      "Паутинная оболочка головного мозга"
+    ]
+  },
+  {
+    "latin": "pia mater encephali",
+    "ru": "Мягкая оболочка головного мозга",
+    "providedMeanings": [
+      "Мягкая оболочка головного мозга"
+    ]
+  },
+  {
+    "latin": "dura mater spinalis",
+    "ru": "Твёрдая оболочка спинного мозга",
+    "providedMeanings": [
+      "Твёрдая оболочка спинного мозга"
+    ]
+  },
+  {
+    "latin": "arachnoidea mater spinalis",
+    "ru": "Паутинная оболочка спинного мозга",
+    "providedMeanings": [
+      "Паутинная оболочка спинного мозга"
+    ]
+  },
+  {
+    "latin": "pia mater spinalis",
+    "ru": "Мягкая оболочка спинного мозга",
+    "providedMeanings": [
+      "Мягкая оболочка спинного мозга"
+    ]
+  },
+  {
+    "latin": "spatium epidurale",
+    "ru": "Эпидуральное пространство",
+    "providedMeanings": [
+      "Эпидуральное пространство"
+    ]
+  },
+  {
+    "latin": "spatium subdurale",
+    "ru": "Субдуральное пространство",
+    "providedMeanings": [
+      "Субдуральное пространство"
+    ]
+  },
+  {
+    "latin": "spatium subarachnoideum",
+    "ru": "Подпаутинное пространство",
+    "providedMeanings": [
+      "Подпаутинное пространство"
+    ]
+  },
+  {
+    "latin": "liquor cerebrospinalis",
+    "ru": "Спинномозговая жидкость",
+    "providedMeanings": [
+      "Спинномозговая жидкость"
+    ]
+  },
+  {
+    "latin": "ventriculus lateralis",
+    "ru": "Боковой желудочек мозга",
+    "providedMeanings": [
+      "Боковой желудочек мозга"
+    ]
+  },
+  {
+    "latin": "ventriculus tertius",
+    "ru": "Третий желудочек мозга",
+    "providedMeanings": [
+      "Третий желудочек мозга"
+    ]
+  },
+  {
+    "latin": "ventriculus quartus",
+    "ru": "Четвёртый желудочек мозга",
+    "providedMeanings": [
+      "Четвёртый желудочек мозга"
+    ]
+  },
+  {
+    "latin": "plexus choroideus",
+    "ru": "Сосудистое сплетение",
+    "providedMeanings": [
+      "Сосудистое сплетение"
+    ]
+  },
+  {
+    "latin": "foramen interventriculare",
+    "ru": "Межжелудочковое отверстие",
+    "providedMeanings": [
+      "Межжелудочковое отверстие"
+    ]
+  },
+  {
+    "latin": "aqueductus cerebri",
+    "ru": "Водопровод мозга",
+    "providedMeanings": [
+      "Водопровод мозга"
+    ]
+  },
+  {
+    "latin": "canalis centralis medullae spinalis",
+    "ru": "Центральный канал спинного мозга",
+    "providedMeanings": [
+      "Центральный канал спинного мозга"
+    ]
+  },
+  {
+    "latin": "truncus encephali",
+    "ru": "Ствол головного мозга",
+    "providedMeanings": [
+      "Ствол головного мозга"
+    ]
+  },
+  {
+    "latin": "mesencephalon",
+    "ru": "Средний мозг",
+    "providedMeanings": [
+      "Средний мозг"
+    ]
+  },
+  {
+    "latin": "pons",
+    "ru": "Мост",
+    "providedMeanings": [
+      "Мост"
+    ]
+  },
+  {
+    "latin": "medulla oblongata",
+    "ru": "Продолговатый мозг",
+    "providedMeanings": [
+      "Продолговатый мозг"
+    ]
+  },
+  {
+    "latin": "cerebellum",
+    "ru": "Мозжечок",
+    "providedMeanings": [
+      "Мозжечок"
+    ]
+  },
+  {
+    "latin": "vermis cerebelli",
+    "ru": "Червь мозжечка",
+    "providedMeanings": [
+      "Червь мозжечка"
+    ]
+  },
+  {
+    "latin": "hemispherium cerebelli",
+    "ru": "Полушарие мозжечка",
+    "providedMeanings": [
+      "Полушарие мозжечка"
+    ]
+  },
+  {
+    "latin": "pedunculus cerebellaris superior",
+    "ru": "Верхняя ножка мозжечка",
+    "providedMeanings": [
+      "Верхняя ножка мозжечка"
+    ]
+  },
+  {
+    "latin": "pedunculus cerebellaris medius",
+    "ru": "Средняя ножка мозжечка",
+    "providedMeanings": [
+      "Средняя ножка мозжечка"
+    ]
+  },
+  {
+    "latin": "pedunculus cerebellaris inferior",
+    "ru": "Нижняя ножка мозжечка",
+    "providedMeanings": [
+      "Нижняя ножка мозжечка"
+    ]
+  },
+  {
+    "latin": "thalamus",
+    "ru": "Таламус",
+    "providedMeanings": [
+      "Таламус"
+    ]
+  },
+  {
+    "latin": "epithalamus",
+    "ru": "Эпиталамус",
+    "providedMeanings": [
+      "Эпиталамус"
+    ]
+  },
+  {
+    "latin": "subthalamus",
+    "ru": "Субталамус",
+    "providedMeanings": [
+      "Субталамус"
+    ]
+  },
+  {
+    "latin": "hippocampus",
+    "ru": "Гиппокамп",
+    "providedMeanings": [
+      "Гиппокамп"
+    ]
+  },
+  {
+    "latin": "amygdala",
+    "ru": "Миндалевидное тело",
+    "providedMeanings": [
+      "Миндалевидное тело"
+    ]
+  },
+  {
+    "latin": "corpus callosum",
+    "ru": "Мозолистое тело",
+    "providedMeanings": [
+      "Мозолистое тело"
+    ]
+  },
+  {
+    "latin": "capsula interna",
+    "ru": "Внутренняя капсула",
+    "providedMeanings": [
+      "Внутренняя капсула"
+    ]
+  },
+  {
+    "latin": "capsula externa",
+    "ru": "Наружная капсула",
+    "providedMeanings": [
+      "Наружная капсула"
+    ]
+  },
+  {
+    "latin": "nucleus caudatus",
+    "ru": "Хвостатое ядро",
+    "providedMeanings": [
+      "Хвостатое ядро"
+    ]
+  },
+  {
+    "latin": "putamen",
+    "ru": "Скорлупа",
+    "providedMeanings": [
+      "Скорлупа"
+    ]
+  },
+  {
+    "latin": "globus pallidus",
+    "ru": "Бледный шар",
+    "providedMeanings": [
+      "Бледный шар"
+    ]
+  },
+  {
+    "latin": "nucleus lentiformis",
+    "ru": "Чечевицеобразное ядро",
+    "providedMeanings": [
+      "Чечевицеобразное ядро"
+    ]
+  },
+  {
+    "latin": "nucleus accumbens",
+    "ru": "Прилежащее ядро",
+    "providedMeanings": [
+      "Прилежащее ядро"
+    ]
+  },
+  {
+    "latin": "gyrus precentralis",
+    "ru": "Предцентральная извилина",
+    "providedMeanings": [
+      "Предцентральная извилина"
+    ]
+  },
+  {
+    "latin": "gyrus postcentralis",
+    "ru": "Постцентральная извилина",
+    "providedMeanings": [
+      "Постцентральная извилина"
+    ]
+  },
+  {
+    "latin": "sulcus centralis",
+    "ru": "Центральная борозда",
+    "providedMeanings": [
+      "Центральная борозда"
+    ]
+  },
+  {
+    "latin": "sulcus lateralis",
+    "ru": "Боковая борозда",
+    "providedMeanings": [
+      "Боковая борозда"
+    ]
+  },
+  {
+    "latin": "lobus frontalis",
+    "ru": "Лобная доля",
+    "providedMeanings": [
+      "Лобная доля"
+    ]
+  },
+  {
+    "latin": "lobus parietalis",
+    "ru": "Теменная доля",
+    "providedMeanings": [
+      "Теменная доля"
+    ]
+  },
+  {
+    "latin": "lobus temporalis",
+    "ru": "Височная доля",
+    "providedMeanings": [
+      "Височная доля"
+    ]
+  },
+  {
+    "latin": "lobus occipitalis",
+    "ru": "Затылочная доля",
+    "providedMeanings": [
+      "Затылочная доля"
+    ]
+  },
+  {
+    "latin": "lobus insularis",
+    "ru": "Островковая доля",
+    "providedMeanings": [
+      "Островковая доля"
+    ]
+  },
+  {
+    "latin": "gyrus cinguli",
+    "ru": "Поясная извилина",
+    "providedMeanings": [
+      "Поясная извилина"
+    ]
+  },
+  {
+    "latin": "gyrus parahippocampalis",
+    "ru": "Парагиппокампальная извилина",
+    "providedMeanings": [
+      "Парагиппокампальная извилина"
+    ]
+  },
+  {
+    "latin": "bulbus olfactorius",
+    "ru": "Обонятельная луковица",
+    "providedMeanings": [
+      "Обонятельная луковица"
+    ]
+  },
+  {
+    "latin": "tractus olfactorius",
+    "ru": "Обонятельный тракт",
+    "providedMeanings": [
+      "Обонятельный тракт"
+    ]
+  },
+  {
+    "latin": "chiasma opticum",
+    "ru": "Зрительный перекрёст",
+    "providedMeanings": [
+      "Зрительный перекрёст"
+    ]
+  },
+  {
+    "latin": "tractus opticus",
+    "ru": "Зрительный тракт",
+    "providedMeanings": [
+      "Зрительный тракт"
+    ]
+  },
+  {
+    "latin": "colliculus superior",
+    "ru": "Верхний холмик",
+    "providedMeanings": [
+      "Верхний холмик"
+    ]
+  },
+  {
+    "latin": "colliculus inferior",
+    "ru": "Нижний холмик",
+    "providedMeanings": [
+      "Нижний холмик"
+    ]
+  },
+  {
+    "latin": "substantia nigra",
+    "ru": "Чёрное вещество",
+    "providedMeanings": [
+      "Чёрное вещество"
+    ]
+  },
+  {
+    "latin": "nucleus ruber",
+    "ru": "Красное ядро",
+    "providedMeanings": [
+      "Красное ядро"
+    ]
+  },
+  {
+    "latin": "formatio reticularis",
+    "ru": "Ретикулярная формация",
+    "providedMeanings": [
+      "Ретикулярная формация"
+    ]
+  },
+  {
+    "latin": "decussatio pyramidum",
+    "ru": "Перекрёст пирамид",
+    "providedMeanings": [
+      "Перекрёст пирамид"
+    ]
+  },
+  {
+    "latin": "pyramis medullae oblongatae",
+    "ru": "Пирамида продолговатого мозга",
+    "providedMeanings": [
+      "Пирамида продолговатого мозга"
+    ]
+  },
+  {
+    "latin": "oliva medullae oblongatae",
+    "ru": "Олива продолговатого мозга",
+    "providedMeanings": [
+      "Олива продолговатого мозга"
+    ]
+  },
+  {
+    "latin": "lemniscus medialis",
+    "ru": "Медиальная петля",
+    "providedMeanings": [
+      "Медиальная петля"
+    ]
+  },
+  {
+    "latin": "fasciculus gracilis",
+    "ru": "Тонкий пучок",
+    "providedMeanings": [
+      "Тонкий пучок"
+    ]
+  },
+  {
+    "latin": "fasciculus cuneatus",
+    "ru": "Клиновидный пучок",
+    "providedMeanings": [
+      "Клиновидный пучок"
+    ]
+  },
+  {
+    "latin": "tractus corticospinalis",
+    "ru": "Корково-спинномозговой путь",
+    "providedMeanings": [
+      "Корково-спинномозговой путь"
+    ]
+  },
+  {
+    "latin": "tractus spinothalamicus",
+    "ru": "Спинно-таламический путь",
+    "providedMeanings": [
+      "Спинно-таламический путь"
+    ]
+  },
+  {
+    "latin": "nervi craniales",
+    "ru": "Черепные нервы",
+    "providedMeanings": [
+      "Черепные нервы"
+    ]
+  },
+  {
+    "latin": "nervus olfactorius (i)",
+    "ru": "Обонятельный нерв",
+    "providedMeanings": [
+      "Обонятельный нерв"
+    ]
+  },
+  {
+    "latin": "nervus opticus (ii)",
+    "ru": "Зрительный нерв",
+    "providedMeanings": [
+      "Зрительный нерв"
+    ]
+  },
+  {
+    "latin": "nervus oculomotorius (iii)",
+    "ru": "Глазодвигательный нерв",
+    "providedMeanings": [
+      "Глазодвигательный нерв"
+    ]
+  },
+  {
+    "latin": "nervus trochlearis (iv)",
+    "ru": "Блоковый нерв",
+    "providedMeanings": [
+      "Блоковый нерв"
+    ]
+  },
+  {
+    "latin": "nervus trigeminus (v)",
+    "ru": "Тройничный нерв",
+    "providedMeanings": [
+      "Тройничный нерв"
+    ]
+  },
+  {
+    "latin": "nervus abducens (vi)",
+    "ru": "Отводящий нерв",
+    "providedMeanings": [
+      "Отводящий нерв"
+    ]
+  },
+  {
+    "latin": "nervus facialis (vii)",
+    "ru": "Лицевой нерв",
+    "providedMeanings": [
+      "Лицевой нерв"
+    ]
+  },
+  {
+    "latin": "nervus vestibulocochlearis (viii)",
+    "ru": "Преддверно-улитковый нерв",
+    "providedMeanings": [
+      "Преддверно-улитковый нерв"
+    ]
+  },
+  {
+    "latin": "nervus glossopharyngeus (ix)",
+    "ru": "Языкоглоточный нерв",
+    "providedMeanings": [
+      "Языкоглоточный нерв"
+    ]
+  },
+  {
+    "latin": "nervus vagus (x)",
+    "ru": "Блуждающий нерв",
+    "providedMeanings": [
+      "Блуждающий нерв"
+    ]
+  },
+  {
+    "latin": "nervus accessorius (xi)",
+    "ru": "Добавочный нерв",
+    "providedMeanings": [
+      "Добавочный нерв"
+    ]
+  },
+  {
+    "latin": "nervus hypoglossus (xii)",
+    "ru": "Подъязычный нерв",
+    "providedMeanings": [
+      "Подъязычный нерв"
+    ]
+  },
+  {
+    "latin": "radix nervi cranialis",
+    "ru": "Корешок черепного нерва",
+    "providedMeanings": [
+      "Корешок черепного нерва"
+    ]
+  },
+  {
+    "latin": "ganglion craniale",
+    "ru": "Черепной нервный узел",
+    "providedMeanings": [
+      "Черепной нервный узел"
+    ]
+  },
+  {
+    "latin": "ganglion ciliare",
+    "ru": "Ресничный узел",
+    "providedMeanings": [
+      "Ресничный узел"
+    ]
+  },
+  {
+    "latin": "ganglion pterygopalatinum",
+    "ru": "Крылонёбный узел",
+    "providedMeanings": [
+      "Крылонёбный узел"
+    ]
+  },
+  {
+    "latin": "ganglion oticum",
+    "ru": "Ушной узел",
+    "providedMeanings": [
+      "Ушной узел"
+    ]
+  },
+  {
+    "latin": "ganglion submandibulare",
+    "ru": "Поднижнечелюстной узел",
+    "providedMeanings": [
+      "Поднижнечелюстной узел"
+    ]
+  },
+  {
+    "latin": "ganglion trigeminale",
+    "ru": "Тройничный узел",
+    "providedMeanings": [
+      "Тройничный узел"
+    ]
+  },
+  {
+    "latin": "ganglion geniculi",
+    "ru": "Коленчатый узел",
+    "providedMeanings": [
+      "Коленчатый узел"
+    ]
+  },
+  {
+    "latin": "ganglion vestibulare",
+    "ru": "Вестибулярный узел",
+    "providedMeanings": [
+      "Вестибулярный узел"
+    ]
+  },
+  {
+    "latin": "ganglion spirale cochleae",
+    "ru": "Спиральный узел улитки",
+    "providedMeanings": [
+      "Спиральный узел улитки"
+    ]
+  },
+  {
+    "latin": "ganglion superius nervi glossopharyngei",
+    "ru": "Верхний узел языкоглоточного нерва",
+    "providedMeanings": [
+      "Верхний узел языкоглоточного нерва"
+    ]
+  },
+  {
+    "latin": "ganglion inferius nervi glossopharyngei",
+    "ru": "Нижний узел языкоглоточного нерва",
+    "providedMeanings": [
+      "Нижний узел языкоглоточного нерва"
+    ]
+  },
+  {
+    "latin": "ganglion superius nervi vagi",
+    "ru": "Верхний узел блуждающего нерва",
+    "providedMeanings": [
+      "Верхний узел блуждающего нерва"
+    ]
+  },
+  {
+    "latin": "ganglion inferius nervi vagi",
+    "ru": "Нижний узел блуждающего нерва",
+    "providedMeanings": [
+      "Нижний узел блуждающего нерва"
+    ]
+  },
+  {
+    "latin": "ramus ophthalmicus nervi trigemini",
+    "ru": "Глазная ветвь тройничного нерва",
+    "providedMeanings": [
+      "Глазная ветвь тройничного нерва"
+    ]
+  },
+  {
+    "latin": "ramus maxillaris nervi trigemini",
+    "ru": "Верхнечелюстная ветвь тройничного нерва",
+    "providedMeanings": [
+      "Верхнечелюстная ветвь тройничного нерва"
+    ]
+  },
+  {
+    "latin": "ramus mandibularis nervi trigemini",
+    "ru": "Нижнечелюстная ветвь тройничного нерва",
+    "providedMeanings": [
+      "Нижнечелюстная ветвь тройничного нерва"
+    ]
+  },
+  {
+    "latin": "nervus frontalis",
+    "ru": "Лобный нерв",
+    "providedMeanings": [
+      "Лобный нерв"
+    ]
+  },
+  {
+    "latin": "nervus lacrimalis",
+    "ru": "Слёзный нерв",
+    "providedMeanings": [
+      "Слёзный нерв"
+    ]
+  },
+  {
+    "latin": "nervus nasociliaris",
+    "ru": "Носоресничный нерв",
+    "providedMeanings": [
+      "Носоресничный нерв"
+    ]
+  },
+  {
+    "latin": "nervus supraorbitalis",
+    "ru": "Надглазничный нерв",
+    "providedMeanings": [
+      "Надглазничный нерв"
+    ]
+  },
+  {
+    "latin": "nervus supratrochlearis",
+    "ru": "Надблоковый нерв",
+    "providedMeanings": [
+      "Надблоковый нерв"
+    ]
+  },
+  {
+    "latin": "nervus infratrochlearis",
+    "ru": "Подблоковый нерв",
+    "providedMeanings": [
+      "Подблоковый нерв"
+    ]
+  },
+  {
+    "latin": "nervus ethmoidalis anterior",
+    "ru": "Передний решётчатый нерв",
+    "providedMeanings": [
+      "Передний решётчатый нерв"
+    ]
+  },
+  {
+    "latin": "nervus ethmoidalis posterior",
+    "ru": "Задний решётчатый нерв",
+    "providedMeanings": [
+      "Задний решётчатый нерв"
+    ]
+  },
+  {
+    "latin": "nervus infraorbitalis",
+    "ru": "Подглазничный нерв",
+    "providedMeanings": [
+      "Подглазничный нерв"
+    ]
+  },
+  {
+    "latin": "nervus zygomaticus",
+    "ru": "Скуловой нерв",
+    "providedMeanings": [
+      "Скуловой нерв"
+    ]
+  },
+  {
+    "latin": "nervus alveolaris superior anterior",
+    "ru": "Передний верхний альвеолярный нерв",
+    "providedMeanings": [
+      "Передний верхний альвеолярный нерв"
+    ]
+  },
+  {
+    "latin": "nervus alveolaris superior medius",
+    "ru": "Средний верхний альвеолярный нерв",
+    "providedMeanings": [
+      "Средний верхний альвеолярный нерв"
+    ]
+  },
+  {
+    "latin": "nervus alveolaris superior posterior",
+    "ru": "Задний верхний альвеолярный нерв",
+    "providedMeanings": [
+      "Задний верхний альвеолярный нерв"
+    ]
+  },
+  {
+    "latin": "nervus alveolaris inferior",
+    "ru": "Нижний альвеолярный нерв",
+    "providedMeanings": [
+      "Нижний альвеолярный нерв"
+    ]
+  },
+  {
+    "latin": "nervus mentalis",
+    "ru": "Подбородочный нерв",
+    "providedMeanings": [
+      "Подбородочный нерв"
+    ]
+  },
+  {
+    "latin": "nervus lingualis",
+    "ru": "Язычный нерв",
+    "providedMeanings": [
+      "Язычный нерв"
+    ]
+  },
+  {
+    "latin": "nervus buccalis",
+    "ru": "Щёчный нерв",
+    "providedMeanings": [
+      "Щёчный нерв"
+    ]
+  },
+  {
+    "latin": "nervus auriculotemporalis",
+    "ru": "Ушно-височный нерв",
+    "providedMeanings": [
+      "Ушно-височный нерв"
+    ]
+  },
+  {
+    "latin": "nervus massetericus",
+    "ru": "Жевательный нерв",
+    "providedMeanings": [
+      "Жевательный нерв"
+    ]
+  },
+  {
+    "latin": "nervi temporales profundi",
+    "ru": "Глубокие височные нервы",
+    "providedMeanings": [
+      "Глубокие височные нервы"
+    ]
+  },
+  {
+    "latin": "nervus pterygoideus medialis",
+    "ru": "Нерв медиальной крыловидной мышцы",
+    "providedMeanings": [
+      "Нерв медиальной крыловидной мышцы"
+    ]
+  },
+  {
+    "latin": "nervus pterygoideus lateralis",
+    "ru": "Нерв латеральной крыловидной мышцы",
+    "providedMeanings": [
+      "Нерв латеральной крыловидной мышцы"
+    ]
+  },
+  {
+    "latin": "ramus buccalis nervi facialis",
+    "ru": "Щёчная ветвь лицевого нерва",
+    "providedMeanings": [
+      "Щёчная ветвь лицевого нерва"
+    ]
+  },
+  {
+    "latin": "nervus petrosus major",
+    "ru": "Большой каменистый нерв",
+    "providedMeanings": [
+      "Большой каменистый нерв"
+    ]
+  },
+  {
+    "latin": "nervus petrosus profundus",
+    "ru": "Глубокий каменистый нерв",
+    "providedMeanings": [
+      "Глубокий каменистый нерв"
+    ]
+  },
+  {
+    "latin": "chorda tympani",
+    "ru": "Барабанная струна",
+    "providedMeanings": [
+      "Барабанная струна"
+    ]
+  },
+  {
+    "latin": "nervus stapedius",
+    "ru": "Нерв стременной мышцы",
+    "providedMeanings": [
+      "Нерв стременной мышцы"
+    ]
+  },
+  {
+    "latin": "nervus auricularis posterior",
+    "ru": "Задний ушной нерв",
+    "providedMeanings": [
+      "Задний ушной нерв"
+    ]
+  },
+  {
+    "latin": "ramus temporalis nervi facialis",
+    "ru": "Височная ветвь лицевого нерва",
+    "providedMeanings": [
+      "Височная ветвь лицевого нерва"
+    ]
+  },
+  {
+    "latin": "ramus zygomaticus nervi facialis",
+    "ru": "Скуловая ветвь лицевого нерва",
+    "providedMeanings": [
+      "Скуловая ветвь лицевого нерва"
+    ]
+  },
+  {
+    "latin": "ramus marginalis mandibulae nervi facialis",
+    "ru": "Краевая ветвь нижней челюсти лицевого нерва",
+    "providedMeanings": [
+      "Краевая ветвь нижней челюсти лицевого нерва"
+    ]
+  },
+  {
+    "latin": "ramus colli nervi facialis",
+    "ru": "Шейная ветвь лицевого нерва",
+    "providedMeanings": [
+      "Шейная ветвь лицевого нерва"
+    ]
+  },
+  {
+    "latin": "nervus vestibularis",
+    "ru": "Преддверный нерв",
+    "providedMeanings": [
+      "Преддверный нерв"
+    ]
+  },
+  {
+    "latin": "nervus cochlearis",
+    "ru": "Улитковый нерв",
+    "providedMeanings": [
+      "Улитковый нерв"
+    ]
+  },
+  {
+    "latin": "nervus tympanicus",
+    "ru": "Барабанный нерв",
+    "providedMeanings": [
+      "Барабанный нерв"
+    ]
+  },
+  {
+    "latin": "plexus tympanicus",
+    "ru": "Барабанное сплетение",
+    "providedMeanings": [
+      "Барабанное сплетение"
+    ]
+  },
+  {
+    "latin": "nervus petrosus minor",
+    "ru": "Малый каменистый нерв",
+    "providedMeanings": [
+      "Малый каменистый нерв"
+    ]
+  },
+  {
+    "latin": "ramus sinus carotici",
+    "ru": "Ветвь каротидного синуса",
+    "providedMeanings": [
+      "Ветвь каротидного синуса"
+    ]
+  },
+  {
+    "latin": "ramus pharyngeus nervi glossopharyngei",
+    "ru": "Глоточная ветвь языкоглоточного нерва",
+    "providedMeanings": [
+      "Глоточная ветвь языкоглоточного нерва"
+    ]
+  },
+  {
+    "latin": "ramus lingualis nervi glossopharyngei",
+    "ru": "Язычная ветвь языкоглоточного нерва",
+    "providedMeanings": [
+      "Язычная ветвь языкоглоточного нерва"
+    ]
+  },
+  {
+    "latin": "ramus auricularis nervi vagi",
+    "ru": "Ушная ветвь блуждающего нерва",
+    "providedMeanings": [
+      "Ушная ветвь блуждающего нерва"
+    ]
+  },
+  {
+    "latin": "ramus pharyngeus nervi vagi",
+    "ru": "Глоточная ветвь блуждающего нерва",
+    "providedMeanings": [
+      "Глоточная ветвь блуждающего нерва"
+    ]
+  },
+  {
+    "latin": "nervus laryngeus superior",
+    "ru": "Верхний гортанный нерв",
+    "providedMeanings": [
+      "Верхний гортанный нерв"
+    ]
+  },
+  {
+    "latin": "ramus internus nervi laryngei superioris",
+    "ru": "Внутренняя ветвь верхнего гортанного нерва",
+    "providedMeanings": [
+      "Внутренняя ветвь верхнего гортанного нерва"
+    ]
+  },
+  {
+    "latin": "ramus externus nervi laryngei superioris",
+    "ru": "Наружная ветвь верхнего гортанного нерва",
+    "providedMeanings": [
+      "Наружная ветвь верхнего гортанного нерва"
+    ]
+  },
+  {
+    "latin": "nervus laryngeus recurrens",
+    "ru": "Возвратный гортанный нерв",
+    "providedMeanings": [
+      "Возвратный гортанный нерв"
+    ]
+  },
+  {
+    "latin": "nervus laryngeus inferior",
+    "ru": "Нижний гортанный нерв",
+    "providedMeanings": [
+      "Нижний гортанный нерв"
+    ]
+  },
+  {
+    "latin": "rami cardiaci cervicales",
+    "ru": "Шейные сердечные ветви",
+    "providedMeanings": [
+      "Шейные сердечные ветви"
+    ]
+  },
+  {
+    "latin": "rami cardiaci thoracici",
+    "ru": "Грудные сердечные ветви",
+    "providedMeanings": [
+      "Грудные сердечные ветви"
+    ]
+  },
+  {
+    "latin": "rami bronchiales",
+    "ru": "Бронхиальные ветви",
+    "providedMeanings": [
+      "Бронхиальные ветви"
+    ]
+  },
+  {
+    "latin": "rami oesophagei",
+    "ru": "Пищеводные ветви",
+    "providedMeanings": [
+      "Пищеводные ветви"
+    ]
+  },
+  {
+    "latin": "truncus vagalis anterior",
+    "ru": "Передний блуждающий ствол",
+    "providedMeanings": [
+      "Передний блуждающий ствол"
+    ]
+  },
+  {
+    "latin": "truncus vagalis posterior",
+    "ru": "Задний блуждающий ствол",
+    "providedMeanings": [
+      "Задний блуждающий ствол"
+    ]
+  },
+  {
+    "latin": "nervus accessorius spinalis",
+    "ru": "Спинальная часть добавочного нерва",
+    "providedMeanings": [
+      "Спинальная часть добавочного нерва"
+    ]
+  },
+  {
+    "latin": "ramus externus nervi accessorii",
+    "ru": "Наружная ветвь добавочного нерва",
+    "providedMeanings": [
+      "Наружная ветвь добавочного нерва"
+    ]
+  },
+  {
+    "latin": "ramus internus nervi accessorii",
+    "ru": "Внутренняя ветвь добавочного нерва",
+    "providedMeanings": [
+      "Внутренняя ветвь добавочного нерва"
+    ]
+  },
+  {
+    "latin": "radix cranialis nervi accessorii",
+    "ru": "Черепной корешок добавочного нерва",
+    "providedMeanings": [
+      "Черепной корешок добавочного нерва"
+    ]
+  },
+  {
+    "latin": "radix spinalis nervi accessorii",
+    "ru": "Спинномозговой корешок добавочного нерва",
+    "providedMeanings": [
+      "Спинномозговой корешок добавочного нерва"
+    ]
+  },
+  {
+    "latin": "ramus lingualis nervi hypoglossi",
+    "ru": "Язычная ветвь подъязычного нерва",
+    "providedMeanings": [
+      "Язычная ветвь подъязычного нерва"
+    ]
+  },
+  {
+    "latin": "radix superior ansae cervicalis",
+    "ru": "Верхний корешок шейной петли",
+    "providedMeanings": [
+      "Верхний корешок шейной петли"
+    ]
+  },
+  {
+    "latin": "ansa cervicalis",
+    "ru": "Шейная петля",
+    "providedMeanings": [
+      "Шейная петля"
+    ]
+  },
+  {
+    "latin": "ramus descendens nervi hypoglossi",
+    "ru": "Нисходящая ветвь подъязычного нерва",
+    "providedMeanings": [
+      "Нисходящая ветвь подъязычного нерва"
+    ]
+  },
+  {
+    "latin": "nervus intermedius",
+    "ru": "Промежуточный нерв",
+    "providedMeanings": [
+      "Промежуточный нерв"
+    ]
+  },
+  {
+    "latin": "nucleus nervi oculomotorii",
+    "ru": "Ядро глазодвигательного нерва",
+    "providedMeanings": [
+      "Ядро глазодвигательного нерва"
+    ]
+  },
+  {
+    "latin": "nucleus nervi trochlearis",
+    "ru": "Ядро блокового нерва",
+    "providedMeanings": [
+      "Ядро блокового нерва"
+    ]
+  },
+  {
+    "latin": "nucleus motorius nervi trigemini",
+    "ru": "Двигательное ядро тройничного нерва",
+    "providedMeanings": [
+      "Двигательное ядро тройничного нерва"
+    ]
+  },
+  {
+    "latin": "nucleus nervi abducentis",
+    "ru": "Ядро отводящего нерва",
+    "providedMeanings": [
+      "Ядро отводящего нерва"
+    ]
+  },
+  {
+    "latin": "nucleus nervi facialis",
+    "ru": "Ядро лицевого нерва",
+    "providedMeanings": [
+      "Ядро лицевого нерва"
+    ]
+  },
+  {
+    "latin": "nucleus ambiguus",
+    "ru": "Двойное ядро",
+    "providedMeanings": [
+      "Двойное ядро"
+    ]
+  },
+  {
+    "latin": "nervi spinales",
+    "ru": "Спинномозговые нервы",
+    "providedMeanings": [
+      "Спинномозговые нервы"
+    ]
+  },
+  {
+    "latin": "nervus cervicalis",
+    "ru": "Шейный спинномозговой нерв",
+    "providedMeanings": [
+      "Шейный спинномозговой нерв"
+    ]
+  },
+  {
+    "latin": "nervus thoracicus",
+    "ru": "Грудной спинномозговой нерв",
+    "providedMeanings": [
+      "Грудной спинномозговой нерв"
+    ]
+  },
+  {
+    "latin": "nervus lumbalis",
+    "ru": "Поясничный спинномозговой нерв",
+    "providedMeanings": [
+      "Поясничный спинномозговой нерв"
+    ]
+  },
+  {
+    "latin": "nervus sacralis",
+    "ru": "Крестцовый спинномозговой нерв",
+    "providedMeanings": [
+      "Крестцовый спинномозговой нерв"
+    ]
+  },
+  {
+    "latin": "nervus coccygeus",
+    "ru": "Копчиковый спинномозговой нерв",
+    "providedMeanings": [
+      "Копчиковый спинномозговой нерв"
+    ]
+  },
+  {
+    "latin": "radix anterior nervi spinalis",
+    "ru": "Передний корешок спинномозгового нерва",
+    "providedMeanings": [
+      "Передний корешок спинномозгового нерва"
+    ]
+  },
+  {
+    "latin": "radix posterior nervi spinalis",
+    "ru": "Задний корешок спинномозгового нерва",
+    "providedMeanings": [
+      "Задний корешок спинномозгового нерва"
+    ]
+  },
+  {
+    "latin": "ganglion spinale",
+    "ru": "Спинномозговой узел",
+    "providedMeanings": [
+      "Спинномозговой узел"
+    ]
+  },
+  {
+    "latin": "nervus spinalis mixtus",
+    "ru": "Смешанный спинномозговой нерв",
+    "providedMeanings": [
+      "Смешанный спинномозговой нерв"
+    ]
+  },
+  {
+    "latin": "ramus anterior nervi spinalis",
+    "ru": "Передняя ветвь спинномозгового нерва",
+    "providedMeanings": [
+      "Передняя ветвь спинномозгового нерва"
+    ]
+  },
+  {
+    "latin": "ramus posterior nervi spinalis",
+    "ru": "Задняя ветвь спинномозгового нерва",
+    "providedMeanings": [
+      "Задняя ветвь спинномозгового нерва"
+    ]
+  },
+  {
+    "latin": "ramus meningeus nervi spinalis",
+    "ru": "Оболочечная ветвь спинномозгового нерва",
+    "providedMeanings": [
+      "Оболочечная ветвь спинномозгового нерва"
+    ]
+  },
+  {
+    "latin": "rami communicantes albi",
+    "ru": "Белые соединительные ветви",
+    "providedMeanings": [
+      "Белые соединительные ветви"
+    ]
+  },
+  {
+    "latin": "rami communicantes grisei",
+    "ru": "Серые соединительные ветви",
+    "providedMeanings": [
+      "Серые соединительные ветви"
+    ]
+  },
+  {
+    "latin": "plexus cervicalis",
+    "ru": "Шейное сплетение",
+    "providedMeanings": [
+      "Шейное сплетение"
+    ]
+  },
+  {
+    "latin": "plexus brachialis",
+    "ru": "Плечевое сплетение",
+    "providedMeanings": [
+      "Плечевое сплетение"
+    ]
+  },
+  {
+    "latin": "plexus lumbalis",
+    "ru": "Поясничное сплетение",
+    "providedMeanings": [
+      "Поясничное сплетение"
+    ]
+  },
+  {
+    "latin": "plexus sacralis",
+    "ru": "Крестцовое сплетение",
+    "providedMeanings": [
+      "Крестцовое сплетение"
+    ]
+  },
+  {
+    "latin": "plexus coccygeus",
+    "ru": "Копчиковое сплетение",
+    "providedMeanings": [
+      "Копчиковое сплетение"
+    ]
+  },
+  {
+    "latin": "nervi cervicales i–viii",
+    "ru": "Шейные нервы I–VIII",
+    "providedMeanings": [
+      "Шейные нервы I–VIII"
+    ]
+  },
+  {
+    "latin": "nervi thoracici i–xii",
+    "ru": "Грудные нервы I–XII",
+    "providedMeanings": [
+      "Грудные нервы I–XII"
+    ]
+  },
+  {
+    "latin": "nervi lumbales i–v",
+    "ru": "Поясничные нервы I–V",
+    "providedMeanings": [
+      "Поясничные нервы I–V"
+    ]
+  },
+  {
+    "latin": "nervi sacrales i–v",
+    "ru": "Крестцовые нервы I–V",
+    "providedMeanings": [
+      "Крестцовые нервы I–V"
+    ]
+  },
+  {
+    "latin": "nervus suboccipitalis",
+    "ru": "Подзатылочный нерв",
+    "providedMeanings": [
+      "Подзатылочный нерв"
+    ]
+  },
+  {
+    "latin": "nervus occipitalis tertius",
+    "ru": "Третий затылочный нерв",
+    "providedMeanings": [
+      "Третий затылочный нерв"
+    ]
+  },
+  {
+    "latin": "nervus occipitalis major",
+    "ru": "Большой затылочный нерв",
+    "providedMeanings": [
+      "Большой затылочный нерв"
+    ]
+  },
+  {
+    "latin": "nervus occipitalis minor",
+    "ru": "Малый затылочный нерв",
+    "providedMeanings": [
+      "Малый затылочный нерв"
+    ]
+  },
+  {
+    "latin": "nervus auricularis magnus",
+    "ru": "Большой ушной нерв",
+    "providedMeanings": [
+      "Большой ушной нерв"
+    ]
+  },
+  {
+    "latin": "nervi supraclaviculares",
+    "ru": "Надключичные нервы",
+    "providedMeanings": [
+      "Надключичные нервы"
+    ]
+  },
+  {
+    "latin": "nervus transversus colli",
+    "ru": "Поперечный нерв шеи",
+    "providedMeanings": [
+      "Поперечный нерв шеи"
+    ]
+  },
+  {
+    "latin": "radix inferior ansae cervicalis",
+    "ru": "Нижний корешок шейной петли",
+    "providedMeanings": [
+      "Нижний корешок шейной петли"
+    ]
+  },
+  {
+    "latin": "nervus phrenicus",
+    "ru": "Диафрагмальный нерв",
+    "providedMeanings": [
+      "Диафрагмальный нерв"
+    ]
+  },
+  {
+    "latin": "nervus thoracicus longus",
+    "ru": "Длинный грудной нерв",
+    "providedMeanings": [
+      "Длинный грудной нерв"
+    ]
+  },
+  {
+    "latin": "nervus dorsalis scapulae",
+    "ru": "Тыльный нерв лопатки",
+    "providedMeanings": [
+      "Тыльный нерв лопатки"
+    ]
+  },
+  {
+    "latin": "nervus suprascapularis",
+    "ru": "Надлопаточный нерв",
+    "providedMeanings": [
+      "Надлопаточный нерв"
+    ]
+  },
+  {
+    "latin": "nervus subclavius",
+    "ru": "Нерв подключичной мышцы",
+    "providedMeanings": [
+      "Нерв подключичной мышцы"
+    ]
+  },
+  {
+    "latin": "nervus pectoralis lateralis",
+    "ru": "Латеральный грудной нерв",
+    "providedMeanings": [
+      "Латеральный грудной нерв"
+    ]
+  },
+  {
+    "latin": "nervus pectoralis medialis",
+    "ru": "Медиальный грудной нерв",
+    "providedMeanings": [
+      "Медиальный грудной нерв"
+    ]
+  },
+  {
+    "latin": "nervus thoracodorsalis",
+    "ru": "Грудоспинной нерв",
+    "providedMeanings": [
+      "Грудоспинной нерв"
+    ]
+  },
+  {
+    "latin": "nervus subscapularis superior",
+    "ru": "Верхний подлопаточный нерв",
+    "providedMeanings": [
+      "Верхний подлопаточный нерв"
+    ]
+  },
+  {
+    "latin": "nervus subscapularis inferior",
+    "ru": "Нижний подлопаточный нерв",
+    "providedMeanings": [
+      "Нижний подлопаточный нерв"
+    ]
+  },
+  {
+    "latin": "nervus axillaris",
+    "ru": "Подмышечный нерв",
+    "providedMeanings": [
+      "Подмышечный нерв"
+    ]
+  },
+  {
+    "latin": "nervus musculocutaneus",
+    "ru": "Мышечно-кожный нерв",
+    "providedMeanings": [
+      "Мышечно-кожный нерв"
+    ]
+  },
+  {
+    "latin": "nervus medianus",
+    "ru": "Срединный нерв",
+    "providedMeanings": [
+      "Срединный нерв"
+    ]
+  },
+  {
+    "latin": "nervus ulnaris",
+    "ru": "Локтевой нерв",
+    "providedMeanings": [
+      "Локтевой нерв"
+    ]
+  },
+  {
+    "latin": "nervus radialis",
+    "ru": "Лучевой нерв",
+    "providedMeanings": [
+      "Лучевой нерв"
+    ]
+  },
+  {
+    "latin": "nervus cutaneus brachii medialis",
+    "ru": "Медиальный кожный нерв плеча",
+    "providedMeanings": [
+      "Медиальный кожный нерв плеча"
+    ]
+  },
+  {
+    "latin": "nervus cutaneus antebrachii medialis",
+    "ru": "Медиальный кожный нерв предплечья",
+    "providedMeanings": [
+      "Медиальный кожный нерв предплечья"
+    ]
+  },
+  {
+    "latin": "nervus cutaneus brachii posterior",
+    "ru": "Задний кожный нерв плеча",
+    "providedMeanings": [
+      "Задний кожный нерв плеча"
+    ]
+  },
+  {
+    "latin": "nervus cutaneus brachii lateralis superior",
+    "ru": "Верхний латеральный кожный нерв плеча",
+    "providedMeanings": [
+      "Верхний латеральный кожный нерв плеча"
+    ]
+  },
+  {
+    "latin": "nervus cutaneus antebrachii posterior",
+    "ru": "Задний кожный нерв предплечья",
+    "providedMeanings": [
+      "Задний кожный нерв предплечья"
+    ]
+  },
+  {
+    "latin": "nervus cutaneus antebrachii lateralis",
+    "ru": "Латеральный кожный нерв предплечья",
+    "providedMeanings": [
+      "Латеральный кожный нерв предплечья"
+    ]
+  },
+  {
+    "latin": "nervus intercostobrachialis",
+    "ru": "Межрёберно-плечевой нерв",
+    "providedMeanings": [
+      "Межрёберно-плечевой нерв"
+    ]
+  },
+  {
+    "latin": "nervi intercostales",
+    "ru": "Межрёберные нервы",
+    "providedMeanings": [
+      "Межрёберные нервы"
+    ]
+  },
+  {
+    "latin": "nervus subcostalis",
+    "ru": "Подрёберный нерв",
+    "providedMeanings": [
+      "Подрёберный нерв"
+    ]
+  },
+  {
+    "latin": "nervus iliohypogastricus",
+    "ru": "Подвздошно-подчревный нерв",
+    "providedMeanings": [
+      "Подвздошно-подчревный нерв"
+    ]
+  },
+  {
+    "latin": "nervus ilioinguinalis",
+    "ru": "Подвздошно-паховый нерв",
+    "providedMeanings": [
+      "Подвздошно-паховый нерв"
+    ]
+  },
+  {
+    "latin": "nervus genitofemoralis",
+    "ru": "Бедренно-половой нерв",
+    "providedMeanings": [
+      "Бедренно-половой нерв"
+    ]
+  },
+  {
+    "latin": "nervus cutaneus femoris lateralis",
+    "ru": "Латеральный кожный нерв бедра",
+    "providedMeanings": [
+      "Латеральный кожный нерв бедра"
+    ]
+  },
+  {
+    "latin": "nervus femoralis",
+    "ru": "Бедренный нерв",
+    "providedMeanings": [
+      "Бедренный нерв"
+    ]
+  },
+  {
+    "latin": "nervus obturatorius",
+    "ru": "Запирательный нерв",
+    "providedMeanings": [
+      "Запирательный нерв"
+    ]
+  },
+  {
+    "latin": "nervus obturatorius accessorius",
+    "ru": "Добавочный запирательный нерв",
+    "providedMeanings": [
+      "Добавочный запирательный нерв"
+    ]
+  },
+  {
+    "latin": "nervus gluteus superior",
+    "ru": "Верхний ягодичный нерв",
+    "providedMeanings": [
+      "Верхний ягодичный нерв"
+    ]
+  },
+  {
+    "latin": "nervus gluteus inferior",
+    "ru": "Нижний ягодичный нерв",
+    "providedMeanings": [
+      "Нижний ягодичный нерв"
+    ]
+  },
+  {
+    "latin": "nervus ischiadicus",
+    "ru": "Седалищный нерв",
+    "providedMeanings": [
+      "Седалищный нерв"
+    ]
+  },
+  {
+    "latin": "nervus tibialis",
+    "ru": "Большеберцовый нерв",
+    "providedMeanings": [
+      "Большеберцовый нерв"
+    ]
+  },
+  {
+    "latin": "nervus fibularis communis",
+    "ru": "Общий малоберцовый нерв",
+    "providedMeanings": [
+      "Общий малоберцовый нерв"
+    ]
+  },
+  {
+    "latin": "nervus fibularis superficialis",
+    "ru": "Поверхностный малоберцовый нерв",
+    "providedMeanings": [
+      "Поверхностный малоберцовый нерв"
+    ]
+  },
+  {
+    "latin": "nervus fibularis profundus",
+    "ru": "Глубокий малоберцовый нерв",
+    "providedMeanings": [
+      "Глубокий малоберцовый нерв"
+    ]
+  },
+  {
+    "latin": "nervus suralis",
+    "ru": "Икроножный нерв",
+    "providedMeanings": [
+      "Икроножный нерв"
+    ]
+  },
+  {
+    "latin": "nervus cutaneus femoris posterior",
+    "ru": "Задний кожный нерв бедра",
+    "providedMeanings": [
+      "Задний кожный нерв бедра"
+    ]
+  },
+  {
+    "latin": "nervus pudendus",
+    "ru": "Половой нерв",
+    "providedMeanings": [
+      "Половой нерв"
+    ]
+  },
+  {
+    "latin": "nervus perinealis",
+    "ru": "Промежностный нерв",
+    "providedMeanings": [
+      "Промежностный нерв"
+    ]
+  },
+  {
+    "latin": "nervus dorsalis penis",
+    "ru": "Тыльный нерв полового члена",
+    "providedMeanings": [
+      "Тыльный нерв полового члена"
+    ]
+  },
+  {
+    "latin": "nervus dorsalis clitoridis",
+    "ru": "Тыльный нерв клитора",
+    "providedMeanings": [
+      "Тыльный нерв клитора"
+    ]
+  },
+  {
+    "latin": "nervi anococcygei",
+    "ru": "Анально-копчиковые нервы",
+    "providedMeanings": [
+      "Анально-копчиковые нервы"
+    ]
+  },
+  {
+    "latin": "nervi splanchnici thoracici",
+    "ru": "Грудные внутренностные нервы",
+    "providedMeanings": [
+      "Грудные внутренностные нервы"
+    ]
+  },
+  {
+    "latin": "nervus splanchnicus major",
+    "ru": "Большой внутренностный нерв",
+    "providedMeanings": [
+      "Большой внутренностный нерв"
+    ]
+  },
+  {
+    "latin": "nervus splanchnicus minor",
+    "ru": "Малый внутренностный нерв",
+    "providedMeanings": [
+      "Малый внутренностный нерв"
+    ]
+  },
+  {
+    "latin": "nervus splanchnicus imus",
+    "ru": "Наименьший внутренностный нерв",
+    "providedMeanings": [
+      "Наименьший внутренностный нерв"
+    ]
+  },
+  {
+    "latin": "nervi splanchnici lumbales",
+    "ru": "Поясничные внутренностные нервы",
+    "providedMeanings": [
+      "Поясничные внутренностные нервы"
+    ]
+  },
+  {
+    "latin": "nervi splanchnici sacrales",
+    "ru": "Крестцовые внутренностные нервы",
+    "providedMeanings": [
+      "Крестцовые внутренностные нервы"
+    ]
+  },
+  {
+    "latin": "truncus sympathicus",
+    "ru": "Симпатический ствол",
+    "providedMeanings": [
+      "Симпатический ствол"
+    ]
+  },
+  {
+    "latin": "ganglia trunci sympathici",
+    "ru": "Узлы симпатического ствола",
+    "providedMeanings": [
+      "Узлы симпатического ствола"
+    ]
+  },
+  {
+    "latin": "ganglion cervicale superius",
+    "ru": "Верхний шейный узел",
+    "providedMeanings": [
+      "Верхний шейный узел"
+    ]
+  },
+  {
+    "latin": "ganglion cervicale medium",
+    "ru": "Средний шейный узел",
+    "providedMeanings": [
+      "Средний шейный узел"
+    ]
+  },
+  {
+    "latin": "ganglion cervicothoracicum",
+    "ru": "Шейно-грудной узел",
+    "providedMeanings": [
+      "Шейно-грудной узел"
+    ]
+  },
+  {
+    "latin": "ganglion thoracicum",
+    "ru": "Грудной симпатический узел",
+    "providedMeanings": [
+      "Грудной симпатический узел"
+    ]
+  },
+  {
+    "latin": "ganglion lumbale",
+    "ru": "Поясничный симпатический узел",
+    "providedMeanings": [
+      "Поясничный симпатический узел"
+    ]
+  },
+  {
+    "latin": "ganglion sacrale",
+    "ru": "Крестцовый симпатический узел",
+    "providedMeanings": [
+      "Крестцовый симпатический узел"
+    ]
+  },
+  {
+    "latin": "truncus vagosympathicus",
+    "ru": "Вагосимпатический ствол",
+    "providedMeanings": [
+      "Вагосимпатический ствол"
+    ]
+  },
+  {
+    "latin": "pars sympathica systematis nervosi autonomici",
+    "ru": "Симпатическая часть автономной нервной системы",
+    "providedMeanings": [
+      "Симпатическая часть автономной нервной системы"
+    ]
+  },
+  {
+    "latin": "pars parasympathica systematis nervosi autonomici",
+    "ru": "Парасимпатическая часть автономной нервной системы",
+    "providedMeanings": [
+      "Парасимпатическая часть автономной нервной системы"
+    ]
+  },
+  {
+    "latin": "systema nervosum autonomicum",
+    "ru": "Автономная нервная система",
+    "providedMeanings": [
+      "Автономная нервная система"
+    ]
+  },
+  {
+    "latin": "systema nervosum somaticum",
+    "ru": "Соматическая нервная система",
+    "providedMeanings": [
+      "Соматическая нервная система"
+    ]
+  },
+  {
+    "latin": "fibrae afferentes",
+    "ru": "Афферентные волокна",
+    "providedMeanings": [
+      "Афферентные волокна"
+    ]
+  },
+  {
+    "latin": "fibrae efferentes",
+    "ru": "Эфферентные волокна",
+    "providedMeanings": [
+      "Эфферентные волокна"
+    ]
+  },
+  {
+    "latin": "organa sensuum",
+    "ru": "Органы чувств",
+    "providedMeanings": [
+      "Органы чувств"
+    ]
+  },
+  {
+    "latin": "organum visus",
+    "ru": "Орган зрения",
+    "providedMeanings": [
+      "Орган зрения"
+    ]
+  },
+  {
+    "latin": "oculus",
+    "ru": "Глаз",
+    "providedMeanings": [
+      "Глаз"
+    ]
+  },
+  {
+    "latin": "bulbus oculi",
+    "ru": "Глазное яблоко",
+    "providedMeanings": [
+      "Глазное яблоко"
+    ]
+  },
+  {
+    "latin": "orbita",
+    "ru": "Глазница",
+    "providedMeanings": [
+      "Глазница"
+    ]
+  },
+  {
+    "latin": "septum orbitale",
+    "ru": "Глазничная перегородка",
+    "providedMeanings": [
+      "Глазничная перегородка"
+    ]
+  },
+  {
+    "latin": "tunica fibrosa bulbi",
+    "ru": "Фиброзная оболочка глазного яблока",
+    "providedMeanings": [
+      "Фиброзная оболочка глазного яблока"
+    ]
+  },
+  {
+    "latin": "tunica vasculosa bulbi",
+    "ru": "Сосудистая оболочка глазного яблока",
+    "providedMeanings": [
+      "Сосудистая оболочка глазного яблока"
+    ]
+  },
+  {
+    "latin": "tunica interna bulbi",
+    "ru": "Внутренняя оболочка глазного яблока",
+    "providedMeanings": [
+      "Внутренняя оболочка глазного яблока"
+    ]
+  },
+  {
+    "latin": "sclera",
+    "ru": "Склера",
+    "providedMeanings": [
+      "Склера"
+    ]
+  },
+  {
+    "latin": "cornea",
+    "ru": "Роговица",
+    "providedMeanings": [
+      "Роговица"
+    ]
+  },
+  {
+    "latin": "limbus corneae",
+    "ru": "Лимб роговицы",
+    "providedMeanings": [
+      "Лимб роговицы"
+    ]
+  },
+  {
+    "latin": "choroidea",
+    "ru": "Собственно сосудистая оболочка",
+    "providedMeanings": [
+      "Собственно сосудистая оболочка"
+    ]
+  },
+  {
+    "latin": "corpus ciliare",
+    "ru": "Ресничное тело",
+    "providedMeanings": [
+      "Ресничное тело"
+    ]
+  },
+  {
+    "latin": "musculus ciliaris",
+    "ru": "Ресничная мышца",
+    "providedMeanings": [
+      "Ресничная мышца"
+    ]
+  },
+  {
+    "latin": "processus ciliares",
+    "ru": "Ресничные отростки",
+    "providedMeanings": [
+      "Ресничные отростки"
+    ]
+  },
+  {
+    "latin": "iris",
+    "ru": "Радужка",
+    "providedMeanings": [
+      "Радужка"
+    ]
+  },
+  {
+    "latin": "pupilla",
+    "ru": "Зрачок",
+    "providedMeanings": [
+      "Зрачок"
+    ]
+  },
+  {
+    "latin": "margo pupillaris",
+    "ru": "Зрачковый край",
+    "providedMeanings": [
+      "Зрачковый край"
+    ]
+  },
+  {
+    "latin": "margo ciliaris",
+    "ru": "Ресничный край",
+    "providedMeanings": [
+      "Ресничный край"
+    ]
+  },
+  {
+    "latin": "musculus sphincter pupillae",
+    "ru": "Сфинктер зрачка",
+    "providedMeanings": [
+      "Сфинктер зрачка"
+    ]
+  },
+  {
+    "latin": "musculus dilatator pupillae",
+    "ru": "Дилататор зрачка",
+    "providedMeanings": [
+      "Дилататор зрачка"
+    ]
+  },
+  {
+    "latin": "retina",
+    "ru": "Сетчатка",
+    "providedMeanings": [
+      "Сетчатка"
+    ]
+  },
+  {
+    "latin": "pars optica retinae",
+    "ru": "Зрительная часть сетчатки",
+    "providedMeanings": [
+      "Зрительная часть сетчатки"
+    ]
+  },
+  {
+    "latin": "pars ciliaris retinae",
+    "ru": "Ресничная часть сетчатки",
+    "providedMeanings": [
+      "Ресничная часть сетчатки"
+    ]
+  },
+  {
+    "latin": "pars iridica retinae",
+    "ru": "Радужковая часть сетчатки",
+    "providedMeanings": [
+      "Радужковая часть сетчатки"
+    ]
+  },
+  {
+    "latin": "macula lutea",
+    "ru": "Жёлтое пятно",
+    "providedMeanings": [
+      "Жёлтое пятно"
+    ]
+  },
+  {
+    "latin": "fovea centralis",
+    "ru": "Центральная ямка",
+    "providedMeanings": [
+      "Центральная ямка"
+    ]
+  },
+  {
+    "latin": "discus nervi optici",
+    "ru": "Диск зрительного нерва",
+    "providedMeanings": [
+      "Диск зрительного нерва"
+    ]
+  },
+  {
+    "latin": "nervus opticus",
+    "ru": "Зрительный нерв",
+    "providedMeanings": [
+      "Зрительный нерв"
+    ]
+  },
+  {
+    "latin": "camera anterior bulbi",
+    "ru": "Передняя камера глазного яблока",
+    "providedMeanings": [
+      "Передняя камера глазного яблока"
+    ]
+  },
+  {
+    "latin": "camera posterior bulbi",
+    "ru": "Задняя камера глазного яблока",
+    "providedMeanings": [
+      "Задняя камера глазного яблока"
+    ]
+  },
+  {
+    "latin": "humor aquosus",
+    "ru": "Водянистая влага",
+    "providedMeanings": [
+      "Водянистая влага"
+    ]
+  },
+  {
+    "latin": "corpus vitreum",
+    "ru": "Стекловидное тело",
+    "providedMeanings": [
+      "Стекловидное тело"
+    ]
+  },
+  {
+    "latin": "lens crystallina",
+    "ru": "Хрусталик",
+    "providedMeanings": [
+      "Хрусталик"
+    ]
+  },
+  {
+    "latin": "capsula lentis",
+    "ru": "Капсула хрусталика",
+    "providedMeanings": [
+      "Капсула хрусталика"
+    ]
+  },
+  {
+    "latin": "zonula ciliaris",
+    "ru": "Ресничный поясок",
+    "providedMeanings": [
+      "Ресничный поясок"
+    ]
+  },
+  {
+    "latin": "ligamentum suspensorium lentis",
+    "ru": "Подвешивающая связка хрусталика",
+    "providedMeanings": [
+      "Подвешивающая связка хрусталика"
+    ]
+  },
+  {
+    "latin": "axis bulbi externus",
+    "ru": "Наружная ось глазного яблока",
+    "providedMeanings": [
+      "Наружная ось глазного яблока"
+    ]
+  },
+  {
+    "latin": "axis bulbi internus",
+    "ru": "Внутренняя ось глазного яблока",
+    "providedMeanings": [
+      "Внутренняя ось глазного яблока"
+    ]
+  },
+  {
+    "latin": "polus anterior bulbi",
+    "ru": "Передний полюс глазного яблока",
+    "providedMeanings": [
+      "Передний полюс глазного яблока"
+    ]
+  },
+  {
+    "latin": "polus posterior bulbi",
+    "ru": "Задний полюс глазного яблока",
+    "providedMeanings": [
+      "Задний полюс глазного яблока"
+    ]
+  },
+  {
+    "latin": "aequator bulbi",
+    "ru": "Экватор глазного яблока",
+    "providedMeanings": [
+      "Экватор глазного яблока"
+    ]
+  },
+  {
+    "latin": "segmentum anterius bulbi",
+    "ru": "Передний сегмент глазного яблока",
+    "providedMeanings": [
+      "Передний сегмент глазного яблока"
+    ]
+  },
+  {
+    "latin": "segmentum posterius bulbi",
+    "ru": "Задний сегмент глазного яблока",
+    "providedMeanings": [
+      "Задний сегмент глазного яблока"
+    ]
+  },
+  {
+    "latin": "palpebra superior",
+    "ru": "Верхнее веко",
+    "providedMeanings": [
+      "Верхнее веко"
+    ]
+  },
+  {
+    "latin": "palpebra inferior",
+    "ru": "Нижнее веко",
+    "providedMeanings": [
+      "Нижнее веко"
+    ]
+  },
+  {
+    "latin": "rima palpebrarum",
+    "ru": "Глазная щель",
+    "providedMeanings": [
+      "Глазная щель"
+    ]
+  },
+  {
+    "latin": "angulus oculi medialis",
+    "ru": "Медиальный угол глаза",
+    "providedMeanings": [
+      "Медиальный угол глаза"
+    ]
+  },
+  {
+    "latin": "angulus oculi lateralis",
+    "ru": "Латеральный угол глаза",
+    "providedMeanings": [
+      "Латеральный угол глаза"
+    ]
+  },
+  {
+    "latin": "cilia",
+    "ru": "Ресницы",
+    "providedMeanings": [
+      "Ресницы"
+    ]
+  },
+  {
+    "latin": "glandulae tarsales",
+    "ru": "Железы хряща века",
+    "providedMeanings": [
+      "Железы хряща века"
+    ]
+  },
+  {
+    "latin": "glandulae ciliares",
+    "ru": "Ресничные железы",
+    "providedMeanings": [
+      "Ресничные железы"
+    ]
+  },
+  {
+    "latin": "conjunctiva",
+    "ru": "Конъюнктива",
+    "providedMeanings": [
+      "Конъюнктива"
+    ]
+  },
+  {
+    "latin": "conjunctiva palpebrarum",
+    "ru": "Конъюнктива век",
+    "providedMeanings": [
+      "Конъюнктива век"
+    ]
+  },
+  {
+    "latin": "conjunctiva bulbi",
+    "ru": "Конъюнктива глазного яблока",
+    "providedMeanings": [
+      "Конъюнктива глазного яблока"
+    ]
+  },
+  {
+    "latin": "fornix conjunctivae superior",
+    "ru": "Верхний свод конъюнктивы",
+    "providedMeanings": [
+      "Верхний свод конъюнктивы"
+    ]
+  },
+  {
+    "latin": "fornix conjunctivae inferior",
+    "ru": "Нижний свод конъюнктивы",
+    "providedMeanings": [
+      "Нижний свод конъюнктивы"
+    ]
+  },
+  {
+    "latin": "apparatus lacrimalis",
+    "ru": "Слёзный аппарат",
+    "providedMeanings": [
+      "Слёзный аппарат"
+    ]
+  },
+  {
+    "latin": "glandula lacrimalis",
+    "ru": "Слёзная железа",
+    "providedMeanings": [
+      "Слёзная железа"
+    ]
+  },
+  {
+    "latin": "ductus excretorii glandulae lacrimalis",
+    "ru": "Выводные протоки слёзной железы",
+    "providedMeanings": [
+      "Выводные протоки слёзной железы"
+    ]
+  },
+  {
+    "latin": "canaliculus lacrimalis",
+    "ru": "Слёзный каналец",
+    "providedMeanings": [
+      "Слёзный каналец"
+    ]
+  },
+  {
+    "latin": "saccus lacrimalis",
+    "ru": "Слёзный мешок",
+    "providedMeanings": [
+      "Слёзный мешок"
+    ]
+  },
+  {
+    "latin": "ductus nasolacrimalis",
+    "ru": "Носослёзный проток",
+    "providedMeanings": [
+      "Носослёзный проток"
+    ]
+  },
+  {
+    "latin": "musculus orbicularis oculi",
+    "ru": "Круговая мышца глаза",
+    "providedMeanings": [
+      "Круговая мышца глаза"
+    ]
+  },
+  {
+    "latin": "musculus levator palpebrae superioris",
+    "ru": "Мышца, поднимающая верхнее веко",
+    "providedMeanings": [
+      "Мышца, поднимающая верхнее веко"
+    ]
+  },
+  {
+    "latin": "musculus rectus superior",
+    "ru": "Верхняя прямая мышца глаза",
+    "providedMeanings": [
+      "Верхняя прямая мышца глаза"
+    ]
+  },
+  {
+    "latin": "musculus rectus inferior",
+    "ru": "Нижняя прямая мышца глаза",
+    "providedMeanings": [
+      "Нижняя прямая мышца глаза"
+    ]
+  },
+  {
+    "latin": "musculus rectus medialis",
+    "ru": "Медиальная прямая мышца глаза",
+    "providedMeanings": [
+      "Медиальная прямая мышца глаза"
+    ]
+  },
+  {
+    "latin": "musculus rectus lateralis",
+    "ru": "Латеральная прямая мышца глаза",
+    "providedMeanings": [
+      "Латеральная прямая мышца глаза"
+    ]
+  },
+  {
+    "latin": "musculus obliquus superior",
+    "ru": "Верхняя косая мышца глаза",
+    "providedMeanings": [
+      "Верхняя косая мышца глаза"
+    ]
+  },
+  {
+    "latin": "musculus obliquus inferior",
+    "ru": "Нижняя косая мышца глаза",
+    "providedMeanings": [
+      "Нижняя косая мышца глаза"
+    ]
+  },
+  {
+    "latin": "trochlea musculi obliqui superioris",
+    "ru": "Блок верхней косой мышцы",
+    "providedMeanings": [
+      "Блок верхней косой мышцы"
+    ]
+  },
+  {
+    "latin": "organum vestibulocochleare",
+    "ru": "Преддверно-улитковый орган",
+    "providedMeanings": [
+      "Преддверно-улитковый орган"
+    ]
+  },
+  {
+    "latin": "auris externa",
+    "ru": "Наружное ухо",
+    "providedMeanings": [
+      "Наружное ухо"
+    ]
+  },
+  {
+    "latin": "auricula",
+    "ru": "Ушная раковина",
+    "providedMeanings": [
+      "Ушная раковина"
+    ]
+  },
+  {
+    "latin": "helix",
+    "ru": "Завиток ушной раковины",
+    "providedMeanings": [
+      "Завиток ушной раковины"
+    ]
+  },
+  {
+    "latin": "antihelix",
+    "ru": "Противозавиток",
+    "providedMeanings": [
+      "Противозавиток"
+    ]
+  },
+  {
+    "latin": "tragus",
+    "ru": "Козелок",
+    "providedMeanings": [
+      "Козелок"
+    ]
+  },
+  {
+    "latin": "antitragus",
+    "ru": "Противокозелок",
+    "providedMeanings": [
+      "Противокозелок"
+    ]
+  },
+  {
+    "latin": "lobulus auriculae",
+    "ru": "Мочка ушной раковины",
+    "providedMeanings": [
+      "Мочка ушной раковины"
+    ]
+  },
+  {
+    "latin": "meatus acusticus externus",
+    "ru": "Наружный слуховой проход",
+    "providedMeanings": [
+      "Наружный слуховой проход"
+    ]
+  },
+  {
+    "latin": "membrana tympanica",
+    "ru": "Барабанная перепонка",
+    "providedMeanings": [
+      "Барабанная перепонка"
+    ]
+  },
+  {
+    "latin": "auris media",
+    "ru": "Среднее ухо",
+    "providedMeanings": [
+      "Среднее ухо"
+    ]
+  },
+  {
+    "latin": "cavitas tympani",
+    "ru": "Барабанная полость",
+    "providedMeanings": [
+      "Барабанная полость"
+    ]
+  },
+  {
+    "latin": "ossicula auditus",
+    "ru": "Слуховые косточки",
+    "providedMeanings": [
+      "Слуховые косточки"
+    ]
+  },
+  {
+    "latin": "malleus",
+    "ru": "Молоточек",
+    "providedMeanings": [
+      "Молоточек"
+    ]
+  },
+  {
+    "latin": "incus",
+    "ru": "Наковальня",
+    "providedMeanings": [
+      "Наковальня"
+    ]
+  },
+  {
+    "latin": "stapes",
+    "ru": "Стремечко",
+    "providedMeanings": [
+      "Стремечко"
+    ]
+  },
+  {
+    "latin": "tuba auditiva",
+    "ru": "Слуховая труба",
+    "providedMeanings": [
+      "Слуховая труба"
+    ]
+  },
+  {
+    "latin": "auris interna",
+    "ru": "Внутреннее ухо",
+    "providedMeanings": [
+      "Внутреннее ухо"
+    ]
+  },
+  {
+    "latin": "labyrinthus osseus",
+    "ru": "Костный лабиринт",
+    "providedMeanings": [
+      "Костный лабиринт"
+    ]
+  },
+  {
+    "latin": "labyrinthus membranaceus",
+    "ru": "Перепончатый лабиринт",
+    "providedMeanings": [
+      "Перепончатый лабиринт"
+    ]
+  },
+  {
+    "latin": "vestibulum labyrinthi",
+    "ru": "Преддверие лабиринта",
+    "providedMeanings": [
+      "Преддверие лабиринта"
+    ]
+  },
+  {
+    "latin": "canales semicirculares",
+    "ru": "Полукружные каналы",
+    "providedMeanings": [
+      "Полукружные каналы"
+    ]
+  },
+  {
+    "latin": "cochlea",
+    "ru": "Улитка",
+    "providedMeanings": [
+      "Улитка"
+    ]
+  },
+  {
+    "latin": "ductus cochlearis",
+    "ru": "Улитковый проток",
+    "providedMeanings": [
+      "Улитковый проток"
+    ]
+  },
+  {
+    "latin": "organum spirale",
+    "ru": "Спиральный орган",
+    "providedMeanings": [
+      "Спиральный орган"
+    ]
+  },
+  {
+    "latin": "macula utriculi",
+    "ru": "Пятно маточки",
+    "providedMeanings": [
+      "Пятно маточки"
+    ]
+  },
+  {
+    "latin": "macula sacculi",
+    "ru": "Пятно мешочка",
+    "providedMeanings": [
+      "Пятно мешочка"
+    ]
+  },
+  {
+    "latin": "integumentum commune",
+    "ru": "Общий покров тела",
+    "providedMeanings": [
+      "Общий покров тела"
+    ]
+  },
+  {
+    "latin": "cutis",
+    "ru": "Кожа",
+    "providedMeanings": [
+      "Кожа"
+    ]
+  },
+  {
+    "latin": "epidermis",
+    "ru": "Эпидермис",
+    "providedMeanings": [
+      "Эпидермис"
+    ]
+  },
+  {
+    "latin": "dermis",
+    "ru": "Дерма",
+    "providedMeanings": [
+      "Дерма"
+    ]
+  },
+  {
+    "latin": "corium",
+    "ru": "Собственно кожа",
+    "providedMeanings": [
+      "Собственно кожа"
+    ]
+  },
+  {
+    "latin": "tela subcutanea",
+    "ru": "Подкожная клетчатка",
+    "providedMeanings": [
+      "Подкожная клетчатка"
+    ]
+  },
+  {
+    "latin": "stratum basale epidermidis",
+    "ru": "Базальный слой эпидермиса",
+    "providedMeanings": [
+      "Базальный слой эпидермиса"
+    ]
+  },
+  {
+    "latin": "stratum spinosum epidermidis",
+    "ru": "Шиповатый слой эпидермиса",
+    "providedMeanings": [
+      "Шиповатый слой эпидермиса"
+    ]
+  },
+  {
+    "latin": "stratum granulosum epidermidis",
+    "ru": "Зернистый слой эпидермиса",
+    "providedMeanings": [
+      "Зернистый слой эпидермиса"
+    ]
+  },
+  {
+    "latin": "stratum lucidum epidermidis",
+    "ru": "Блестящий слой эпидермиса",
+    "providedMeanings": [
+      "Блестящий слой эпидермиса"
+    ]
+  },
+  {
+    "latin": "stratum corneum epidermidis",
+    "ru": "Роговой слой эпидермиса",
+    "providedMeanings": [
+      "Роговой слой эпидермиса"
+    ]
+  },
+  {
+    "latin": "keratinocytus",
+    "ru": "Кератиноцит",
+    "providedMeanings": [
+      "Кератиноцит"
+    ]
+  },
+  {
+    "latin": "melanocytus",
+    "ru": "Меланоцит",
+    "providedMeanings": [
+      "Меланоцит"
+    ]
+  },
+  {
+    "latin": "cellula langerhans",
+    "ru": "Клетка Лангерганса",
+    "providedMeanings": [
+      "Клетка Лангерганса"
+    ]
+  },
+  {
+    "latin": "cellula merkel",
+    "ru": "Клетка Меркеля",
+    "providedMeanings": [
+      "Клетка Меркеля"
+    ]
+  },
+  {
+    "latin": "papilla dermis",
+    "ru": "Сосочек дермы",
+    "providedMeanings": [
+      "Сосочек дермы"
+    ]
+  },
+  {
+    "latin": "stratum papillare dermidis",
+    "ru": "Сосочковый слой дермы",
+    "providedMeanings": [
+      "Сосочковый слой дермы"
+    ]
+  },
+  {
+    "latin": "stratum reticulare dermidis",
+    "ru": "Сетчатый слой дермы",
+    "providedMeanings": [
+      "Сетчатый слой дермы"
+    ]
+  },
+  {
+    "latin": "fibra collagenosa",
+    "ru": "Коллагеновое волокно",
+    "providedMeanings": [
+      "Коллагеновое волокно"
+    ]
+  },
+  {
+    "latin": "fibra elastica",
+    "ru": "Эластическое волокно",
+    "providedMeanings": [
+      "Эластическое волокно"
+    ]
+  },
+  {
+    "latin": "corpusculum tactus",
+    "ru": "Осязательное тельце",
+    "providedMeanings": [
+      "Осязательное тельце"
+    ]
+  },
+  {
+    "latin": "corpusculum lamellosum",
+    "ru": "Пластинчатое тельце",
+    "providedMeanings": [
+      "Пластинчатое тельце"
+    ]
+  },
+  {
+    "latin": "corpusculum ruffini",
+    "ru": "Тельце Руффини",
+    "providedMeanings": [
+      "Тельце Руффини"
+    ]
+  },
+  {
+    "latin": "corpusculum krause",
+    "ru": "Колба Краузе",
+    "providedMeanings": [
+      "Колба Краузе"
+    ]
+  },
+  {
+    "latin": "terminatio nervosa libera",
+    "ru": "Свободное нервное окончание",
+    "providedMeanings": [
+      "Свободное нервное окончание"
+    ]
+  },
+  {
+    "latin": "receptor cutaneus",
+    "ru": "Кожный рецептор",
+    "providedMeanings": [
+      "Кожный рецептор"
+    ]
+  },
+  {
+    "latin": "pori cutanei",
+    "ru": "Кожные поры",
+    "providedMeanings": [
+      "Кожные поры"
+    ]
+  },
+  {
+    "latin": "sulcus cutaneus",
+    "ru": "Кожная борозда",
+    "providedMeanings": [
+      "Кожная борозда"
+    ]
+  },
+  {
+    "latin": "crista cutanea",
+    "ru": "Кожный гребень",
+    "providedMeanings": [
+      "Кожный гребень"
+    ]
+  },
+  {
+    "latin": "papillae cutis",
+    "ru": "Сосочки кожи",
+    "providedMeanings": [
+      "Сосочки кожи"
+    ]
+  },
+  {
+    "latin": "glandula sebacea",
+    "ru": "Сальная железа",
+    "providedMeanings": [
+      "Сальная железа"
+    ]
+  },
+  {
+    "latin": "glandula sudorifera",
+    "ru": "Потовая железа",
+    "providedMeanings": [
+      "Потовая железа"
+    ]
+  },
+  {
+    "latin": "glandula sudorifera eccrina",
+    "ru": "Эккринная потовая железа",
+    "providedMeanings": [
+      "Эккринная потовая железа"
+    ]
+  },
+  {
+    "latin": "glandula sudorifera apocrina",
+    "ru": "Апокринная потовая железа",
+    "providedMeanings": [
+      "Апокринная потовая железа"
+    ]
+  },
+  {
+    "latin": "ductus sudorifer",
+    "ru": "Потовый проток",
+    "providedMeanings": [
+      "Потовый проток"
+    ]
+  },
+  {
+    "latin": "porus sudorifer",
+    "ru": "Потовая пора",
+    "providedMeanings": [
+      "Потовая пора"
+    ]
+  },
+  {
+    "latin": "sebum",
+    "ru": "Кожное сало",
+    "providedMeanings": [
+      "Кожное сало"
+    ]
+  },
+  {
+    "latin": "sudor",
+    "ru": "Пот",
+    "providedMeanings": [
+      "Пот"
+    ]
+  },
+  {
+    "latin": "folliculus pili",
+    "ru": "Волосяной фолликул",
+    "providedMeanings": [
+      "Волосяной фолликул"
+    ]
+  },
+  {
+    "latin": "pili",
+    "ru": "Волосы",
+    "providedMeanings": [
+      "Волосы"
+    ]
+  },
+  {
+    "latin": "radix pili",
+    "ru": "Корень волоса",
+    "providedMeanings": [
+      "Корень волоса"
+    ]
+  },
+  {
+    "latin": "scapus pili",
+    "ru": "Ствол волоса",
+    "providedMeanings": [
+      "Ствол волоса"
+    ]
+  },
+  {
+    "latin": "bulbus pili",
+    "ru": "Луковица волоса",
+    "providedMeanings": [
+      "Луковица волоса"
+    ]
+  },
+  {
+    "latin": "papilla pili",
+    "ru": "Сосочек волоса",
+    "providedMeanings": [
+      "Сосочек волоса"
+    ]
+  },
+  {
+    "latin": "matrix pili",
+    "ru": "Матрикс волоса",
+    "providedMeanings": [
+      "Матрикс волоса"
+    ]
+  },
+  {
+    "latin": "cuticula pili",
+    "ru": "Кутикула волоса",
+    "providedMeanings": [
+      "Кутикула волоса"
+    ]
+  },
+  {
+    "latin": "cortex pili",
+    "ru": "Корковое вещество волоса",
+    "providedMeanings": [
+      "Корковое вещество волоса"
+    ]
+  },
+  {
+    "latin": "medulla pili",
+    "ru": "Мозговое вещество волоса",
+    "providedMeanings": [
+      "Мозговое вещество волоса"
+    ]
+  },
+  {
+    "latin": "musculus arrector pili",
+    "ru": "Мышца, поднимающая волос",
+    "providedMeanings": [
+      "Мышца, поднимающая волос"
+    ]
+  },
+  {
+    "latin": "unguis",
+    "ru": "Ноготь",
+    "providedMeanings": [
+      "Ноготь"
+    ]
+  },
+  {
+    "latin": "radix unguis",
+    "ru": "Корень ногтя",
+    "providedMeanings": [
+      "Корень ногтя"
+    ]
+  },
+  {
+    "latin": "corpus unguis",
+    "ru": "Тело ногтя",
+    "providedMeanings": [
+      "Тело ногтя"
+    ]
+  },
+  {
+    "latin": "margo liber unguis",
+    "ru": "Свободный край ногтя",
+    "providedMeanings": [
+      "Свободный край ногтя"
+    ]
+  },
+  {
+    "latin": "lunula unguis",
+    "ru": "Лунка ногтя",
+    "providedMeanings": [
+      "Лунка ногтя"
+    ]
+  },
+  {
+    "latin": "matrix unguis",
+    "ru": "Матрикс ногтя",
+    "providedMeanings": [
+      "Матрикс ногтя"
+    ]
+  },
+  {
+    "latin": "lectulus unguis",
+    "ru": "Ногтевое ложе",
+    "providedMeanings": [
+      "Ногтевое ложе"
+    ]
+  },
+  {
+    "latin": "vallum unguis",
+    "ru": "Ногтевой валик",
+    "providedMeanings": [
+      "Ногтевой валик"
+    ]
+  },
+  {
+    "latin": "eponychium",
+    "ru": "Эпонихий",
+    "providedMeanings": [
+      "Эпонихий"
+    ]
+  },
+  {
+    "latin": "hyponychium",
+    "ru": "Гипонихий",
+    "providedMeanings": [
+      "Гипонихий"
+    ]
+  },
+  {
+    "latin": "lamina unguis",
+    "ru": "Ногтевая пластинка",
+    "providedMeanings": [
+      "Ногтевая пластинка"
+    ]
+  },
+  {
+    "latin": "papilla mammaria",
+    "ru": "Сосок молочной железы",
+    "providedMeanings": [
+      "Сосок молочной железы"
+    ]
+  },
+  {
+    "latin": "areola mammae",
+    "ru": "Околососковый кружок",
+    "providedMeanings": [
+      "Околососковый кружок"
+    ]
+  },
+  {
+    "latin": "glandula mammaria",
+    "ru": "Молочная железа",
+    "providedMeanings": [
+      "Молочная железа"
+    ]
+  },
+  {
+    "latin": "lobus glandulae mammariae",
+    "ru": "Доля молочной железы",
+    "providedMeanings": [
+      "Доля молочной железы"
+    ]
+  },
+  {
+    "latin": "lobulus glandulae mammariae",
+    "ru": "Долька молочной железы",
+    "providedMeanings": [
+      "Долька молочной железы"
+    ]
+  },
+  {
+    "latin": "ductus lactifer",
+    "ru": "Млечный проток",
+    "providedMeanings": [
+      "Млечный проток"
+    ]
+  },
+  {
+    "latin": "sinus lactifer",
+    "ru": "Млечный синус",
+    "providedMeanings": [
+      "Млечный синус"
+    ]
+  },
+  {
+    "latin": "tela adiposa subcutanea",
+    "ru": "Подкожная жировая ткань",
+    "providedMeanings": [
+      "Подкожная жировая ткань"
+    ]
+  },
+  {
+    "latin": "fascia superficialis",
+    "ru": "Поверхностная фасция",
+    "providedMeanings": [
+      "Поверхностная фасция"
+    ]
+  },
+  {
+    "latin": "fascia profunda",
+    "ru": "Глубокая фасция",
+    "providedMeanings": [
+      "Глубокая фасция"
+    ]
+  },
+  {
+    "latin": "cicatrix",
+    "ru": "Рубец",
+    "providedMeanings": [
+      "Рубец"
+    ]
+  },
+  {
+    "latin": "vulnus cutis",
+    "ru": "Рана кожи",
+    "providedMeanings": [
+      "Рана кожи"
+    ]
+  },
+  {
+    "latin": "stria cutis",
+    "ru": "Растяжка кожи",
+    "providedMeanings": [
+      "Растяжка кожи"
+    ]
+  },
+  {
+    "latin": "pigmentum cutaneum",
+    "ru": "Кожный пигмент",
+    "providedMeanings": [
+      "Кожный пигмент"
+    ]
+  },
+  {
+    "latin": "melaninum",
+    "ru": "Меланин",
+    "providedMeanings": [
+      "Меланин"
+    ]
+  },
+  {
+    "latin": "keratinum",
+    "ru": "Кератин",
+    "providedMeanings": [
+      "Кератин"
+    ]
+  },
+  {
+    "latin": "collagenum",
+    "ru": "Коллаген",
+    "providedMeanings": [
+      "Коллаген"
+    ]
+  },
+  {
+    "latin": "elastinum",
+    "ru": "Эластин",
+    "providedMeanings": [
+      "Эластин"
+    ]
+  },
+  {
+    "latin": "vas sanguineum cutis",
+    "ru": "Кровеносный сосуд кожи",
+    "providedMeanings": [
+      "Кровеносный сосуд кожи"
+    ]
+  },
+  {
+    "latin": "plexus vascularis cutaneus",
+    "ru": "Сосудистое сплетение кожи",
+    "providedMeanings": [
+      "Сосудистое сплетение кожи"
+    ]
+  },
+  {
+    "latin": "plexus nervosus cutaneus",
+    "ru": "Нервное сплетение кожи",
+    "providedMeanings": [
+      "Нервное сплетение кожи"
+    ]
+  },
+  {
+    "latin": "vas lymphaticum cutis",
+    "ru": "Лимфатический сосуд кожи",
+    "providedMeanings": [
+      "Лимфатический сосуд кожи"
+    ]
+  },
+  {
+    "latin": "tela subcutanea adiposa",
+    "ru": "Подкожная жировая клетчатка",
+    "providedMeanings": [
+      "Подкожная жировая клетчатка"
+    ]
+  },
+  {
+    "latin": "regio cutanea",
+    "ru": "Кожная область",
+    "providedMeanings": [
+      "Кожная область"
+    ]
+  },
+  {
+    "latin": "cutis palmaris",
+    "ru": "Кожа ладони",
+    "providedMeanings": [
+      "Кожа ладони"
+    ]
+  },
+  {
+    "latin": "cutis plantaris",
+    "ru": "Кожа подошвы",
+    "providedMeanings": [
+      "Кожа подошвы"
+    ]
+  },
+  {
+    "latin": "cutis capitis",
+    "ru": "Кожа головы",
+    "providedMeanings": [
+      "Кожа головы"
+    ]
+  },
+  {
+    "latin": "cutis faciei",
+    "ru": "Кожа лица",
+    "providedMeanings": [
+      "Кожа лица"
+    ]
+  },
+  {
+    "latin": "cutis palpebrarum",
+    "ru": "Кожа век",
+    "providedMeanings": [
+      "Кожа век"
+    ]
+  },
+  {
+    "latin": "cutis auriculae",
+    "ru": "Кожа ушной раковины",
+    "providedMeanings": [
+      "Кожа ушной раковины"
+    ]
+  },
+  {
+    "latin": "cutis digitorum",
+    "ru": "Кожа пальцев",
+    "providedMeanings": [
+      "Кожа пальцев"
+    ]
+  },
+  {
+    "latin": "cutis dorsalis manus",
+    "ru": "Кожа тыльной поверхности кисти",
+    "providedMeanings": [
+      "Кожа тыльной поверхности кисти"
+    ]
+  },
+  {
+    "latin": "cutis dorsalis pedis",
+    "ru": "Кожа тыльной поверхности стопы",
+    "providedMeanings": [
+      "Кожа тыльной поверхности стопы"
+    ]
+  },
+  {
+    "latin": "unguis manus",
+    "ru": "Ноготь кисти",
+    "providedMeanings": [
+      "Ноготь кисти"
+    ]
+  },
+  {
+    "latin": "unguis pedis",
+    "ru": "Ноготь стопы",
+    "providedMeanings": [
+      "Ноготь стопы"
+    ]
+  },
+  {
+    "latin": "pili terminales",
+    "ru": "Терминальные волосы",
+    "providedMeanings": [
+      "Терминальные волосы"
+    ]
+  },
+  {
+    "latin": "pili vellus",
+    "ru": "Пушковые волосы",
+    "providedMeanings": [
+      "Пушковые волосы"
+    ]
+  },
+  {
+    "latin": "pili lanuginosi",
+    "ru": "Лануго, пушковые волосы плода",
+    "providedMeanings": [
+      "Лануго, пушковые волосы плода"
+    ]
+  },
+  {
+    "latin": "glandula ceruminosa",
+    "ru": "Серная железа",
+    "providedMeanings": [
+      "Серная железа"
+    ]
+  },
+  {
+    "latin": "cerumen",
+    "ru": "Ушная сера",
+    "providedMeanings": [
+      "Ушная сера"
+    ]
+  },
+  {
+    "latin": "topographia anatomica",
+    "ru": "Топографическая анатомия",
+    "providedMeanings": [
+      "Топографическая анатомия"
+    ]
+  },
+  {
+    "latin": "regio capitis",
+    "ru": "Область головы",
+    "providedMeanings": [
+      "Область головы"
+    ]
+  },
+  {
+    "latin": "regio frontalis",
+    "ru": "Лобная область",
+    "providedMeanings": [
+      "Лобная область"
+    ]
+  },
+  {
+    "latin": "regio parietalis",
+    "ru": "Теменная область",
+    "providedMeanings": [
+      "Теменная область"
+    ]
+  },
+  {
+    "latin": "regio occipitalis",
+    "ru": "Затылочная область",
+    "providedMeanings": [
+      "Затылочная область"
+    ]
+  },
+  {
+    "latin": "regio temporalis",
+    "ru": "Височная область",
+    "providedMeanings": [
+      "Височная область"
+    ]
+  },
+  {
+    "latin": "regio facialis",
+    "ru": "Лицевая область",
+    "providedMeanings": [
+      "Лицевая область"
+    ]
+  },
+  {
+    "latin": "regio orbitalis",
+    "ru": "Глазничная область",
+    "providedMeanings": [
+      "Глазничная область"
+    ]
+  },
+  {
+    "latin": "regio infraorbitalis",
+    "ru": "Подглазничная область",
+    "providedMeanings": [
+      "Подглазничная область"
+    ]
+  },
+  {
+    "latin": "regio nasalis",
+    "ru": "Носовая область",
+    "providedMeanings": [
+      "Носовая область"
+    ]
+  },
+  {
+    "latin": "regio oralis",
+    "ru": "Ротовая область",
+    "providedMeanings": [
+      "Ротовая область"
+    ]
+  },
+  {
+    "latin": "regio mentalis",
+    "ru": "Подбородочная область",
+    "providedMeanings": [
+      "Подбородочная область"
+    ]
+  },
+  {
+    "latin": "regio buccalis",
+    "ru": "Щёчная область",
+    "providedMeanings": [
+      "Щёчная область"
+    ]
+  },
+  {
+    "latin": "regio parotideomasseterica",
+    "ru": "Околоушно-жевательная область",
+    "providedMeanings": [
+      "Околоушно-жевательная область"
+    ]
+  },
+  {
+    "latin": "regio zygomatica",
+    "ru": "Скуловая область",
+    "providedMeanings": [
+      "Скуловая область"
+    ]
+  },
+  {
+    "latin": "regio retromandibularis",
+    "ru": "Позадинижнечелюстная область",
+    "providedMeanings": [
+      "Позадинижнечелюстная область"
+    ]
+  },
+  {
+    "latin": "regio cervicalis anterior",
+    "ru": "Передняя область шеи",
+    "providedMeanings": [
+      "Передняя область шеи"
+    ]
+  },
+  {
+    "latin": "regio cervicalis lateralis",
+    "ru": "Латеральная область шеи",
+    "providedMeanings": [
+      "Латеральная область шеи"
+    ]
+  },
+  {
+    "latin": "regio sternocleidomastoidea",
+    "ru": "Грудино-ключично-сосцевидная область",
+    "providedMeanings": [
+      "Грудино-ключично-сосцевидная область"
+    ]
+  },
+  {
+    "latin": "regio cervicalis posterior",
+    "ru": "Задняя область шеи",
+    "providedMeanings": [
+      "Задняя область шеи"
+    ]
+  },
+  {
+    "latin": "trigonum caroticum",
+    "ru": "Сонный треугольник",
+    "providedMeanings": [
+      "Сонный треугольник"
+    ]
+  },
+  {
+    "latin": "trigonum musculare",
+    "ru": "Мышечный треугольник шеи",
+    "providedMeanings": [
+      "Мышечный треугольник шеи"
+    ]
+  },
+  {
+    "latin": "trigonum submandibulare",
+    "ru": "Поднижнечелюстной треугольник",
+    "providedMeanings": [
+      "Поднижнечелюстной треугольник"
+    ]
+  },
+  {
+    "latin": "trigonum submentale",
+    "ru": "Подподбородочный треугольник",
+    "providedMeanings": [
+      "Подподбородочный треугольник"
+    ]
+  },
+  {
+    "latin": "trigonum omoclaviculare",
+    "ru": "Лопаточно-ключичный треугольник",
+    "providedMeanings": [
+      "Лопаточно-ключичный треугольник"
+    ]
+  },
+  {
+    "latin": "trigonum omotrapezoideum",
+    "ru": "Лопаточно-трапециевидный треугольник",
+    "providedMeanings": [
+      "Лопаточно-трапециевидный треугольник"
+    ]
+  },
+  {
+    "latin": "fossa supraclavicularis major",
+    "ru": "Большая надключичная ямка",
+    "providedMeanings": [
+      "Большая надключичная ямка"
+    ]
+  },
+  {
+    "latin": "fossa supraclavicularis minor",
+    "ru": "Малая надключичная ямка",
+    "providedMeanings": [
+      "Малая надключичная ямка"
+    ]
+  },
+  {
+    "latin": "regio thoracica anterior",
+    "ru": "Передняя грудная область",
+    "providedMeanings": [
+      "Передняя грудная область"
+    ]
+  },
+  {
+    "latin": "regio sternalis",
+    "ru": "Грудинная область",
+    "providedMeanings": [
+      "Грудинная область"
+    ]
+  },
+  {
+    "latin": "regio pectoralis",
+    "ru": "Грудная область",
+    "providedMeanings": [
+      "Грудная область"
+    ]
+  },
+  {
+    "latin": "regio infraclavicularis",
+    "ru": "Подключичная область",
+    "providedMeanings": [
+      "Подключичная область"
+    ]
+  },
+  {
+    "latin": "regio mammaria",
+    "ru": "Молочная область",
+    "providedMeanings": [
+      "Молочная область"
+    ]
+  },
+  {
+    "latin": "regio axillaris",
+    "ru": "Подмышечная область",
+    "providedMeanings": [
+      "Подмышечная область"
+    ]
+  },
+  {
+    "latin": "regio thoracica lateralis",
+    "ru": "Боковая грудная область",
+    "providedMeanings": [
+      "Боковая грудная область"
+    ]
+  },
+  {
+    "latin": "regio scapularis",
+    "ru": "Лопаточная область",
+    "providedMeanings": [
+      "Лопаточная область"
+    ]
+  },
+  {
+    "latin": "regio vertebralis",
+    "ru": "Позвоночная область",
+    "providedMeanings": [
+      "Позвоночная область"
+    ]
+  },
+  {
+    "latin": "regio infrascapularis",
+    "ru": "Подлопаточная область",
+    "providedMeanings": [
+      "Подлопаточная область"
+    ]
+  },
+  {
+    "latin": "regio abdominalis anterior",
+    "ru": "Передняя брюшная область",
+    "providedMeanings": [
+      "Передняя брюшная область"
+    ]
+  },
+  {
+    "latin": "regio epigastrica",
+    "ru": "Надчревная область",
+    "providedMeanings": [
+      "Надчревная область"
+    ]
+  },
+  {
+    "latin": "regio umbilicalis",
+    "ru": "Пупочная область",
+    "providedMeanings": [
+      "Пупочная область"
+    ]
+  },
+  {
+    "latin": "regio hypogastrica",
+    "ru": "Подчревная область",
+    "providedMeanings": [
+      "Подчревная область"
+    ]
+  },
+  {
+    "latin": "regio hypochondriaca dextra",
+    "ru": "Правая подрёберная область",
+    "providedMeanings": [
+      "Правая подрёберная область"
+    ]
+  },
+  {
+    "latin": "regio hypochondriaca sinistra",
+    "ru": "Левая подрёберная область",
+    "providedMeanings": [
+      "Левая подрёберная область"
+    ]
+  },
+  {
+    "latin": "regio lateralis abdominalis dextra",
+    "ru": "Правая боковая область живота",
+    "providedMeanings": [
+      "Правая боковая область живота"
+    ]
+  },
+  {
+    "latin": "regio lateralis abdominalis sinistra",
+    "ru": "Левая боковая область живота",
+    "providedMeanings": [
+      "Левая боковая область живота"
+    ]
+  },
+  {
+    "latin": "regio inguinalis dextra",
+    "ru": "Правая паховая область",
+    "providedMeanings": [
+      "Правая паховая область"
+    ]
+  },
+  {
+    "latin": "regio inguinalis sinistra",
+    "ru": "Левая паховая область",
+    "providedMeanings": [
+      "Левая паховая область"
+    ]
+  },
+  {
+    "latin": "regio pubica",
+    "ru": "Лобковая область",
+    "providedMeanings": [
+      "Лобковая область"
+    ]
+  },
+  {
+    "latin": "regio lumbalis",
+    "ru": "Поясничная область",
+    "providedMeanings": [
+      "Поясничная область"
+    ]
+  },
+  {
+    "latin": "regio sacralis",
+    "ru": "Крестцовая область",
+    "providedMeanings": [
+      "Крестцовая область"
+    ]
+  },
+  {
+    "latin": "regio glutealis",
+    "ru": "Ягодичная область",
+    "providedMeanings": [
+      "Ягодичная область"
+    ]
+  },
+  {
+    "latin": "regio perinealis",
+    "ru": "Промежностная область",
+    "providedMeanings": [
+      "Промежностная область"
+    ]
+  },
+  {
+    "latin": "regio perianalis",
+    "ru": "Перианальная область",
+    "providedMeanings": [
+      "Перианальная область"
+    ]
+  },
+  {
+    "latin": "regio pelvica",
+    "ru": "Тазовая область",
+    "providedMeanings": [
+      "Тазовая область"
+    ]
+  },
+  {
+    "latin": "regio deltoidea",
+    "ru": "Дельтовидная область",
+    "providedMeanings": [
+      "Дельтовидная область"
+    ]
+  },
+  {
+    "latin": "regio brachii anterior",
+    "ru": "Передняя область плеча",
+    "providedMeanings": [
+      "Передняя область плеча"
+    ]
+  },
+  {
+    "latin": "regio brachii posterior",
+    "ru": "Задняя область плеча",
+    "providedMeanings": [
+      "Задняя область плеча"
+    ]
+  },
+  {
+    "latin": "regio cubitalis anterior",
+    "ru": "Передняя локтевая область",
+    "providedMeanings": [
+      "Передняя локтевая область"
+    ]
+  },
+  {
+    "latin": "regio cubitalis posterior",
+    "ru": "Задняя локтевая область",
+    "providedMeanings": [
+      "Задняя локтевая область"
+    ]
+  },
+  {
+    "latin": "regio antebrachii anterior",
+    "ru": "Передняя область предплечья",
+    "providedMeanings": [
+      "Передняя область предплечья"
+    ]
+  },
+  {
+    "latin": "regio antebrachii posterior",
+    "ru": "Задняя область предплечья",
+    "providedMeanings": [
+      "Задняя область предплечья"
+    ]
+  },
+  {
+    "latin": "regio carpi anterior",
+    "ru": "Передняя область запястья",
+    "providedMeanings": [
+      "Передняя область запястья"
+    ]
+  },
+  {
+    "latin": "regio carpi posterior",
+    "ru": "Задняя область запястья",
+    "providedMeanings": [
+      "Задняя область запястья"
+    ]
+  },
+  {
+    "latin": "regio palmaris manus",
+    "ru": "Ладонная область кисти",
+    "providedMeanings": [
+      "Ладонная область кисти"
+    ]
+  },
+  {
+    "latin": "regio dorsalis manus",
+    "ru": "Тыльная область кисти",
+    "providedMeanings": [
+      "Тыльная область кисти"
+    ]
+  },
+  {
+    "latin": "regio thenaris",
+    "ru": "Область возвышения большого пальца кисти",
+    "providedMeanings": [
+      "Область возвышения большого пальца кисти"
+    ]
+  },
+  {
+    "latin": "regio hypothenaris",
+    "ru": "Область возвышения мизинца",
+    "providedMeanings": [
+      "Область возвышения мизинца"
+    ]
+  },
+  {
+    "latin": "regio femoris anterior",
+    "ru": "Передняя область бедра",
+    "providedMeanings": [
+      "Передняя область бедра"
+    ]
+  },
+  {
+    "latin": "regio femoris posterior",
+    "ru": "Задняя область бедра",
+    "providedMeanings": [
+      "Задняя область бедра"
+    ]
+  },
+  {
+    "latin": "regio femoris medialis",
+    "ru": "Медиальная область бедра",
+    "providedMeanings": [
+      "Медиальная область бедра"
+    ]
+  },
+  {
+    "latin": "trigonum femorale",
+    "ru": "Бедренный треугольник",
+    "providedMeanings": [
+      "Бедренный треугольник"
+    ]
+  },
+  {
+    "latin": "canalis adductorius",
+    "ru": "Приводящий канал",
+    "providedMeanings": [
+      "Приводящий канал"
+    ]
+  },
+  {
+    "latin": "fossa poplitea",
+    "ru": "Подколенная ямка",
+    "providedMeanings": [
+      "Подколенная ямка"
+    ]
+  },
+  {
+    "latin": "regio genus anterior",
+    "ru": "Передняя область колена",
+    "providedMeanings": [
+      "Передняя область колена"
+    ]
+  },
+  {
+    "latin": "regio genus posterior",
+    "ru": "Задняя область колена",
+    "providedMeanings": [
+      "Задняя область колена"
+    ]
+  },
+  {
+    "latin": "regio cruris anterior",
+    "ru": "Передняя область голени",
+    "providedMeanings": [
+      "Передняя область голени"
+    ]
+  },
+  {
+    "latin": "regio cruris posterior",
+    "ru": "Задняя область голени",
+    "providedMeanings": [
+      "Задняя область голени"
+    ]
+  },
+  {
+    "latin": "regio cruris lateralis",
+    "ru": "Латеральная область голени",
+    "providedMeanings": [
+      "Латеральная область голени"
+    ]
+  },
+  {
+    "latin": "regio malleolaris medialis",
+    "ru": "Медиальная лодыжковая область",
+    "providedMeanings": [
+      "Медиальная лодыжковая область"
+    ]
+  },
+  {
+    "latin": "regio malleolaris lateralis",
+    "ru": "Латеральная лодыжковая область",
+    "providedMeanings": [
+      "Латеральная лодыжковая область"
+    ]
+  },
+  {
+    "latin": "regio dorsalis pedis",
+    "ru": "Тыльная область стопы",
+    "providedMeanings": [
+      "Тыльная область стопы"
+    ]
+  },
+  {
+    "latin": "regio plantaris pedis",
+    "ru": "Подошвенная область стопы",
+    "providedMeanings": [
+      "Подошвенная область стопы"
+    ]
+  },
+  {
+    "latin": "regio calcanea",
+    "ru": "Пяточная область",
+    "providedMeanings": [
+      "Пяточная область"
+    ]
+  },
+  {
+    "latin": "regio talocruralis",
+    "ru": "Голеностопная область",
+    "providedMeanings": [
+      "Голеностопная область"
+    ]
+  },
+  {
+    "latin": "fossa cubitalis",
+    "ru": "Локтевая ямка",
+    "providedMeanings": [
+      "Локтевая ямка"
+    ]
+  },
+  {
+    "latin": "fossa axillaris",
+    "ru": "Подмышечная ямка",
+    "providedMeanings": [
+      "Подмышечная ямка"
+    ]
+  },
+  {
+    "latin": "fossa retromandibularis",
+    "ru": "Позадинижнечелюстная ямка",
+    "providedMeanings": [
+      "Позадинижнечелюстная ямка"
+    ]
+  },
+  {
+    "latin": "fossa infratemporalis",
+    "ru": "Подвисочная ямка",
+    "providedMeanings": [
+      "Подвисочная ямка"
+    ]
+  },
+  {
+    "latin": "fossa pterygopalatina",
+    "ru": "Крылонёбная ямка",
+    "providedMeanings": [
+      "Крылонёбная ямка"
+    ]
+  },
+  {
+    "latin": "fossa temporalis",
+    "ru": "Височная ямка",
+    "providedMeanings": [
+      "Височная ямка"
+    ]
+  },
+  {
+    "latin": "fossa pterygomandibularis",
+    "ru": "Крыловидно-нижнечелюстное пространство",
+    "providedMeanings": [
+      "Крыловидно-нижнечелюстное пространство"
+    ]
+  },
+  {
+    "latin": "spatium retropharyngeum",
+    "ru": "Заглоточное пространство",
+    "providedMeanings": [
+      "Заглоточное пространство"
+    ]
+  },
+  {
+    "latin": "spatium parapharyngeum",
+    "ru": "Окологлоточное пространство",
+    "providedMeanings": [
+      "Окологлоточное пространство"
+    ]
+  },
+  {
+    "latin": "spatium pretracheale",
+    "ru": "Предтрахеальное пространство",
+    "providedMeanings": [
+      "Предтрахеальное пространство"
+    ]
+  },
+  {
+    "latin": "spatium retromandibulare",
+    "ru": "Позадинижнечелюстное пространство",
+    "providedMeanings": [
+      "Позадинижнечелюстное пространство"
+    ]
+  },
+  {
+    "latin": "fascia cervicalis superficialis",
+    "ru": "Поверхностная фасция шеи",
+    "providedMeanings": [
+      "Поверхностная фасция шеи"
+    ]
+  },
+  {
+    "latin": "fascia cervicalis profunda",
+    "ru": "Глубокая фасция шеи",
+    "providedMeanings": [
+      "Глубокая фасция шеи"
+    ]
+  },
+  {
+    "latin": "vagina carotica",
+    "ru": "Сонное влагалище",
+    "providedMeanings": [
+      "Сонное влагалище"
+    ]
+  },
+  {
+    "latin": "mediastinum",
+    "ru": "Средостение",
+    "providedMeanings": [
+      "Средостение"
+    ]
+  },
+  {
+    "latin": "anatomia radiologica",
+    "ru": "Рентгенологическая анатомия",
+    "providedMeanings": [
+      "Рентгенологическая анатомия"
+    ]
+  },
+  {
+    "latin": "radiographia",
+    "ru": "Рентгенография",
+    "providedMeanings": [
+      "Рентгенография"
+    ]
+  },
+  {
+    "latin": "radiogramma",
+    "ru": "Рентгенограмма",
+    "providedMeanings": [
+      "Рентгенограмма"
+    ]
+  },
+  {
+    "latin": "tomographia computatoria",
+    "ru": "Компьютерная томография",
+    "providedMeanings": [
+      "Компьютерная томография"
+    ]
+  },
+  {
+    "latin": "imaginatio resonantiae magneticae",
+    "ru": "Магнитно-резонансная томография",
+    "providedMeanings": [
+      "Магнитно-резонансная томография"
+    ]
+  },
+  {
+    "latin": "ultrasonographia",
+    "ru": "Ультразвуковое исследование",
+    "providedMeanings": [
+      "Ультразвуковое исследование"
+    ]
+  },
+  {
+    "latin": "scintigraphia",
+    "ru": "Сцинтиграфия",
+    "providedMeanings": [
+      "Сцинтиграфия"
+    ]
+  },
+  {
+    "latin": "angiographia",
+    "ru": "Ангиография",
+    "providedMeanings": [
+      "Ангиография"
+    ]
+  },
+  {
+    "latin": "fluoroscopia",
+    "ru": "Рентгеноскопия",
+    "providedMeanings": [
+      "Рентгеноскопия"
+    ]
+  },
+  {
+    "latin": "densitas radiologica",
+    "ru": "Рентгенологическая плотность",
+    "providedMeanings": [
+      "Рентгенологическая плотность"
+    ]
+  },
+  {
+    "latin": "contrarium radiologicum",
+    "ru": "Рентгеноконтрастное вещество",
+    "providedMeanings": [
+      "Рентгеноконтрастное вещество"
+    ]
+  },
+  {
+    "latin": "sectio anatomica",
+    "ru": "Анатомический срез",
+    "providedMeanings": [
+      "Анатомический срез"
+    ]
+  },
+  {
+    "latin": "sectio sagittalis",
+    "ru": "Сагиттальный срез",
+    "providedMeanings": [
+      "Сагиттальный срез"
+    ]
+  },
+  {
+    "latin": "sectio mediana",
+    "ru": "Срединный срез",
+    "providedMeanings": [
+      "Срединный срез"
+    ]
+  },
+  {
+    "latin": "sectio parasagittalis",
+    "ru": "Парасагиттальный срез",
+    "providedMeanings": [
+      "Парасагиттальный срез"
+    ]
+  },
+  {
+    "latin": "sectio frontalis",
+    "ru": "Фронтальный срез",
+    "providedMeanings": [
+      "Фронтальный срез"
+    ]
+  },
+  {
+    "latin": "sectio coronalis",
+    "ru": "Корональный срез",
+    "providedMeanings": [
+      "Корональный срез"
+    ]
+  },
+  {
+    "latin": "sectio transversalis",
+    "ru": "Поперечный срез",
+    "providedMeanings": [
+      "Поперечный срез"
+    ]
+  },
+  {
+    "latin": "sectio axialis",
+    "ru": "Аксиальный срез",
+    "providedMeanings": [
+      "Аксиальный срез"
+    ]
+  },
+  {
+    "latin": "sectio obliqua",
+    "ru": "Косой срез",
+    "providedMeanings": [
+      "Косой срез"
+    ]
+  },
+  {
+    "latin": "planum sagittale",
+    "ru": "Сагиттальная плоскость",
+    "providedMeanings": [
+      "Сагиттальная плоскость"
+    ]
+  },
+  {
+    "latin": "planum medianum",
+    "ru": "Срединная плоскость",
+    "providedMeanings": [
+      "Срединная плоскость"
+    ]
+  },
+  {
+    "latin": "planum frontale",
+    "ru": "Фронтальная плоскость",
+    "providedMeanings": [
+      "Фронтальная плоскость"
+    ]
+  },
+  {
+    "latin": "planum transversum",
+    "ru": "Поперечная плоскость",
+    "providedMeanings": [
+      "Поперечная плоскость"
+    ]
+  },
+  {
+    "latin": "planum obliquum",
+    "ru": "Косая плоскость",
+    "providedMeanings": [
+      "Косая плоскость"
+    ]
+  },
+  {
+    "latin": "regio anatomica",
+    "ru": "Анатомическая область",
+    "providedMeanings": [
+      "Анатомическая область"
+    ]
+  },
+  {
+    "latin": "situs anatomicus",
+    "ru": "Анатомическое положение; Анатомическое расположение",
+    "providedMeanings": [
+      "Анатомическое положение",
+      "Анатомическое расположение"
+    ]
+  },
+  {
+    "latin": "positio anatomica",
+    "ru": "Анатомическое положение тела; Анатомическое положение",
+    "providedMeanings": [
+      "Анатомическое положение тела",
+      "Анатомическое положение"
+    ]
+  },
+  {
+    "latin": "decubitus supinus",
+    "ru": "Положение лёжа на спине",
+    "providedMeanings": [
+      "Положение лёжа на спине"
+    ]
+  },
+  {
+    "latin": "decubitus pronus",
+    "ru": "Положение лёжа на животе",
+    "providedMeanings": [
+      "Положение лёжа на животе"
+    ]
+  },
+  {
+    "latin": "decubitus lateralis",
+    "ru": "Положение лёжа на боку",
+    "providedMeanings": [
+      "Положение лёжа на боку"
+    ]
+  },
+  {
+    "latin": "positio erecta",
+    "ru": "Вертикальное положение",
+    "providedMeanings": [
+      "Вертикальное положение"
+    ]
+  },
+  {
+    "latin": "positio sedens",
+    "ru": "Положение сидя",
+    "providedMeanings": [
+      "Положение сидя"
+    ]
+  },
+  {
+    "latin": "situs dexter",
+    "ru": "Правостороннее расположение",
+    "providedMeanings": [
+      "Правостороннее расположение"
+    ]
+  },
+  {
+    "latin": "situs sinister",
+    "ru": "Левостороннее расположение",
+    "providedMeanings": [
+      "Левостороннее расположение"
+    ]
+  },
+  {
+    "latin": "situs inversus",
+    "ru": "Обратное расположение внутренних органов",
+    "providedMeanings": [
+      "Обратное расположение внутренних органов"
+    ]
+  },
+  {
+    "latin": "dextrocardia",
+    "ru": "Декстрокардия",
+    "providedMeanings": [
+      "Декстрокардия"
+    ]
+  },
+  {
+    "latin": "levocardia",
+    "ru": "Левокардия",
+    "providedMeanings": [
+      "Левокардия"
+    ]
+  },
+  {
+    "latin": "silhouette cardiaca",
+    "ru": "Сердечная тень",
+    "providedMeanings": [
+      "Сердечная тень"
+    ]
+  },
+  {
+    "latin": "arcus aortae",
+    "ru": "Дуга аорты",
+    "providedMeanings": [
+      "Дуга аорты"
+    ]
+  },
+  {
+    "latin": "aorta thoracica",
+    "ru": "Грудная аорта",
+    "providedMeanings": [
+      "Грудная аорта"
+    ]
+  },
+  {
+    "latin": "aorta abdominalis",
+    "ru": "Брюшная аорта",
+    "providedMeanings": [
+      "Брюшная аорта"
+    ]
+  },
+  {
+    "latin": "trachea",
+    "ru": "Трахея",
+    "providedMeanings": [
+      "Трахея"
+    ]
+  },
+  {
+    "latin": "bifurcatio tracheae",
+    "ru": "Бифуркация трахеи",
+    "providedMeanings": [
+      "Бифуркация трахеи"
+    ]
+  },
+  {
+    "latin": "bronchus principalis dexter",
+    "ru": "Правый главный бронх",
+    "providedMeanings": [
+      "Правый главный бронх"
+    ]
+  },
+  {
+    "latin": "bronchus principalis sinister",
+    "ru": "Левый главный бронх",
+    "providedMeanings": [
+      "Левый главный бронх"
+    ]
+  },
+  {
+    "latin": "hilum pulmonis",
+    "ru": "Ворота лёгкого",
+    "providedMeanings": [
+      "Ворота лёгкого"
+    ]
+  },
+  {
+    "latin": "radix pulmonis",
+    "ru": "Корень лёгкого",
+    "providedMeanings": [
+      "Корень лёгкого"
+    ]
+  },
+  {
+    "latin": "apex pulmonis",
+    "ru": "Верхушка лёгкого",
+    "providedMeanings": [
+      "Верхушка лёгкого"
+    ]
+  },
+  {
+    "latin": "basis pulmonis",
+    "ru": "Основание лёгкого",
+    "providedMeanings": [
+      "Основание лёгкого"
+    ]
+  },
+  {
+    "latin": "lobus superior pulmonis dextri",
+    "ru": "Верхняя доля правого лёгкого",
+    "providedMeanings": [
+      "Верхняя доля правого лёгкого"
+    ]
+  },
+  {
+    "latin": "lobus medius pulmonis dextri",
+    "ru": "Средняя доля правого лёгкого",
+    "providedMeanings": [
+      "Средняя доля правого лёгкого"
+    ]
+  },
+  {
+    "latin": "lobus inferior pulmonis dextri",
+    "ru": "Нижняя доля правого лёгкого",
+    "providedMeanings": [
+      "Нижняя доля правого лёгкого"
+    ]
+  },
+  {
+    "latin": "lobus superior pulmonis sinistri",
+    "ru": "Верхняя доля левого лёгкого",
+    "providedMeanings": [
+      "Верхняя доля левого лёгкого"
+    ]
+  },
+  {
+    "latin": "lobus inferior pulmonis sinistri",
+    "ru": "Нижняя доля левого лёгкого",
+    "providedMeanings": [
+      "Нижняя доля левого лёгкого"
+    ]
+  },
+  {
+    "latin": "sinus costodiaphragmaticus",
+    "ru": "Рёберно-диафрагмальный синус",
+    "providedMeanings": [
+      "Рёберно-диафрагмальный синус"
+    ]
+  },
+  {
+    "latin": "sinus costomediastinalis",
+    "ru": "Рёберно-средостенный синус",
+    "providedMeanings": [
+      "Рёберно-средостенный синус"
+    ]
+  },
+  {
+    "latin": "cupula pleurae",
+    "ru": "Купол плевры",
+    "providedMeanings": [
+      "Купол плевры"
+    ]
+  },
+  {
+    "latin": "hemidiaphragma dextrum",
+    "ru": "Правая половина диафрагмы",
+    "providedMeanings": [
+      "Правая половина диафрагмы"
+    ]
+  },
+  {
+    "latin": "hemidiaphragma sinistrum",
+    "ru": "Левая половина диафрагмы",
+    "providedMeanings": [
+      "Левая половина диафрагмы"
+    ]
+  },
+  {
+    "latin": "contour hepatis",
+    "ru": "Контур печени",
+    "providedMeanings": [
+      "Контур печени"
+    ]
+  },
+  {
+    "latin": "lobus hepatis dexter",
+    "ru": "Правая доля печени",
+    "providedMeanings": [
+      "Правая доля печени"
+    ]
+  },
+  {
+    "latin": "lobus hepatis sinister",
+    "ru": "Левая доля печени",
+    "providedMeanings": [
+      "Левая доля печени"
+    ]
+  },
+  {
+    "latin": "vesica biliaris",
+    "ru": "Желчный пузырь",
+    "providedMeanings": [
+      "Желчный пузырь"
+    ]
+  },
+  {
+    "latin": "ductus choledochus",
+    "ru": "Общий желчный проток",
+    "providedMeanings": [
+      "Общий желчный проток"
+    ]
+  },
+  {
+    "latin": "gaster",
+    "ru": "Желудок",
+    "providedMeanings": [
+      "Желудок"
+    ]
+  },
+  {
+    "latin": "fundus gastricus",
+    "ru": "Дно желудка",
+    "providedMeanings": [
+      "Дно желудка"
+    ]
+  },
+  {
+    "latin": "corpus gastricum",
+    "ru": "Тело желудка",
+    "providedMeanings": [
+      "Тело желудка"
+    ]
+  },
+  {
+    "latin": "antrum pyloricum",
+    "ru": "Привратниковая пещера",
+    "providedMeanings": [
+      "Привратниковая пещера"
+    ]
+  },
+  {
+    "latin": "pylorus",
+    "ru": "Привратник",
+    "providedMeanings": [
+      "Привратник"
+    ]
+  },
+  {
+    "latin": "duodenum",
+    "ru": "Двенадцатиперстная кишка",
+    "providedMeanings": [
+      "Двенадцатиперстная кишка"
+    ]
+  },
+  {
+    "latin": "jejunum",
+    "ru": "Тощая кишка",
+    "providedMeanings": [
+      "Тощая кишка"
+    ]
+  },
+  {
+    "latin": "ileum",
+    "ru": "Подвздошная кишка",
+    "providedMeanings": [
+      "Подвздошная кишка"
+    ]
+  },
+  {
+    "latin": "caecum",
+    "ru": "Слепая кишка",
+    "providedMeanings": [
+      "Слепая кишка"
+    ]
+  },
+  {
+    "latin": "colon ascendens",
+    "ru": "Восходящая ободочная кишка",
+    "providedMeanings": [
+      "Восходящая ободочная кишка"
+    ]
+  },
+  {
+    "latin": "colon transversum",
+    "ru": "Поперечная ободочная кишка",
+    "providedMeanings": [
+      "Поперечная ободочная кишка"
+    ]
+  },
+  {
+    "latin": "colon descendens",
+    "ru": "Нисходящая ободочная кишка",
+    "providedMeanings": [
+      "Нисходящая ободочная кишка"
+    ]
+  },
+  {
+    "latin": "colon sigmoideum",
+    "ru": "Сигмовидная ободочная кишка",
+    "providedMeanings": [
+      "Сигмовидная ободочная кишка"
+    ]
+  },
+  {
+    "latin": "rectum",
+    "ru": "Прямая кишка",
+    "providedMeanings": [
+      "Прямая кишка"
+    ]
+  },
+  {
+    "latin": "vesica urinaria",
+    "ru": "Мочевой пузырь",
+    "providedMeanings": [
+      "Мочевой пузырь"
+    ]
+  },
+  {
+    "latin": "ren dexter",
+    "ru": "Правая почка",
+    "providedMeanings": [
+      "Правая почка"
+    ]
+  },
+  {
+    "latin": "ren sinister",
+    "ru": "Левая почка",
+    "providedMeanings": [
+      "Левая почка"
+    ]
+  },
+  {
+    "latin": "cortex renis",
+    "ru": "Корковое вещество почки",
+    "providedMeanings": [
+      "Корковое вещество почки"
+    ]
+  },
+  {
+    "latin": "medulla renis",
+    "ru": "Мозговое вещество почки",
+    "providedMeanings": [
+      "Мозговое вещество почки"
+    ]
+  },
+  {
+    "latin": "pelvis renalis",
+    "ru": "Почечная лоханка",
+    "providedMeanings": [
+      "Почечная лоханка"
+    ]
+  },
+  {
+    "latin": "ureter",
+    "ru": "Мочеточник",
+    "providedMeanings": [
+      "Мочеточник"
+    ]
+  },
+  {
+    "latin": "urethra",
+    "ru": "Мочеиспускательный канал",
+    "providedMeanings": [
+      "Мочеиспускательный канал"
+    ]
+  },
+  {
+    "latin": "corpus vertebrae",
+    "ru": "Тело позвонка",
+    "providedMeanings": [
+      "Тело позвонка"
+    ]
+  },
+  {
+    "latin": "discus intervertebralis",
+    "ru": "Межпозвоночный диск",
+    "providedMeanings": [
+      "Межпозвоночный диск"
+    ]
+  },
+  {
+    "latin": "canalis vertebralis",
+    "ru": "Позвоночный канал",
+    "providedMeanings": [
+      "Позвоночный канал"
+    ]
+  },
+  {
+    "latin": "medulla spinalis in situ",
+    "ru": "Спинной мозг в естественном положении",
+    "providedMeanings": [
+      "Спинной мозг в естественном положении"
+    ]
+  },
+  {
+    "latin": "cerebellum in situ",
+    "ru": "Мозжечок в естественном положении",
+    "providedMeanings": [
+      "Мозжечок в естественном положении"
+    ]
+  },
+  {
+    "latin": "ventriculi cerebri",
+    "ru": "Желудочки головного мозга",
+    "providedMeanings": [
+      "Желудочки головного мозга"
+    ]
+  },
+  {
+    "latin": "sinus durae matris",
+    "ru": "Синусы твёрдой мозговой оболочки",
+    "providedMeanings": [
+      "Синусы твёрдой мозговой оболочки"
+    ]
+  },
+  {
+    "latin": "orbita ossea",
+    "ru": "Костная глазница",
+    "providedMeanings": [
+      "Костная глазница"
+    ]
+  },
+  {
+    "latin": "sinus maxillaris",
+    "ru": "Верхнечелюстная пазуха",
+    "providedMeanings": [
+      "Верхнечелюстная пазуха"
+    ]
+  },
+  {
+    "latin": "sinus frontalis",
+    "ru": "Лобная пазуха",
+    "providedMeanings": [
+      "Лобная пазуха"
+    ]
+  },
+  {
+    "latin": "cellulae ethmoidales",
+    "ru": "Решётчатые ячейки",
+    "providedMeanings": [
+      "Решётчатые ячейки"
+    ]
+  },
+  {
+    "latin": "sinus sphenoidalis",
+    "ru": "Клиновидная пазуха",
+    "providedMeanings": [
+      "Клиновидная пазуха"
+    ]
+  },
+  {
+    "latin": "cavitas nasi",
+    "ru": "Полость носа",
+    "providedMeanings": [
+      "Полость носа"
+    ]
+  },
+  {
+    "latin": "anatomia",
+    "ru": "Анатомия",
+    "providedMeanings": [
+      "Анатомия"
+    ]
+  },
+  {
+    "latin": "anatomia humana",
+    "ru": "Анатомия человека",
+    "providedMeanings": [
+      "Анатомия человека"
+    ]
+  },
+  {
+    "latin": "anatomia descriptiva",
+    "ru": "Описательная анатомия",
+    "providedMeanings": [
+      "Описательная анатомия"
+    ]
+  },
+  {
+    "latin": "anatomia topographica",
+    "ru": "Топографическая анатомия",
+    "providedMeanings": [
+      "Топографическая анатомия"
+    ]
+  },
+  {
+    "latin": "anatomia comparativa",
+    "ru": "Сравнительная анатомия",
+    "providedMeanings": [
+      "Сравнительная анатомия"
+    ]
+  },
+  {
+    "latin": "anatomia systematica",
+    "ru": "Систематическая анатомия",
+    "providedMeanings": [
+      "Систематическая анатомия"
+    ]
+  },
+  {
+    "latin": "anatomia clinica",
+    "ru": "Клиническая анатомия",
+    "providedMeanings": [
+      "Клиническая анатомия"
+    ]
+  },
+  {
+    "latin": "anatomia chirurgica",
+    "ru": "Хирургическая анатомия",
+    "providedMeanings": [
+      "Хирургическая анатомия"
+    ]
+  },
+  {
+    "latin": "anatomia microscopica",
+    "ru": "Микроскопическая анатомия",
+    "providedMeanings": [
+      "Микроскопическая анатомия"
+    ]
+  },
+  {
+    "latin": "anatomia macroscopica",
+    "ru": "Макроскопическая анатомия",
+    "providedMeanings": [
+      "Макроскопическая анатомия"
+    ]
+  },
+  {
+    "latin": "organum",
+    "ru": "Орган",
+    "providedMeanings": [
+      "Орган"
+    ]
+  },
+  {
+    "latin": "apparatus",
+    "ru": "Аппарат органов",
+    "providedMeanings": [
+      "Аппарат органов"
+    ]
+  },
+  {
+    "latin": "systema",
+    "ru": "Система",
+    "providedMeanings": [
+      "Система"
+    ]
+  },
+  {
+    "latin": "textus",
+    "ru": "Ткань",
+    "providedMeanings": [
+      "Ткань"
+    ]
+  },
+  {
+    "latin": "cellula",
+    "ru": "Клетка",
+    "providedMeanings": [
+      "Клетка"
+    ]
+  },
+  {
+    "latin": "membrana",
+    "ru": "Оболочка",
+    "providedMeanings": [
+      "Оболочка"
+    ]
+  },
+  {
+    "latin": "tunica",
+    "ru": "Оболочка, слой",
+    "providedMeanings": [
+      "Оболочка, слой"
+    ]
+  },
+  {
+    "latin": "capsula",
+    "ru": "Капсула",
+    "providedMeanings": [
+      "Капсула"
+    ]
+  },
+  {
+    "latin": "fascia",
+    "ru": "Фасция",
+    "providedMeanings": [
+      "Фасция"
+    ]
+  },
+  {
+    "latin": "ligamentum",
+    "ru": "Связка",
+    "providedMeanings": [
+      "Связка"
+    ]
+  },
+  {
+    "latin": "tendo",
+    "ru": "Сухожилие",
+    "providedMeanings": [
+      "Сухожилие"
+    ]
+  },
+  {
+    "latin": "aponeurosis",
+    "ru": "Апоневроз",
+    "providedMeanings": [
+      "Апоневроз"
+    ]
+  },
+  {
+    "latin": "cartilago",
+    "ru": "Хрящ",
+    "providedMeanings": [
+      "Хрящ"
+    ]
+  },
+  {
+    "latin": "os",
+    "ru": "Кость",
+    "providedMeanings": [
+      "Кость"
+    ]
+  },
+  {
+    "latin": "musculus",
+    "ru": "Мышца",
+    "providedMeanings": [
+      "Мышца"
+    ]
+  },
+  {
+    "latin": "articulatio",
+    "ru": "Сустав",
+    "providedMeanings": [
+      "Сустав"
+    ]
+  },
+  {
+    "latin": "cavitas",
+    "ru": "Полость",
+    "providedMeanings": [
+      "Полость"
+    ]
+  },
+  {
+    "latin": "canalis",
+    "ru": "Канал",
+    "providedMeanings": [
+      "Канал"
+    ]
+  },
+  {
+    "latin": "foramen",
+    "ru": "Отверстие",
+    "providedMeanings": [
+      "Отверстие"
+    ]
+  },
+  {
+    "latin": "fissura",
+    "ru": "Щель",
+    "providedMeanings": [
+      "Щель"
+    ]
+  },
+  {
+    "latin": "sulcus",
+    "ru": "Борозда",
+    "providedMeanings": [
+      "Борозда"
+    ]
+  },
+  {
+    "latin": "fossa",
+    "ru": "Ямка",
+    "providedMeanings": [
+      "Ямка"
+    ]
+  },
+  {
+    "latin": "incisura",
+    "ru": "Вырезка",
+    "providedMeanings": [
+      "Вырезка"
+    ]
+  },
+  {
+    "latin": "sinus",
+    "ru": "Пазуха, синус",
+    "providedMeanings": [
+      "Пазуха, синус"
+    ]
+  },
+  {
+    "latin": "recessus",
+    "ru": "Углубление, карман",
+    "providedMeanings": [
+      "Углубление, карман"
+    ]
+  },
+  {
+    "latin": "diverticulum",
+    "ru": "Дивертикул",
+    "providedMeanings": [
+      "Дивертикул"
+    ]
+  },
+  {
+    "latin": "septum",
+    "ru": "Перегородка",
+    "providedMeanings": [
+      "Перегородка"
+    ]
+  },
+  {
+    "latin": "crista",
+    "ru": "Гребень",
+    "providedMeanings": [
+      "Гребень"
+    ]
+  },
+  {
+    "latin": "spina",
+    "ru": "Ость",
+    "providedMeanings": [
+      "Ость"
+    ]
+  },
+  {
+    "latin": "tuberculum",
+    "ru": "Бугорок",
+    "providedMeanings": [
+      "Бугорок"
+    ]
+  },
+  {
+    "latin": "tuberositas",
+    "ru": "Бугристость",
+    "providedMeanings": [
+      "Бугристость"
+    ]
+  },
+  {
+    "latin": "trochanter",
+    "ru": "Вертел",
+    "providedMeanings": [
+      "Вертел"
+    ]
+  },
+  {
+    "latin": "condylus",
+    "ru": "Мыщелок",
+    "providedMeanings": [
+      "Мыщелок"
+    ]
+  },
+  {
+    "latin": "epicondylus",
+    "ru": "Надмыщелок",
+    "providedMeanings": [
+      "Надмыщелок"
+    ]
+  },
+  {
+    "latin": "capitulum",
+    "ru": "Головочка",
+    "providedMeanings": [
+      "Головочка"
+    ]
+  },
+  {
+    "latin": "caput",
+    "ru": "Голова; Головка; голова",
+    "providedMeanings": [
+      "Головка"
+    ]
+  },
+  {
+    "latin": "collum",
+    "ru": "Шея; Шейка",
+    "providedMeanings": [
+      "Шейка"
+    ]
+  },
+  {
+    "latin": "corpus",
+    "ru": "Тело",
+    "providedMeanings": [
+      "Тело"
+    ]
+  },
+  {
+    "latin": "apex",
+    "ru": "Верхушка",
+    "providedMeanings": [
+      "Верхушка"
+    ]
+  },
+  {
+    "latin": "basis",
+    "ru": "Основание",
+    "providedMeanings": [
+      "Основание"
+    ]
+  },
+  {
+    "latin": "facies",
+    "ru": "Поверхность",
+    "providedMeanings": [
+      "Поверхность"
+    ]
+  },
+  {
+    "latin": "margo",
+    "ru": "Край",
+    "providedMeanings": [
+      "Край"
+    ]
+  },
+  {
+    "latin": "angulus",
+    "ru": "Угол",
+    "providedMeanings": [
+      "Угол"
+    ]
+  },
+  {
+    "latin": "extremitas",
+    "ru": "Конец",
+    "providedMeanings": [
+      "Конец"
+    ]
+  },
+  {
+    "latin": "ramus",
+    "ru": "Ветвь",
+    "providedMeanings": [
+      "Ветвь"
+    ]
+  },
+  {
+    "latin": "radix",
+    "ru": "Корень",
+    "providedMeanings": [
+      "Корень"
+    ]
+  },
+  {
+    "latin": "truncus",
+    "ru": "Ствол",
+    "providedMeanings": [
+      "Ствол"
+    ]
+  },
+  {
+    "latin": "plexus",
+    "ru": "Сплетение",
+    "providedMeanings": [
+      "Сплетение"
+    ]
+  },
+  {
+    "latin": "rete",
+    "ru": "Сеть",
+    "providedMeanings": [
+      "Сеть"
+    ]
+  },
+  {
+    "latin": "arcus",
+    "ru": "Дуга",
+    "providedMeanings": [
+      "Дуга"
+    ]
+  },
+  {
+    "latin": "anulus",
+    "ru": "Кольцо",
+    "providedMeanings": [
+      "Кольцо"
+    ]
+  },
+  {
+    "latin": "lobus",
+    "ru": "Доля",
+    "providedMeanings": [
+      "Доля"
+    ]
+  },
+  {
+    "latin": "lobulus",
+    "ru": "Долька",
+    "providedMeanings": [
+      "Долька"
+    ]
+  },
+  {
+    "latin": "pars",
+    "ru": "Часть",
+    "providedMeanings": [
+      "Часть"
+    ]
+  },
+  {
+    "latin": "portio",
+    "ru": "Порция, часть",
+    "providedMeanings": [
+      "Порция, часть"
+    ]
+  },
+  {
+    "latin": "segmentum",
+    "ru": "Сегмент",
+    "providedMeanings": [
+      "Сегмент"
+    ]
+  },
+  {
+    "latin": "zona",
+    "ru": "Зона",
+    "providedMeanings": [
+      "Зона"
+    ]
+  },
+  {
+    "latin": "stratum",
+    "ru": "Слой",
+    "providedMeanings": [
+      "Слой"
+    ]
+  },
+  {
+    "latin": "lamina",
+    "ru": "Пластинка",
+    "providedMeanings": [
+      "Пластинка"
+    ]
+  },
+  {
+    "latin": "tractus",
+    "ru": "Путь, тракт",
+    "providedMeanings": [
+      "Путь, тракт"
+    ]
+  },
+  {
+    "latin": "fasciculus",
+    "ru": "Пучок",
+    "providedMeanings": [
+      "Пучок"
+    ]
+  },
+  {
+    "latin": "funiculus",
+    "ru": "Канатик",
+    "providedMeanings": [
+      "Канатик"
+    ]
+  },
+  {
+    "latin": "fibra",
+    "ru": "Волокно",
+    "providedMeanings": [
+      "Волокно"
+    ]
+  },
+  {
+    "latin": "filum",
+    "ru": "Нить",
+    "providedMeanings": [
+      "Нить"
+    ]
+  },
+  {
+    "latin": "ductus",
+    "ru": "Проток",
+    "providedMeanings": [
+      "Проток"
+    ]
+  },
+  {
+    "latin": "vas",
+    "ru": "Сосуд",
+    "providedMeanings": [
+      "Сосуд"
+    ]
+  },
+  {
+    "latin": "arteria",
+    "ru": "Артерия",
+    "providedMeanings": [
+      "Артерия"
+    ]
+  },
+  {
+    "latin": "vena",
+    "ru": "Вена",
+    "providedMeanings": [
+      "Вена"
+    ]
+  },
+  {
+    "latin": "capillare",
+    "ru": "Капилляр",
+    "providedMeanings": [
+      "Капилляр"
+    ]
+  },
+  {
+    "latin": "vas lymphaticum",
+    "ru": "Лимфатический сосуд",
+    "providedMeanings": [
+      "Лимфатический сосуд"
+    ]
+  },
+  {
+    "latin": "glandula",
+    "ru": "Железа",
+    "providedMeanings": [
+      "Железа"
+    ]
+  },
+  {
+    "latin": "ductus excretorius",
+    "ru": "Выводной проток",
+    "providedMeanings": [
+      "Выводной проток"
+    ]
+  },
+  {
+    "latin": "parenchyma",
+    "ru": "Паренхима",
+    "providedMeanings": [
+      "Паренхима"
+    ]
+  },
+  {
+    "latin": "stroma",
+    "ru": "Строма",
+    "providedMeanings": [
+      "Строма"
+    ]
+  },
+  {
+    "latin": "lumen",
+    "ru": "Просвет",
+    "providedMeanings": [
+      "Просвет"
+    ]
+  },
+  {
+    "latin": "ostium",
+    "ru": "Устье, отверстие",
+    "providedMeanings": [
+      "Устье, отверстие"
+    ]
+  },
+  {
+    "latin": "orificium",
+    "ru": "Отверстие",
+    "providedMeanings": [
+      "Отверстие"
+    ]
+  },
+  {
+    "latin": "valva",
+    "ru": "Клапан",
+    "providedMeanings": [
+      "Клапан"
+    ]
+  },
+  {
+    "latin": "plica",
+    "ru": "Складка",
+    "providedMeanings": [
+      "Складка"
+    ]
+  },
+  {
+    "latin": "papilla",
+    "ru": "Сосочек",
+    "providedMeanings": [
+      "Сосочек"
+    ]
+  },
+  {
+    "latin": "villi",
+    "ru": "Ворсинки",
+    "providedMeanings": [
+      "Ворсинки"
+    ]
+  },
+  {
+    "latin": "crypta",
+    "ru": "Крипта",
+    "providedMeanings": [
+      "Крипта"
+    ]
+  },
+  {
+    "latin": "folliculus",
+    "ru": "Фолликул",
+    "providedMeanings": [
+      "Фолликул"
+    ]
+  },
+  {
+    "latin": "acinus",
+    "ru": "Ацинус",
+    "providedMeanings": [
+      "Ацинус"
+    ]
+  },
+  {
+    "latin": "alveolus",
+    "ru": "Альвеола",
+    "providedMeanings": [
+      "Альвеола"
+    ]
+  },
+  {
+    "latin": "corpusculum",
+    "ru": "Тельце",
+    "providedMeanings": [
+      "Тельце"
+    ]
+  },
+  {
+    "latin": "nodus",
+    "ru": "Узел",
+    "providedMeanings": [
+      "Узел"
+    ]
+  },
+  {
+    "latin": "ganglion",
+    "ru": "Ганглий, нервный узел",
+    "providedMeanings": [
+      "Ганглий, нервный узел"
+    ]
+  },
+  {
+    "latin": "nucleus",
+    "ru": "Ядро",
+    "providedMeanings": [
+      "Ядро"
+    ]
+  },
+  {
+    "latin": "substantia",
+    "ru": "Вещество",
+    "providedMeanings": [
+      "Вещество"
+    ]
+  },
+  {
+    "latin": "superior",
+    "ru": "Верхний",
+    "providedMeanings": [
+      "Верхний"
+    ]
+  },
+  {
+    "latin": "inferior",
+    "ru": "Нижний",
+    "providedMeanings": [
+      "Нижний"
+    ]
+  },
+  {
+    "latin": "anterior",
+    "ru": "Передний",
+    "providedMeanings": [
+      "Передний"
+    ]
+  },
+  {
+    "latin": "posterior",
+    "ru": "Задний",
+    "providedMeanings": [
+      "Задний"
+    ]
+  },
+  {
+    "latin": "ventralis",
+    "ru": "Брюшной, вентральный",
+    "providedMeanings": [
+      "Брюшной, вентральный"
+    ]
+  },
+  {
+    "latin": "dorsalis",
+    "ru": "Спинной, дорсальный",
+    "providedMeanings": [
+      "Спинной, дорсальный"
+    ]
+  },
+  {
+    "latin": "cranialis",
+    "ru": "Черепной, краниальный",
+    "providedMeanings": [
+      "Черепной, краниальный"
+    ]
+  },
+  {
+    "latin": "caudalis",
+    "ru": "Хвостовой, каудальный",
+    "providedMeanings": [
+      "Хвостовой, каудальный"
+    ]
+  },
+  {
+    "latin": "medialis",
+    "ru": "Медиальный",
+    "providedMeanings": [
+      "Медиальный"
+    ]
+  },
+  {
+    "latin": "lateralis",
+    "ru": "Латеральный",
+    "providedMeanings": [
+      "Латеральный"
+    ]
+  },
+  {
+    "latin": "internus",
+    "ru": "Внутренний",
+    "providedMeanings": [
+      "Внутренний"
+    ]
+  },
+  {
+    "latin": "externus",
+    "ru": "Наружный",
+    "providedMeanings": [
+      "Наружный"
+    ]
+  },
+  {
+    "latin": "profundus",
+    "ru": "Глубокий",
+    "providedMeanings": [
+      "Глубокий"
+    ]
+  },
+  {
+    "latin": "superficialis",
+    "ru": "Поверхностный",
+    "providedMeanings": [
+      "Поверхностный"
+    ]
+  },
+  {
+    "latin": "proximalis",
+    "ru": "Проксимальный",
+    "providedMeanings": [
+      "Проксимальный"
+    ]
+  },
+  {
+    "latin": "distalis",
+    "ru": "Дистальный",
+    "providedMeanings": [
+      "Дистальный"
+    ]
+  },
+  {
+    "latin": "centralis",
+    "ru": "Центральный",
+    "providedMeanings": [
+      "Центральный"
+    ]
+  },
+  {
+    "latin": "periphericus",
+    "ru": "Периферический",
+    "providedMeanings": [
+      "Периферический"
+    ]
+  },
+  {
+    "latin": "dexter",
+    "ru": "Правый",
+    "providedMeanings": [
+      "Правый"
+    ]
+  },
+  {
+    "latin": "sinister",
+    "ru": "Левый",
+    "providedMeanings": [
+      "Левый"
+    ]
+  },
+  {
+    "latin": "bilateralis",
+    "ru": "Двусторонний",
+    "providedMeanings": [
+      "Двусторонний"
+    ]
+  },
+  {
+    "latin": "unilateralis",
+    "ru": "Односторонний",
+    "providedMeanings": [
+      "Односторонний"
+    ]
+  },
+  {
+    "latin": "medianus",
+    "ru": "Срединный",
+    "providedMeanings": [
+      "Срединный"
+    ]
+  },
+  {
+    "latin": "intermedius",
+    "ru": "Промежуточный",
+    "providedMeanings": [
+      "Промежуточный"
+    ]
+  },
+  {
+    "latin": "intermedialis",
+    "ru": "Между медиальным и латеральным",
+    "providedMeanings": [
+      "Между медиальным и латеральным"
+    ]
+  },
+  {
+    "latin": "paramedianus",
+    "ru": "Околосрединный",
+    "providedMeanings": [
+      "Околосрединный"
+    ]
+  },
+  {
+    "latin": "ipsilateralis",
+    "ru": "На той же стороне",
+    "providedMeanings": [
+      "На той же стороне"
+    ]
+  },
+  {
+    "latin": "contralateralis",
+    "ru": "На противоположной стороне",
+    "providedMeanings": [
+      "На противоположной стороне"
+    ]
+  },
+  {
+    "latin": "homolateralis",
+    "ru": "Односторонний, расположенный на той же стороне",
+    "providedMeanings": [
+      "Односторонний, расположенный на той же стороне"
+    ]
+  },
+  {
+    "latin": "transversus",
+    "ru": "Поперечный",
+    "providedMeanings": [
+      "Поперечный"
+    ]
+  },
+  {
+    "latin": "longitudinalis",
+    "ru": "Продольный",
+    "providedMeanings": [
+      "Продольный"
+    ]
+  },
+  {
+    "latin": "sagittalis",
+    "ru": "Сагиттальный",
+    "providedMeanings": [
+      "Сагиттальный"
+    ]
+  },
+  {
+    "latin": "frontalis",
+    "ru": "Фронтальный",
+    "providedMeanings": [
+      "Фронтальный"
+    ]
+  },
+  {
+    "latin": "coronalis",
+    "ru": "Корональный",
+    "providedMeanings": [
+      "Корональный"
+    ]
+  },
+  {
+    "latin": "axialis",
+    "ru": "Аксиальный",
+    "providedMeanings": [
+      "Аксиальный"
+    ]
+  },
+  {
+    "latin": "obliquus",
+    "ru": "Косой",
+    "providedMeanings": [
+      "Косой"
+    ]
+  },
+  {
+    "latin": "horizontalis",
+    "ru": "Горизонтальный",
+    "providedMeanings": [
+      "Горизонтальный"
+    ]
+  },
+  {
+    "latin": "verticalis",
+    "ru": "Вертикальный",
+    "providedMeanings": [
+      "Вертикальный"
+    ]
+  },
+  {
+    "latin": "superolateralis",
+    "ru": "Верхнелатеральный",
+    "providedMeanings": [
+      "Верхнелатеральный"
+    ]
+  },
+  {
+    "latin": "superomedialis",
+    "ru": "Верхнемедиальный",
+    "providedMeanings": [
+      "Верхнемедиальный"
+    ]
+  },
+  {
+    "latin": "inferolateralis",
+    "ru": "Нижнелатеральный",
+    "providedMeanings": [
+      "Нижнелатеральный"
+    ]
+  },
+  {
+    "latin": "inferomedialis",
+    "ru": "Нижнемедиальный",
+    "providedMeanings": [
+      "Нижнемедиальный"
+    ]
+  },
+  {
+    "latin": "anterolateralis",
+    "ru": "Переднелатеральный",
+    "providedMeanings": [
+      "Переднелатеральный"
+    ]
+  },
+  {
+    "latin": "anteromedialis",
+    "ru": "Переднемедиальный",
+    "providedMeanings": [
+      "Переднемедиальный"
+    ]
+  },
+  {
+    "latin": "posterolateralis",
+    "ru": "Заднелатеральный",
+    "providedMeanings": [
+      "Заднелатеральный"
+    ]
+  },
+  {
+    "latin": "posteromedialis",
+    "ru": "Заднемедиальный",
+    "providedMeanings": [
+      "Заднемедиальный"
+    ]
+  },
+  {
+    "latin": "rostralis",
+    "ru": "Ростральный, направленный к носу",
+    "providedMeanings": [
+      "Ростральный, направленный к носу"
+    ]
+  },
+  {
+    "latin": "apicalis",
+    "ru": "Верхушечный",
+    "providedMeanings": [
+      "Верхушечный"
+    ]
+  },
+  {
+    "latin": "basalis",
+    "ru": "Базальный, относящийся к основанию",
+    "providedMeanings": [
+      "Базальный, относящийся к основанию"
+    ]
+  },
+  {
+    "latin": "palmaris",
+    "ru": "Ладонный",
+    "providedMeanings": [
+      "Ладонный"
+    ]
+  },
+  {
+    "latin": "plantaris",
+    "ru": "Подошвенный",
+    "providedMeanings": [
+      "Подошвенный"
+    ]
+  },
+  {
+    "latin": "volaris",
+    "ru": "Ладонный",
+    "providedMeanings": [
+      "Ладонный"
+    ]
+  },
+  {
+    "latin": "dorsum manus",
+    "ru": "Тыл кисти",
+    "providedMeanings": [
+      "Тыл кисти"
+    ]
+  },
+  {
+    "latin": "dorsum pedis",
+    "ru": "Тыл стопы",
+    "providedMeanings": [
+      "Тыл стопы"
+    ]
+  },
+  {
+    "latin": "radialis",
+    "ru": "Лучевой",
+    "providedMeanings": [
+      "Лучевой"
+    ]
+  },
+  {
+    "latin": "ulnaris",
+    "ru": "Локтевой",
+    "providedMeanings": [
+      "Локтевой"
+    ]
+  },
+  {
+    "latin": "tibialis",
+    "ru": "Большеберцовый",
+    "providedMeanings": [
+      "Большеберцовый"
+    ]
+  },
+  {
+    "latin": "fibularis",
+    "ru": "Малоберцовый",
+    "providedMeanings": [
+      "Малоберцовый"
+    ]
+  },
+  {
+    "latin": "peroneus",
+    "ru": "Малоберцовый",
+    "providedMeanings": [
+      "Малоберцовый"
+    ]
+  },
+  {
+    "latin": "anterior cruris",
+    "ru": "Передний отдел голени",
+    "providedMeanings": [
+      "Передний отдел голени"
+    ]
+  },
+  {
+    "latin": "posterior cruris",
+    "ru": "Задний отдел голени",
+    "providedMeanings": [
+      "Задний отдел голени"
+    ]
+  },
+  {
+    "latin": "medialis cruris",
+    "ru": "Медиальный отдел голени",
+    "providedMeanings": [
+      "Медиальный отдел голени"
+    ]
+  },
+  {
+    "latin": "lateralis cruris",
+    "ru": "Латеральный отдел голени",
+    "providedMeanings": [
+      "Латеральный отдел голени"
+    ]
+  },
+  {
+    "latin": "preaxialis",
+    "ru": "Предосевой",
+    "providedMeanings": [
+      "Предосевой"
+    ]
+  },
+  {
+    "latin": "postaxialis",
+    "ru": "Заосевой",
+    "providedMeanings": [
+      "Заосевой"
+    ]
+  },
+  {
+    "latin": "axillaris",
+    "ru": "Подмышечный",
+    "providedMeanings": [
+      "Подмышечный"
+    ]
+  },
+  {
+    "latin": "inguinalis",
+    "ru": "Паховый",
+    "providedMeanings": [
+      "Паховый"
+    ]
+  },
+  {
+    "latin": "cervicalis",
+    "ru": "Шейный",
+    "providedMeanings": [
+      "Шейный"
+    ]
+  },
+  {
+    "latin": "thoracicus",
+    "ru": "Грудной",
+    "providedMeanings": [
+      "Грудной"
+    ]
+  },
+  {
+    "latin": "abdominalis",
+    "ru": "Брюшной",
+    "providedMeanings": [
+      "Брюшной"
+    ]
+  },
+  {
+    "latin": "pelvicus",
+    "ru": "Тазовый",
+    "providedMeanings": [
+      "Тазовый"
+    ]
+  },
+  {
+    "latin": "lumbalis",
+    "ru": "Поясничный",
+    "providedMeanings": [
+      "Поясничный"
+    ]
+  },
+  {
+    "latin": "sacralis",
+    "ru": "Крестцовый",
+    "providedMeanings": [
+      "Крестцовый"
+    ]
+  },
+  {
+    "latin": "coccygeus",
+    "ru": "Копчиковый",
+    "providedMeanings": [
+      "Копчиковый"
+    ]
+  },
+  {
+    "latin": "brachialis",
+    "ru": "Плечевой",
+    "providedMeanings": [
+      "Плечевой"
+    ]
+  },
+  {
+    "latin": "antebrachialis",
+    "ru": "Относящийся к предплечью",
+    "providedMeanings": [
+      "Относящийся к предплечью"
+    ]
+  },
+  {
+    "latin": "femoralis",
+    "ru": "Бедренный",
+    "providedMeanings": [
+      "Бедренный"
+    ]
+  },
+  {
+    "latin": "cruralis",
+    "ru": "Голенный",
+    "providedMeanings": [
+      "Голенный"
+    ]
+  },
+  {
+    "latin": "manualis",
+    "ru": "Кистевой",
+    "providedMeanings": [
+      "Кистевой"
+    ]
+  },
+  {
+    "latin": "digitalis",
+    "ru": "Пальцевой",
+    "providedMeanings": [
+      "Пальцевой"
+    ]
+  },
+  {
+    "latin": "facialis",
+    "ru": "Лицевой",
+    "providedMeanings": [
+      "Лицевой"
+    ]
+  },
+  {
+    "latin": "frontalis capitis",
+    "ru": "Лобный",
+    "providedMeanings": [
+      "Лобный"
+    ]
+  },
+  {
+    "latin": "occipitalis",
+    "ru": "Затылочный",
+    "providedMeanings": [
+      "Затылочный"
+    ]
+  },
+  {
+    "latin": "temporalis",
+    "ru": "Височный",
+    "providedMeanings": [
+      "Височный"
+    ]
+  },
+  {
+    "latin": "parietalis",
+    "ru": "Теменной",
+    "providedMeanings": [
+      "Теменной"
+    ]
+  },
+  {
+    "latin": "orbitalis",
+    "ru": "Глазничный",
+    "providedMeanings": [
+      "Глазничный"
+    ]
+  },
+  {
+    "latin": "nasalis",
+    "ru": "Носовой",
+    "providedMeanings": [
+      "Носовой"
+    ]
+  },
+  {
+    "latin": "oralis",
+    "ru": "Ротовой",
+    "providedMeanings": [
+      "Ротовой"
+    ]
+  },
+  {
+    "latin": "buccalis",
+    "ru": "Щёчный",
+    "providedMeanings": [
+      "Щёчный"
+    ]
+  },
+  {
+    "latin": "mentalis",
+    "ru": "Подбородочный",
+    "providedMeanings": [
+      "Подбородочный"
+    ]
+  },
+  {
+    "latin": "zygomaticus",
+    "ru": "Скуловой",
+    "providedMeanings": [
+      "Скуловой"
+    ]
+  },
+  {
+    "latin": "maxillaris",
+    "ru": "Верхнечелюстной",
+    "providedMeanings": [
+      "Верхнечелюстной"
+    ]
+  },
+  {
+    "latin": "mandibularis",
+    "ru": "Нижнечелюстной",
+    "providedMeanings": [
+      "Нижнечелюстной"
+    ]
+  },
+  {
+    "latin": "palatinus",
+    "ru": "Нёбный",
+    "providedMeanings": [
+      "Нёбный"
+    ]
+  },
+  {
+    "latin": "lingualis",
+    "ru": "Язычный",
+    "providedMeanings": [
+      "Язычный"
+    ]
+  },
+  {
+    "latin": "pharyngeus",
+    "ru": "Глоточный",
+    "providedMeanings": [
+      "Глоточный"
+    ]
+  },
+  {
+    "latin": "laryngeus",
+    "ru": "Гортанный",
+    "providedMeanings": [
+      "Гортанный"
+    ]
+  },
+  {
+    "latin": "trachealis",
+    "ru": "Трахеальный",
+    "providedMeanings": [
+      "Трахеальный"
+    ]
+  }
+]

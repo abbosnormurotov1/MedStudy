@@ -1,0 +1,6274 @@
+[
+  {
+    "id": "book:abductor",
+    "latin": "abductor",
+    "language": "ru",
+    "before": "мышцы похитителя",
+    "after": "Отводящая мышца"
+  },
+  {
+    "id": "ta2:2521",
+    "latin": "abductor brevis pollicis",
+    "language": "ru",
+    "before": "похититель полицис бревис",
+    "after": "Короткая мышца, отводящая большой палец кисти"
+  },
+  {
+    "id": "ta2:2529",
+    "latin": "abductor digiti minimi manus",
+    "language": "ru",
+    "before": "похититель цифровых минимумов рук",
+    "after": "Мышца, отводящая мизинец кисти"
+  },
+  {
+    "id": "ta2:2679",
+    "latin": "abductor digiti minimi pedis",
+    "language": "ru",
+    "before": "похититель цифры минимума ноги",
+    "after": "Мышца, отводящая мизинец стопы"
+  },
+  {
+    "id": "user:absorptio",
+    "latin": "absorptio",
+    "language": "uz",
+    "before": "",
+    "after": "Singdirish"
+  },
+  {
+    "id": "ta2:2629",
+    "latin": "adductor brevis",
+    "language": "ru",
+    "before": "Адуктор-бревис",
+    "after": "Короткая приводящая мышца"
+  },
+  {
+    "id": "ta2:2629",
+    "latin": "adductor brevis",
+    "language": "uz",
+    "before": "yaqinlashtiruvchi mushak kalta",
+    "after": "Kalta yaqinlashtiruvchi mushak"
+  },
+  {
+    "id": "ta2:2676",
+    "latin": "adductor hallucis",
+    "language": "ru",
+    "before": "аддукторные галлюциды",
+    "after": "Мышца, приводящая большой палец стопы"
+  },
+  {
+    "id": "ta2:2628",
+    "latin": "adductor longus",
+    "language": "ru",
+    "before": "адукторный длин",
+    "after": "Длинная приводящая мышца"
+  },
+  {
+    "id": "ta2:2628",
+    "latin": "adductor longus",
+    "language": "uz",
+    "before": "yaqinlashtiruvchi mushak uzun",
+    "after": "Uzun yaqinlashtiruvchi mushak"
+  },
+  {
+    "id": "user:agglutinatio",
+    "latin": "agglutinatio",
+    "language": "uz",
+    "before": "",
+    "after": "Bir-biriga yopishib qolish"
+  },
+  {
+    "id": "user:agonista",
+    "latin": "agonista",
+    "language": "uz",
+    "before": "",
+    "after": "Asosiy harakatni bajaruvchi mushak"
+  },
+  {
+    "id": "ta2:6856",
+    "latin": "ampulla canaliculi lacrimalis",
+    "language": "ru",
+    "before": "ампула слёзных каналикулов",
+    "after": "Ампула слезного канальца"
+  },
+  {
+    "id": "ta2:6962",
+    "latin": "ampulla ossea lateralis",
+    "language": "ru",
+    "before": "боковая ампуля костей",
+    "after": "Латеральная костная ампула"
+  },
+  {
+    "id": "user:analgesia",
+    "latin": "analgesia",
+    "language": "uz",
+    "before": "",
+    "after": "Og‘riq sezmaslik"
+  },
+  {
+    "id": "user:anaphylaxis",
+    "latin": "anaphylaxis",
+    "language": "uz",
+    "before": "",
+    "after": "Anafilaksiya"
+  },
+  {
+    "id": "ta2:225",
+    "latin": "angulus oris",
+    "language": "ru",
+    "before": "угол рота",
+    "after": "Угол рта"
+  },
+  {
+    "id": "user:antagonista",
+    "latin": "antagonista",
+    "language": "uz",
+    "before": "",
+    "after": "Qarama-qarshi harakatni bajaruvchi mushak"
+  },
+  {
+    "id": "user:anteflexio",
+    "latin": "anteflexio",
+    "language": "uz",
+    "before": "",
+    "after": "Oldinga bukilish"
+  },
+  {
+    "id": "ta2:645",
+    "latin": "antrum mastoideum",
+    "language": "ru",
+    "before": "мастоидный антрум",
+    "after": "Сосцевидная пещера"
+  },
+  {
+    "id": "user:anulus",
+    "latin": "anulus",
+    "language": "uz",
+    "before": "",
+    "after": "Halqa (halqasimon tuzilma)"
+  },
+  {
+    "id": "ta2:2699",
+    "latin": "anulus femoralis",
+    "language": "ru",
+    "before": "бедровое кольцо",
+    "after": "Бедренное кольцо"
+  },
+  {
+    "id": "ta2:680",
+    "latin": "apertura canaliculi cochleae",
+    "language": "ru",
+    "before": "открытие кохлеарного каналикула",
+    "after": "Апертура канальца улитки"
+  },
+  {
+    "id": "ta2:674",
+    "latin": "apertura canaliculi vestibuli",
+    "language": "ru",
+    "before": "открытие вестибулярного каналикула",
+    "after": "Апертура канальца преддверия"
+  },
+  {
+    "id": "ta2:6944",
+    "latin": "apertura interna canaliculi vestibuli",
+    "language": "ru",
+    "before": "внутреннее открытие вестибулярного каналикула",
+    "after": "Внутреннее отверстие канальца преддверия"
+  },
+  {
+    "id": "ta2:995",
+    "latin": "apex cartilaginis arytenoideae",
+    "language": "ru",
+    "before": "вершина аритеноидного хряща",
+    "after": "Верхушка черпаловидного хряща"
+  },
+  {
+    "id": "ta2:650",
+    "latin": "apex partis petrosae",
+    "language": "ru",
+    "before": "вершины нефтедобывающей части",
+    "after": "Верхушка пирамиды"
+  },
+  {
+    "id": "user:aponeurosis musculi bicipitis brachii",
+    "latin": "aponeurosis musculi bicipitis brachii",
+    "language": "uz",
+    "before": "",
+    "after": "Yelkaning ikki boshli mushagi aponevrozi"
+  },
+  {
+    "id": "ta2:6940",
+    "latin": "aquaeductus vestibuli",
+    "language": "ru",
+    "before": "вестибулярный акведукт",
+    "after": "Водопровод преддверия"
+  },
+  {
+    "id": "book:arbor vitae",
+    "latin": "arbor vitae",
+    "language": "ru",
+    "before": "древесная жизнь",
+    "after": "Древо жизни"
+  },
+  {
+    "id": "ta2:5530",
+    "latin": "archicortex",
+    "language": "ru",
+    "before": "архикортекс",
+    "after": "Старая кора"
+  },
+  {
+    "id": "ta2:4498",
+    "latin": "arcus palpebralis inferior",
+    "language": "ru",
+    "before": "нижняя пальпебральная арка",
+    "after": "Дуга нижнего века"
+  },
+  {
+    "id": "ta2:4497",
+    "latin": "arcus palpebralis superior",
+    "language": "ru",
+    "before": "верхняя пальпебральная арка",
+    "after": "Дуга верхнего века"
+  },
+  {
+    "id": "ta2:1284",
+    "latin": "arcus pubicus",
+    "language": "ru",
+    "before": "пубическая арка",
+    "after": "Лобковая дуга"
+  },
+  {
+    "id": "ta2:2013",
+    "latin": "arcus tendineus",
+    "language": "ru",
+    "before": "сухожилия",
+    "after": "Сухожильная дуга"
+  },
+  {
+    "id": "user:arcus tendineus musculi levatoris ani",
+    "latin": "arcus tendineus musculi levatoris ani",
+    "language": "ru",
+    "before": "сухожильная дуга мышцы, поднимающей задний проход",
+    "after": "(Сухожильная дуга мышцы, поднимающей задний проход)"
+  },
+  {
+    "id": "ta2:5088",
+    "latin": "arcus venosus dorsalis pedis",
+    "language": "ru",
+    "before": "спинная венозная арка ноги",
+    "after": "Тыльная венозная дуга стопы"
+  },
+  {
+    "id": "ta2:4986",
+    "latin": "arcus venosus palmaris superficialis",
+    "language": "ru",
+    "before": "поверхностная венозная пальмарная арка",
+    "after": "Поверхностная ладонная венозная дуга"
+  },
+  {
+    "id": "ta2:5082",
+    "latin": "arcus venosus plantaris",
+    "language": "ru",
+    "before": "Плантарная венозная арка",
+    "after": "Подошвенная венозная дуга"
+  },
+  {
+    "id": "user:area septalis",
+    "latin": "area septalis",
+    "language": "ru",
+    "before": "септальная область",
+    "after": "Перегородочное поле"
+  },
+  {
+    "id": "ta2:6991",
+    "latin": "area vestibularis inferior",
+    "language": "ru",
+    "before": "нижняя часть вестибулярной зоны",
+    "after": "Нижнее преддверное поле"
+  },
+  {
+    "id": "ta2:6990",
+    "latin": "area vestibularis superior",
+    "language": "ru",
+    "before": "верхняя область вестибуля",
+    "after": "Верхнее преддверное поле"
+  },
+  {
+    "id": "ta2:4261",
+    "latin": "arteria appendicularis",
+    "language": "ru",
+    "before": "апендикулярная артерия",
+    "after": "Артерия червеобразного отростка"
+  },
+  {
+    "id": "ta2:4717",
+    "latin": "arteria arcuata",
+    "language": "ru",
+    "before": "аркуевая артерия",
+    "after": "(Дугообразная артерия)"
+  },
+  {
+    "id": "ta2:4443",
+    "latin": "arteria buccalis",
+    "language": "ru",
+    "before": "букальная артерия",
+    "after": "Щечная артерия"
+  },
+  {
+    "id": "ta2:4505",
+    "latin": "arteria callosomarginalis",
+    "language": "ru",
+    "before": "калосомаргинальная артерия",
+    "after": "Краевая артерия мозолистого тела"
+  },
+  {
+    "id": "ta2:4454",
+    "latin": "arteria canalis pterygoidei",
+    "language": "ru",
+    "before": "артерия пterygoid канала",
+    "after": "Артерия крыловидного канала"
+  },
+  {
+    "id": "ta2:4597",
+    "latin": "arteria cervicalis ascendens",
+    "language": "ru",
+    "before": "поднимающаяся цервикальная артерия",
+    "after": "Восходящая шейная артерия"
+  },
+  {
+    "id": "ta2:4557",
+    "latin": "arteria cochlearis propria",
+    "language": "ru",
+    "before": "правильная кохлеарная артерия",
+    "after": "Собственная улитковая артерия"
+  },
+  {
+    "id": "ta2:4264",
+    "latin": "arteria colica dextra",
+    "language": "ru",
+    "before": "правой колической артерии",
+    "after": "Правая ободочная артерия"
+  },
+  {
+    "id": "ta2:4265",
+    "latin": "arteria colica media",
+    "language": "ru",
+    "before": "средняя колическая артерия",
+    "after": "Средняя ободочная артерия"
+  },
+  {
+    "id": "ta2:4292",
+    "latin": "arteria colica sinistra",
+    "language": "ru",
+    "before": "левая колическая артерия",
+    "after": "Левая ободочная артерия"
+  },
+  {
+    "id": "ta2:4640",
+    "latin": "arteria collateralis ulnaris inferior",
+    "language": "ru",
+    "before": "нижняя ульнарная сопутствующая артерия",
+    "after": "Нижняя локтевая коллатеральная артерия"
+  },
+  {
+    "id": "ta2:4639",
+    "latin": "arteria collateralis ulnaris superior",
+    "language": "ru",
+    "before": "верхняя ульнарная колlaterальная артерия",
+    "after": "Верхняя локтевая коллатеральная артерия"
+  },
+  {
+    "id": "ta2:4517",
+    "latin": "arteria communicans anterior",
+    "language": "ru",
+    "before": "передняя коммуникативная артерия",
+    "after": "Передняя соединительная артерия"
+  },
+  {
+    "id": "ta2:4521",
+    "latin": "arteria communicans posterior",
+    "language": "ru",
+    "before": "задняя коммуникативная артерия",
+    "after": "Задняя соединительная артерия"
+  },
+  {
+    "id": "user:arteria cystica",
+    "latin": "arteria cystica",
+    "language": "ru",
+    "before": "пузырная артерия",
+    "after": "Желчно-пузырная артерия"
+  },
+  {
+    "id": "ta2:4682",
+    "latin": "arteria descendens genus",
+    "language": "ru",
+    "before": "нисходящая геникулярная артерия",
+    "after": "Нисходящая коленная артерия"
+  },
+  {
+    "id": "ta2:4228",
+    "latin": "arteria gastrica dextra",
+    "language": "ru",
+    "before": "правой желудочной артерии",
+    "after": "Правая желудочная артерия"
+  },
+  {
+    "id": "ta2:4215",
+    "latin": "arteria gastroduodenalis",
+    "language": "ru",
+    "before": "гастродуденальная артерия",
+    "after": "Гастродуоденальная артерия"
+  },
+  {
+    "id": "ta2:6812",
+    "latin": "arteria hyaloidea",
+    "language": "ru",
+    "before": "гиалоидная артерия",
+    "after": "(Артерия стекловидного тела)"
+  },
+  {
+    "id": "ta2:4704",
+    "latin": "arteria inferior lateralis genus",
+    "language": "ru",
+    "before": "нижняя боковая геникулярная артерия",
+    "after": "Латеральная нижняя коленная артерия"
+  },
+  {
+    "id": "ta2:4542",
+    "latin": "arteria inferior posterior cerebelli",
+    "language": "ru",
+    "before": "задняя нижняя церебельная артерия",
+    "after": "Задняя нижняя мозжечковая артерия"
+  },
+  {
+    "id": "ta2:4613",
+    "latin": "arteria intercostalis posterior secunda",
+    "language": "ru",
+    "before": "вторая задняя межкостальная артерия",
+    "after": "Вторая задняя межреберная артерия"
+  },
+  {
+    "id": "ta2:4609",
+    "latin": "arteria intercostalis suprema",
+    "language": "ru",
+    "before": "высшая межкостальная артерия",
+    "after": "Наивысшая межреберная артерия"
+  },
+  {
+    "id": "ta2:4661",
+    "latin": "arteria interossea communis",
+    "language": "ru",
+    "before": "общая межполовая артерия",
+    "after": "Общая межкостная артерия"
+  },
+  {
+    "id": "ta2:4666",
+    "latin": "arteria interossea recurrens",
+    "language": "ru",
+    "before": "рецидивирующая междоносная артерия",
+    "after": "Возвратная межкостная артерия"
+  },
+  {
+    "id": "ta2:4551",
+    "latin": "arteria labyrinthi",
+    "language": "ru",
+    "before": "лабиринтная артерия",
+    "after": "Артерия лабиринта"
+  },
+  {
+    "id": "ta2:4439",
+    "latin": "arteria masseterica",
+    "language": "ru",
+    "before": "массетерическая артерия",
+    "after": "Жевательная артерия"
+  },
+  {
+    "id": "ta2:4431",
+    "latin": "arteria meningea media",
+    "language": "ru",
+    "before": "средняя менингенная артерия",
+    "after": "Средняя менингеальная артерия"
+  },
+  {
+    "id": "ta2:4587",
+    "latin": "arteria musculophrenica",
+    "language": "ru",
+    "before": "мускулофреническая артерия",
+    "after": "Мышечно-диафрагмальная артерия"
+  },
+  {
+    "id": "ta2:4643",
+    "latin": "arteria nutricia radii",
+    "language": "ru",
+    "before": "питательная артерия радиуса",
+    "after": "Артерия, питающая лучевую кость"
+  },
+  {
+    "id": "ta2:4389",
+    "latin": "arteria palatina ascendens",
+    "language": "ru",
+    "before": "поднимающаяся палатная артерия",
+    "after": "Восходящая небная артерия"
+  },
+  {
+    "id": "ta2:4456",
+    "latin": "arteria palatina descendens",
+    "language": "ru",
+    "before": "нисходящая палатная артерия",
+    "after": "Нисходящая небная артерия"
+  },
+  {
+    "id": "ta2:4457",
+    "latin": "arteria palatina major",
+    "language": "ru",
+    "before": "большая палатная артерия",
+    "after": "Большая небная артерия"
+  },
+  {
+    "id": "ta2:4242",
+    "latin": "arteria pancreatica inferior",
+    "language": "ru",
+    "before": "нижняя поджелудочная артерия",
+    "after": "Нижняя панкреатическая артерия"
+  },
+  {
+    "id": "user:arteria pancreaticoduodenalis inferior",
+    "latin": "arteria pancreaticoduodenalis inferior",
+    "language": "ru",
+    "before": "нижняя поджелудочно-двенадцатиперстная артерия",
+    "after": "Нижняя панкреатодуоденальная артерия"
+  },
+  {
+    "id": "ta2:4224",
+    "latin": "arteria pancreaticoduodenalis superior anterior",
+    "language": "ru",
+    "before": "передняя верхняя поджелудочная артерия",
+    "after": "Передняя верхняя панкреатодуоденальная артерия"
+  },
+  {
+    "id": "ta2:4217",
+    "latin": "arteria pancreaticoduodenalis superior posterior",
+    "language": "ru",
+    "before": "задняя верхняя поджелудочная артерия",
+    "after": "Задняя верхняя панкреатодуоденальная артерия"
+  },
+  {
+    "id": "ta2:4507",
+    "latin": "arteria pericallosa",
+    "language": "ru",
+    "before": "перикалозальная артерия",
+    "after": "Околомозолистая артерия"
+  },
+  {
+    "id": "ta2:4581",
+    "latin": "arteria pericardiacophrenica",
+    "language": "ru",
+    "before": "перикардиокофренная артерия",
+    "after": "Перикардодиафрагмальная артерия"
+  },
+  {
+    "id": "ta2:4243",
+    "latin": "arteria prepancreatica",
+    "language": "ru",
+    "before": "препанкреатическая артерия",
+    "after": "Предпанкреатическая артерия"
+  },
+  {
+    "id": "ta2:4387",
+    "latin": "arteria profunda linguae",
+    "language": "ru",
+    "before": "глубокая лингвальная артерия",
+    "after": "Глубокая артерия языка"
+  },
+  {
+    "id": "ta2:4298",
+    "latin": "arteria sacralis mediana",
+    "language": "ru",
+    "before": "средняя священная артерия",
+    "after": "Срединная крестцовая артерия"
+  },
+  {
+    "id": "ta2:4202",
+    "latin": "arteria subcostalis",
+    "language": "ru",
+    "before": "подкостальная артерия",
+    "after": "Подреберная артерия"
+  },
+  {
+    "id": "ta2:4391",
+    "latin": "arteria submentalis",
+    "language": "ru",
+    "before": "субментальная артерия",
+    "after": "Подподбородочная артерия"
+  },
+  {
+    "id": "ta2:4271",
+    "latin": "arteria suprarenalis inferior",
+    "language": "ru",
+    "before": "нижней надренной артерии",
+    "after": "Нижняя надпочечниковая артерия"
+  },
+  {
+    "id": "ta2:4599",
+    "latin": "arteria suprascapularis",
+    "language": "ru",
+    "before": "надскапулярная артерия",
+    "after": "Надлопаточная артерия"
+  },
+  {
+    "id": "ta2:4419",
+    "latin": "arteria temporalis media",
+    "language": "ru",
+    "before": "средняя временная артерия",
+    "after": "Средняя височная артерия"
+  },
+  {
+    "id": "ta2:4440",
+    "latin": "arteria temporalis profunda anterior",
+    "language": "ru",
+    "before": "передняя глубокая временная артерия",
+    "after": "Передняя глубокая височная артерия"
+  },
+  {
+    "id": "ta2:4625",
+    "latin": "arteria thoracica lateralis",
+    "language": "ru",
+    "before": "боковая грудная артерия",
+    "after": "Латеральная грудная артерия"
+  },
+  {
+    "id": "ta2:4416",
+    "latin": "arteria transversa faciei",
+    "language": "ru",
+    "before": "поперечная лицевая артерия",
+    "after": "Поперечная артерия лица"
+  },
+  {
+    "id": "ta2:4381",
+    "latin": "arteria tympanica inferior",
+    "language": "ru",
+    "before": "нижняя темпанная артерия",
+    "after": "Нижняя барабанная артерия"
+  },
+  {
+    "id": "ta2:4407",
+    "latin": "arteria tympanica posterior",
+    "language": "ru",
+    "before": "задняя темпанная артерия",
+    "after": "Задняя барабанная артерия"
+  },
+  {
+    "id": "ta2:4552",
+    "latin": "arteria vestibularis anterior",
+    "language": "ru",
+    "before": "передняя вестибулярная артерия",
+    "after": "Передняя преддверная артерия"
+  },
+  {
+    "id": "ta2:4554",
+    "latin": "arteria vestibulocochlearis",
+    "language": "ru",
+    "before": "вестибулококлеарная артерия",
+    "after": "Преддверно-улитковая артерия"
+  },
+  {
+    "id": "ta2:4566",
+    "latin": "arteriae centrales posteromediales",
+    "language": "ru",
+    "before": "постромедийные центральные артерии",
+    "after": "Заднемедиальные центральные артерии"
+  },
+  {
+    "id": "ta2:4485",
+    "latin": "arteriae ciliares anteriores",
+    "language": "ru",
+    "before": "передние цилиарные артерии",
+    "after": "Передние ресничные артерии"
+  },
+  {
+    "id": "ta2:4481",
+    "latin": "arteriae ciliares posteriores longae",
+    "language": "ru",
+    "before": "длинные задние цилиарные артерии",
+    "after": "Длинные задние ресничные артерии"
+  },
+  {
+    "id": "ta2:4257",
+    "latin": "arteriae ileales",
+    "language": "ru",
+    "before": "Илеальные артерии",
+    "after": "Подвздошно-кишечные артерии"
+  },
+  {
+    "id": "ta2:4191",
+    "latin": "arteriae intercostales posteriores",
+    "language": "ru",
+    "before": "задние межкостные артерии",
+    "after": "Задние межреберные артерии"
+  },
+  {
+    "id": "ta2:4280",
+    "latin": "arteriae intrarenales",
+    "language": "ru",
+    "before": "Внутренние артерии",
+    "after": "Внутрипочечные артерии"
+  },
+  {
+    "id": "ta2:4220",
+    "latin": "arteriae retroduodenales",
+    "language": "ru",
+    "before": "ретродуденальные артерии",
+    "after": "Позадидуоденальные артерии"
+  },
+  {
+    "id": "ta2:4308",
+    "latin": "arteriae sacrales laterales",
+    "language": "ru",
+    "before": "боковые сакральные артерии",
+    "after": "Латеральные крестцовые артерии"
+  },
+  {
+    "id": "ta2:4295",
+    "latin": "arteriae sigmoideae",
+    "language": "ru",
+    "before": "сигмоидные артерии",
+    "after": "Сигмовидные артерии"
+  },
+  {
+    "id": "ta2:4207",
+    "latin": "arteriae suprarenales superiores",
+    "language": "ru",
+    "before": "верхние сверхренные артерии",
+    "after": "Верхние надпочечниковые артерии"
+  },
+  {
+    "id": "ta2:4703",
+    "latin": "arteriae surales",
+    "language": "ru",
+    "before": "серые артерии",
+    "after": "Икроножные артерии"
+  },
+  {
+    "id": "ta2:3900",
+    "latin": "arteriola",
+    "language": "ru",
+    "before": "артериолы",
+    "after": "Артериола"
+  },
+  {
+    "id": "ta2:1559",
+    "latin": "articulatio bicondylaris",
+    "language": "ru",
+    "before": "двойной сустав",
+    "after": "Мыщелковый сустав"
+  },
+  {
+    "id": "ta2:1721",
+    "latin": "articulatio capitis costae",
+    "language": "ru",
+    "before": "сустав головы ребра",
+    "after": "Сустав головки ребра"
+  },
+  {
+    "id": "ta2:1647",
+    "latin": "articulatio incudomallearis",
+    "language": "ru",
+    "before": "сосудистые суставы",
+    "after": "Наковально-молоточковый сустав"
+  },
+  {
+    "id": "ta2:1648",
+    "latin": "articulatio incudostapedialis",
+    "language": "ru",
+    "before": "инкудостапедийный сустав",
+    "after": "Наковально-стременной сустав"
+  },
+  {
+    "id": "ta2:1557",
+    "latin": "articulatio trochoidea",
+    "language": "ru",
+    "before": "соединительный двигатель",
+    "after": "Вращательный сустав"
+  },
+  {
+    "id": "ta2:3171",
+    "latin": "atrium meatus medii",
+    "language": "ru",
+    "before": "атриум среднего меата",
+    "after": "Преддверие среднего хода"
+  },
+  {
+    "id": "user:axillaris",
+    "latin": "axillaris",
+    "language": "uz",
+    "before": "",
+    "after": "Qo‘ltiqqa tegishli"
+  },
+  {
+    "id": "ta2:984",
+    "latin": "basis cartilaginis arytenoideae",
+    "language": "ru",
+    "before": "основа аритеноидного хряща",
+    "after": "Основание черпаловидного хряща"
+  },
+  {
+    "id": "ta2:6966",
+    "latin": "basis cochleae",
+    "language": "ru",
+    "before": "основа коклеи",
+    "after": "Основание улитки"
+  },
+  {
+    "id": "ta2:6981",
+    "latin": "basis modioli",
+    "language": "ru",
+    "before": "основа модиолоса",
+    "after": "Основание стержня"
+  },
+  {
+    "id": "user:brachialis",
+    "latin": "brachialis",
+    "language": "uz",
+    "before": "",
+    "after": "Yelka mushagi"
+  },
+  {
+    "id": "ta2:5914",
+    "latin": "brachium colliculi superioris",
+    "language": "ru",
+    "before": "брахиум верхнего колликула",
+    "after": "Ручка верхнего холмика"
+  },
+  {
+    "id": "ta2:3282",
+    "latin": "bronchiolus",
+    "language": "uz",
+    "before": "bronxiole",
+    "after": "Bronxiola"
+  },
+  {
+    "id": "ta2:3227",
+    "latin": "bronchus principalis",
+    "language": "uz",
+    "before": "main bronx",
+    "after": "Bosh bronx"
+  },
+  {
+    "id": "ta2:2567",
+    "latin": "bursa bicipitoradialis",
+    "language": "ru",
+    "before": "биципиторадиальная бурса",
+    "after": "Двуглаволучевая сумка"
+  },
+  {
+    "id": "ta2:2222",
+    "latin": "bursa infrahyoidea",
+    "language": "ru",
+    "before": "инфрахиоидная бурса",
+    "after": "Подподъязычная сумка"
+  },
+  {
+    "id": "ta2:2559",
+    "latin": "bursa musculi coracobrachialis",
+    "language": "ru",
+    "before": "коракобрахиальная бурса",
+    "after": "(Сумка клювоплечевой мышцы)"
+  },
+  {
+    "id": "ta2:2031",
+    "latin": "bursa subcutanea",
+    "language": "ru",
+    "before": "подкожная бурса",
+    "after": "Подкожная сумка"
+  },
+  {
+    "id": "ta2:2556",
+    "latin": "bursa subcutanea acromialis",
+    "language": "ru",
+    "before": "подкожная акромияльная бурса",
+    "after": "(Акромиальная подкожная сумка)"
+  },
+  {
+    "id": "ta2:2739",
+    "latin": "bursa subcutanea infrapatellaris",
+    "language": "ru",
+    "before": "субкутная инфрапателлярная бурса",
+    "after": "Подкожная поднадколенниковая сумка"
+  },
+  {
+    "id": "ta2:2749",
+    "latin": "bursa subcutanea malleoli lateralis",
+    "language": "ru",
+    "before": "подкожная бурза боковых малеолов",
+    "after": "Подкожная сумка латеральной лодыжки"
+  },
+  {
+    "id": "ta2:2750",
+    "latin": "bursa subcutanea malleoli medialis",
+    "language": "ru",
+    "before": "подкожная бурза медиального малеолоса",
+    "after": "Подкожная сумка медиальной лодыжки"
+  },
+  {
+    "id": "ta2:2564",
+    "latin": "bursa subcutanea olecrani",
+    "language": "ru",
+    "before": "субкутный олекранонный бурса",
+    "after": "Локтевая подкожная сумка"
+  },
+  {
+    "id": "ta2:2221",
+    "latin": "bursa subcutanea prominentiae laryngeae",
+    "language": "ru",
+    "before": "подкожная бурза ларингеального проявления",
+    "after": "Подкожная сумка выступа гортани"
+  },
+  {
+    "id": "ta2:2723",
+    "latin": "bursa subcutanea trochanterica",
+    "language": "ru",
+    "before": "подкожные трохантерические бурсы",
+    "after": "Подкожная вертельная сумка"
+  },
+  {
+    "id": "ta2:2741",
+    "latin": "bursa subcutanea tuberositatis tibiae",
+    "language": "ru",
+    "before": "подкожная бурса туберкулеза тибии",
+    "after": "Подкожная сумка бугристости большеберцовой кости"
+  },
+  {
+    "id": "ta2:2033",
+    "latin": "bursa subfascialis",
+    "language": "ru",
+    "before": "субфассиальная биржа",
+    "after": "Подфасциальная сумка"
+  },
+  {
+    "id": "ta2:2736",
+    "latin": "bursa subfascialis prepatellaris",
+    "language": "ru",
+    "before": "субфасциальная препателлярная бурса",
+    "after": "(Подфасциальная преднадколенниковая сумка)"
+  },
+  {
+    "id": "ta2:2737",
+    "latin": "bursa subtendinea prepatellaris",
+    "language": "ru",
+    "before": "субтендиновая препателлярная биржа",
+    "after": "(Подсухожильная преднадколенниковая сумка)"
+  },
+  {
+    "id": "ta2:679",
+    "latin": "canaliculus cochleae",
+    "language": "ru",
+    "before": "кохлеарные каналикулы",
+    "after": "Каналец улитки"
+  },
+  {
+    "id": "ta2:558",
+    "latin": "canalis condylaris",
+    "language": "ru",
+    "before": "кондилярный канал",
+    "after": "Мыщелковый канал"
+  },
+  {
+    "id": "ta2:2926",
+    "latin": "canalis gastricus",
+    "language": "ru",
+    "before": "желудочный канал",
+    "after": "Канал желудка"
+  },
+  {
+    "id": "ta2:6811",
+    "latin": "canalis hyaloideus",
+    "language": "ru",
+    "before": "гиалоидный канал",
+    "after": "Стекловидный канал"
+  },
+  {
+    "id": "ta2:655",
+    "latin": "canalis musculotubarius",
+    "language": "ru",
+    "before": "мышечный трубный канал",
+    "after": "Мышечно-трубный канал"
+  },
+  {
+    "id": "ta2:639",
+    "latin": "canalis pterygoideus",
+    "language": "ru",
+    "before": "петеригоидный канал",
+    "after": "Крыловидный канал"
+  },
+  {
+    "id": "ta2:6955",
+    "latin": "canalis semicircularis anterior",
+    "language": "ru",
+    "before": "передний полукруглый канал",
+    "after": "Передний полукружный канал"
+  },
+  {
+    "id": "ta2:6957",
+    "latin": "canalis semicircularis posterior",
+    "language": "ru",
+    "before": "задней полукруглый канал",
+    "after": "Задний полукружный канал"
+  },
+  {
+    "id": "ta2:468",
+    "latin": "canalis vomerorostralis",
+    "language": "ru",
+    "before": "рвонососудистый канал",
+    "after": "Сошниково-клювовидный канал"
+  },
+  {
+    "id": "ta2:467",
+    "latin": "canalis vomerovaginalis",
+    "language": "ru",
+    "before": "воспалительный вагинальный канал",
+    "after": "Сошниково-влагалищный канал"
+  },
+  {
+    "id": "user:capillare",
+    "latin": "capillare",
+    "language": "uz",
+    "before": "",
+    "after": "Kapillyar tomir"
+  },
+  {
+    "id": "user:capsula extrema",
+    "latin": "capsula extrema",
+    "language": "ru",
+    "before": "крайняя капсула",
+    "after": "Самая наружная капсула"
+  },
+  {
+    "id": "user:caput stapedis",
+    "latin": "caput stapedis",
+    "language": "ru",
+    "before": "головка стремечка",
+    "after": "Головка стремени"
+  },
+  {
+    "id": "ta2:940",
+    "latin": "cartilago alaris major",
+    "language": "ru",
+    "before": "крупный тревожный хрящ",
+    "after": "Большой хрящ крыла"
+  },
+  {
+    "id": "ta2:951",
+    "latin": "cartilago auriculae",
+    "language": "ru",
+    "before": "слуховой хрящ",
+    "after": "Хрящ ушной раковины"
+  },
+  {
+    "id": "ta2:191",
+    "latin": "cavitas conchae",
+    "language": "ru",
+    "before": "полость кончиков",
+    "after": "Полость раковины"
+  },
+  {
+    "id": "ta2:130",
+    "latin": "cavitas pelvis",
+    "language": "ru",
+    "before": "пельвическая полость",
+    "after": "Полость таза"
+  },
+  {
+    "id": "ta2:126",
+    "latin": "cavitas thoracis",
+    "language": "uz",
+    "before": "ko‘krak bo‘shlig‘i",
+    "after": "Ko‘krak qafasi bo‘shlig‘i"
+  },
+  {
+    "id": "user:centrum ossificationis",
+    "latin": "centrum ossificationis",
+    "language": "ru",
+    "before": "центр окостенения",
+    "after": "Центр окостенения; точка окостенения"
+  },
+  {
+    "id": "user:chirurgia",
+    "latin": "chirurgia",
+    "language": "uz",
+    "before": "",
+    "after": "Jarrohlik"
+  },
+  {
+    "id": "ta2:3175",
+    "latin": "choana",
+    "language": "uz",
+    "before": "xoana",
+    "after": "Xoana (teshik)"
+  },
+  {
+    "id": "ta2:357",
+    "latin": "chondrocranium",
+    "language": "ru",
+    "before": "хондрокраний",
+    "after": "Хрящевой череп; хондрокраниум"
+  },
+  {
+    "id": "ta2:1762",
+    "latin": "chorda obliqua",
+    "language": "ru",
+    "before": "наклонный шнур",
+    "after": "Косая хорда"
+  },
+  {
+    "id": "user:cicatrix",
+    "latin": "cicatrix",
+    "language": "uz",
+    "before": "",
+    "after": "Chandiq"
+  },
+  {
+    "id": "book:cingulum",
+    "latin": "cingulum",
+    "language": "ru",
+    "before": "пояса",
+    "after": "Пояс"
+  },
+  {
+    "id": "ta2:5401",
+    "latin": "cisterna cerebellomedullaris lateralis",
+    "language": "ru",
+    "before": "боковой цистерны мозга",
+    "after": "Боковая мозжечково-мозговая цистерна"
+  },
+  {
+    "id": "ta2:5396",
+    "latin": "cisterna chiasmatica",
+    "language": "ru",
+    "before": "Киасматическая цистерна",
+    "after": "Цистерна перекреста"
+  },
+  {
+    "id": "ta2:5394",
+    "latin": "cisterna fossae lateralis cerebri",
+    "language": "ru",
+    "before": "цистерна боковой мозговой ямы",
+    "after": "Цистерна латеральной ямки большого мозга"
+  },
+  {
+    "id": "ta2:5393",
+    "latin": "cisterna pericallosa",
+    "language": "ru",
+    "before": "Перикалозальная цистерна",
+    "after": "Околомозолистая цистерна"
+  },
+  {
+    "id": "ta2:5535",
+    "latin": "claustrum",
+    "language": "ru",
+    "before": "клаустр",
+    "after": "Ограда"
+  },
+  {
+    "id": "user:coagulatio",
+    "latin": "coagulatio",
+    "language": "uz",
+    "before": "",
+    "after": "Koagulyatsiya"
+  },
+  {
+    "id": "user:coagulopathia",
+    "latin": "coagulopathia",
+    "language": "uz",
+    "before": "",
+    "after": "Koagulopatiya"
+  },
+  {
+    "id": "user:colliculus seminalis",
+    "latin": "colliculus seminalis",
+    "language": "uz",
+    "before": "",
+    "after": "Urug‘ bo‘rtmachasi"
+  },
+  {
+    "id": "ta2:885",
+    "latin": "collum mallei",
+    "language": "ru",
+    "before": "шея малей",
+    "after": "Шейка молоточка"
+  },
+  {
+    "id": "ta2:874",
+    "latin": "collum mandibulae",
+    "language": "ru",
+    "before": "шея челюсти",
+    "after": "Шейка нижней челюсти"
+  },
+  {
+    "id": "book:colon",
+    "latin": "colon",
+    "language": "ru",
+    "before": "толстой кишечник",
+    "after": "Ободочная кишка"
+  },
+  {
+    "id": "user:colostrum",
+    "latin": "colostrum",
+    "language": "uz",
+    "before": "",
+    "after": "Og‘iz suti"
+  },
+  {
+    "id": "book:columna",
+    "latin": "columna",
+    "language": "ru",
+    "before": "колонка",
+    "after": "Столб"
+  },
+  {
+    "id": "ta2:5613",
+    "latin": "commissura anterior",
+    "language": "ru",
+    "before": "передняя коммиссия",
+    "after": "Передняя спайка"
+  },
+  {
+    "id": "ta2:5843",
+    "latin": "commissura cerebelli",
+    "language": "ru",
+    "before": "мозговой комиссар",
+    "after": "Спайка мозжечка"
+  },
+  {
+    "id": "ta2:5748",
+    "latin": "commissura habenularum",
+    "language": "ru",
+    "before": "Групповой комиссар",
+    "after": "Спайка поводков"
+  },
+  {
+    "id": "ta2:5616",
+    "latin": "commissura hippocampi",
+    "language": "ru",
+    "before": "комиссар гиппокампа",
+    "after": "Спайка гиппокампа"
+  },
+  {
+    "id": "ta2:206",
+    "latin": "commissura lateralis palpebrarum",
+    "language": "ru",
+    "before": "боковая пальпебральная комиссура",
+    "after": "Латеральная спайка век"
+  },
+  {
+    "id": "ta2:207",
+    "latin": "commissura medialis palpebrarum",
+    "language": "ru",
+    "before": "медиальная пальпебральная комиссура",
+    "after": "Медиальная спайка век"
+  },
+  {
+    "id": "ta2:2020",
+    "latin": "compartimentum",
+    "language": "ru",
+    "before": "отделка",
+    "after": "Группы мышц; подразделение"
+  },
+  {
+    "id": "user:confluens sinuum",
+    "latin": "confluens sinuum",
+    "language": "ru",
+    "before": "сток синусов",
+    "after": "Синусный сток"
+  },
+  {
+    "id": "user:contactus",
+    "latin": "contactus",
+    "language": "uz",
+    "before": "",
+    "after": "Tegish, tegib o‘tish"
+  },
+  {
+    "id": "user:contagium",
+    "latin": "contagium",
+    "language": "uz",
+    "before": "",
+    "after": "Yuqumli kasallik qo‘zg‘atuvchisi"
+  },
+  {
+    "id": "ta2:6766",
+    "latin": "corona ciliaris",
+    "language": "ru",
+    "before": "корона ciliaris",
+    "after": "Ресничный венец"
+  },
+  {
+    "id": "ta2:6766",
+    "latin": "corona ciliaris",
+    "language": "uz",
+    "before": "korona siliaris",
+    "after": "Kipriksimon tana chambaragi"
+  },
+  {
+    "id": "ta2:5792",
+    "latin": "corpus cerebelli",
+    "language": "ru",
+    "before": "тело мозга",
+    "after": "Тело мозжечка"
+  },
+  {
+    "id": "ta2:5667",
+    "latin": "corpus geniculatum mediale",
+    "language": "ru",
+    "before": "среднее тело геникулята",
+    "after": "Медиальное коленчатое тело"
+  },
+  {
+    "id": "ta2:3403",
+    "latin": "corpus vesicae",
+    "language": "ru",
+    "before": "тело мочевого пузыря",
+    "after": "Тело пузыря"
+  },
+  {
+    "id": "ta2:5834",
+    "latin": "cortex cerebelli",
+    "language": "ru",
+    "before": "мозговая кора",
+    "after": "Кора мозжечка"
+  },
+  {
+    "id": "ta2:1116",
+    "latin": "costa cervicalis",
+    "language": "ru",
+    "before": "ребра шейки матки",
+    "after": "(Шейное ребро)"
+  },
+  {
+    "id": "ta2:2374",
+    "latin": "cremaster",
+    "language": "ru",
+    "before": "кремастер",
+    "after": "Мышца, поднимающая яичко"
+  },
+  {
+    "id": "ta2:536",
+    "latin": "crista frontalis",
+    "language": "ru",
+    "before": "лобная крышка",
+    "after": "Лобный гребень"
+  },
+  {
+    "id": "ta2:614",
+    "latin": "crista infratemporalis",
+    "language": "ru",
+    "before": "инфратемпоральный хребет",
+    "after": "Подвисочный гребень"
+  },
+  {
+    "id": "ta2:782",
+    "latin": "crista lacrimalis anterior",
+    "language": "ru",
+    "before": "передний слезный хребет",
+    "after": "Передний слезный гребень"
+  },
+  {
+    "id": "ta2:745",
+    "latin": "crista lacrimalis posterior",
+    "language": "ru",
+    "before": "задняя слезовая крыша",
+    "after": "Задний слезный гребень"
+  },
+  {
+    "id": "ta2:576",
+    "latin": "crista occipitalis interna",
+    "language": "ru",
+    "before": "Внутренний оципиальный крест",
+    "after": "(Внутренний затылочный гребень)"
+  },
+  {
+    "id": "ta2:709",
+    "latin": "crista supramastoidea",
+    "language": "ru",
+    "before": "сверхмастоидный гребень",
+    "after": "Надсосцевидный гребень"
+  },
+  {
+    "id": "ta2:1224",
+    "latin": "crista suprastyloidea",
+    "language": "ru",
+    "before": "сверхстилоидный гребень",
+    "after": "Надшиловидный гребень"
+  },
+  {
+    "id": "ta2:870",
+    "latin": "crista temporalis",
+    "language": "ru",
+    "before": "Временная вершина",
+    "after": "Височный гребень"
+  },
+  {
+    "id": "ta2:6987",
+    "latin": "crista transversa",
+    "language": "ru",
+    "before": "поперечный хребет",
+    "after": "Поперечный гребень"
+  },
+  {
+    "id": "ta2:6948",
+    "latin": "crista vestibuli",
+    "language": "ru",
+    "before": "вестибулярный хребет",
+    "after": "Гребень преддверия"
+  },
+  {
+    "id": "ta2:5485",
+    "latin": "cuneus",
+    "language": "ru",
+    "before": "кунеус",
+    "after": "Клин"
+  },
+  {
+    "id": "user:decoctum",
+    "latin": "decoctum",
+    "language": "uz",
+    "before": "",
+    "after": "Qaynatma"
+  },
+  {
+    "id": "user:decubitus",
+    "latin": "decubitus",
+    "language": "uz",
+    "before": "",
+    "after": "Yotoq yarasi"
+  },
+  {
+    "id": "ta2:2083",
+    "latin": "depressor labii inferioris",
+    "language": "ru",
+    "before": "Депрессор лабии inferioris",
+    "after": "Мышца, опускающая нижнюю губу"
+  },
+  {
+    "id": "ta2:2083",
+    "latin": "depressor labii inferioris",
+    "language": "uz",
+    "before": "labni tushiruvchi mushak",
+    "after": "Pastki labni tushiruvchi mushak"
+  },
+  {
+    "id": "ta2:358",
+    "latin": "desmocranium",
+    "language": "ru",
+    "before": "десмокраний",
+    "after": "Перепончатый череп; десмокраниум"
+  },
+  {
+    "id": "user:diagnosis",
+    "latin": "diagnosis",
+    "language": "uz",
+    "before": "",
+    "after": "Tashxis"
+  },
+  {
+    "id": "ta2:904",
+    "latin": "diastema",
+    "language": "ru",
+    "before": "диастема",
+    "after": "(Диастема)"
+  },
+  {
+    "id": "ta2:904",
+    "latin": "diastema",
+    "language": "uz",
+    "before": "diastema",
+    "after": "Ikki tish oralig‘i"
+  },
+  {
+    "id": "ta2:6763",
+    "latin": "dilatator pupillae",
+    "language": "ru",
+    "before": "дилаторные зеницы",
+    "after": "Дилататор зрачка"
+  },
+  {
+    "id": "ta2:6763",
+    "latin": "dilatator pupillae",
+    "language": "uz",
+    "before": "dilator pupillae",
+    "after": "Qorachiqni kengaytiruvchi mushak"
+  },
+  {
+    "id": "user:diphtheria",
+    "latin": "diphtheria",
+    "language": "uz",
+    "before": "",
+    "after": "Bo‘g‘ma"
+  },
+  {
+    "id": "ta2:594",
+    "latin": "dorsum sellae",
+    "language": "ru",
+    "before": "дorsum sellae",
+    "after": "Спинка седла"
+  },
+  {
+    "id": "user:ductus colligens",
+    "latin": "ductus colligens",
+    "language": "uz",
+    "before": "",
+    "after": "Yig‘uvchi kanalcha"
+  },
+  {
+    "id": "user:ductus interlobulares biliferi",
+    "latin": "ductus interlobulares biliferi",
+    "language": "uz",
+    "before": "",
+    "after": "Bo‘laklararo o‘t yo‘llari"
+  },
+  {
+    "id": "book:dura mater",
+    "latin": "dura mater",
+    "language": "ru",
+    "before": "дюра-матер",
+    "after": "Твердая оболочка"
+  },
+  {
+    "id": "ta2:574",
+    "latin": "eminentia cruciformis",
+    "language": "ru",
+    "before": "крестообразное превосходство",
+    "after": "Крестообразное возвышение"
+  },
+  {
+    "id": "ta2:1352",
+    "latin": "eminentia iliopubica",
+    "language": "ru",
+    "before": "Илиопубическая значимость",
+    "after": "Подвздошно-лобковое возвышение"
+  },
+  {
+    "id": "user:endoderma",
+    "latin": "endoderma",
+    "language": "uz",
+    "before": "",
+    "after": "Ichki murtak yaproqchasi"
+  },
+  {
+    "id": "ta2:6158",
+    "latin": "endoneurium",
+    "language": "uz",
+    "before": "endoneurium",
+    "after": "Nerv ichidagi biriktiruvchi to‘qima pardasi"
+  },
+  {
+    "id": "ta2:5368",
+    "latin": "ependyma",
+    "language": "ru",
+    "before": "эпендимы",
+    "after": "Эпендима"
+  },
+  {
+    "id": "ta2:2009",
+    "latin": "epimysium",
+    "language": "ru",
+    "before": "эпимиций",
+    "after": "Эпимизий"
+  },
+  {
+    "id": "book:extensor",
+    "latin": "extensor",
+    "language": "ru",
+    "before": "удлинительная мышца",
+    "after": "Мышца-разгибатель"
+  },
+  {
+    "id": "ta2:2671",
+    "latin": "extensor brevis digitorum",
+    "language": "ru",
+    "before": "Extensor digitorum brevis",
+    "after": "Короткий разгибатель пальцев стопы"
+  },
+  {
+    "id": "ta2:2671",
+    "latin": "extensor brevis digitorum",
+    "language": "uz",
+    "before": "barmoqlarni yozuvchi kalta mushak",
+    "after": "Oyoq barmoqlarini qisqa yozuvchi mushak"
+  },
+  {
+    "id": "ta2:2670",
+    "latin": "extensor brevis hallucis",
+    "language": "ru",
+    "before": "Extensor hallucis brevis",
+    "after": "Короткий разгибатель большого пальца стопы"
+  },
+  {
+    "id": "ta2:2518",
+    "latin": "extensor brevis pollicis",
+    "language": "ru",
+    "before": "Extensor pollicis brevis",
+    "after": "Короткий разгибатель большого пальца кисти"
+  },
+  {
+    "id": "ta2:2506",
+    "latin": "extensor digiti minimi",
+    "language": "ru",
+    "before": "Extensor digiti minimi",
+    "after": "Разгибатель мизинца"
+  },
+  {
+    "id": "ta2:2500",
+    "latin": "extensor digitorum",
+    "language": "ru",
+    "before": "расширительный дигитор",
+    "after": "Разгибатель пальцев"
+  },
+  {
+    "id": "ta2:2515",
+    "latin": "extensor indicis",
+    "language": "ru",
+    "before": "индекс экстенсора",
+    "after": "Разгибатель указательного пальца"
+  },
+  {
+    "id": "ta2:2515",
+    "latin": "extensor indicis",
+    "language": "uz",
+    "before": "yozuvchi mushak indisis",
+    "after": "Ko‘rsatkich barmoqni yozuvchi mushak"
+  },
+  {
+    "id": "ta2:2650",
+    "latin": "extensor longus hallucis",
+    "language": "ru",
+    "before": "Extensor hallucis longus",
+    "after": "Длинный разгибатель большого пальца стопы"
+  },
+  {
+    "id": "ta2:2516",
+    "latin": "extensor longus pollicis",
+    "language": "ru",
+    "before": "Extensor pollicis longus",
+    "after": "Длинный разгибатель большого пальца кисти"
+  },
+  {
+    "id": "ta2:6823",
+    "latin": "facies anterior palpebrae",
+    "language": "ru",
+    "before": "передняя поверхность вепка",
+    "after": "Передняя поверхность века"
+  },
+  {
+    "id": "ta2:1453",
+    "latin": "facies articularis calcanea anterior",
+    "language": "ru",
+    "before": "передняя часть для калькания",
+    "after": "Передняя пяточная суставная поверхность"
+  },
+  {
+    "id": "ta2:1153",
+    "latin": "facies articularis clavicularis",
+    "language": "ru",
+    "before": "ключевой фасад",
+    "after": "Ключичная суставная поверхность"
+  },
+  {
+    "id": "ta2:1482",
+    "latin": "facies articularis cuboidea",
+    "language": "ru",
+    "before": "поверхность суставов для кубиков",
+    "after": "Кубовидная суставная поверхность"
+  },
+  {
+    "id": "ta2:677",
+    "latin": "facies inferior partis petrosae",
+    "language": "ru",
+    "before": "нижняя поверхность нефтедобывающей части",
+    "after": "Нижняя поверхность пирамиды"
+  },
+  {
+    "id": "ta2:669",
+    "latin": "facies posterior partis petrosae",
+    "language": "ru",
+    "before": "задняя поверхность нефтедобывающей части",
+    "after": "Задняя поверхность пирамиды"
+  },
+  {
+    "id": "ta2:3571",
+    "latin": "fascia clitoridis",
+    "language": "ru",
+    "before": "фассия клитора",
+    "after": "Фасция клитора"
+  },
+  {
+    "id": "ta2:2706",
+    "latin": "fascia cribrosa",
+    "language": "ru",
+    "before": "Криприформовый фасций",
+    "after": "Решетчатая фасция"
+  },
+  {
+    "id": "ta2:2388",
+    "latin": "fascia iliaca",
+    "language": "ru",
+    "before": "Илияческая фассия",
+    "after": "Подвздошная фасция"
+  },
+  {
+    "id": "ta2:2440",
+    "latin": "fascia inferior diaphragmatis pelvis",
+    "language": "ru",
+    "before": "нижнюю фассию таза",
+    "after": "Нижняя фасция диафрагмы таза"
+  },
+  {
+    "id": "ta2:2437",
+    "latin": "fascia musculi piriformis",
+    "language": "ru",
+    "before": "пириформовая фасция",
+    "after": "Фасция грушевидной мышцы"
+  },
+  {
+    "id": "ta2:2432",
+    "latin": "fascia obturatoria",
+    "language": "ru",
+    "before": "фасция объектора",
+    "after": "Запирательная фасция"
+  },
+  {
+    "id": "ta2:2137",
+    "latin": "fascia parotidea",
+    "language": "ru",
+    "before": "паротидная фассия",
+    "after": "Фасция околоушной железы"
+  },
+  {
+    "id": "ta2:3689",
+    "latin": "fascia penis",
+    "language": "ru",
+    "before": "фассия пениса",
+    "after": "Фасция полового члена"
+  },
+  {
+    "id": "ta2:2441",
+    "latin": "fascia presacralis",
+    "language": "ru",
+    "before": "пресакральная фасция",
+    "after": "Предкрестцовая фасция"
+  },
+  {
+    "id": "ta2:2438",
+    "latin": "fascia superior diaphragmatis pelvis",
+    "language": "ru",
+    "before": "верхняя фассия таза",
+    "after": "Верхняя фасция диафрагмы таза"
+  },
+  {
+    "id": "ta2:2138",
+    "latin": "fascia temporalis",
+    "language": "ru",
+    "before": "временная фассия",
+    "after": "Височная фасция"
+  },
+  {
+    "id": "user:fascia thoracolumbalis",
+    "latin": "fascia thoracolumbalis",
+    "language": "ru",
+    "before": "грудопоясничная фасция",
+    "after": "Пояснично-грудная фасция"
+  },
+  {
+    "id": "ta2:2389",
+    "latin": "fascia transversalis",
+    "language": "ru",
+    "before": "трансверсальная фасция",
+    "after": "Поперечная фасция"
+  },
+  {
+    "id": "ta2:2393",
+    "latin": "fascia umbilicalis",
+    "language": "ru",
+    "before": "набильная фассия",
+    "after": "Пупочная фасция"
+  },
+  {
+    "id": "ta2:2024",
+    "latin": "fascia visceralis",
+    "language": "ru",
+    "before": "висцеральная фассия",
+    "after": "Висцеральная фасция"
+  },
+  {
+    "id": "ta2:3955",
+    "latin": "fasciculus atrioventricularis",
+    "language": "ru",
+    "before": "атриовентрикулярная связка",
+    "after": "Предсердно-желудочковый пучок"
+  },
+  {
+    "id": "ta2:5752",
+    "latin": "fasciculus lenticularis",
+    "language": "ru",
+    "before": "Лентикулярный фасцикул",
+    "after": "Чечевицеобразный пучок"
+  },
+  {
+    "id": "ta2:5598",
+    "latin": "fasciculus longitudinalis inferior",
+    "language": "ru",
+    "before": "нижний продольный фасцикул",
+    "after": "Нижний продольный пучок"
+  },
+  {
+    "id": "ta2:5601",
+    "latin": "fasciculus occipitofrontalis inferior",
+    "language": "ru",
+    "before": "нижний оксиптофронтальный фасцикул",
+    "after": "Нижний затылочно-лобный пучок"
+  },
+  {
+    "id": "ta2:5975",
+    "latin": "fastigium",
+    "language": "ru",
+    "before": "Фестигиум",
+    "after": "Шатер"
+  },
+  {
+    "id": "user:fibra nervosa",
+    "latin": "fibra nervosa",
+    "language": "uz",
+    "before": "",
+    "after": "Nerv tolasi"
+  },
+  {
+    "id": "user:filum",
+    "latin": "filum",
+    "language": "uz",
+    "before": "",
+    "after": "Ip"
+  },
+  {
+    "id": "ta2:3490",
+    "latin": "fimbria ovarica",
+    "language": "ru",
+    "before": "фимбрии яичников",
+    "after": "Яичниковая бахромка"
+  },
+  {
+    "id": "ta2:5417",
+    "latin": "fissura longitudinalis cerebri",
+    "language": "ru",
+    "before": "продольная мозговая трещина",
+    "after": "Продольная щель большого мозга"
+  },
+  {
+    "id": "ta2:489",
+    "latin": "fissura orbitalis inferior",
+    "language": "ru",
+    "before": "нижние орбитальные трещины",
+    "after": "Нижняя глазничная щель"
+  },
+  {
+    "id": "ta2:717",
+    "latin": "fissura petrotympanica",
+    "language": "ru",
+    "before": "петротемпанная трещина",
+    "after": "Каменисто-барабанная щель"
+  },
+  {
+    "id": "ta2:5798",
+    "latin": "fissura posterolateralis",
+    "language": "ru",
+    "before": "постролатеральная трещина",
+    "after": "Заднелатеральная щель"
+  },
+  {
+    "id": "ta2:5428",
+    "latin": "fissura transversa cerebri",
+    "language": "ru",
+    "before": "поперечная трещина мозга",
+    "after": "Поперечная щель большого мозга"
+  },
+  {
+    "id": "ta2:720",
+    "latin": "fissura tympanomastoidea",
+    "language": "ru",
+    "before": "тимпаномастоидная трещина",
+    "after": "Барабанно-сосцевидная щель"
+  },
+  {
+    "id": "ta2:3037",
+    "latin": "fissura umbilicalis",
+    "language": "ru",
+    "before": "пузырь пузыря",
+    "after": "Пупочная щель"
+  },
+  {
+    "id": "user:flexio lateralis",
+    "latin": "flexio lateralis",
+    "language": "uz",
+    "before": "",
+    "after": "Yon tomonga bukilish"
+  },
+  {
+    "id": "book:flexor",
+    "latin": "flexor",
+    "language": "ru",
+    "before": "флексорная мышца",
+    "after": "Мышца-сгибатель"
+  },
+  {
+    "id": "ta2:2673",
+    "latin": "flexor brevis hallucis",
+    "language": "ru",
+    "before": "Flexor hallucis brevis",
+    "after": "Короткий сгибатель большого пальца стопы"
+  },
+  {
+    "id": "ta2:2522",
+    "latin": "flexor brevis pollicis",
+    "language": "ru",
+    "before": "Flexor pollicis brevis",
+    "after": "Короткий сгибатель большого пальца кисти"
+  },
+  {
+    "id": "ta2:2667",
+    "latin": "flexor longus digitorum",
+    "language": "ru",
+    "before": "flexor digitorum longus",
+    "after": "Длинный сгибатель пальцев стопы"
+  },
+  {
+    "id": "ta2:2667",
+    "latin": "flexor longus digitorum",
+    "language": "uz",
+    "before": "barmoqlarni bukuvchi uzun mushak",
+    "after": "Oyoq barmoqlarini uzun bukuvchi mushak"
+  },
+  {
+    "id": "ta2:2492",
+    "latin": "flexor longus pollicis",
+    "language": "ru",
+    "before": "флексор полисис лонгус",
+    "after": "Длинный сгибатель большого пальца кисти"
+  },
+  {
+    "id": "ta2:2486",
+    "latin": "flexor superficialis digitorum",
+    "language": "ru",
+    "before": "Flexor digitorum superficialis",
+    "after": "Поверхностный сгибатель пальцев"
+  },
+  {
+    "id": "ta2:2486",
+    "latin": "flexor superficialis digitorum",
+    "language": "uz",
+    "before": "barmoqlarni bukuvchi mushak",
+    "after": "Barmoqlarning yuzaki bukuvchi mushagi"
+  },
+  {
+    "id": "ta2:1316",
+    "latin": "foramen ischiadicum majus",
+    "language": "ru",
+    "before": "более крупный циатический формен",
+    "after": "Большое седалищное отверстие"
+  },
+  {
+    "id": "ta2:519",
+    "latin": "foramen parietale",
+    "language": "ru",
+    "before": "париэтальный формен",
+    "after": "Теменное отверстие"
+  },
+  {
+    "id": "ta2:828",
+    "latin": "foramen zygomaticofaciale",
+    "language": "ru",
+    "before": "Зыгоматический лицевой формен",
+    "after": "Скулолицевое отверстие"
+  },
+  {
+    "id": "ta2:828",
+    "latin": "foramen zygomaticofaciale",
+    "language": "uz",
+    "before": "zigomatikofasial teshik",
+    "after": "Yonoq-yuz teshigi"
+  },
+  {
+    "id": "ta2:829",
+    "latin": "foramen zygomaticotemporale",
+    "language": "ru",
+    "before": "цигоматико-временный формен",
+    "after": "Скуловисочное отверстие"
+  },
+  {
+    "id": "ta2:829",
+    "latin": "foramen zygomaticotemporale",
+    "language": "uz",
+    "before": "zigomatikotemporal teshik",
+    "after": "Yonoq-chakka teshigi"
+  },
+  {
+    "id": "ta2:723",
+    "latin": "foramina cribrosa",
+    "language": "ru",
+    "before": "Крибриформовый форамин",
+    "after": "Решетчатые отверстия"
+  },
+  {
+    "id": "ta2:1081",
+    "latin": "foramina intervertebralia",
+    "language": "ru",
+    "before": "межпозвоночный форамин",
+    "after": "Межпозвоночные отверстия"
+  },
+  {
+    "id": "ta2:814",
+    "latin": "foramina palatina minora",
+    "language": "ru",
+    "before": "меньший палетовой форамин",
+    "after": "Малые небные отверстия"
+  },
+  {
+    "id": "user:formula leucocytaria",
+    "latin": "formula leucocytaria",
+    "language": "uz",
+    "before": "",
+    "after": "Leykotsitar formula"
+  },
+  {
+    "id": "book:fornix",
+    "latin": "fornix",
+    "language": "ru",
+    "before": "Форникс",
+    "after": "Свод"
+  },
+  {
+    "id": "user:fornix anterior vaginae",
+    "latin": "fornix anterior vaginae",
+    "language": "uz",
+    "before": "",
+    "after": "Qin gumbazining oldingi qismi"
+  },
+  {
+    "id": "user:fornix posterior vaginae",
+    "latin": "fornix posterior vaginae",
+    "language": "uz",
+    "before": "",
+    "after": "Qin gumbazining orqa qismi"
+  },
+  {
+    "id": "ta2:582",
+    "latin": "fossa cerebellaris",
+    "language": "ru",
+    "before": "мозговые ямы",
+    "after": "Мозжечковая ямка"
+  },
+  {
+    "id": "ta2:581",
+    "latin": "fossa cerebralis",
+    "language": "ru",
+    "before": "мозговые ямы",
+    "after": "Мозговая ямка"
+  },
+  {
+    "id": "ta2:560",
+    "latin": "fossa condylaris",
+    "language": "ru",
+    "before": "кондилярная фоса",
+    "after": "Мыщелковая ямка"
+  },
+  {
+    "id": "ta2:291",
+    "latin": "fossa cubitalis",
+    "language": "uz",
+    "before": "kubital chuqurcha",
+    "after": "Tirsak chuqurchasi"
+  },
+  {
+    "id": "ta2:3797",
+    "latin": "fossa inguinalis lateralis",
+    "language": "ru",
+    "before": "боковая полости мышцы",
+    "after": "Латеральная паховая ямка"
+  },
+  {
+    "id": "ta2:5875",
+    "latin": "fossa interpeduncularis",
+    "language": "ru",
+    "before": "межпедункулярная fossa",
+    "after": "Межножковая ямка"
+  },
+  {
+    "id": "ta2:3725",
+    "latin": "fossa ovarica",
+    "language": "ru",
+    "before": "яичников",
+    "after": "Яичниковая ямка"
+  },
+  {
+    "id": "ta2:3723",
+    "latin": "fossa paravesicalis",
+    "language": "ru",
+    "before": "паравезическая ямы",
+    "after": "Околопузырная ямка"
+  },
+  {
+    "id": "ta2:859",
+    "latin": "fossa retromolaris",
+    "language": "ru",
+    "before": "ретромолярная фоса",
+    "after": "Позадимолярная ямка"
+  },
+  {
+    "id": "ta2:633",
+    "latin": "fossa scaphoidea",
+    "language": "ru",
+    "before": "скапоидная косточка",
+    "after": "Ладьевидная ямка"
+  },
+  {
+    "id": "ta2:672",
+    "latin": "fossa subarcuata",
+    "language": "ru",
+    "before": "субаркуевые fossa",
+    "after": "Поддуговая ямка"
+  },
+  {
+    "id": "ta2:3792",
+    "latin": "fossa supravesicalis",
+    "language": "ru",
+    "before": "суверэзические ямы",
+    "after": "Надпузырная ямка"
+  },
+  {
+    "id": "ta2:187",
+    "latin": "fossa triangularis",
+    "language": "ru",
+    "before": "треугольная фоса",
+    "after": "Треугольная ямка"
+  },
+  {
+    "id": "ta2:850",
+    "latin": "fovea sublingualis",
+    "language": "ru",
+    "before": "субязычная фоса",
+    "after": "Подъязычная ямка"
+  },
+  {
+    "id": "ta2:851",
+    "latin": "fovea submandibularis",
+    "language": "ru",
+    "before": "подмандибулярная фоса",
+    "after": "Поднижнечелюстная ямка"
+  },
+  {
+    "id": "ta2:992",
+    "latin": "fovea triangularis",
+    "language": "ru",
+    "before": "треугольная фовея",
+    "after": "Треугольная ямка"
+  },
+  {
+    "id": "ta2:545",
+    "latin": "fovea trochlearis",
+    "language": "ru",
+    "before": "трохлеарная фовея",
+    "after": "Блоковая ямка"
+  },
+  {
+    "id": "ta2:275",
+    "latin": "foveola coccygea",
+    "language": "ru",
+    "before": "кокцигеальная фовеола",
+    "after": "(Копчиковая ямочка)"
+  },
+  {
+    "id": "ta2:3556",
+    "latin": "frenulum clitoridis",
+    "language": "ru",
+    "before": "френлюм клитора",
+    "after": "Уздечка клитора"
+  },
+  {
+    "id": "ta2:6713",
+    "latin": "ganglia pelvica",
+    "language": "ru",
+    "before": "пельвические ганглии",
+    "after": "Тазовые узлы"
+  },
+  {
+    "id": "user:ganglion",
+    "latin": "ganglion",
+    "language": "uz",
+    "before": "",
+    "after": "Gangliy; nerv tuguni"
+  },
+  {
+    "id": "user:ganglion autonomicum",
+    "latin": "ganglion autonomicum",
+    "language": "ru",
+    "before": "вегетативный нервный узел",
+    "after": "Автономный узел"
+  },
+  {
+    "id": "ta2:6170",
+    "latin": "ganglion parasympathicum",
+    "language": "ru",
+    "before": "парасимпатический ганглион",
+    "after": "Парасимпатический нервный узел"
+  },
+  {
+    "id": "ta2:6169",
+    "latin": "ganglion sympathicum",
+    "language": "ru",
+    "before": "симпатичный ганглион",
+    "after": "Симпатический нервный узел"
+  },
+  {
+    "id": "ta2:1558",
+    "latin": "ginglymus",
+    "language": "ru",
+    "before": "связующее звено",
+    "after": "Блоковидный сустав"
+  },
+  {
+    "id": "user:glandula vesiculosa",
+    "latin": "glandula vesiculosa",
+    "language": "uz",
+    "before": "",
+    "after": "Urug‘ pufakchasi"
+  },
+  {
+    "id": "ta2:6843",
+    "latin": "glandulae conjunctivales",
+    "language": "ru",
+    "before": "соединительные железы",
+    "after": "Конъюнктивальные железы"
+  },
+  {
+    "id": "ta2:6843",
+    "latin": "glandulae conjunctivales",
+    "language": "uz",
+    "before": "kon‘yunktiva bezlari",
+    "after": "Kon’yunktival bezlar"
+  },
+  {
+    "id": "ta2:3673",
+    "latin": "glandulae preputiales",
+    "language": "ru",
+    "before": "препутийные железы",
+    "after": "Железы крайней плоти; препуциальные железы"
+  },
+  {
+    "id": "ta2:7079",
+    "latin": "glandulae sudoriferae",
+    "language": "uz",
+    "before": "ter bezlar",
+    "after": "Ter bezlari"
+  },
+  {
+    "id": "ta2:3223",
+    "latin": "glandulae tracheales",
+    "language": "ru",
+    "before": "трахеальные железы",
+    "after": "Железы трахеи"
+  },
+  {
+    "id": "user:glioma",
+    "latin": "glioma",
+    "language": "uz",
+    "before": "",
+    "after": "Glioma"
+  },
+  {
+    "id": "user:glomus caroticum",
+    "latin": "glomus caroticum",
+    "language": "ru",
+    "before": "сонный клубочек",
+    "after": "Сонный гломус"
+  },
+  {
+    "id": "ta2:3890",
+    "latin": "glomus coccygeum",
+    "language": "ru",
+    "before": "кокцегиевое тело",
+    "after": "Копчиковый гломус"
+  },
+  {
+    "id": "ta2:5464",
+    "latin": "gyri orbitales",
+    "language": "ru",
+    "before": "орбитальные гиры",
+    "after": "Глазничные извилины"
+  },
+  {
+    "id": "ta2:5472",
+    "latin": "gyrus angularis",
+    "language": "ru",
+    "before": "угловой оборот",
+    "after": "Угловая извилина"
+  },
+  {
+    "id": "ta2:5454",
+    "latin": "gyrus frontalis medius",
+    "language": "ru",
+    "before": "средний фронтальный оборот",
+    "after": "Средняя лобная извилина"
+  },
+  {
+    "id": "ta2:5456",
+    "latin": "gyrus frontalis superior",
+    "language": "ru",
+    "before": "верхний фронтальный оборот",
+    "after": "Верхняя лобная извилина"
+  },
+  {
+    "id": "ta2:5500",
+    "latin": "gyrus occipitotemporalis lateralis",
+    "language": "ru",
+    "before": "боковой оципитотемпоральный гирус",
+    "after": "Латеральная затылочно-височная извилина"
+  },
+  {
+    "id": "ta2:5477",
+    "latin": "gyrus paracentralis posterior",
+    "language": "ru",
+    "before": "задний парацентральный гирус",
+    "after": "Задняя парацентральная извилина"
+  },
+  {
+    "id": "ta2:5462",
+    "latin": "gyrus rectus",
+    "language": "ru",
+    "before": "прямой круг",
+    "after": "Прямая извилина"
+  },
+  {
+    "id": "ta2:5497",
+    "latin": "gyrus temporalis inferior",
+    "language": "ru",
+    "before": "нижний временный оборот",
+    "after": "Нижняя височная извилина"
+  },
+  {
+    "id": "ta2:5495",
+    "latin": "gyrus temporalis medius",
+    "language": "ru",
+    "before": "средний временный оборот",
+    "after": "Средняя височная извилина"
+  },
+  {
+    "id": "ta2:5489",
+    "latin": "gyrus temporalis superior",
+    "language": "ru",
+    "before": "верхний временный оборот",
+    "after": "Верхняя височная извилина"
+  },
+  {
+    "id": "ta2:6969",
+    "latin": "helicotrema",
+    "language": "ru",
+    "before": "вертолет",
+    "after": "Отверстие улитки; геликотрема"
+  },
+  {
+    "id": "user:hernia",
+    "latin": "hernia",
+    "language": "uz",
+    "before": "",
+    "after": "Churra"
+  },
+  {
+    "id": "ta2:2634",
+    "latin": "hiatus adductorius",
+    "language": "ru",
+    "before": "отключение аддуктора",
+    "after": "Сухожильная щель (большой приводящей мышцы)"
+  },
+  {
+    "id": "ta2:664",
+    "latin": "hiatus canalis nervi petrosi minoris",
+    "language": "ru",
+    "before": "перерыв для меньшего петрозового нерва",
+    "after": "Расщелина канала малого каменистого нерва"
+  },
+  {
+    "id": "ta2:3156",
+    "latin": "hiatus maxillaris",
+    "language": "ru",
+    "before": "максилярный отрыв",
+    "after": "Верхнечелюстная расщелина"
+  },
+  {
+    "id": "ta2:2410",
+    "latin": "hiatus urogenitalis",
+    "language": "ru",
+    "before": "Урогентальный гиатус",
+    "after": "Мочеполовая щель"
+  },
+  {
+    "id": "user:hilum hepatis",
+    "latin": "hilum hepatis",
+    "language": "uz",
+    "before": "",
+    "after": "Jigar darvozasi"
+  },
+  {
+    "id": "ta2:7061",
+    "latin": "hirci",
+    "language": "ru",
+    "before": "опорные волосы",
+    "after": "Волосы подмышки"
+  },
+  {
+    "id": "user:hormonotherapia",
+    "latin": "hormonotherapia",
+    "language": "uz",
+    "before": "",
+    "after": "Gormonlar bilan davolash"
+  },
+  {
+    "id": "ta2:6814",
+    "latin": "humor vitreus",
+    "language": "ru",
+    "before": "стеклянный юмор",
+    "after": "Стекловидная жидкость"
+  },
+  {
+    "id": "ta2:666",
+    "latin": "impressio trigeminalis",
+    "language": "ru",
+    "before": "треугольный отпечаток",
+    "after": "Тройничное вдавление"
+  },
+  {
+    "id": "ta2:3942",
+    "latin": "incisura apicis cordis",
+    "language": "ru",
+    "before": "окраска верхней части сердца",
+    "after": "Вырезка верхушки сердца"
+  },
+  {
+    "id": "ta2:1425",
+    "latin": "incisura fibularis",
+    "language": "ru",
+    "before": "фибулярная запястья",
+    "after": "Малоберцовая вырезка"
+  },
+  {
+    "id": "ta2:783",
+    "latin": "incisura lacrimalis",
+    "language": "ru",
+    "before": "слёзное запястье",
+    "after": "Слезная вырезка"
+  },
+  {
+    "id": "ta2:647",
+    "latin": "incisura mastoidea",
+    "language": "ru",
+    "before": "мастоидная запястья",
+    "after": "Сосцевидная вырезка"
+  },
+  {
+    "id": "ta2:704",
+    "latin": "incisura parietalis",
+    "language": "ru",
+    "before": "париэтальная запястья",
+    "after": "Теменная вырезка"
+  },
+  {
+    "id": "ta2:631",
+    "latin": "incisura pterygoidea",
+    "language": "ru",
+    "before": "птеригоидная ноша",
+    "after": "Крыловидная вырезка"
+  },
+  {
+    "id": "ta2:1234",
+    "latin": "incisura radialis",
+    "language": "ru",
+    "before": "радиальная запястья",
+    "after": "Лучевая вырезка"
+  },
+  {
+    "id": "ta2:955",
+    "latin": "incisura terminalis auricularis",
+    "language": "ru",
+    "before": "терминальная запястья уши",
+    "after": "Конечная вырезка уха"
+  },
+  {
+    "id": "user:inclinatio",
+    "latin": "inclinatio",
+    "language": "uz",
+    "before": "",
+    "after": "Nishab, engashish"
+  },
+  {
+    "id": "user:incontinentia urinae",
+    "latin": "incontinentia urinae",
+    "language": "uz",
+    "before": "",
+    "after": "Siydik tutolmaslik"
+  },
+  {
+    "id": "user:inguinalis",
+    "latin": "inguinalis",
+    "language": "uz",
+    "before": "",
+    "after": "Chovga tegishli, chovniki"
+  },
+  {
+    "id": "ta2:420",
+    "latin": "inion",
+    "language": "ru",
+    "before": "Инициатива",
+    "after": "Инион"
+  },
+  {
+    "id": "ta2:9",
+    "latin": "intermedius",
+    "language": "uz",
+    "before": "oraliq",
+    "after": "Oraliqdagi"
+  },
+  {
+    "id": "user:intoxicatio",
+    "latin": "intoxicatio",
+    "language": "uz",
+    "before": "",
+    "after": "Zaharlanish"
+  },
+  {
+    "id": "ta2:6050",
+    "latin": "intumescentia cervicalis",
+    "language": "ru",
+    "before": "расширение шейки матки",
+    "after": "Шейное утолщение"
+  },
+  {
+    "id": "user:isthmus aortae",
+    "latin": "isthmus aortae",
+    "language": "ru",
+    "before": "перешеек аорты",
+    "after": "(Перешеек аорты)"
+  },
+  {
+    "id": "ta2:3011",
+    "latin": "junctio anorectalis",
+    "language": "ru",
+    "before": "аноректальное соединение",
+    "after": "Анально-прямокишечное соединение"
+  },
+  {
+    "id": "ta2:1004",
+    "latin": "kyphosis sacralis",
+    "language": "ru",
+    "before": "священный кифоз",
+    "after": "Крестцовый кифоз"
+  },
+  {
+    "id": "ta2:2694",
+    "latin": "lacuna musculorum",
+    "language": "ru",
+    "before": "мышечное пространство",
+    "after": "Мышечная лакуна"
+  },
+  {
+    "id": "ta2:2696",
+    "latin": "lacuna vasorum",
+    "language": "ru",
+    "before": "сосудистое пространство",
+    "after": "Сосудистая лакуна"
+  },
+  {
+    "id": "ta2:6974",
+    "latin": "lamella vestibularis",
+    "language": "ru",
+    "before": "вестибулярная ламелла",
+    "after": "Преддверная пластиночка"
+  },
+  {
+    "id": "ta2:980",
+    "latin": "lamina cartilaginis cricoideae",
+    "language": "ru",
+    "before": "ламина хряща крикоидного",
+    "after": "Пластинка перстневидного хряща"
+  },
+  {
+    "id": "ta2:6982",
+    "latin": "lamina modioli",
+    "language": "ru",
+    "before": "Ламина из модиолоса",
+    "after": "Пластинка стержня"
+  },
+  {
+    "id": "ta2:6973",
+    "latin": "lamina spiralis ossea",
+    "language": "ru",
+    "before": "костная спиральная ламина",
+    "after": "Костная спиральная пластинка"
+  },
+  {
+    "id": "ta2:5776",
+    "latin": "lamina terminalis",
+    "language": "ru",
+    "before": "ламина терминалиса",
+    "after": "Терминальная пластинка"
+  },
+  {
+    "id": "ta2:960",
+    "latin": "lamina tragi",
+    "language": "ru",
+    "before": "трагальная ламина",
+    "after": "Пластинка козелка"
+  },
+  {
+    "id": "ta2:5866",
+    "latin": "lemniscus lateralis",
+    "language": "ru",
+    "before": "боковый лемник",
+    "after": "Латеральная петля"
+  },
+  {
+    "id": "user:leucocytosis",
+    "latin": "leucocytosis",
+    "language": "uz",
+    "before": "",
+    "after": "Leykotsitoz"
+  },
+  {
+    "id": "ta2:2403",
+    "latin": "levator ani",
+    "language": "ru",
+    "before": "подъемник",
+    "after": "Мышца, поднимающая задний проход"
+  },
+  {
+    "id": "ta2:2403",
+    "latin": "levator ani",
+    "language": "uz",
+    "before": "ko‘taruvchi mushak ani",
+    "after": "Orqa chiqaruv teshigini ko‘taruvchi mushak"
+  },
+  {
+    "id": "ta2:2081",
+    "latin": "levator labii superioris",
+    "language": "ru",
+    "before": "подъемник лабии superioris",
+    "after": "Мышца, поднимающая верхнюю губу"
+  },
+  {
+    "id": "ta2:2081",
+    "latin": "levator labii superioris",
+    "language": "uz",
+    "before": "labni ko‘taruvchi mushak",
+    "after": "Yuqori labni ko‘taruvchi mushak"
+  },
+  {
+    "id": "ta2:2234",
+    "latin": "levator scapulae",
+    "language": "ru",
+    "before": "подъемные скапулы",
+    "after": "Мышца, поднимающая лопатку"
+  },
+  {
+    "id": "ta2:2234",
+    "latin": "levator scapulae",
+    "language": "uz",
+    "before": "ko‘taruvchi mushak skapulae",
+    "after": "Kurakni ko‘taruvchi mushak"
+  },
+  {
+    "id": "ta2:1695",
+    "latin": "ligamenta alaria",
+    "language": "uz",
+    "before": "qanot boylamlar",
+    "after": "Qanotsimon boylamlar"
+  },
+  {
+    "id": "ta2:1570",
+    "latin": "ligamenta auricularia",
+    "language": "ru",
+    "before": "связки уша",
+    "after": "Связки ушной раковины"
+  },
+  {
+    "id": "ta2:3337",
+    "latin": "ligamenta sternopericardiaca",
+    "language": "ru",
+    "before": "Стерноперикардные связки",
+    "after": "Грудино-перикардиальные связки"
+  },
+  {
+    "id": "ta2:1573",
+    "latin": "ligamentum auriculare posterius",
+    "language": "ru",
+    "before": "задней связкой уши",
+    "after": "Задняя связка ушной раковины"
+  },
+  {
+    "id": "ta2:1939",
+    "latin": "ligamentum calcaneocuboideum dorsale",
+    "language": "ru",
+    "before": "спинная кальканеокубоидная связь",
+    "after": "Тыльная пяточно-кубовидная связка"
+  },
+  {
+    "id": "ta2:1932",
+    "latin": "ligamentum calcaneonaviculare",
+    "language": "ru",
+    "before": "кальканеонавикулярная связь",
+    "after": "Пяточно-ладьевидная связка"
+  },
+  {
+    "id": "ta2:1666",
+    "latin": "ligamentum ceratocricoideum",
+    "language": "ru",
+    "before": "кератокрикоидная связь",
+    "after": "Рожково-перстневидная связка"
+  },
+  {
+    "id": "ta2:3772",
+    "latin": "ligamentum coronarium",
+    "language": "ru",
+    "before": "коронарные связки",
+    "after": "Венечная связка"
+  },
+  {
+    "id": "ta2:1669",
+    "latin": "ligamentum cricopharyngeum",
+    "language": "ru",
+    "before": "крикофаринговые связки",
+    "after": "Перстнеглоточная связка"
+  },
+  {
+    "id": "ta2:1950",
+    "latin": "ligamentum cuboideonaviculare plantare",
+    "language": "ru",
+    "before": "Плантарная кубоидеонавикулярная связь",
+    "after": "Подошвенная кубовидно-ладьевидная связка"
+  },
+  {
+    "id": "ta2:1945",
+    "latin": "ligamentum cuneocuboideum interosseum",
+    "language": "ru",
+    "before": "кунеокубоидные междоносные связки",
+    "after": "Межкостная клинокубовидная связка"
+  },
+  {
+    "id": "ta2:1947",
+    "latin": "ligamentum cuneocuboideum plantare",
+    "language": "ru",
+    "before": "Плантарная кунеокубоидная связь",
+    "after": "Подошвенная клинокубовидная связка"
+  },
+  {
+    "id": "ta2:2026",
+    "latin": "ligamentum extraperitoneale",
+    "language": "ru",
+    "before": "экстраперитонеальная связь",
+    "after": "Забрюшинная связка"
+  },
+  {
+    "id": "ta2:3762",
+    "latin": "ligamentum gastrocolicum",
+    "language": "ru",
+    "before": "желудочно-кишечная связь",
+    "after": "(Желудочно-ободочная связка)"
+  },
+  {
+    "id": "ta2:3759",
+    "latin": "ligamentum gastrophrenicum",
+    "language": "ru",
+    "before": "гастрофренная связь",
+    "after": "Желудочно-диафрагмальная связка"
+  },
+  {
+    "id": "ta2:3760",
+    "latin": "ligamentum gastrosplenicum",
+    "language": "ru",
+    "before": "гастроспленическая связь",
+    "after": "Желудочно-селезеночная связка"
+  },
+  {
+    "id": "ta2:3755",
+    "latin": "ligamentum hepatocolicum",
+    "language": "ru",
+    "before": "гепатоколическая связь",
+    "after": "(Печеночно-ободочная связка)"
+  },
+  {
+    "id": "user:ligamentum hepatoduodenale",
+    "latin": "ligamentum hepatoduodenale",
+    "language": "ru",
+    "before": "печёночно-двенадцатиперстная связка",
+    "after": "Печеночно-дуоденальная связка"
+  },
+  {
+    "id": "ta2:3753",
+    "latin": "ligamentum hepatogastricum",
+    "language": "ru",
+    "before": "гепатогастрическая связь",
+    "after": "Печеночно-желудочная связка"
+  },
+  {
+    "id": "ta2:3777",
+    "latin": "ligamentum hepatorenale",
+    "language": "ru",
+    "before": "гепаторенная связь",
+    "after": "Печеночно-почечная связка"
+  },
+  {
+    "id": "ta2:2391",
+    "latin": "ligamentum interfoveolare",
+    "language": "ru",
+    "before": "интерфовеолярные связки",
+    "after": "Межъямочная связка"
+  },
+  {
+    "id": "ta2:1728",
+    "latin": "ligamentum lumbocostale",
+    "language": "ru",
+    "before": "лембокостальные связки",
+    "after": "Пояснично-реберная связка"
+  },
+  {
+    "id": "ta2:6831",
+    "latin": "ligamentum palpebrale laterale",
+    "language": "ru",
+    "before": "боковые пальпебральные связки",
+    "after": "Латеральная связка века"
+  },
+  {
+    "id": "ta2:3766",
+    "latin": "ligamentum pancreaticosplenicum",
+    "language": "ru",
+    "before": "поджелудочно-слоновой связки",
+    "after": "Поджелудочно-селезеночная связка"
+  },
+  {
+    "id": "ta2:3769",
+    "latin": "ligamentum phrenicocolicum",
+    "language": "ru",
+    "before": "френикоколический связка",
+    "after": "Диафрагмально-ободочная связка"
+  },
+  {
+    "id": "ta2:1858",
+    "latin": "ligamentum pubicum inferius",
+    "language": "ru",
+    "before": "нижняя половая связь",
+    "after": "Нижняя лобковая связка"
+  },
+  {
+    "id": "user:ligamentum sacrouterinum",
+    "latin": "ligamentum sacrouterinum",
+    "language": "uz",
+    "before": "",
+    "after": "Bachadon-dumg‘aza boylami"
+  },
+  {
+    "id": "ta2:3768",
+    "latin": "ligamentum splenocolicum",
+    "language": "ru",
+    "before": "спленоколическая связь",
+    "after": "Селезеночно-ободочная связка"
+  },
+  {
+    "id": "ta2:1567",
+    "latin": "ligamentum stylohyoideum",
+    "language": "ru",
+    "before": "стилохиоидные связки",
+    "after": "Шилоподъязычная связка"
+  },
+  {
+    "id": "ta2:6818",
+    "latin": "ligamentum suspensorium bulbi",
+    "language": "ru",
+    "before": "Суспенсационная связь глазного шарика",
+    "after": "Связка, подвешивающая глазное яблоко"
+  },
+  {
+    "id": "ta2:3572",
+    "latin": "ligamentum suspensorium clitoridis",
+    "language": "ru",
+    "before": "подвесная связь клитора",
+    "after": "Подвешивающая связка клитора"
+  },
+  {
+    "id": "ta2:1748",
+    "latin": "ligamentum trapezoideum",
+    "language": "uz",
+    "before": "trapezoid boylam",
+    "after": "Trapetsiyasimon boylam"
+  },
+  {
+    "id": "ta2:7033",
+    "latin": "limbus spiralis",
+    "language": "ru",
+    "before": "спиральный лимб",
+    "after": "Спиральный край"
+  },
+  {
+    "id": "ta2:60",
+    "latin": "linea mediana anterior",
+    "language": "ru",
+    "before": "передняя средняя линия",
+    "after": "Передняя срединная линия"
+  },
+  {
+    "id": "ta2:63",
+    "latin": "linea medioclavicularis",
+    "language": "ru",
+    "before": "среднеклавикулярная линия",
+    "after": "Среднеключичная линия"
+  },
+  {
+    "id": "ta2:62",
+    "latin": "linea parasternalis",
+    "language": "ru",
+    "before": "парастернная линия",
+    "after": "Окологрудинная линия"
+  },
+  {
+    "id": "ta2:69",
+    "latin": "linea paravertebralis",
+    "language": "ru",
+    "before": "паравертебральная линия",
+    "after": "Околопозвоночная линия"
+  },
+  {
+    "id": "ta2:68",
+    "latin": "linea scapularis",
+    "language": "ru",
+    "before": "скапулярная линия",
+    "after": "Лопаточная линия"
+  },
+  {
+    "id": "ta2:533",
+    "latin": "linea temporalis",
+    "language": "ru",
+    "before": "временная линия",
+    "after": "Височная линия"
+  },
+  {
+    "id": "ta2:509",
+    "latin": "linea temporalis inferior",
+    "language": "ru",
+    "before": "нижняя временная линия",
+    "after": "Нижняя височная линия"
+  },
+  {
+    "id": "ta2:1288",
+    "latin": "linea terminalis",
+    "language": "ru",
+    "before": "linea terminalis",
+    "after": "Пограничная линия"
+  },
+  {
+    "id": "user:liquor amnii",
+    "latin": "liquor amnii",
+    "language": "uz",
+    "before": "",
+    "after": "Qog‘onoq suvlari"
+  },
+  {
+    "id": "ta2:5471",
+    "latin": "lobulus parietalis inferior",
+    "language": "ru",
+    "before": "нижний париэтальный лоб",
+    "after": "Нижняя теменная долька"
+  },
+  {
+    "id": "ta2:3052",
+    "latin": "lobus quadratus",
+    "language": "ru",
+    "before": "квадратный лоб",
+    "after": "Квадратная доля"
+  },
+  {
+    "id": "user:lobus quadratus hepatis",
+    "latin": "lobus quadratus hepatis",
+    "language": "uz",
+    "before": "",
+    "after": "Jigarning kvadrat bo‘lagi"
+  },
+  {
+    "id": "ta2:31",
+    "latin": "luminalis",
+    "language": "ru",
+    "before": "световой",
+    "after": "Люминальный"
+  },
+  {
+    "id": "user:lymphonodi iliaci interni",
+    "latin": "lymphonodi iliaci interni",
+    "language": "uz",
+    "before": "",
+    "after": "Ichki yonbosh limfa tugunlari"
+  },
+  {
+    "id": "book:mamma",
+    "latin": "mamma",
+    "language": "ru",
+    "before": "грудь",
+    "after": "Молочная железа"
+  },
+  {
+    "id": "user:mandibularis",
+    "latin": "mandibularis",
+    "language": "uz",
+    "before": "",
+    "after": "Pastki jag‘ga tegishli"
+  },
+  {
+    "id": "ta2:882",
+    "latin": "manubrium mallei",
+    "language": "ru",
+    "before": "ручка малей",
+    "after": "Рукоятка молоточка"
+  },
+  {
+    "id": "ta2:675",
+    "latin": "margo posterior partis petrosae",
+    "language": "ru",
+    "before": "задняя граница нефтедобывающей части",
+    "after": "Задний край пирамиды"
+  },
+  {
+    "id": "ta2:2105",
+    "latin": "masseter",
+    "language": "ru",
+    "before": "массетер",
+    "after": "Жевательная мышца"
+  },
+  {
+    "id": "ta2:2105",
+    "latin": "masseter",
+    "language": "uz",
+    "before": "masseter",
+    "after": "Chaynov mushagi"
+  },
+  {
+    "id": "user:maxillaris",
+    "latin": "maxillaris",
+    "language": "uz",
+    "before": "",
+    "after": "Ustki jag‘ga tegishli"
+  },
+  {
+    "id": "ta2:3174",
+    "latin": "meatus nasopharyngeus",
+    "language": "ru",
+    "before": "нософарингенный меат",
+    "after": "Носоглоточный ход"
+  },
+  {
+    "id": "ta2:3354",
+    "latin": "membrana bronchopericardiaca",
+    "language": "ru",
+    "before": "бронхокоперикардиальная мембрана",
+    "after": "Бронхоперикардиальная мембрана"
+  },
+  {
+    "id": "user:membrana perinei",
+    "latin": "membrana perinei",
+    "language": "ru",
+    "before": "мембрана промежности",
+    "after": "Промежностная мембрана"
+  },
+  {
+    "id": "ta2:1644",
+    "latin": "membrana stapedialis",
+    "language": "ru",
+    "before": "мембрана степедия",
+    "after": "Перепонка стремени"
+  },
+  {
+    "id": "ta2:1733",
+    "latin": "membrana sterni",
+    "language": "ru",
+    "before": "Стернная мембрана",
+    "after": "Мембрана грудины"
+  },
+  {
+    "id": "user:membranae foetales",
+    "latin": "membranae foetales",
+    "language": "uz",
+    "before": "",
+    "after": "Homila pardalari"
+  },
+  {
+    "id": "user:mentalis",
+    "latin": "mentalis",
+    "language": "uz",
+    "before": "",
+    "after": "Iyak mushagi"
+  },
+  {
+    "id": "ta2:3747",
+    "latin": "mesocolon descendens",
+    "language": "ru",
+    "before": "нисходящий мезоколон",
+    "after": "(Брыжейка нисходящей ободочной кишки)"
+  },
+  {
+    "id": "ta2:3748",
+    "latin": "mesocolon sigmoideum",
+    "language": "ru",
+    "before": "сигмоидный мезоколон",
+    "after": "Брыжейка сигмовидной ободочной кишки"
+  },
+  {
+    "id": "ta2:3745",
+    "latin": "mesocolon transversum",
+    "language": "ru",
+    "before": "поперечный мезоколон",
+    "after": "Брыжейка поперечной ободочной кишки"
+  },
+  {
+    "id": "ta2:3801",
+    "latin": "mesometrium",
+    "language": "uz",
+    "before": "mesometrium",
+    "after": "Bachadon tutqichi (mezometriy)"
+  },
+  {
+    "id": "user:mesotendineum",
+    "latin": "mesotendineum",
+    "language": "ru",
+    "before": "брыжейка сухожилия",
+    "after": "Мезотендиний"
+  },
+  {
+    "id": "user:morbilli",
+    "latin": "morbilli",
+    "language": "uz",
+    "before": "",
+    "after": "Qizamiq"
+  },
+  {
+    "id": "ta2:1984",
+    "latin": "musculus biventer",
+    "language": "ru",
+    "before": "двухместная мышца",
+    "after": "Двубрюшная мышца"
+  },
+  {
+    "id": "ta2:2096",
+    "latin": "musculus incisurae terminalis",
+    "language": "ru",
+    "before": "мышцы терминальной полосы",
+    "after": "(Мышца конечной вырезки)"
+  },
+  {
+    "id": "ta2:1991",
+    "latin": "musculus orbicularis",
+    "language": "ru",
+    "before": "орбикулярная мышца",
+    "after": "Круговая мышца"
+  },
+  {
+    "id": "ta2:1981",
+    "latin": "musculus rectus",
+    "language": "ru",
+    "before": "прямые мышцы",
+    "after": "Прямая мышца"
+  },
+  {
+    "id": "ta2:1986",
+    "latin": "musculus triceps",
+    "language": "ru",
+    "before": "трехголовая мышца",
+    "after": "Трехглавая мышца"
+  },
+  {
+    "id": "ta2:417",
+    "latin": "nasion",
+    "language": "ru",
+    "before": "национальный",
+    "after": "Назион"
+  },
+  {
+    "id": "ta2:5532",
+    "latin": "neocortex",
+    "language": "ru",
+    "before": "неокортекс",
+    "after": "Новая кора"
+  },
+  {
+    "id": "user:neonatus",
+    "latin": "neonatus",
+    "language": "uz",
+    "before": "",
+    "after": "Chaqaloq"
+  },
+  {
+    "id": "user:neoplasma",
+    "latin": "neoplasma",
+    "language": "uz",
+    "before": "",
+    "after": "O‘sma"
+  },
+  {
+    "id": "ta2:6648",
+    "latin": "nervi caroticotympanici",
+    "language": "ru",
+    "before": "каротико-тимпанные нервы",
+    "after": "Сонно-барабанные нервы"
+  },
+  {
+    "id": "ta2:6413",
+    "latin": "nervi phrenici accessorii",
+    "language": "ru",
+    "before": "присоединительные френные нервы",
+    "after": "(Добавочные диафрагмальные нервы)"
+  },
+  {
+    "id": "ta2:6427",
+    "latin": "nervi subscapulares",
+    "language": "ru",
+    "before": "субскапулярные нервы",
+    "after": "Подлопаточные нервы"
+  },
+  {
+    "id": "ta2:6394",
+    "latin": "nervi supraclaviculares laterales",
+    "language": "ru",
+    "before": "боковые сверхклавикулярные нервы",
+    "after": "Латеральные надключичные нервы"
+  },
+  {
+    "id": "user:nervus abducens (vi)",
+    "latin": "nervus abducens (vi)",
+    "language": "uz",
+    "before": "",
+    "after": "Uzoqlashtiruvchi nerv"
+  },
+  {
+    "id": "ta2:6314",
+    "latin": "nervus ampullaris lateralis",
+    "language": "ru",
+    "before": "боковой ампулярный нерв",
+    "after": "Латеральный ампулярный нерв"
+  },
+  {
+    "id": "ta2:6142",
+    "latin": "nervus cranialis",
+    "language": "ru",
+    "before": "черепный нерв",
+    "after": "Черепной нерв"
+  },
+  {
+    "id": "ta2:6253",
+    "latin": "nervus massetericus",
+    "language": "uz",
+    "before": "masseterik nerv",
+    "after": "Chaynov nervi"
+  },
+  {
+    "id": "user:nervus opticus (ii)",
+    "latin": "nervus opticus (ii)",
+    "language": "uz",
+    "before": "",
+    "after": "Ko‘ruv nervi"
+  },
+  {
+    "id": "ta2:6317",
+    "latin": "nervus saccularis",
+    "language": "ru",
+    "before": "сакулярный нерв",
+    "after": "Сферически-мешотчатый нерв"
+  },
+  {
+    "id": "ta2:6525",
+    "latin": "nervus saphenus",
+    "language": "ru",
+    "before": "Сафенозный нерв",
+    "after": "Подкожный нерв"
+  },
+  {
+    "id": "ta2:6132",
+    "latin": "nervus sensorius",
+    "language": "ru",
+    "before": "сенсорный нерв",
+    "after": "Чувствительный нерв"
+  },
+  {
+    "id": "ta2:6269",
+    "latin": "nervus sublingualis",
+    "language": "ru",
+    "before": "субязычный нерв",
+    "after": "Подъязычный нерв"
+  },
+  {
+    "id": "user:nervus vagus (x)",
+    "latin": "nervus vagus (x)",
+    "language": "uz",
+    "before": "",
+    "after": "Adashgan nerv"
+  },
+  {
+    "id": "ta2:5271",
+    "latin": "nodi aortici laterales",
+    "language": "ru",
+    "before": "боковые узлы аорты",
+    "after": "Латеральные аортальные узлы"
+  },
+  {
+    "id": "ta2:5308",
+    "latin": "nodi appendiculares",
+    "language": "ru",
+    "before": "Прицельные узлы",
+    "after": "Узлы червеобразного отростка"
+  },
+  {
+    "id": "ta2:5215",
+    "latin": "nodi cervicales anteriores",
+    "language": "ru",
+    "before": "передние шейные узлы матки",
+    "after": "Передние шейные узлы"
+  },
+  {
+    "id": "ta2:5223",
+    "latin": "nodi cervicales laterales",
+    "language": "ru",
+    "before": "боковые узлы шейки матки",
+    "after": "Латеральные шейные узлы"
+  },
+  {
+    "id": "ta2:5245",
+    "latin": "nodi cubitales",
+    "language": "ru",
+    "before": "кубические узлы",
+    "after": "Локтевые узлы"
+  },
+  {
+    "id": "ta2:5206",
+    "latin": "nodi faciales",
+    "language": "ru",
+    "before": "узлы лица",
+    "after": "Лицевые узлы"
+  },
+  {
+    "id": "ta2:5305",
+    "latin": "nodi ileocolici",
+    "language": "ru",
+    "before": "Илеокольные узлы",
+    "after": "Подвздошно-ободочные узлы"
+  },
+  {
+    "id": "ta2:5325",
+    "latin": "nodi iliaci externi",
+    "language": "ru",
+    "before": "внешние желчевые узлы",
+    "after": "Наружные подвздошные узлы"
+  },
+  {
+    "id": "ta2:5334",
+    "latin": "nodi iliaci interni",
+    "language": "ru",
+    "before": "внутренние илияческие узлы",
+    "after": "Внутренние подвздошные узлы"
+  },
+  {
+    "id": "ta2:5353",
+    "latin": "nodi inguinales profundi",
+    "language": "ru",
+    "before": "глубокие ингуинальные узлы",
+    "after": "Глубокие паховые узлы"
+  },
+  {
+    "id": "ta2:5251",
+    "latin": "nodi intercostales",
+    "language": "ru",
+    "before": "межкостальные узлы",
+    "after": "Межреберные узлы"
+  },
+  {
+    "id": "ta2:5267",
+    "latin": "nodi intrapulmonales",
+    "language": "ru",
+    "before": "внутрипневмониевые узлы",
+    "after": "Внутрилегочные узлы"
+  },
+  {
+    "id": "ta2:5211",
+    "latin": "nodi linguales",
+    "language": "ru",
+    "before": "языковые узлы",
+    "after": "Язычные узлы"
+  },
+  {
+    "id": "ta2:5200",
+    "latin": "nodi mastoidei",
+    "language": "ru",
+    "before": "мастоидные узлы",
+    "after": "Сосцевидные узлы"
+  },
+  {
+    "id": "ta2:5312",
+    "latin": "nodi mesenterici inferiores",
+    "language": "ru",
+    "before": "нижние мезентерические узлы",
+    "after": "Нижние брыжеечные узлы"
+  },
+  {
+    "id": "ta2:5333",
+    "latin": "nodi obturatorii",
+    "language": "ru",
+    "before": "узлы объемника",
+    "after": "Запирательные узлы"
+  },
+  {
+    "id": "ta2:5296",
+    "latin": "nodi pancreaticoduodenales",
+    "language": "ru",
+    "before": "поджелудочной железные узлы",
+    "after": "Панкреатодуоденальные узлы"
+  },
+  {
+    "id": "ta2:5346",
+    "latin": "nodi pararectales",
+    "language": "ru",
+    "before": "параректальные узлы",
+    "after": "Околопрямокишечные узлы; аноректальные узлы"
+  },
+  {
+    "id": "ta2:5250",
+    "latin": "nodi parasternales",
+    "language": "ru",
+    "before": "парастернные узлы",
+    "after": "Окологрудинные узлы"
+  },
+  {
+    "id": "ta2:5340",
+    "latin": "nodi paravesicales",
+    "language": "ru",
+    "before": "паравезические узлы",
+    "after": "Околомочепузырные узлы"
+  },
+  {
+    "id": "ta2:5201",
+    "latin": "nodi parotidei superficiales",
+    "language": "ru",
+    "before": "поверхностные паротидные узлы",
+    "after": "Поверхностные околоушные узлы"
+  },
+  {
+    "id": "ta2:5279",
+    "latin": "nodi phrenici inferiores",
+    "language": "ru",
+    "before": "нижние диафрагматические узлы",
+    "after": "Нижние диафрагмальные узлы"
+  },
+  {
+    "id": "ta2:5253",
+    "latin": "nodi phrenici superiores",
+    "language": "ru",
+    "before": "верхние диафрагматические узлы",
+    "after": "Верхние диафрагмальные узлы"
+  },
+  {
+    "id": "ta2:5342",
+    "latin": "nodi postvesicales",
+    "language": "ru",
+    "before": "поствезические узлы",
+    "after": "Постмочепузырные узлы"
+  },
+  {
+    "id": "ta2:5219",
+    "latin": "nodi prelaryngei",
+    "language": "ru",
+    "before": "преларингенные узлы",
+    "after": "Предгортанные узлы"
+  },
+  {
+    "id": "ta2:5315",
+    "latin": "nodi sigmoidei",
+    "language": "ru",
+    "before": "сигмоидные узлы",
+    "after": "Сигмовидные узлы"
+  },
+  {
+    "id": "ta2:5246",
+    "latin": "nodi supratrochleares",
+    "language": "ru",
+    "before": "сверхтрохлеарные узлы",
+    "after": "Надблоковые узлы"
+  },
+  {
+    "id": "ta2:5343",
+    "latin": "nodi vesicales laterales",
+    "language": "ru",
+    "before": "боковые мочевидные узлы",
+    "after": "Латеральные мочепузырные узлы"
+  },
+  {
+    "id": "user:nodus",
+    "latin": "nodus",
+    "language": "uz",
+    "before": "",
+    "after": "Tugun"
+  },
+  {
+    "id": "ta2:3954",
+    "latin": "nodus atrioventricularis",
+    "language": "ru",
+    "before": "атриовентрикулярные узлы",
+    "after": "Предсердно-желудочковый узел"
+  },
+  {
+    "id": "ta2:5301",
+    "latin": "nodus foraminalis",
+    "language": "ru",
+    "before": "узел передней границы оментального формена",
+    "after": "Узел сальникового отверстия"
+  },
+  {
+    "id": "ta2:5331",
+    "latin": "nodus lacunaris lateralis",
+    "language": "ru",
+    "before": "боковые лакунарные узлы",
+    "after": "(Латеральный лакунарный узел)"
+  },
+  {
+    "id": "ta2:5329",
+    "latin": "nodus lacunaris medialis",
+    "language": "ru",
+    "before": "средний лакунарный узел",
+    "after": "(Медиальный лакунарный узел)"
+  },
+  {
+    "id": "ta2:5210",
+    "latin": "nodus mandibularis",
+    "language": "ru",
+    "before": "лодыжный узел",
+    "after": "Нижнечелюстной узел"
+  },
+  {
+    "id": "ta2:5289",
+    "latin": "nodus suprapyloricus",
+    "language": "ru",
+    "before": "супрапилорийный узел",
+    "after": "(Надпилорический узел)"
+  },
+  {
+    "id": "ta2:5360",
+    "latin": "nodus tibialis anterior",
+    "language": "ru",
+    "before": "передний тибиальный узел",
+    "after": "(Передний большеберцовый узел)"
+  },
+  {
+    "id": "ta2:5361",
+    "latin": "nodus tibialis posterior",
+    "language": "ru",
+    "before": "задний тибиальный узел",
+    "after": "(Задний большеберцовый узел)"
+  },
+  {
+    "id": "ta2:5917",
+    "latin": "nuclei colliculi inferioris",
+    "language": "ru",
+    "before": "ядра нижних колликулов",
+    "after": "Ядра нижнего холмика"
+  },
+  {
+    "id": "ta2:5945",
+    "latin": "nuclei parabrachiales",
+    "language": "ru",
+    "before": "парабрахиальные ядра",
+    "after": "Околоручковые ядра"
+  },
+  {
+    "id": "ta2:5999",
+    "latin": "nucleus cuneatus",
+    "language": "ru",
+    "before": "кунеатное ядро",
+    "after": "Клиновидное ядро"
+  },
+  {
+    "id": "ta2:5900",
+    "latin": "nucleus cuneiformis",
+    "language": "ru",
+    "before": "ядром клинограммы",
+    "after": "Клиновидное ядро"
+  },
+  {
+    "id": "ta2:6078",
+    "latin": "nucleus intermediolateralis",
+    "language": "ru",
+    "before": "промежуточное ядро",
+    "after": "Промежуточно-латеральное ядро"
+  },
+  {
+    "id": "ta2:5713",
+    "latin": "nucleus preopticus lateralis",
+    "language": "ru",
+    "before": "боковое преоптическое ядро",
+    "after": "Латеральное предоптическое ядро"
+  },
+  {
+    "id": "ta2:5711",
+    "latin": "nucleus preopticus periventricularis",
+    "language": "ru",
+    "before": "перивентрикулярный преоптический ядро",
+    "after": "Перивентрикулярное предоптическое ядро"
+  },
+  {
+    "id": "ta2:6032",
+    "latin": "nucleus reticularis lateralis",
+    "language": "ru",
+    "before": "боковой ретикулярный ядро",
+    "after": "Латеральное ретикулярное ядро"
+  },
+  {
+    "id": "ta2:6030",
+    "latin": "nucleus reticularis parvocellularis",
+    "language": "ru",
+    "before": "парвоклеточный ретикулярный ядро",
+    "after": "Мелкоклеточное ретикулярное ядро"
+  },
+  {
+    "id": "ta2:5952",
+    "latin": "nucleus reticularis tegmenti pontis",
+    "language": "ru",
+    "before": "ретикулотегментальное ядро",
+    "after": "Ретикулярное ядро покрышки моста"
+  },
+  {
+    "id": "ta2:5942",
+    "latin": "nucleus salivatorius superior",
+    "language": "ru",
+    "before": "высшее слюновое ядро",
+    "after": "Верхнее слюноотделительное ядро"
+  },
+  {
+    "id": "ta2:5901",
+    "latin": "nucleus subcuneiformis",
+    "language": "ru",
+    "before": "субкунеобразное ядро",
+    "after": "Подклиновидное ядро"
+  },
+  {
+    "id": "ta2:6018",
+    "latin": "nucleus subhypoglossalis",
+    "language": "ru",
+    "before": "субхипоглосный ядром",
+    "after": "Подподъязычное ядро"
+  },
+  {
+    "id": "ta2:5720",
+    "latin": "nucleus suprachiasmaticus",
+    "language": "ru",
+    "before": "супахиасматическое ядро",
+    "after": "Надперекрестное ядро"
+  },
+  {
+    "id": "ta2:5934",
+    "latin": "nucleus vestibularis superior",
+    "language": "ru",
+    "before": "верхний вестибулярный ядро",
+    "after": "Верхнее вестибулярное ядро"
+  },
+  {
+    "id": "ta2:5982",
+    "latin": "obex",
+    "language": "ru",
+    "before": "обекс",
+    "after": "Задвижка"
+  },
+  {
+    "id": "book:occiput",
+    "latin": "occiput",
+    "language": "ru",
+    "before": "оципту",
+    "after": "Затылок"
+  },
+  {
+    "id": "user:oncologia",
+    "latin": "oncologia",
+    "language": "uz",
+    "before": "",
+    "after": "Onkologiya"
+  },
+  {
+    "id": "ta2:5446",
+    "latin": "operculum frontale",
+    "language": "ru",
+    "before": "фронтальный оперкулум",
+    "after": "Лобная покрышка"
+  },
+  {
+    "id": "ta2:5490",
+    "latin": "operculum temporale",
+    "language": "ru",
+    "before": "временный операкулум",
+    "after": "Височная покрышка"
+  },
+  {
+    "id": "ta2:6780",
+    "latin": "ora serrata",
+    "language": "ru",
+    "before": "ora serrata",
+    "after": "Зубчатый край"
+  },
+  {
+    "id": "user:organa sensuum",
+    "latin": "organa sensuum",
+    "language": "uz",
+    "before": "",
+    "after": "Sezgi a’zolari"
+  },
+  {
+    "id": "user:organum olfactorium",
+    "latin": "organum olfactorium",
+    "language": "uz",
+    "before": "",
+    "after": "Hid bilish a’zosi"
+  },
+  {
+    "id": "ta2:5781",
+    "latin": "organum vasculosum laminae terminalis",
+    "language": "ru",
+    "before": "сосудистый орган ламины терминалиса",
+    "after": "Сосудистый орган терминальной пластинки"
+  },
+  {
+    "id": "ta2:832",
+    "latin": "os interparietale",
+    "language": "ru",
+    "before": "межпариэтальная кость",
+    "after": "(Межтеменная кость)"
+  },
+  {
+    "id": "ta2:1138",
+    "latin": "ossa suprasternalia",
+    "language": "ru",
+    "before": "надповерхностные кости",
+    "after": "(Надгрудинные кости)"
+  },
+  {
+    "id": "ta2:3988",
+    "latin": "ostium atrioventriculare sinistrum",
+    "language": "ru",
+    "before": "левый атриовентрикулярный отверстий",
+    "after": "Левое предсердно-желудочковое отверстие"
+  },
+  {
+    "id": "ta2:497",
+    "latin": "ostium canalis nasolacrimalis",
+    "language": "ru",
+    "before": "Открытие носолязного канала",
+    "after": "Отверстие носослезного канала"
+  },
+  {
+    "id": "ta2:4009",
+    "latin": "ostium trunci pulmonalis",
+    "language": "ru",
+    "before": "открытие легкого ствола",
+    "after": "Отверстие легочного ствола"
+  },
+  {
+    "id": "user:palatinus",
+    "latin": "palatinus",
+    "language": "uz",
+    "before": "",
+    "after": "Tanglayga tegishli, tanglayniki"
+  },
+  {
+    "id": "ta2:3132",
+    "latin": "pancreas accessorium",
+    "language": "ru",
+    "before": "аксессуарная поджелудочная железа",
+    "after": "(Добавочная поджелудочная железа)"
+  },
+  {
+    "id": "user:pancreas exocrinum",
+    "latin": "pancreas exocrinum",
+    "language": "uz",
+    "before": "",
+    "after": "Oshqozon osti bezining ekzokrin qismi"
+  },
+  {
+    "id": "ta2:2971",
+    "latin": "papilla ilealis",
+    "language": "ru",
+    "before": "илеальная папилла",
+    "after": "Подвздошно-кишечный сосочек"
+  },
+  {
+    "id": "ta2:3837",
+    "latin": "paracervix",
+    "language": "ru",
+    "before": "парасервикс",
+    "after": "Околошеечная клетчатка; парацервикс"
+  },
+  {
+    "id": "ta2:3836",
+    "latin": "parametrium",
+    "language": "ru",
+    "before": "параметрий",
+    "after": "Околоматочная клетчатка; параметрий"
+  },
+  {
+    "id": "user:parotitis epidemica",
+    "latin": "parotitis epidemica",
+    "language": "uz",
+    "before": "",
+    "after": "Tepki"
+  },
+  {
+    "id": "ta2:755",
+    "latin": "pars cuneiformis vomeris",
+    "language": "ru",
+    "before": "кунеобразная часть рвоты",
+    "after": "Клиновидная часть сошника"
+  },
+  {
+    "id": "ta2:3016",
+    "latin": "pecten analis",
+    "language": "ru",
+    "before": "анальные пектены",
+    "after": "Заднепроходный гребень; анальный гребень"
+  },
+  {
+    "id": "ta2:385",
+    "latin": "perichondrium",
+    "language": "uz",
+    "before": "perixondrium",
+    "after": "Tog‘ay pardasi"
+  },
+  {
+    "id": "ta2:412",
+    "latin": "pericranium",
+    "language": "ru",
+    "before": "Перикраний",
+    "after": "Надкостница черепа; перикраниум"
+  },
+  {
+    "id": "ta2:2008",
+    "latin": "perimysium",
+    "language": "ru",
+    "before": "перимиций",
+    "after": "Перимизий"
+  },
+  {
+    "id": "ta2:6156",
+    "latin": "perineurium",
+    "language": "ru",
+    "before": "перинеурий",
+    "after": "Периневрий"
+  },
+  {
+    "id": "ta2:470",
+    "latin": "periorbita",
+    "language": "ru",
+    "before": "периорбита",
+    "after": "Надкостница глазницы"
+  },
+  {
+    "id": "user:pertussis",
+    "latin": "pertussis",
+    "language": "uz",
+    "before": "",
+    "after": "Ko‘k yo‘tal"
+  },
+  {
+    "id": "user:pharmacologia",
+    "latin": "pharmacologia",
+    "language": "uz",
+    "before": "",
+    "after": "Farmakologiya"
+  },
+  {
+    "id": "ta2:222",
+    "latin": "philtrum",
+    "language": "uz",
+    "before": "filtrum",
+    "after": "Lab novi (burun ostidagi)"
+  },
+  {
+    "id": "book:pia mater",
+    "latin": "pia mater",
+    "language": "ru",
+    "before": "Пиа-матер",
+    "after": "Мягкая оболочка"
+  },
+  {
+    "id": "ta2:573",
+    "latin": "planum occipitale",
+    "language": "ru",
+    "before": "восточная плоскость",
+    "after": "Затылочная площадка"
+  },
+  {
+    "id": "ta2:54",
+    "latin": "planum subcostale",
+    "language": "ru",
+    "before": "подкостовая плоскость",
+    "after": "Подреберная плоскость"
+  },
+  {
+    "id": "ta2:56",
+    "latin": "planum supracristale",
+    "language": "ru",
+    "before": "сверхкристальная плоскость",
+    "after": "Надгребневая плоскость"
+  },
+  {
+    "id": "ta2:2147",
+    "latin": "platysma",
+    "language": "ru",
+    "before": "платизма",
+    "after": "Подкожная мышца шеи"
+  },
+  {
+    "id": "ta2:2147",
+    "latin": "platysma",
+    "language": "uz",
+    "before": "platisma",
+    "after": "Bo‘yinning teri osti mushagi"
+  },
+  {
+    "id": "user:plexus",
+    "latin": "plexus",
+    "language": "uz",
+    "before": "",
+    "after": "Chigal (nerv yoki tomirniki)"
+  },
+  {
+    "id": "ta2:6645",
+    "latin": "plexus caroticus internus",
+    "language": "ru",
+    "before": "внутренний карротидный плекс",
+    "after": "Внутреннее сонное сплетение"
+  },
+  {
+    "id": "ta2:6276",
+    "latin": "plexus dentalis inferior",
+    "language": "ru",
+    "before": "нижний зубный плекс",
+    "after": "Нижнее зубное сплетение"
+  },
+  {
+    "id": "ta2:6301",
+    "latin": "plexus intraparotideus",
+    "language": "ru",
+    "before": "паротидный плекс",
+    "after": "Околоушное сплетение"
+  },
+  {
+    "id": "ta2:6173",
+    "latin": "plexus nervorum spinalium",
+    "language": "ru",
+    "before": "плекс позвоночного нерва",
+    "after": "Сплетение спинномозговых нервов"
+  },
+  {
+    "id": "ta2:6338",
+    "latin": "plexus pharyngeus",
+    "language": "ru",
+    "before": "фаринговый плекс",
+    "after": "Глоточное сплетение"
+  },
+  {
+    "id": "ta2:6691",
+    "latin": "plexus pulmonalis",
+    "language": "ru",
+    "before": "пульмоновый плекс",
+    "after": "Легочное сплетение"
+  },
+  {
+    "id": "ta2:3926",
+    "latin": "plexus venosus",
+    "language": "ru",
+    "before": "венозный плекс",
+    "after": "Венозное сплетение"
+  },
+  {
+    "id": "ta2:4978",
+    "latin": "plexus venosus areolaris",
+    "language": "ru",
+    "before": "венозный реолярный плекс",
+    "after": "Околососковое венозное сплетение"
+  },
+  {
+    "id": "ta2:4877",
+    "latin": "plexus venosus canalis nervi hypoglossi",
+    "language": "ru",
+    "before": "венозный плекс гипоглосального канала",
+    "after": "Венозное сплетение канала подъязычного нерва"
+  },
+  {
+    "id": "ta2:5029",
+    "latin": "plexus venosus sacralis",
+    "language": "ru",
+    "before": "священный венозный плекс",
+    "after": "Крестцовое венозное сплетение"
+  },
+  {
+    "id": "ta2:4784",
+    "latin": "plexus venosus suboccipitalis",
+    "language": "ru",
+    "before": "субоципитальный венозный плекс",
+    "after": "Подзатылочное венозное сплетение"
+  },
+  {
+    "id": "ta2:4951",
+    "latin": "plexus venosus vertebralis externus anterior",
+    "language": "ru",
+    "before": "передний внешний вертебральный венозный плекс",
+    "after": "Переднее наружное позвоночное венозное сплетение"
+  },
+  {
+    "id": "ta2:4949",
+    "latin": "plexus venosus vertebralis internus posterior",
+    "language": "ru",
+    "before": "задний внутренний вертебральный венозный плекс",
+    "after": "Заднее внутреннее позвоночное венозное сплетение"
+  },
+  {
+    "id": "user:plica",
+    "latin": "plica",
+    "language": "uz",
+    "before": "",
+    "after": "Burma, bukilma"
+  },
+  {
+    "id": "ta2:2881",
+    "latin": "plica nervi laryngei superioris",
+    "language": "ru",
+    "before": "склад верхнего ларингенного нерва",
+    "after": "Складка верхнего гортанного нерва"
+  },
+  {
+    "id": "ta2:2869",
+    "latin": "plica salpingopharyngea",
+    "language": "ru",
+    "before": "сольпинофарингеальная складка",
+    "after": "Трубно-глоточная складка"
+  },
+  {
+    "id": "ta2:2789",
+    "latin": "plica sublingualis",
+    "language": "ru",
+    "before": "подязычный склад",
+    "after": "Подъязычная складка"
+  },
+  {
+    "id": "ta2:1892",
+    "latin": "plica synovialis infrapatellaris",
+    "language": "ru",
+    "before": "инфрапателлярная синовиальная складка",
+    "after": "Поднадколенниковая синовиальная складка"
+  },
+  {
+    "id": "ta2:3793",
+    "latin": "plica umbilicalis medialis",
+    "language": "ru",
+    "before": "средний пуговичный склад",
+    "after": "Медиальная пупочная складка"
+  },
+  {
+    "id": "ta2:3352",
+    "latin": "plica venae cavae sinistrae",
+    "language": "ru",
+    "before": "склад левой вены",
+    "after": "Складка левой полой вены"
+  },
+  {
+    "id": "ta2:3799",
+    "latin": "plica vesicalis transversa",
+    "language": "ru",
+    "before": "Перевернутая пузырьная складка",
+    "after": "Поперечная пузырная складка"
+  },
+  {
+    "id": "ta2:1893",
+    "latin": "plicae alares",
+    "language": "ru",
+    "before": "Складки",
+    "after": "Крыловидные складки"
+  },
+  {
+    "id": "ta2:1893",
+    "latin": "plicae alares",
+    "language": "uz",
+    "before": "qanot burmalar",
+    "after": "Qanotsimon burmalar (tizza bo‘g‘imida)"
+  },
+  {
+    "id": "ta2:6757",
+    "latin": "plicae iridis",
+    "language": "ru",
+    "before": "Складки ириса",
+    "after": "Складки радужки"
+  },
+  {
+    "id": "ta2:3516",
+    "latin": "plicae palmatae",
+    "language": "ru",
+    "before": "пальмовые склады",
+    "after": "Пальмовидные складки"
+  },
+  {
+    "id": "ta2:2988",
+    "latin": "plicae semilunares coli",
+    "language": "ru",
+    "before": "полулунарные складки толстой кишки",
+    "after": "Полулунные складки ободочной кишки"
+  },
+  {
+    "id": "user:poliomyelitis",
+    "latin": "poliomyelitis",
+    "language": "uz",
+    "before": "",
+    "after": "Poliomielit"
+  },
+  {
+    "id": "ta2:5419",
+    "latin": "polus frontalis",
+    "language": "ru",
+    "before": "фронтальный полюс",
+    "after": "Лобный полюс"
+  },
+  {
+    "id": "ta2:5421",
+    "latin": "polus occipitalis",
+    "language": "ru",
+    "before": "восточный полюс",
+    "after": "Затылочный полюс"
+  },
+  {
+    "id": "user:portio supravaginalis cervicis uteri",
+    "latin": "portio supravaginalis cervicis uteri",
+    "language": "uz",
+    "before": "",
+    "after": "Bachadon bo‘ynining qindan yuqorida joylashgan qismi"
+  },
+  {
+    "id": "user:portio vaginalis cervicis uteri",
+    "latin": "portio vaginalis cervicis uteri",
+    "language": "uz",
+    "before": "",
+    "after": "Bachadon bo‘ynining qinga qaragan qismi"
+  },
+  {
+    "id": "ta2:5479",
+    "latin": "precuneus",
+    "language": "ru",
+    "before": "прекуний",
+    "after": "Предклинье"
+  },
+  {
+    "id": "ta2:1492",
+    "latin": "processus calcaneus",
+    "language": "ru",
+    "before": "кальканеальный процесс",
+    "after": "Пяточный отросток"
+  },
+  {
+    "id": "ta2:3055",
+    "latin": "processus caudatus",
+    "language": "ru",
+    "before": "каудатный процесс",
+    "after": "Хвостатый отросток"
+  },
+  {
+    "id": "ta2:591",
+    "latin": "processus clinoideus medius",
+    "language": "ru",
+    "before": "средний клиноидный процесс",
+    "after": "(Средний наклоненный отросток)"
+  },
+  {
+    "id": "ta2:595",
+    "latin": "processus clinoideus posterior",
+    "language": "ru",
+    "before": "задний клиноидный процесс",
+    "after": "Задний наклоненный отросток"
+  },
+  {
+    "id": "ta2:1851",
+    "latin": "processus falciformis",
+    "language": "ru",
+    "before": "фальсиформенный процесс",
+    "after": "Серповидный отросток"
+  },
+  {
+    "id": "ta2:563",
+    "latin": "processus jugularis",
+    "language": "ru",
+    "before": "юголярный процесс",
+    "after": "Яремный отросток"
+  },
+  {
+    "id": "ta2:741",
+    "latin": "processus lacrimalis",
+    "language": "ru",
+    "before": "процесс слезы",
+    "after": "Слезный отросток"
+  },
+  {
+    "id": "ta2:987",
+    "latin": "processus muscularis",
+    "language": "ru",
+    "before": "мышечный процесс",
+    "after": "Мышечный отросток"
+  },
+  {
+    "id": "ta2:786",
+    "latin": "processus palatinus",
+    "language": "ru",
+    "before": "Палатальный процесс",
+    "after": "Небный отросток"
+  },
+  {
+    "id": "ta2:3054",
+    "latin": "processus papillaris",
+    "language": "ru",
+    "before": "папиллярный процесс",
+    "after": "Сосочковый отросток"
+  },
+  {
+    "id": "ta2:986",
+    "latin": "processus vocalis",
+    "language": "ru",
+    "before": "вокальный процесс",
+    "after": "Голосовой отросток"
+  },
+  {
+    "id": "ta2:6912",
+    "latin": "prominentia canalis facialis",
+    "language": "ru",
+    "before": "видение лицевого канала",
+    "after": "Выступ лицевого канала"
+  },
+  {
+    "id": "ta2:968",
+    "latin": "prominentia laryngea",
+    "language": "ru",
+    "before": "проявление ларингеи",
+    "after": "Выступ гортани"
+  },
+  {
+    "id": "ta2:6892",
+    "latin": "prominentia styloidea",
+    "language": "ru",
+    "before": "стилоидное видение",
+    "after": "Шиловидный выступ"
+  },
+  {
+    "id": "ta2:2493",
+    "latin": "pronator quadratus",
+    "language": "ru",
+    "before": "квадрат пронатора",
+    "after": "Квадратный пронатор"
+  },
+  {
+    "id": "ta2:2493",
+    "latin": "pronator quadratus",
+    "language": "uz",
+    "before": "pronator kvadratus",
+    "after": "Kvadrat pronator mushagi"
+  },
+  {
+    "id": "user:prophylaxis",
+    "latin": "prophylaxis",
+    "language": "uz",
+    "before": "",
+    "after": "Profilaktika"
+  },
+  {
+    "id": "ta2:568",
+    "latin": "protuberantia occipitalis externa",
+    "language": "uz",
+    "before": "tashqi ensa protuberansesi",
+    "after": "Tashqi ensa bo‘rtig‘i"
+  },
+  {
+    "id": "ta2:2595",
+    "latin": "psoas major",
+    "language": "ru",
+    "before": "Псоа-майор",
+    "after": "Большая поясничная мышца"
+  },
+  {
+    "id": "book:pubes",
+    "latin": "pubes",
+    "language": "ru",
+    "before": "волосы полости",
+    "after": "Волосы лобка"
+  },
+  {
+    "id": "ta2:5665",
+    "latin": "pulvinar thalami",
+    "language": "ru",
+    "before": "пульвинарный",
+    "after": "Подушка таламуса"
+  },
+  {
+    "id": "ta2:6854",
+    "latin": "punctum lacrimale",
+    "language": "ru",
+    "before": "слёзное отверстие",
+    "after": "Слезная точка"
+  },
+  {
+    "id": "user:purpura",
+    "latin": "purpura",
+    "language": "uz",
+    "before": "",
+    "after": "Purpura"
+  },
+  {
+    "id": "user:putrefactio",
+    "latin": "putrefactio",
+    "language": "uz",
+    "before": "",
+    "after": "Chirish, irish"
+  },
+  {
+    "id": "ta2:5587",
+    "latin": "radiatio acustica",
+    "language": "ru",
+    "before": "акустическое излучение",
+    "after": "Слуховая лучистость"
+  },
+  {
+    "id": "ta2:5581",
+    "latin": "radiatio centralis thalami",
+    "language": "ru",
+    "before": "центральное таламическое излучение",
+    "after": "Центральная лучистость таламуса"
+  },
+  {
+    "id": "ta2:5584",
+    "latin": "radiatio optica",
+    "language": "ru",
+    "before": "оптическое излучение",
+    "after": "Зрительная лучистость"
+  },
+  {
+    "id": "ta2:5585",
+    "latin": "radiatio posterior thalami",
+    "language": "ru",
+    "before": "задние таламические излучения",
+    "after": "Задняя лучистость таламуса"
+  },
+  {
+    "id": "ta2:3743",
+    "latin": "radix mesenterii",
+    "language": "ru",
+    "before": "корень мезентерии",
+    "after": "Корень брыжейки тонкой кишки"
+  },
+  {
+    "id": "ta2:6646",
+    "latin": "radix sympathica ganglii ciliaris",
+    "language": "ru",
+    "before": "симпатичный корень цилиарного ганглиона",
+    "after": "Симпатический корешок ресничного узла"
+  },
+  {
+    "id": "user:rami duodenales",
+    "latin": "rami duodenales",
+    "language": "ru",
+    "before": "двенадцатиперстные ветви",
+    "after": "Дуоденальные ветви"
+  },
+  {
+    "id": "user:rami mediastinales",
+    "latin": "rami mediastinales",
+    "language": "ru",
+    "before": "средостенные ветви",
+    "after": "Медиастинальные ветви"
+  },
+  {
+    "id": "user:rami pancreatici",
+    "latin": "rami pancreatici",
+    "language": "ru",
+    "before": "поджелудочные ветви",
+    "after": "Панкреатические ветви"
+  },
+  {
+    "id": "user:ramus nodi atrioventricularis",
+    "latin": "ramus nodi atrioventricularis",
+    "language": "ru",
+    "before": "ветвь атриовентрикулярного узла",
+    "after": "(Ветвь предсердно-желудочкового узла)"
+  },
+  {
+    "id": "ta2:2782",
+    "latin": "raphe palati",
+    "language": "ru",
+    "before": "Палатинная рафа",
+    "after": "Шов неба"
+  },
+  {
+    "id": "ta2:3698",
+    "latin": "raphe perinei",
+    "language": "ru",
+    "before": "перинеальная рафа",
+    "after": "Шов промежности"
+  },
+  {
+    "id": "ta2:5954",
+    "latin": "raphe pontis",
+    "language": "ru",
+    "before": "рефе из коньков",
+    "after": "Шов моста"
+  },
+  {
+    "id": "ta2:2178",
+    "latin": "raphe pterygomandibularis",
+    "language": "ru",
+    "before": "Птеригомандибулярная рафа",
+    "after": "Крылонижнечелюстной шов"
+  },
+  {
+    "id": "ta2:3711",
+    "latin": "recessus duodenalis inferior",
+    "language": "ru",
+    "before": "нижние двенадцатиполовые ямы",
+    "after": "Нижнее дуоденальное углубление"
+  },
+  {
+    "id": "ta2:3714",
+    "latin": "recessus intersigmoideus",
+    "language": "ru",
+    "before": "межсигмоидный перерыв",
+    "after": "Межсигмовидное углубление"
+  },
+  {
+    "id": "ta2:6884",
+    "latin": "recessus membranae tympanicae",
+    "language": "ru",
+    "before": "отсеки тимпанской мембраны",
+    "after": "Углубления барабанной перепонки"
+  },
+  {
+    "id": "ta2:3712",
+    "latin": "recessus paraduodenalis",
+    "language": "ru",
+    "before": "парадуденальный перерыв",
+    "after": "(Парадуоденальное углубление)"
+  },
+  {
+    "id": "ta2:3720",
+    "latin": "recessus subhepaticus",
+    "language": "ru",
+    "before": "субгепатическое пространство",
+    "after": "Подпеченочное углубление"
+  },
+  {
+    "id": "ta2:2745",
+    "latin": "recessus subpopliteus",
+    "language": "ru",
+    "before": "субполитный перерыв",
+    "after": "Подколенное углубление"
+  },
+  {
+    "id": "ta2:5770",
+    "latin": "recessus suprapinealis",
+    "language": "ru",
+    "before": "супрапинеальный перерыв",
+    "after": "Надшишковидное углубление"
+  },
+  {
+    "id": "ta2:335",
+    "latin": "regio calcanea",
+    "language": "uz",
+    "before": "heel soha",
+    "after": "Tovon sohasi"
+  },
+  {
+    "id": "user:regio cervicalis posterior",
+    "latin": "regio cervicalis posterior",
+    "language": "uz",
+    "before": "",
+    "after": "Bo‘yinning orqa sohasi"
+  },
+  {
+    "id": "ta2:185",
+    "latin": "regio mastoidea",
+    "language": "ru",
+    "before": "мастоидная область",
+    "after": "Область сосцевидного отростка"
+  },
+  {
+    "id": "ta2:227",
+    "latin": "regio mentalis",
+    "language": "uz",
+    "before": "engak soha",
+    "after": "Iyak sohasi"
+  },
+  {
+    "id": "user:regio occipitalis",
+    "latin": "regio occipitalis",
+    "language": "uz",
+    "before": "",
+    "after": "Ensa sohasi"
+  },
+  {
+    "id": "ta2:221",
+    "latin": "regio oralis",
+    "language": "uz",
+    "before": "oral soha",
+    "after": "Og‘iz sohasi"
+  },
+  {
+    "id": "ta2:182",
+    "latin": "regio parietalis",
+    "language": "uz",
+    "before": "tepa sohasi",
+    "after": "Bosh tepa sohasi"
+  },
+  {
+    "id": "user:regio pubica",
+    "latin": "regio pubica",
+    "language": "uz",
+    "before": "",
+    "after": "Qov sohasi"
+  },
+  {
+    "id": "ta2:332",
+    "latin": "regio retromalleolaris lateralis",
+    "language": "ru",
+    "before": "боковая ретромалеолярная область",
+    "after": "Латеральная позадилодыжечная область"
+  },
+  {
+    "id": "ta2:333",
+    "latin": "regio retromalleolaris medialis",
+    "language": "ru",
+    "before": "медиальная ретромалеолярная область",
+    "after": "Медиальная позадилодыжечная область"
+  },
+  {
+    "id": "ta2:266",
+    "latin": "regio scapularis",
+    "language": "uz",
+    "before": "kurak soha",
+    "after": "Kurak sohasi"
+  },
+  {
+    "id": "user:regio umbilicalis",
+    "latin": "regio umbilicalis",
+    "language": "uz",
+    "before": "",
+    "after": "Kindik sohasi"
+  },
+  {
+    "id": "user:regio vertebralis",
+    "latin": "regio vertebralis",
+    "language": "uz",
+    "before": "",
+    "after": "Umurtqa sohasi"
+  },
+  {
+    "id": "user:regio zygomatica",
+    "latin": "regio zygomatica",
+    "language": "uz",
+    "before": "",
+    "after": "Yonoq sohasi"
+  },
+  {
+    "id": "user:relaxatio",
+    "latin": "relaxatio",
+    "language": "uz",
+    "before": "",
+    "after": "Bo‘shashish"
+  },
+  {
+    "id": "ta2:4706",
+    "latin": "rete articulare genus",
+    "language": "ru",
+    "before": "геникулярная анастомоза",
+    "after": "Коленная суставная сеть"
+  },
+  {
+    "id": "ta2:4732",
+    "latin": "rete calcaneum",
+    "language": "ru",
+    "before": "кальканеальная анастомоза",
+    "after": "Пяточная сеть"
+  },
+  {
+    "id": "ta2:4713",
+    "latin": "rete malleolare laterale",
+    "language": "ru",
+    "before": "боковая малеолярная сеть",
+    "after": "Латеральная лодыжковая сеть"
+  },
+  {
+    "id": "ta2:4725",
+    "latin": "rete malleolare mediale",
+    "language": "ru",
+    "before": "медиальная малеолярная сеть",
+    "after": "Медиальная лодыжковая сеть"
+  },
+  {
+    "id": "ta2:4707",
+    "latin": "rete patellare",
+    "language": "ru",
+    "before": "Пателлярная анастомоза",
+    "after": "Сеть надколенника"
+  },
+  {
+    "id": "ta2:3929",
+    "latin": "rete vasculosum articulare",
+    "language": "ru",
+    "before": "сухососудистый плекс",
+    "after": "Суставная сосудистая сеть"
+  },
+  {
+    "id": "ta2:5087",
+    "latin": "rete venosum dorsale pedis",
+    "language": "ru",
+    "before": "спинная венозная сеть ноги",
+    "after": "Тыльная венозная сеть стопы"
+  },
+  {
+    "id": "ta2:5080",
+    "latin": "rete venosum plantare",
+    "language": "ru",
+    "before": "Плантарная венозная сеть",
+    "after": "Подошвенная венозная сеть"
+  },
+  {
+    "id": "user:retroversio",
+    "latin": "retroversio",
+    "language": "uz",
+    "before": "",
+    "after": "Orqaga engashish"
+  },
+  {
+    "id": "ta2:3207",
+    "latin": "sacculus laryngis",
+    "language": "ru",
+    "before": "ларингеальная сакуля",
+    "after": "Мешочек гортани"
+  },
+  {
+    "id": "user:sacralis",
+    "latin": "sacralis",
+    "language": "uz",
+    "before": "",
+    "after": "Dumg‘azaga tegishli, dumg‘azaniki"
+  },
+  {
+    "id": "ta2:6970",
+    "latin": "scala tympani",
+    "language": "ru",
+    "before": "Скала темпан",
+    "after": "Барабанная лестница"
+  },
+  {
+    "id": "ta2:6968",
+    "latin": "scala vestibuli",
+    "language": "ru",
+    "before": "scala vestibuli",
+    "after": "Лестница преддверия"
+  },
+  {
+    "id": "user:senescentia",
+    "latin": "senescentia",
+    "language": "uz",
+    "before": "",
+    "after": "Keksayish"
+  },
+  {
+    "id": "ta2:658",
+    "latin": "septum canalis musculotubarii",
+    "language": "ru",
+    "before": "септом мышечного канала",
+    "after": "Перегородка мышечно-трубного канала"
+  },
+  {
+    "id": "ta2:6979",
+    "latin": "septum cochleae",
+    "language": "ru",
+    "before": "кохлеарный септом",
+    "after": "Перегородка улитки"
+  },
+  {
+    "id": "ta2:2700",
+    "latin": "septum femorale",
+    "language": "ru",
+    "before": "бедренный септом",
+    "after": "Бедренная перегородка"
+  },
+  {
+    "id": "ta2:2842",
+    "latin": "septum linguae",
+    "language": "ru",
+    "before": "лингвиальный септом",
+    "after": "Перегородка языка"
+  },
+  {
+    "id": "ta2:5647",
+    "latin": "septum pellucidum",
+    "language": "ru",
+    "before": "Септум пелюцид",
+    "after": "Прозрачная перегородка"
+  },
+  {
+    "id": "user:sinus costodiaphragmaticus",
+    "latin": "sinus costodiaphragmaticus",
+    "language": "uz",
+    "before": "",
+    "after": "Qovurg‘a-diafragma cho‘ntagi"
+  },
+  {
+    "id": "user:sinus costomediastinalis",
+    "latin": "sinus costomediastinalis",
+    "language": "uz",
+    "before": "",
+    "after": "Qovurg‘a-ko‘ks oralig‘i cho‘ntagi"
+  },
+  {
+    "id": "ta2:4848",
+    "latin": "sinus marginalis",
+    "language": "ru",
+    "before": "маргинальные синусы",
+    "after": "Краевой синус"
+  },
+  {
+    "id": "ta2:3350",
+    "latin": "sinus obliquus pericardii",
+    "language": "ru",
+    "before": "наклоненный перикардный синус",
+    "after": "Косая пазуха перикарда"
+  },
+  {
+    "id": "ta2:4855",
+    "latin": "sinus occipitalis",
+    "language": "ru",
+    "before": "оципиальный синус",
+    "after": "Затылочный синус"
+  },
+  {
+    "id": "ta2:4858",
+    "latin": "sinus petrosus inferior",
+    "language": "ru",
+    "before": "нижний петрозный синус",
+    "after": "Нижний каменистый синус"
+  },
+  {
+    "id": "ta2:4850",
+    "latin": "sinus petrosus superior",
+    "language": "ru",
+    "before": "верхний петрозный синус",
+    "after": "Верхний каменистый синус"
+  },
+  {
+    "id": "ta2:6915",
+    "latin": "sinus posterior",
+    "language": "ru",
+    "before": "задний синус",
+    "after": "Задняя пазуха"
+  },
+  {
+    "id": "user:sinus prostaticus",
+    "latin": "sinus prostaticus",
+    "language": "uz",
+    "before": "",
+    "after": "Prostata sinusi"
+  },
+  {
+    "id": "ta2:4856",
+    "latin": "sinus sagittalis superior",
+    "language": "ru",
+    "before": "верхний сагитальный синус",
+    "after": "Верхний сагиттальный синус"
+  },
+  {
+    "id": "ta2:4847",
+    "latin": "sinus sigmoideus",
+    "language": "ru",
+    "before": "сигмоидные синусы",
+    "after": "Сигмовидный синус"
+  },
+  {
+    "id": "ta2:4861",
+    "latin": "sinus sphenoparietalis",
+    "language": "ru",
+    "before": "сфенопариеталный синус",
+    "after": "Клиновидно-теменной синус"
+  },
+  {
+    "id": "ta2:3349",
+    "latin": "sinus transversus pericardii",
+    "language": "ru",
+    "before": "передовые перикардные синусы",
+    "after": "Поперечная пазуха перикарда"
+  },
+  {
+    "id": "ta2:3911",
+    "latin": "sinus venosus",
+    "language": "ru",
+    "before": "sinus venosus",
+    "after": "Венозный синус"
+  },
+  {
+    "id": "user:soma neuronis",
+    "latin": "soma neuronis",
+    "language": "uz",
+    "before": "",
+    "after": "Neyron tanasi"
+  },
+  {
+    "id": "ta2:6808",
+    "latin": "spatium retrozonulare",
+    "language": "ru",
+    "before": "ретронулярное пространство",
+    "after": "Позадипоясковое пространство"
+  },
+  {
+    "id": "book:sphincter",
+    "latin": "sphincter",
+    "language": "ru",
+    "before": "мышцы сфинктера",
+    "after": "Сфинктер"
+  },
+  {
+    "id": "ta2:2426",
+    "latin": "sphincter externus ani",
+    "language": "uz",
+    "before": "tashqi anus qisuvchi mushak",
+    "after": "Tashqi anal sfinkter"
+  },
+  {
+    "id": "ta2:3018",
+    "latin": "sphincter internus ani",
+    "language": "uz",
+    "before": "ichki anus qisuvchi mushak",
+    "after": "Ichki anal sfinkter"
+  },
+  {
+    "id": "ta2:6762",
+    "latin": "sphincter pupillae",
+    "language": "ru",
+    "before": "сфинкторные зеницы",
+    "after": "Сфинктер зрачка"
+  },
+  {
+    "id": "ta2:6762",
+    "latin": "sphincter pupillae",
+    "language": "uz",
+    "before": "qisuvchi mushak pupillae",
+    "after": "Qorachiqni toraytiruvchi mushak"
+  },
+  {
+    "id": "ta2:952",
+    "latin": "spina helicis",
+    "language": "ru",
+    "before": "позвоночник спирали",
+    "after": "Ость завитка"
+  },
+  {
+    "id": "ta2:711",
+    "latin": "spina suprameatalis",
+    "language": "ru",
+    "before": "ультрачередной позвоночник",
+    "after": "(Надпроходная ость)"
+  },
+  {
+    "id": "ta2:698",
+    "latin": "spina tympanica minor",
+    "language": "ru",
+    "before": "меньшая темпанская позвоночник",
+    "after": "Малая барабанная ость"
+  },
+  {
+    "id": "ta2:7050",
+    "latin": "stratum reticulare",
+    "language": "ru",
+    "before": "ретикулярный слой",
+    "after": "Сетчатый слой"
+  },
+  {
+    "id": "ta2:5963",
+    "latin": "stria cochlearis intermedia",
+    "language": "ru",
+    "before": "промежуточные акустические стрии",
+    "after": "Промежуточная улитковая полоска"
+  },
+  {
+    "id": "ta2:5590",
+    "latin": "stria longitudinalis lateralis",
+    "language": "ru",
+    "before": "боковые продольные стрии",
+    "after": "Латеральная продольная полоска"
+  },
+  {
+    "id": "ta2:5591",
+    "latin": "stria longitudinalis medialis",
+    "language": "ru",
+    "before": "средняя продольная стрия",
+    "after": "Медиальная продольная полоска"
+  },
+  {
+    "id": "user:stria terminalis",
+    "latin": "stria terminalis",
+    "language": "ru",
+    "before": "конечная полоска",
+    "after": "Терминальная полоска"
+  },
+  {
+    "id": "ta2:5557",
+    "latin": "striatum ventrale",
+    "language": "ru",
+    "before": "Вентральный стрийатм",
+    "after": "Вентральный стриатум"
+  },
+  {
+    "id": "ta2:5519",
+    "latin": "subiculum",
+    "language": "ru",
+    "before": "субикулум",
+    "after": "Субикулюм"
+  },
+  {
+    "id": "ta2:6075",
+    "latin": "substantia intermedia lateralis",
+    "language": "ru",
+    "before": "боковое промежуточное вещество",
+    "after": "Латеральное промежуточное вещество"
+  },
+  {
+    "id": "ta2:7042",
+    "latin": "sulci cutis",
+    "language": "ru",
+    "before": "кожевые соски",
+    "after": "Бороздки кожи"
+  },
+  {
+    "id": "ta2:5465",
+    "latin": "sulci orbitales",
+    "language": "ru",
+    "before": "орбитальные сульци",
+    "after": "Глазничные борозды"
+  },
+  {
+    "id": "ta2:506",
+    "latin": "sulcus arteriae meningeae mediae",
+    "language": "ru",
+    "before": "ров для средней менингенной артерии",
+    "after": "Борозда средней менингеальной артерии"
+  },
+  {
+    "id": "ta2:707",
+    "latin": "sulcus arteriae temporalis mediae",
+    "language": "ru",
+    "before": "ров для средней временной артерии",
+    "after": "Борозда средней височной артерии"
+  },
+  {
+    "id": "ta2:5923",
+    "latin": "sulcus basilaris",
+    "language": "ru",
+    "before": "базилярный сульк",
+    "after": "Базилярная борозда"
+  },
+  {
+    "id": "ta2:5486",
+    "latin": "sulcus calcarinus",
+    "language": "ru",
+    "before": "калькарный сулькус",
+    "after": "Шпорная борозда"
+  },
+  {
+    "id": "ta2:5444",
+    "latin": "sulcus circularis insulae",
+    "language": "ru",
+    "before": "круговый сулькус острова",
+    "after": "Круговая борозда островка"
+  },
+  {
+    "id": "ta2:5442",
+    "latin": "sulcus collateralis",
+    "language": "ru",
+    "before": "колерантный сульк",
+    "after": "Коллатеральная борозда"
+  },
+  {
+    "id": "ta2:5439",
+    "latin": "sulcus corporis callosi",
+    "language": "ru",
+    "before": "сульк корпуса коллоза",
+    "after": "Борозда мозолистого тела"
+  },
+  {
+    "id": "ta2:957",
+    "latin": "sulcus cruris helicis",
+    "language": "ru",
+    "before": "ров креста спирали",
+    "after": "Борозда ножки завитка"
+  },
+  {
+    "id": "ta2:5453",
+    "latin": "sulcus frontalis inferior",
+    "language": "ru",
+    "before": "нижний фронтальный сулькус",
+    "after": "Нижняя лобная борозда"
+  },
+  {
+    "id": "ta2:2793",
+    "latin": "sulcus gingivalis",
+    "language": "uz",
+    "before": "milk egat",
+    "after": "Milk egati"
+  },
+  {
+    "id": "ta2:638",
+    "latin": "sulcus hamuli pterygoidei",
+    "language": "ru",
+    "before": "ров птеригоидного гамула",
+    "after": "Борозда крыловидного крючка"
+  },
+  {
+    "id": "ta2:210",
+    "latin": "sulcus infrapalpebralis",
+    "language": "ru",
+    "before": "инфрапальпебральный сулькус",
+    "after": "Борозда нижнего века"
+  },
+  {
+    "id": "ta2:5475",
+    "latin": "sulcus intraparietalis",
+    "language": "ru",
+    "before": "интрапариэтальный сулькус",
+    "after": "Внутритеменная борозда"
+  },
+  {
+    "id": "ta2:663",
+    "latin": "sulcus nervi petrosi majoris",
+    "language": "ru",
+    "before": "ров для большего петрозового нерва",
+    "after": "Борозда большого каменистого нерва"
+  },
+  {
+    "id": "ta2:5484",
+    "latin": "sulcus occipitalis transversus",
+    "language": "ru",
+    "before": "поперечный оципиальный сулькус",
+    "after": "Поперечная затылочная борозда"
+  },
+  {
+    "id": "ta2:5498",
+    "latin": "sulcus occipitotemporalis",
+    "language": "ru",
+    "before": "оципитотемпоральный сулькус",
+    "after": "Затылочно-височная борозда"
+  },
+  {
+    "id": "ta2:635",
+    "latin": "sulcus palatovaginalis",
+    "language": "ru",
+    "before": "Палатавагинальный ров",
+    "after": "Небно-влагалищная борозда"
+  },
+  {
+    "id": "ta2:196",
+    "latin": "sulcus posterior auriculae",
+    "language": "ru",
+    "before": "задней полосы слуховой",
+    "after": "Задняя борозда ушной раковины"
+  },
+  {
+    "id": "ta2:5457",
+    "latin": "sulcus precentralis",
+    "language": "ru",
+    "before": "прецентральный сулькус",
+    "after": "Предцентральная борозда"
+  },
+  {
+    "id": "ta2:6900",
+    "latin": "sulcus promontorii",
+    "language": "ru",
+    "before": "ров промонтория",
+    "after": "Борозда мыса"
+  },
+  {
+    "id": "ta2:1100",
+    "latin": "sulcus pulmonalis",
+    "language": "ru",
+    "before": "легочный ров",
+    "after": "Легочная борозда"
+  },
+  {
+    "id": "ta2:579",
+    "latin": "sulcus sinus marginalis",
+    "language": "ru",
+    "before": "ров для маргинального синуса",
+    "after": "Борозда краевого синуса"
+  },
+  {
+    "id": "ta2:578",
+    "latin": "sulcus sinus occipitalis",
+    "language": "ru",
+    "before": "ров для оципиального синуса",
+    "after": "Борозда затылочного синуса"
+  },
+  {
+    "id": "ta2:441",
+    "latin": "sulcus sinus sagittalis superioris",
+    "language": "ru",
+    "before": "ров для верхнего сагитального синуса",
+    "after": "Борозда верхнего сагиттального синуса"
+  },
+  {
+    "id": "ta2:204",
+    "latin": "sulcus suprapalpebralis",
+    "language": "ru",
+    "before": "надпальпебральный сулькус",
+    "after": "Борозда верхнего века"
+  },
+  {
+    "id": "ta2:5494",
+    "latin": "sulcus temporalis superior",
+    "language": "ru",
+    "before": "верхний temporal sulcus",
+    "after": "Верхняя височная борозда"
+  },
+  {
+    "id": "ta2:627",
+    "latin": "sulcus tubae auditivae",
+    "language": "ru",
+    "before": "сулькус слуховой трубы",
+    "after": "Борозда слуховой трубы"
+  },
+  {
+    "id": "ta2:699",
+    "latin": "sulcus tympanicus",
+    "language": "ru",
+    "before": "тимпанский сулькус",
+    "after": "Барабанная борозда"
+  },
+  {
+    "id": "ta2:1110",
+    "latin": "sulcus venae subclaviae",
+    "language": "ru",
+    "before": "ров для подклавиальной вены",
+    "after": "Борозда подключичной вены"
+  },
+  {
+    "id": "ta2:636",
+    "latin": "sulcus vomerovaginalis",
+    "language": "ru",
+    "before": "рвота-вагинальный ров",
+    "after": "Сошниково-влагалищная борозда"
+  },
+  {
+    "id": "ta2:181",
+    "latin": "supercilium",
+    "language": "ru",
+    "before": "брови",
+    "after": "Бровь"
+  },
+  {
+    "id": "ta2:181",
+    "latin": "supercilium",
+    "language": "uz",
+    "before": "eiebrov",
+    "after": "Qosh"
+  },
+  {
+    "id": "ta2:2512",
+    "latin": "supinator",
+    "language": "uz",
+    "before": "supinator",
+    "after": "Supinator mushagi"
+  },
+  {
+    "id": "ta2:1594",
+    "latin": "sutura ethmoidomaxillaris",
+    "language": "ru",
+    "before": "этимоидомаксилярная швовка",
+    "after": "Решетчато-верхнечелюстной шов"
+  },
+  {
+    "id": "ta2:1591",
+    "latin": "sutura frontolacrimalis",
+    "language": "ru",
+    "before": "Фронтолакримальная швовка",
+    "after": "Лобно-слезный шов"
+  },
+  {
+    "id": "ta2:1588",
+    "latin": "sutura frontonasalis",
+    "language": "ru",
+    "before": "Фронтанозальная шить",
+    "after": "Лобно-носовой шов"
+  },
+  {
+    "id": "ta2:1592",
+    "latin": "sutura frontozygomatica",
+    "language": "ru",
+    "before": "Фронтозигоматическая швея",
+    "after": "Лобно-скуловой шов"
+  },
+  {
+    "id": "ta2:1578",
+    "latin": "sutura occipitomastoidea",
+    "language": "ru",
+    "before": "оципитомастоидная швовка",
+    "after": "Затылочно-сосцевидный шов"
+  },
+  {
+    "id": "ta2:1586",
+    "latin": "sutura parietomastoidea",
+    "language": "ru",
+    "before": "париетомастоидная швовка",
+    "after": "Теменно-сосцевидный шов"
+  },
+  {
+    "id": "ta2:1583",
+    "latin": "sutura sphenoparietalis",
+    "language": "ru",
+    "before": "сфенопариэтальная швовка",
+    "after": "Клиновидно-теменной шов"
+  },
+  {
+    "id": "ta2:838",
+    "latin": "symphysis mandibulae",
+    "language": "ru",
+    "before": "симфиз мандибулярный",
+    "after": "(Нижнечелюстной симфиз)"
+  },
+  {
+    "id": "ta2:1717",
+    "latin": "symphysis manubriosternalis",
+    "language": "ru",
+    "before": "манубриотернальный сустав",
+    "after": "Симфиз рукоятки грудины"
+  },
+  {
+    "id": "user:syncope",
+    "latin": "syncope",
+    "language": "uz",
+    "before": "",
+    "after": "Hushdan ketish"
+  },
+  {
+    "id": "ta2:1637",
+    "latin": "syndesmosis tympanostapedialis",
+    "language": "ru",
+    "before": "тимпаностапедиальный синдром",
+    "after": "Барабанно-стременной синдесмоз"
+  },
+  {
+    "id": "user:synergista",
+    "latin": "synergista",
+    "language": "uz",
+    "before": "",
+    "after": "Birgalikda harakatni bajaruvchi mushak"
+  },
+  {
+    "id": "ta2:5612",
+    "latin": "tapetum",
+    "language": "ru",
+    "before": "Таблетки",
+    "after": "Покров"
+  },
+  {
+    "id": "ta2:6827",
+    "latin": "tarsus superior",
+    "language": "ru",
+    "before": "высший тарс",
+    "after": "Верхний хрящ века"
+  },
+  {
+    "id": "ta2:660",
+    "latin": "tegmen tympani",
+    "language": "ru",
+    "before": "тегменный темпан",
+    "after": "Крыша барабанной полости"
+  },
+  {
+    "id": "ta2:3691",
+    "latin": "tela subcutanea penis",
+    "language": "ru",
+    "before": "подкожная ткань пениса",
+    "after": "Подкожная основа полового члена"
+  },
+  {
+    "id": "ta2:2602",
+    "latin": "tensor fasciae latae",
+    "language": "ru",
+    "before": "Тензорные фассии латы",
+    "after": "Напрягатель широкой фасции бедра"
+  },
+  {
+    "id": "ta2:2602",
+    "latin": "tensor fasciae latae",
+    "language": "uz",
+    "before": "tensor fassiyalar latae",
+    "after": "Sonning keng fassiyasini taranglovchi mushak"
+  },
+  {
+    "id": "user:thoracicus",
+    "latin": "thoracicus",
+    "language": "uz",
+    "before": "",
+    "after": "Ko‘krak qafasiga tegishli"
+  },
+  {
+    "id": "ta2:41",
+    "latin": "tibialis",
+    "language": "uz",
+    "before": "katta boldir",
+    "after": "Katta boldir suyagiga tegishli"
+  },
+  {
+    "id": "user:topographia anatomica",
+    "latin": "topographia anatomica",
+    "language": "uz",
+    "before": "",
+    "after": "Topografik anatomiya"
+  },
+  {
+    "id": "ta2:465",
+    "latin": "torus palatinus",
+    "language": "ru",
+    "before": "Палатинный тор",
+    "after": "(Небный валик)"
+  },
+  {
+    "id": "ta2:5390",
+    "latin": "trabeculae arachnoideae",
+    "language": "ru",
+    "before": "арахиноидные трабекулы",
+    "after": "Трабекулы паутинной оболочки"
+  },
+  {
+    "id": "user:trachealis",
+    "latin": "trachealis",
+    "language": "uz",
+    "before": "",
+    "after": "Kekirdakka tegishli"
+  },
+  {
+    "id": "ta2:6095",
+    "latin": "tractus corticospinalis lateralis",
+    "language": "ru",
+    "before": "боковый кортискоспинальный тракт",
+    "after": "Латеральный корково-спинномозговой путь"
+  },
+  {
+    "id": "ta2:5873",
+    "latin": "tractus mesencephalicus nervi trigemini",
+    "language": "ru",
+    "before": "мезенцефальный тракт тригеминального нерва",
+    "after": "Среднемозговой путь тройничного нерва"
+  },
+  {
+    "id": "ta2:5853",
+    "latin": "tractus olivocerebellaris",
+    "language": "ru",
+    "before": "оливкоцеребельный тракт",
+    "after": "Оливомозжечковый путь"
+  },
+  {
+    "id": "ta2:5961",
+    "latin": "tractus olivocochlearis",
+    "language": "ru",
+    "before": "оливокохлеарный тракт",
+    "after": "Оливоулитковый путь"
+  },
+  {
+    "id": "ta2:6040",
+    "latin": "tractus pyramidalis",
+    "language": "ru",
+    "before": "пирамидальный тракт",
+    "after": "Пирамидный путь"
+  },
+  {
+    "id": "ta2:6097",
+    "latin": "tractus rubrospinalis",
+    "language": "ru",
+    "before": "руброспинальный тракт",
+    "after": "Красноядерно-спинномозговой путь"
+  },
+  {
+    "id": "user:tractus spinoolivaris",
+    "latin": "tractus spinoolivaris",
+    "language": "ru",
+    "before": "спинно-оливный путь",
+    "after": "Спинооливный путь"
+  },
+  {
+    "id": "ta2:6105",
+    "latin": "tractus spinoreticularis",
+    "language": "ru",
+    "before": "спиноретикулярный тракт",
+    "after": "Спиноретикулярный путь"
+  },
+  {
+    "id": "ta2:6107",
+    "latin": "tractus spinotectalis",
+    "language": "ru",
+    "before": "спинотектальный тракт",
+    "after": "Спинокрышечный путь"
+  },
+  {
+    "id": "ta2:6104",
+    "latin": "tractus spinothalamicus lateralis",
+    "language": "ru",
+    "before": "боковой спиноламический тракт",
+    "after": "Латеральный спиноталамический путь"
+  },
+  {
+    "id": "ta2:6119",
+    "latin": "tractus tectospinalis",
+    "language": "ru",
+    "before": "тектоспинальный тракт",
+    "after": "Крышеспинномозговой путь"
+  },
+  {
+    "id": "ta2:5869",
+    "latin": "tractus tegmentalis centralis",
+    "language": "ru",
+    "before": "центральный тегментальный тракт",
+    "after": "Центральный покрышечный путь"
+  },
+  {
+    "id": "user:transfusio sanguinis",
+    "latin": "transfusio sanguinis",
+    "language": "uz",
+    "before": "",
+    "after": "Qon quyish"
+  },
+  {
+    "id": "ta2:3756",
+    "latin": "trigonum cystohepaticum",
+    "language": "ru",
+    "before": "цистогепатический треугольник",
+    "after": "Пузырно-печеночный треугольник"
+  },
+  {
+    "id": "ta2:3795",
+    "latin": "trigonum inguinale",
+    "language": "ru",
+    "before": "ингуинный треугольник",
+    "after": "Паховый треугольник"
+  },
+  {
+    "id": "ta2:4035",
+    "latin": "trigonum nodi atrioventricularis",
+    "language": "ru",
+    "before": "треугольник атриовентрикулярного узла",
+    "after": "Треугольник предсердно-желудочкового узла"
+  },
+  {
+    "id": "ta2:3804",
+    "latin": "trigonum parietale laterale pelvis",
+    "language": "ru",
+    "before": "треугольник тазового бокового стенка",
+    "after": "Треугольник боковой стенки таза"
+  },
+  {
+    "id": "ta2:858",
+    "latin": "trigonum retromolare",
+    "language": "ru",
+    "before": "ретромолярный треугольник",
+    "after": "Позадимолярный треугольник"
+  },
+  {
+    "id": "ta2:2014",
+    "latin": "trochlea muscularis",
+    "language": "ru",
+    "before": "мышечная троклея",
+    "after": "Блок мышцы"
+  },
+  {
+    "id": "ta2:5673",
+    "latin": "tuber cinereum",
+    "language": "ru",
+    "before": "туберкулезный цинерем",
+    "after": "Серый бугор"
+  },
+  {
+    "id": "ta2:714",
+    "latin": "tuberculum articulare",
+    "language": "ru",
+    "before": "суставная туберкулёза",
+    "after": "Суставной бугорок"
+  },
+  {
+    "id": "user:tuberculum calcanei",
+    "latin": "tuberculum calcanei",
+    "language": "ru",
+    "before": "бугорок пяточной кости",
+    "after": "Пяточный бугорок"
+  },
+  {
+    "id": "ta2:1056",
+    "latin": "tuberculum caroticum",
+    "language": "ru",
+    "before": "карротидная туберкулёза",
+    "after": "Сонный бугорок"
+  },
+  {
+    "id": "user:tuberculum cuneatum",
+    "latin": "tuberculum cuneatum",
+    "language": "ru",
+    "before": "клиновидный бугорок",
+    "after": "Бугорок клиновидного ядра"
+  },
+  {
+    "id": "ta2:3195",
+    "latin": "tuberculum cuneiforme",
+    "language": "ru",
+    "before": "кунейное туберкуле",
+    "after": "Клиновидный бугорок"
+  },
+  {
+    "id": "ta2:3191",
+    "latin": "tuberculum epiglotticum",
+    "language": "ru",
+    "before": "эпиглотический туберкулёз",
+    "after": "Надгортанный бугорок"
+  },
+  {
+    "id": "ta2:3191",
+    "latin": "tuberculum epiglotticum",
+    "language": "uz",
+    "before": "epiglottik bo‘rtiq",
+    "after": "Hiqildoq qopqog‘i do‘mboqchasi"
+  },
+  {
+    "id": "ta2:5993",
+    "latin": "tuberculum gracile",
+    "language": "ru",
+    "before": "грацильная туберкулеза",
+    "after": "Бугорок тонкого ядра"
+  },
+  {
+    "id": "ta2:841",
+    "latin": "tuberculum mentale",
+    "language": "ru",
+    "before": "психический туберкулёз",
+    "after": "Подбородочный бугорок"
+  },
+  {
+    "id": "ta2:1185",
+    "latin": "tuberculum minus",
+    "language": "ru",
+    "before": "меньший туберкулёс",
+    "after": "Малый бугорок"
+  },
+  {
+    "id": "ta2:825",
+    "latin": "tuberculum orbitale",
+    "language": "ru",
+    "before": "орбитальный туберкулез",
+    "after": "Глазничный бугорок"
+  },
+  {
+    "id": "ta2:555",
+    "latin": "tuberculum pharyngeum",
+    "language": "ru",
+    "before": "парингеальная туберкулёза",
+    "after": "Глоточный бугорок"
+  },
+  {
+    "id": "ta2:555",
+    "latin": "tuberculum pharyngeum",
+    "language": "uz",
+    "before": "halqum bo‘rtig‘i",
+    "after": "Halqum do‘mboqchasi"
+  },
+  {
+    "id": "ta2:1348",
+    "latin": "tuberculum pubicum",
+    "language": "uz",
+    "before": "qov bo‘rtiq",
+    "after": "Qov do‘mboqchasi"
+  },
+  {
+    "id": "ta2:5990",
+    "latin": "tuberculum trigeminale",
+    "language": "ru",
+    "before": "тригеминальный туберкулёз",
+    "after": "Тройничный бугорок"
+  },
+  {
+    "id": "ta2:1176",
+    "latin": "tuberositas ligamenti coracoclavicularis",
+    "language": "ru",
+    "before": "туберкулезность коракоклавикулярных связок",
+    "after": "Бугристость клювовидно-ключичной связки"
+  },
+  {
+    "id": "ta2:863",
+    "latin": "tuberositas masseterica",
+    "language": "ru",
+    "before": "массетерическая туберкулезность",
+    "after": "(Жевательная бугристость)"
+  },
+  {
+    "id": "ta2:1222",
+    "latin": "tuberositas pronatoria",
+    "language": "ru",
+    "before": "пронаторная туберкулезность",
+    "after": "Бугристость пронатора"
+  },
+  {
+    "id": "ta2:1216",
+    "latin": "tuberositas radii",
+    "language": "uz",
+    "before": "bilak g‘adir-budurligi",
+    "after": "Bilak suyagi g‘adir-budiri"
+  },
+  {
+    "id": "user:tuberositas ulnae",
+    "latin": "tuberositas ulnae",
+    "language": "uz",
+    "before": "Tirsak suyagi g‘adir-budurligi",
+    "after": "Tirsak suyagi g‘adir-budiri"
+  },
+  {
+    "id": "user:tunica dartos",
+    "latin": "tunica dartos",
+    "language": "uz",
+    "before": "",
+    "after": "Yorg‘oqning mushak qavati"
+  },
+  {
+    "id": "ta2:3498",
+    "latin": "tunica mucosa tubae uterinae",
+    "language": "uz",
+    "before": "bachadon nayining shilliq qavati",
+    "after": "Bachadon nayi shilliq qavati"
+  },
+  {
+    "id": "ta2:6875",
+    "latin": "umbo membranae tympanicae",
+    "language": "ru",
+    "before": "Умбо темпанской мембраны",
+    "after": "Пупок барабанной перепонки"
+  },
+  {
+    "id": "ta2:5516",
+    "latin": "uncus",
+    "language": "ru",
+    "before": "неисправность",
+    "after": "Крючок"
+  },
+  {
+    "id": "user:urolithiasis",
+    "latin": "urolithiasis",
+    "language": "uz",
+    "before": "",
+    "after": "Siydik-tosh kasalligi"
+  },
+  {
+    "id": "user:vaccinum",
+    "latin": "vaccinum",
+    "language": "uz",
+    "before": "",
+    "after": "Vaksina (em dori)"
+  },
+  {
+    "id": "ta2:6817",
+    "latin": "vagina bulbi",
+    "language": "ru",
+    "before": "фасциальная оболочка глазного шара",
+    "after": "Влагалище глазного яблока"
+  },
+  {
+    "id": "ta2:2036",
+    "latin": "vagina fibrosa",
+    "language": "ru",
+    "before": "волокнистые оболочки",
+    "after": "Фиброзный слой; фиброзное влагалище"
+  },
+  {
+    "id": "ta2:701",
+    "latin": "vagina processus styloidei",
+    "language": "ru",
+    "before": "шейка с стилоидным процессом",
+    "after": "Влагалище шиловидного отростка"
+  },
+  {
+    "id": "ta2:2570",
+    "latin": "vagina tendinis intertubercularis",
+    "language": "ru",
+    "before": "межтуберкулярная оболочка сухожилия",
+    "after": "Межбугорковое влагалище"
+  },
+  {
+    "id": "ta2:2584",
+    "latin": "vaginae fibrosae digitorum manus",
+    "language": "ru",
+    "before": "волоконные оболочки пальцев рук",
+    "after": "Фиброзные влагалища пальцев кисти"
+  },
+  {
+    "id": "ta2:2587",
+    "latin": "vaginae synoviales digitorum manus",
+    "language": "ru",
+    "before": "синовиальные оболочки пальцев рук",
+    "after": "Синовиальные влагалища пальцев кисти"
+  },
+  {
+    "id": "ta2:5800",
+    "latin": "vallecula cerebelli",
+    "language": "ru",
+    "before": "валейкулы мозга",
+    "after": "Долинка мозжечка"
+  },
+  {
+    "id": "ta2:2876",
+    "latin": "vallecula epiglottica",
+    "language": "ru",
+    "before": "эпиглотическая валекула",
+    "after": "Ямка надгортанника"
+  },
+  {
+    "id": "ta2:4030",
+    "latin": "valvula sinus coronarii",
+    "language": "ru",
+    "before": "клапан коронарного синуса",
+    "after": "Заслонка венечного синуса"
+  },
+  {
+    "id": "ta2:4032",
+    "latin": "valvula venae cavae inferioris",
+    "language": "ru",
+    "before": "клапан нижней вены",
+    "after": "Заслонка нижней полой вены"
+  },
+  {
+    "id": "user:varicella",
+    "latin": "varicella",
+    "language": "uz",
+    "before": "",
+    "after": "Suvchechak"
+  },
+  {
+    "id": "ta2:3918",
+    "latin": "vas lymphocapillare",
+    "language": "ru",
+    "before": "лимфатические капилляры",
+    "after": "Лимфатический капилляр"
+  },
+  {
+    "id": "ta2:3902",
+    "latin": "vas sinusoideum",
+    "language": "ru",
+    "before": "синусоидный",
+    "after": "Синусоидальный сосуд"
+  },
+  {
+    "id": "ta2:5976",
+    "latin": "velum medullare superius",
+    "language": "ru",
+    "before": "верхняя медулярная железа",
+    "after": "Верхний мозговой парус"
+  },
+  {
+    "id": "ta2:4958",
+    "latin": "vena auricularis posterior",
+    "language": "ru",
+    "before": "задней слуховой вены",
+    "after": "Задняя ушная вена"
+  },
+  {
+    "id": "ta2:4966",
+    "latin": "vena cephalica accessoria",
+    "language": "ru",
+    "before": "аксессуарная головная вена",
+    "after": "(Добавочная латеральная подкожная вена руки)"
+  },
+  {
+    "id": "ta2:4973",
+    "latin": "vena circumflexa scapulae",
+    "language": "ru",
+    "before": "circumflex скапулярная вена",
+    "after": "Вена, огибающая лопатку"
+  },
+  {
+    "id": "ta2:5121",
+    "latin": "vena colica dextra",
+    "language": "ru",
+    "before": "правая колическая вена",
+    "after": "Правая ободочная вена"
+  },
+  {
+    "id": "ta2:5128",
+    "latin": "vena colica sinistra",
+    "language": "ru",
+    "before": "левая колическая вена",
+    "after": "Левая ободочная вена"
+  },
+  {
+    "id": "ta2:4809",
+    "latin": "vena comitans nervi hypoglossi",
+    "language": "ru",
+    "before": "вены-комитаны гипоглозного нерва",
+    "after": "Вена, сопровождающая подъязычный нерв"
+  },
+  {
+    "id": "ta2:3906",
+    "latin": "vena cutanea",
+    "language": "ru",
+    "before": "кожевая вена",
+    "after": "Кожная вена"
+  },
+  {
+    "id": "ta2:4868",
+    "latin": "vena diploica frontalis",
+    "language": "ru",
+    "before": "фронтальная диплоидная вена",
+    "after": "Лобная диплоическая вена"
+  },
+  {
+    "id": "ta2:4870",
+    "latin": "vena diploica temporalis posterior",
+    "language": "ru",
+    "before": "задняя временная диплоидная вена",
+    "after": "Задняя височная диплоическая вена"
+  },
+  {
+    "id": "ta2:5051",
+    "latin": "vena epigastrica inferior",
+    "language": "ru",
+    "before": "нижняя эпигастрическая вена",
+    "after": "Нижняя надчревная вена"
+  },
+  {
+    "id": "ta2:5111",
+    "latin": "vena gastrica dextra",
+    "language": "ru",
+    "before": "правой желудочной вены",
+    "after": "Правая желудочная вена"
+  },
+  {
+    "id": "ta2:5023",
+    "latin": "vena iliolumbalis",
+    "language": "ru",
+    "before": "лиолумбальная вена",
+    "after": "Подвздошно-поясничная вена"
+  },
+  {
+    "id": "ta2:4160",
+    "latin": "vena interventricularis anterior",
+    "language": "ru",
+    "before": "передняя межвентрикулярная вена",
+    "after": "Передняя межжелудочковая вена"
+  },
+  {
+    "id": "ta2:4959",
+    "latin": "vena jugularis anterior",
+    "language": "ru",
+    "before": "передняя югулярная вена",
+    "after": "Передняя яремная вена"
+  },
+  {
+    "id": "ta2:4797",
+    "latin": "vena laryngea inferior",
+    "language": "ru",
+    "before": "нижняя ларингеальная вена",
+    "after": "Нижняя гортанная вена"
+  },
+  {
+    "id": "ta2:4813",
+    "latin": "vena laryngea superior",
+    "language": "ru",
+    "before": "верхняя ларингеальная вена",
+    "after": "Верхняя гортанная вена"
+  },
+  {
+    "id": "ta2:4918",
+    "latin": "vena media profunda cerebri",
+    "language": "ru",
+    "before": "глубокая средняя церебральная вена",
+    "after": "Глубокая средняя мозговая вена"
+  },
+  {
+    "id": "ta2:4888",
+    "latin": "vena nasofrontalis",
+    "language": "ru",
+    "before": "нософронтальная вена",
+    "after": "Носолобная вена"
+  },
+  {
+    "id": "ta2:4163",
+    "latin": "vena obliqua atrii sinistri",
+    "language": "ru",
+    "before": "наклоненная вена левого предсердия",
+    "after": "Косая вена левого предсердия"
+  },
+  {
+    "id": "ta2:4781",
+    "latin": "vena occipitalis",
+    "language": "ru",
+    "before": "оципиальная вена",
+    "after": "Затылочная вена"
+  },
+  {
+    "id": "ta2:4941",
+    "latin": "vena petrosa",
+    "language": "ru",
+    "before": "петросовая вена",
+    "after": "Каменистая вена"
+  },
+  {
+    "id": "ta2:4930",
+    "latin": "vena pontomesencephalica",
+    "language": "ru",
+    "before": "Понтоменцефальная вена",
+    "after": "Мостосреднемозговая вена"
+  },
+  {
+    "id": "ta2:3909",
+    "latin": "vena profunda",
+    "language": "ru",
+    "before": "глубокие вены",
+    "after": "Глубокая вена"
+  },
+  {
+    "id": "ta2:4811",
+    "latin": "vena profunda linguae",
+    "language": "ru",
+    "before": "глубокая лингвистическая вена",
+    "after": "Глубокая вена языка"
+  },
+  {
+    "id": "user:vena retromandibularis",
+    "latin": "vena retromandibularis",
+    "language": "ru",
+    "before": "позадинижнечелюстная вена",
+    "after": "Занижнечелюстная вена"
+  },
+  {
+    "id": "ta2:5022",
+    "latin": "vena sacralis mediana",
+    "language": "ru",
+    "before": "средняя священная вена",
+    "after": "Срединная крестцовая вена"
+  },
+  {
+    "id": "ta2:4955",
+    "latin": "vena scapularis dorsalis",
+    "language": "ru",
+    "before": "спинная скапулярная вена",
+    "after": "Дорсальная лопаточная вена"
+  },
+  {
+    "id": "ta2:4998",
+    "latin": "vena suprarenalis dextra",
+    "language": "ru",
+    "before": "правой надренной вены",
+    "after": "Правая надпочечниковая вена"
+  },
+  {
+    "id": "ta2:4961",
+    "latin": "vena suprascapularis",
+    "language": "ru",
+    "before": "сверхскапулярная вена",
+    "after": "Надлопаточная вена"
+  },
+  {
+    "id": "ta2:4971",
+    "latin": "vena thoracica lateralis",
+    "language": "ru",
+    "before": "боковая грудная вена",
+    "after": "Латеральная грудная вена"
+  },
+  {
+    "id": "ta2:4974",
+    "latin": "vena thoracodorsalis",
+    "language": "ru",
+    "before": "грудная и спинная вены",
+    "after": "Грудоспинная вена"
+  },
+  {
+    "id": "ta2:4783",
+    "latin": "vena vertebralis accessoria",
+    "language": "ru",
+    "before": "аксессуарная позвоночная вена",
+    "after": "(Добавочная позвоночная вена)"
+  },
+  {
+    "id": "ta2:4840",
+    "latin": "venae auriculares anteriores",
+    "language": "ru",
+    "before": "передние слуховые вены",
+    "after": "Передние ушные вены"
+  },
+  {
+    "id": "ta2:4948",
+    "latin": "venae basivertebrales",
+    "language": "ru",
+    "before": "основопозвоночные вены",
+    "after": "Базально-позвоночные вены"
+  },
+  {
+    "id": "ta2:4982",
+    "latin": "venae brachiales",
+    "language": "ru",
+    "before": "брахиальные вены",
+    "after": "Плечевые вены"
+  },
+  {
+    "id": "ta2:5084",
+    "latin": "venae digitales plantares",
+    "language": "ru",
+    "before": "Плантарные цифровые вены",
+    "after": "Подошвенные пальцевые вены"
+  },
+  {
+    "id": "ta2:4787",
+    "latin": "venae epigastricae superiores",
+    "language": "ru",
+    "before": "верхние эпигастрические вены",
+    "after": "Верхние надчревные вены"
+  },
+  {
+    "id": "ta2:4919",
+    "latin": "venae insulares",
+    "language": "ru",
+    "before": "островные вены",
+    "after": "Островковые вены"
+  },
+  {
+    "id": "ta2:4983",
+    "latin": "venae interosseae anteriores",
+    "language": "ru",
+    "before": "передние межсосудистые вены",
+    "after": "Передние межкостные вены"
+  },
+  {
+    "id": "ta2:5114",
+    "latin": "venae jejunales",
+    "language": "ru",
+    "before": "Женуальные вены",
+    "after": "Вены тощей кишки"
+  },
+  {
+    "id": "ta2:4835",
+    "latin": "venae maxillares",
+    "language": "ru",
+    "before": "максилярные вены",
+    "after": "Верхнечелюстные вены"
+  },
+  {
+    "id": "ta2:4837",
+    "latin": "venae meningeae mediae",
+    "language": "ru",
+    "before": "средние меньингенные вены",
+    "after": "Средние менингеальные вены"
+  },
+  {
+    "id": "user:venae metacarpales dorsales",
+    "latin": "venae metacarpales dorsales",
+    "language": "ru",
+    "before": "тыльные пястные вены",
+    "after": "Дорсальные пястные вены"
+  },
+  {
+    "id": "ta2:4789",
+    "latin": "venae musculophrenicae",
+    "language": "ru",
+    "before": "мускулофренические вены",
+    "after": "Мышечно-диафрагмальные вены"
+  },
+  {
+    "id": "ta2:4822",
+    "latin": "venae nasales externae",
+    "language": "ru",
+    "before": "внешние носовые вены",
+    "after": "Наружные носовые вены"
+  },
+  {
+    "id": "ta2:4907",
+    "latin": "venae occipitales",
+    "language": "ru",
+    "before": "оципиальные вены",
+    "after": "Затылочные вены"
+  },
+  {
+    "id": "ta2:4898",
+    "latin": "venae palpebrales",
+    "language": "ru",
+    "before": "пальпебральные вены",
+    "after": "Вены век"
+  },
+  {
+    "id": "ta2:5124",
+    "latin": "venae pancreaticae",
+    "language": "ru",
+    "before": "поджелудочные вены",
+    "after": "Панкреатические вены"
+  },
+  {
+    "id": "ta2:4906",
+    "latin": "venae parietales",
+    "language": "ru",
+    "before": "стволовые вены",
+    "after": "Теменные вены"
+  },
+  {
+    "id": "ta2:5071",
+    "latin": "venae perforantes",
+    "language": "ru",
+    "before": "перфорирующие вены",
+    "after": "Прободающие вены"
+  },
+  {
+    "id": "ta2:4775",
+    "latin": "venae pericardiacophrenicae",
+    "language": "ru",
+    "before": "перикардиокофренные вены",
+    "after": "Перикардодиафрагмальные вены"
+  },
+  {
+    "id": "ta2:4806",
+    "latin": "venae pharyngeae",
+    "language": "ru",
+    "before": "фаринговые вены",
+    "after": "Глоточные вены"
+  },
+  {
+    "id": "ta2:4992",
+    "latin": "venae phrenicae inferiores",
+    "language": "ru",
+    "before": "нижние френные вены",
+    "after": "Нижние диафрагмальные вены"
+  },
+  {
+    "id": "ta2:4881",
+    "latin": "venae portales hypophysiales",
+    "language": "ru",
+    "before": "портальные вены гипофиза",
+    "after": "Воротные вены гипофиза"
+  },
+  {
+    "id": "ta2:5028",
+    "latin": "venae sacrales laterales",
+    "language": "ru",
+    "before": "боковые священные вены",
+    "after": "Латеральные крестцовые вены"
+  },
+  {
+    "id": "ta2:4945",
+    "latin": "venae spinales anteriores",
+    "language": "ru",
+    "before": "передние спинные вены",
+    "after": "Передние спинномозговые вены"
+  },
+  {
+    "id": "ta2:4946",
+    "latin": "venae spinales posteriores",
+    "language": "ru",
+    "before": "задние спинные вены",
+    "after": "Задние спинномозговые вены"
+  },
+  {
+    "id": "ta2:4914",
+    "latin": "venae temporales",
+    "language": "ru",
+    "before": "временные вены",
+    "after": "Височные вены"
+  },
+  {
+    "id": "ta2:4838",
+    "latin": "venae temporales profundae",
+    "language": "ru",
+    "before": "глубокие временные вены",
+    "after": "Глубокие височные вены"
+  },
+  {
+    "id": "ta2:4832",
+    "latin": "venae temporales superficiales",
+    "language": "ru",
+    "before": "поверхностные временные вены",
+    "after": "Поверхностные височные вены"
+  },
+  {
+    "id": "ta2:4843",
+    "latin": "venae tympanicae",
+    "language": "ru",
+    "before": "тимпанные вены",
+    "after": "Барабанные вены"
+  },
+  {
+    "id": "ta2:4985",
+    "latin": "venae ulnares",
+    "language": "ru",
+    "before": "ульнарные вены",
+    "after": "Локтевые вены"
+  },
+  {
+    "id": "ta2:4892",
+    "latin": "venae vorticosae",
+    "language": "ru",
+    "before": "вороткозные вены",
+    "after": "Вортикозные вены"
+  },
+  {
+    "id": "ta2:6128",
+    "latin": "ventriculus terminalis",
+    "language": "ru",
+    "before": "терминальный желудок",
+    "after": "Терминальный желудочек"
+  },
+  {
+    "id": "ta2:3903",
+    "latin": "venula",
+    "language": "ru",
+    "before": "венуль",
+    "after": "Венула"
+  },
+  {
+    "id": "book:vertex",
+    "latin": "vertex",
+    "language": "ru",
+    "before": "вершина",
+    "after": "Темя"
+  },
+  {
+    "id": "ta2:5803",
+    "latin": "vestibulocerebellum",
+    "language": "ru",
+    "before": "Вестибулоцеребель",
+    "after": "Вестибулярный мозжечок"
+  },
+  {
+    "id": "ta2:4064",
+    "latin": "vestibulum aortae",
+    "language": "ru",
+    "before": "аортный вестибюль",
+    "after": "Преддверие аорты"
+  },
+  {
+    "id": "ta2:3204",
+    "latin": "vestibulum laryngis",
+    "language": "ru",
+    "before": "ларинговый вестибюль",
+    "after": "Преддверие гортани"
+  },
+  {
+    "id": "ta2:7060",
+    "latin": "vibrissae",
+    "language": "ru",
+    "before": "волосы носового вестибула",
+    "after": "Волосы ноздрей"
+  },
+  {
+    "id": "user:volvulus",
+    "latin": "volvulus",
+    "language": "uz",
+    "before": "",
+    "after": "Ichaklarning buralishi"
+  }
+]

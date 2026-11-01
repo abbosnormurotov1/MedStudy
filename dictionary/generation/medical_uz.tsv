@@ -1,0 +1,536 @@
+artery	arteriya
+arteries	arteriyalar
+nerve	nerv
+nerves	nervlar
+muscle	mushak
+muscles	mushaklar
+posterior	orqa
+anterior	oldingi
+lateral	yon
+medial	medial
+superior	yuqori
+inferior	pastki
+right	o‘ng
+left	chap
+middle	o‘rta
+median	o‘rta chiziqdagi
+deep	chuqur
+superficial	yuza
+external	tashqi
+internal	ichki
+intermediate	oraliq
+central	markaziy
+basal	bazal
+upper	yuqori
+lower	pastki
+greater	katta
+lesser	kichik
+small	kichik
+large	katta
+common	umumiy
+accessory	qo‘shimcha
+ascending	ko‘tariluvchi
+descending	tushuvchi
+long	uzun
+short	kalta
+oblique	qiyshiq
+transverse	ko‘ndalang
+longitudinal	bo‘ylama
+vertical	vertikal
+horizontal	gorizontal
+proximal	proksimal
+distal	distal
+ligament	boylam
+ligaments	boylamlar
+branch	shox
+branches	shoxlar
+part	qism
+parts	qismlar
+vein	vena
+veins	venalar
+surface	yuza
+nucleus	yadro
+nuclei	yadrolar
+node	tugun
+nodes	tugunlar
+bone	suyak
+bones	suyaklar
+lung	o‘pka
+lungs	o‘pkalar
+plexus	chigal
+fascia	fassiya
+fasciae	fassiyalar
+region	soha
+head	bosh
+body	tana
+process	o‘siq
+sulcus	egat
+groove	egat
+bursa	xalta
+fossa	chuqurcha
+layer	qavat
+layers	qavatlar
+sinus	sinus
+border	qirra
+margin	chet
+gland	bez
+glands	bezlar
+foot	oyoq panjasi
+joint	bo‘g‘im
+joints	bo‘g‘imlar
+tubercle	bo‘rtiq
+liver	jigar
+crest	qirra
+duct	nay
+canal	kanal
+foramen	teshik
+ganglion	gangliy
+root	ildiz
+roots	ildizlar
+notch	o‘yma
+tendon	pay
+tendons	paylar
+hand	qo‘l panjasi
+sheath	qin
+line	chiziq
+arch	ravoq
+septum	to‘siq
+suture	chok
+trunk	poya
+tract	yo‘l
+fold	burma
+segment	segment
+penis	jinsiy olat
+bronchus	bronx
+gyrus	pushta
+gyri	pushtalar
+membrane	parda
+cartilage	tog‘ay
+kidney	buyrak
+cavity	bo‘shliq
+fissure	yoriq
+valve	qopqoq
+facet	bo‘g‘im yuzachasi
+recess	cho‘ntak
+mucosa	shilliq qavat
+ventricle	qorincha
+heart	yurak
+triangle	uchburchak
+opening	teshik
+space	bo‘shliq
+lamina	plastinka
+base	asos
+testis	moyak
+neck	bo‘yin
+tube	nay
+lobe	bo‘lak
+lobule	bo‘lakcha
+tuberosity	g‘adir-budurlik
+medulla	mag‘iz
+cortex	po‘stloq
+maxilla	yuqori jag‘
+mandible	pastki jag‘
+horn	shox
+corpus	tana
+cord	tizimcha
+commissure	bitishma
+area	maydon
+vestibule	dahliz
+subserosa	seroza osti qavati
+fibrous	fibroz
+bony	suyakli
+muscular	mushakli
+articular	bo‘g‘imga oid
+venous	venoz
+cutaneous	teriga oid
+subcutaneous	teri osti
+interosseous	suyaklararo
+intercostal	qovurg‘alararo
+collateral	yonlama
+circumflex	aylanib o‘tuvchi
+arcuate	yoysimon
+pterygoid	qanotsimon
+obturator	yopqich
+extensor	yozuvchi mushak
+flexor	bukuvchi mushak
+levator	ko‘taruvchi mushak
+depressor	tushiruvchi mushak
+abductor	uzoqlashtiruvchi mushak
+adductor	yaqinlashtiruvchi mushak
+constrictor	toraytiruvchi mushak
+sphincter	qisuvchi mushak
+rectus	to‘g‘ri mushak
+longus	uzun
+brevis	kalta
+magnus	katta
+hallucis	oyoq bosh barmog‘i
+pollicis	qo‘l bosh barmog‘i
+digiti	barmoq
+minimi	jimjiloq
+ocular	ko‘zga oid
+lacrimal	ko‘z yosh
+nasal	burun
+spinal	orqa miya
+vertebral	umurtqa
+cervical	bo‘yin
+thoracic	ko‘krak
+frontal	peshona
+parietal	tepa
+occipital	ensa
+temporal	chakka
+ethmoidal	g‘alvirsimon
+sacral	dumg‘aza
+lumbar	bel
+iliac	yonbosh
+femoral	son
+brachial	yelka
+radial	bilak
+ulnar	tirsak
+tibial	katta boldir
+fibular	kichik boldir
+peroneal	kichik boldir
+palatine	tanglay
+palmar	kaft
+plantar	oyoq kafti
+renal	buyrak
+hepatic	jigar
+pulmonary	o‘pka
+gastric	me’da
+cardiac	yurak
+cerebral	bosh miya
+cerebellar	miyacha
+pharyngeal	halqum
+laryngeal	hiqildoq
+lingual	til
+facial	yuz
+meningeal	miya pardasi
+pelvic	chanoq
+humeral	yelka suyagi
+humerus	yelka suyagi
+femur	son suyagi
+tibia	katta boldir suyagi
+fibula	kichik boldir suyagi
+ulna	tirsak suyagi
+radius	bilak suyagi
+scapula	kurak
+clavicle	o‘mrov
+sternum	to‘sh suyagi
+rib	qovurg‘a
+ribs	qovurg‘alar
+pelvis	chanoq
+thyroid	qalqonsimon bez
+suprarenal	buyrak usti
+jugular	bo‘yinturuq
+carotid	uyqu
+coronary	toj
+parotid	quloq oldi
+pancreatic	me’da osti bezi
+prostate	prostata
+prostatic	prostata
+urethra	siydik chiqaruv kanali
+ureter	siydik nayi
+urinary	siydik
+bladder	qovuq
+aorta	aorta
+esophagus	qizilo‘ngach
+trachea	kekirdak
+pharynx	halqum
+larynx	hiqildoq
+rectum	to‘g‘ri ichak
+colon	chambar ichak
+intestine	ichak
+duodenum	o‘n ikki barmoqli ichak
+jejunum	och ichak
+ileum	yonbosh ichak
+retina	to‘r parda
+iris	rangdor parda
+cornea	shox parda
+sclera	oq parda
+lens	gavhar
+pupil	qorachiq
+eyeball	ko‘z soqqasi
+eye	ko‘z
+ear	quloq
+nose	burun
+mouth	og‘iz
+tongue	til
+tooth	tish
+teeth	tishlar
+skin	teri
+blood	qon
+lymph	limfa
+bone marrow	suyak ko‘migi
+spinal cord	orqa miya
+spinal nerve	orqa miya nervi
+white matter	oq modda
+grey matter	kulrang modda
+gray matter	kulrang modda
+linea alba	qorinning oq chizig‘i
+azygos vein	toq vena
+coronary artery	toj arteriyasi
+lymph node	limfa tuguni
+lymph nodes	limfa tugunlari
+lymphatic	limfa
+intervertebral	umurtqalararo
+atrium	bo‘lmacha
+atrioventricular	bo‘lmacha-qorincha
+concha	chig‘anoq
+condyle	bo‘g‘im bo‘rtig‘i
+epicondyle	bo‘g‘im usti bo‘rtig‘i
+attachment	birikish joyi
+tributaries	quyiluvchi tarmoqlar
+dorsal	orqa
+segmental	segmentar
+tympanic	nog‘ora
+alveolar	alveolyar
+auricular	quloq
+digital	barmoq
+clitoris	klitor
+major	katta
+minor	kichik
+trigeminal	uch shoxli
+semilunar	yarimoysimon
+carpal	bilakuzuk
+axillary	qo‘ltiq
+raphe	chok
+membranous	pardali
+angle	burchak
+sphenoidal	ponasimon
+umbilical	kindik
+pancreas	me’da osti bezi
+colic	chambar ichak
+communicating	tutashtiruvchi
+interventricular	qorinchalararo
+uterus	bachadon
+ciliary	kipriksimon
+meatus	yo‘lak
+auricle	quloq suprasi
+calcaneal	tovon
+subtendinous	pay osti
+synovial	sinovial
+fasciculus	tutam
+hiatus	yoriq
+wall	devor
+folds	burmalar
+canaliculus	naycha
+cochlear	chig‘anoq
+mandibular	pastki jag‘
+zygomatic	yonoq
+bulb	piyozcha
+medullary	mag‘iz
+pancreaticoduodenal	me’da osti bezi va o‘n ikki barmoqli ichak
+plane	tekislik
+cranial	bosh suyagi
+femoris	son
+capsule	kapsula
+septal	to‘siq
+tunica	qavat
+cranium	bosh suyagi
+female	ayol
+limb	qo‘l-oyoq
+eminence	tepalik
+spleen	taloq
+hemisphere	yarimshar
+abdominal	qorin
+oblongata	uzunchoq
+flexure	burilish
+petrosal	toshsimon
+isthmus	bo‘yincha
+spine	qirra
+mastoid	so‘rg‘ichsimon
+ductus	nay
+ring	halqa
+apex	cho‘qqi
+proper	xususiy
+sciatic	o‘tirg‘ich
+subcostal	qovurg‘a osti
+urethral	siydik chiqaruv kanali
+duodenal	o‘n ikki barmoqli ichak
+tonsil	bodomcha
+third	uchinchi
+malleus	bolg‘acha
+fornix	gumbaz
+ampullary	ampula
+division	bo‘linma
+impression	botiq
+mental	engak
+reticular	to‘rsimon
+ganglia	gangliylar
+splanchnic	ichki a‘zolar
+acoustic	eshituv
+scapular	kurak
+vermis	chuvalchang
+colli	bo‘yin
+anal	anus
+stria	tasmasimon chiziq
+pole	qutb
+ramus	shox
+sheaths	qinlar
+pericardial	yurak xaltasi
+ampulla	ampula
+omental	charvi
+anorectal	anus va to‘g‘ri ichak
+buccal	lunj
+lobar	bo‘lak
+pudendal	jinsiy a’zolar
+basilar	bazilyar
+cistern	sisterna
+gallbladder	o‘t pufagi
+stomach	me’da
+sublingual	til osti
+costal	qovurg‘a
+plate	plastinka
+visceral	ichki a’zolar
+portal	darvoza
+foramina	teshiklar
+submandibular	pastki jag‘ osti
+phrenic	diafragma
+male	erkak
+maxillary	yuqori jag‘
+zone	zona
+orifice	teshik
+marginal	chet
+retinaculum	tutqich
+axis	o‘q
+pubic	qov
+vagina	qin
+genicular	tizza
+caudate	dumsimon
+epigastric	qorin usti
+lingular	tilcha
+nutrient	oziqlantiruvchi
+apical	cho‘qqi
+sural	boldir
+tarsal	oshiqoldi
+malleolus	to‘piq
+biceps	ikki boshli
+teres	yumaloq
+carpi	bilakuzuk
+talus	oshiq suyagi
+temporomandibular	chakka-pastki jag‘
+diaphragmatic	diafragma
+cerebellum	miyacha
+bundle	tutam
+tubal	nay
+leaflet	qopqoq tabaqasi
+leaflets	qopqoq tabaqalari
+ovary	tuxumdon
+wing	qanot
+antebrachial	bilak
+lip	lab
+vagus	adashgan
+spiral	spiralsimon
+nail	tirnoq
+suspensory	osib turuvchi
+mammary	sut bezi
+deltoid	deltasimon
+capitis	bosh
+orbicularis	aylanma
+tympani	nog‘ora
+vesical	qovuq
+ventral	oldingi
+hypoglossal	til osti
+circular	aylanma
+styloid	bigizsimon
+radiation	nurlanish
+serosa	seroz qavat
+azygos	toq
+ansa	halqa
+tendinous	payli
+midbrain	o‘rta miya
+fourth	to‘rtinchi
+orbit	ko‘z kosasi
+petrous	toshsimon
+aponeurosis	aponevroz
+epididymis	moyak ortig‘i
+atlas	atlas
+intercondylar	bo‘g‘im bo‘rtiqlariaro
+anastomotic	anastomotik
+retinal	to‘r parda
+second	ikkinchi
+interlobular	bo‘lakchalararo
+malleolar	to‘piq
+ileal	yonbosh ichak
+perforating	teshib o‘tuvchi
+sigmoid	sigmasimon
+toe	oyoq barmog‘i
+interphalangeal	falangalararo
+gluteus	dumba
+prominence	bo‘rtiq
+brachii	yelka
+hairs	sochlar
+sternocleidomastoid	to‘sh-o‘mrov-so‘rg‘ichsimon
+alar	qanot
+cavernous	g‘orsimon
+spaces	bo‘shliqlar
+pulp	pulpa
+pectoral	ko‘krak
+vascular	qon tomir
+white	oq
+conjugate	qo‘shma
+coccygeal	dum
+callosum	qadoqsimon
+tegmental	qopqoq
+disc	disk
+dorsum	orqa yuza
+ducts	naylar
+cruciform	xochsimon
+cruciate	xochsimon
+pyramidal	piramidasimon
+digitorum	barmoqlar
+patellar	tizza qopqog‘i
+fovea	chuqurcha
+frenulum	yugancha
+sympathetic	simpatik
+bile	o‘t
+hilum	darvoza
+acetabular	quymich kosasi
+terminal	oxirgi
+sulci	egatlar
+os	suyak
+thalamus	talamus
+terminalis	oxirgi
+ankle	to‘piq
+saphenous	teri osti
+gingival	milk
+sagittal	o‘qsimon
+thoracis	ko‘krak
+intertransversarii	ko‘ndalang o‘siqlararo
+lumborum	bel
+papillary	so‘rg‘ichsimon
+auriculotemporal	quloq-chakka
+pontine	ko‘prik
+anterolateral	old-yon
+peritoneum	qorin pardasi
+rotatores	aylantiruvchi mushaklar
+submucosa	shilliq osti qavat
+union	birikma
+junction	birikish
+connection	bog‘lanish
+anastomosis	anastomoz
+synchondrosis	sinxondroz
+vertex	cho‘qqi
+scrotal	yorg‘oq
+scrotum	yorg‘oq
+ductus deferens	urug‘ olib ketuvchi nay
+brachiocephalic	yelka-bosh
+glossopharyngeal	til-halqum
+suprameatal	eshituv yo‘li usti
+trapezium	trapetsiya
+subclavian	o‘mrov osti
+subscapular	kurak osti
+suprascapular	kurak usti
+interclavicular	o‘mrovlararo
+iliolumbar	yonbosh-bel
+corneal	shox parda
+conjunctival	kon’yunktiva
+calcaneofibular	tovon-kichik boldir
+calcaneotibial	tovon-katta boldir
+brachioradial	yelka-bilak
+iliofemoral	yonbosh-son
+ischiofemoral	o‘tirg‘ich-son
+pubofemoral	qov-son
+ischial	o‘tirg‘ich
+ischium	o‘tirg‘ich suyagi
+arteriole	arteriola
+venule	venula

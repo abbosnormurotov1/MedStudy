@@ -1,0 +1,171 @@
+1001|uz|English cavities retained
+1003|ru|Pelvic qualifier corrupted
+1004|uz,ru|Extensor expansion and collateral bands mistranslated
+1005|uz|English bands retained
+1006|uz,ru|Extensor expansion mistranslated
+1011|uz|English forebrain retained
+1012|uz,ru|Fascicle rendered as ligament
+1013|ru|Neurovascular bundle rendered as ligament
+1015|uz|Latin qualifier retained
+1016|uz,ru|Fascicle and palatopharyngeus phrase corrupted
+1017|uz|Latin proprius retained
+1018|uz,ru|Latin and English phrase retained
+1019|uz,ru|Subthalamic bundle not adequately translated
+1020|ru|Uncinate rendered as untreated
+1022|ru|Bile noun rendered as adjective
+1028|uz,ru|Fibrocartilage term corrupted
+1031|ru|Fern rendered as nuts
+1038|ru|Firm adjective not correctly translated
+1040|uz,ru|Medulla oblongata and median fissure mistranslated
+1041|ru|Median anatomical fissure not correctly expressed
+1042|ru|Anatomical fissure rendered as pathological crack
+1043|ru|Anatomical fissure rendered as pathological crack
+1044|uz|English squamous qualifier retained
+1046|uz|English main retained
+1048|uz|English primary retained
+1049|uz|Pterygomaxillary adjective unreliable
+1050|uz|English secondary retained
+1052|uz,ru|Palatine tonsil rendered as housemaid
+1056|uz|English fissures retained
+1061|ru|Latin muscle phrase retained
+1062|ru|Latin muscle phrase retained
+1064|uz|Ulnar and carpal distinctions lost
+1066|ru|Anorectal noun malformed
+1067|ru|Colon rendered as colic pain
+1068|ru|Duodenal phrase corrupted
+1071|ru|Anatomical flexure equivalent uncertain
+1072|ru|Left colic flexure phrase corrupted
+1073|ru|Duodenal phrase corrupted
+1078|ru|Fennel plant name malformed
+1080|ru|Water spring confused with season
+1081|uz|English fontanelles retained
+1082|uz|English fontanelle retained
+1083|ru|Foramen noun malformed
+1084|ru|Foramen noun malformed
+1085|ru|Foramen noun malformed
+1086|ru|Foramen noun malformed
+1087|uz,ru|Lacerum and foramen phrase not translated
+1088|ru|Foramen noun malformed
+1089|ru|Palatine and foramen phrase malformed
+1091|uz|Latin petrosum retained
+1092|ru|Foramen noun malformed
+1093|ru|Thyroid foramen confused with thyroid gland
+1094|ru|Alveolar foramina phrase unreliable
+1097|uz|Latin nervosa retained
+1099|ru|Frontal forceps rendered as trailers
+1102|ru|Gastric fornix noun corrupted
+1103|ru|Conjunctival fornix noun corrupted
+1104|ru|Conjunctival fornix noun corrupted
+1107|ru|Cranial fossa rendered as strip
+1108|uz,ru|Antihelical fossa equivalent uncertain
+1109|uz|Canine fossa rendered as dog or puppy
+1113|ru|Fossa rendered as cavity
+1114|ru|Lacrimal gland rendered as tear-shaped gland
+1116|ru|Oval fossa rendered as toxic mouth
+1119|ru|Latin fossa retained
+1125|ru|Costal facet rendered as coastal aspect
+1126|uz|English oblong retained
+1131|ru|Foveola noun malformed
+1134|uz|English pits retained
+1135|ru|Buckthorn rendered as corn
+1136|ru|Frenulum noun malformed
+1137|ru|Labia minora rendered as underage lips
+1139|uz|English forehead retained
+1144|ru|Anatomical foundation rendered as financial fund
+1145|uz|Latin fundus retained without Uzbek equivalent
+1146|uz,ru|Medulla oblongata rendered as modular length
+1150|ru|Lumbar adjective malformed
+1153|ru|Renal ganglia rendered as kidneys
+1156|ru|Impar ganglion name corrupted
+1162|ru|Ganglion noun truncated
+1163|ru|Gastric adjective rendered as organ noun
+1166|ru|Gelatinous adjective malformed
+1167|ru|Bud rendered as meaningless letters
+1170|ru|Gnathion rendered as genius
+1171|uz|Genu rendered as genus
+1176|latin|Malformed non-author Latin adjective agreement
+1178|uz|English pituitary qualifier retained
+1180|ru|Adrenal adjective malformed
+1181|ru|Accessory gland rendered as device gland
+1189|ru|Female urethral glands rendered as fabricated organ
+1190|ru|Male urethral glands rendered as fabricated organ
+1192|ru|Jugular adjective malformed
+1196|ru|Licorice plant name mistranslated
+1201|uz|English granulations retained
+1206|ru|Cerebral gyri rendered as cycle
+1207|ru|Occipital gyri term unreliable
+1210|uz|English dentate retained
+1212|uz,ru|Fornicate gyrus rendered as adultery
+1213|ru|Medial rendered as middle
+1214|ru|Cerebral gyrus rendered as circus
+1215|ru|Cerebral gyrus rendered as circle
+1220|ru|Habenula rendered as genocide
+1224|ru|Big toe not distinguished from thumb
+1225|uz|Latin hook term retained without native equivalent
+1227|ru|Sunflower botanical equivalent missing
+1228|ru|Aerial plant parts mistranslated
+1231|ru|Anatomical hiatus rendered as time break
+1233|ru|Anatomical hiatus rendered as time break
+1234|ru|Splanchnic nerve relation omitted
+1235|ru|Splanchnic nerve term corrupted
+1236|ru|Adrenal term corrupted
+1238|ru|Olivary hilum phrase corrupted
+1240|ru|Latin demonstrative form not adequately translated
+1249|ru|Henbane plant name left as English loan
+1256|ru|Hypotympanum noun corrupted
+1257|ru|Lie in position confused with telling lies
+1259|ru|Drug name misspelled
+1261|ru|Jejunum name unreliable
+1264|ru|Demonstrative pronoun mistranslated
+1265|ru|Immobile rendered as real estate
+1271|ru|Suprarenal adjective mistranslated
+1273|uz,ru|English impressions retained; anatomical impressions mistranslated
+1277|ru|Anatomical notch rendered as gasket
+1278|ru|Ethmoidal notch rendered as spots
+1280|ru|Notch rendered as wrist
+1281|ru|Notch rendered as vertebra
+1282|uz,ru|Notch term not adequately translated
+1283|ru|Jugular notch and occipital bone mistranslated
+1289|uz|English sphenopalatine retained
+1290|ru|Notch rendered as thorn
+1291|ru|Notch rendered as spots
+1293|ru|Thyroid notch confused with thyroid gland level
+1294|uz|English inclination retained
+1297|uz|Entire Latin phrase repeated
+1311|ru|Medial rendered as middle
+1320|ru|Interosseous rendered as intersexual
+1321|uz|English intersections retained
+1323|ru|Caecum rendered as sip
+1329|ru|Inverted rendered as wrapped
+1331|ru|Iodoform drug rendered as iodine formation
+1334|ru|Isotonic confused with isotones
+1336|ru|Isthmus noun malformed
+1337|ru|Isthmus noun malformed
+1339|ru|Isthmus equivalent uncertain
+1340|uz,ru|Alveolar eminences rendered as yokes or legs
+1341|uz,ru|Cerebral eminences rendered as brain disease
+1342|uz|English yoke retained
+1351|uz|English lips retained
+1353|uz,ru|External cervical os rendered as external bone
+1355|uz,ru|Labia majora not adequately translated
+1356|uz,ru|Labia minora not adequately translated
+1359|ru|Glenoid labrum noun malformed
+1361|ru|Ethmoidal adjective corrupted
+1364|ru|Lacrimal adjective rendered as tears
+1367|uz,ru|Urethral lacunae confused with bladder
+1368|ru|Latin phrase repeated without Russian meaning
+1371|ru|Anatomical plate rendered as dinner plate
+1373|uz|Latin affixa retained
+1375|ru|Thoracolumbar fascia components omitted
+1378|latin,ru|Non-author Latin thyroid typo and gland/cartilage confusion
+1379|uz,ru|Calvarial table rendered as data table
+1380|uz,ru|Calvarial table rendered as data table
+1383|ru|Medial rendered as middle and English retained
+1386|uz,ru|Lentiform nucleus qualifier omitted
+1387|uz,ru|Lentiform nucleus qualifier omitted
+1389|ru|Ethmoidal adjective malformed
+1392|ru|Thoracolumbar fascia corrupted
+1393|ru|Temporal rendered as time related
+1394|uz|English secondary retained
+1397|uz,ru|Tunica vaginalis relation mistranslated
+1398|uz,ru|Cerebellum rendered as cerebrum and Latin lamellae retained

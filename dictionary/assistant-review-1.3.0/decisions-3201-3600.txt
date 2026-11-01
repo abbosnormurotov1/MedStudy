@@ -1,0 +1,127 @@
+3203|ru|Mixed scripts and untranslated Latin tunic
+3206|ru|Time or temple region mistaken for religious temple
+3207|ru|Extensor tendon mistaken for dryness
+3208|ru|Flexor tendon mistaken for dryness
+3212|uz|Entire Latin muscle name untranslated
+3213|ru|Thin adjective mistaken for small intestine
+3222|uz,ru|Loose connective tissue mistranslated as free
+3228|ru|Thyroid adjective rendered as gland noun
+3229|ru|Thyroidin preparation name omitted
+3230|uz,ru|Untranslated English tactile elevations
+3231|uz|Entire Latin phrase untranslated
+3233|uz|Entire Latin phrase untranslated
+3235|uz,ru|Fine trabeculations untranslated and mistaken for beautiful
+3237|ru|Cardiac ventricle mistaken for stomach
+3239|ru|Spongiosum qualifier omitted
+3240|ru|Splenic adjective corrupted
+3248|uz,ru|Untranslated tracts and spinothalamic adjective corrupted
+3249|uz,ru|Entire Latin phrase untranslated
+3252|latin|Posterior misspelled poterior
+3259|uz|Untranslated interleaflet triangles
+3260|uz,ru|Untranslated interleaflet triangles and leaflet mistranslated
+3261|ru|Trigonal adjective rendered as triangle noun
+3263|uz|Unadapted English trigone
+3266|uz|Unadapted English trigone
+3285|uz|Untranslated trunks
+3287|uz|Untranslated stalk
+3290|ru|Right mistaken for left
+3292|ru|Right mistaken for left and trunk corrupted
+3293|ru|Lymphatic trunk noun corrupted
+3295|ru|Tuberosity mistaken for tuberculosis
+3296|ru|Tuberosity mistaken for tuberculosis
+3297|ru|Prominence mistaken for significance
+3298|ru|Cerebellar tuber mistaken for tuberculosis of worms
+3299|uz|Untranslated tubercles
+3301|ru|Tubercle mistaken for tuberculosis
+3304|ru|Tubercle mistaken for tuberculosis
+3306|ru|Tubercle mistaken for tuberculosis
+3307|ru|Tubercle mistaken for tuberculosis
+3308|ru|Tubercle and transverse ligament mistranslated
+3310|ru|Tubercle mistaken for tuberculosis
+3311|ru|Tubercle mistaken for tuberculosis
+3312|ru|Tubercle mistaken for tuberculosis
+3315|uz|Entire Latin phrase merely transliterated
+3316|ru|Tubercle mistaken for tuberculosis
+3317|ru|Tubercle mistaken for tuberculosis
+3321|ru|Tuberosity mistaken for tuberculosis
+3323|ru|Entire Latin phrase untranslated
+3324|ru|Untranslated Latin adventitia
+3326|uz,ru|Tunica albuginea and corpora cavernosa untranslated
+3330|uz|Unadapted English cartilaginous adjective
+3331|uz|Unadapted English cartilaginous adjective
+3333|uz,ru|Vessel untranslated and mistaken for ship
+3334|uz,ru|Vessel untranslated and mistaken for ship
+3336|ru|Mucous membrane mistaken for mucous cavity
+3340|ru|Larynx mistaken for larva
+3343|ru|Pharynx mistaken for inguinal brain
+3345|ru|Urethra mistaken for urinary flow
+3347|ru|Ductus deferens phrase merely transliterated
+3351|ru|Urethra mistaken for urinary herb
+3352|ru|Urethra mistaken for urinary net
+3357|ru|Mixed scripts and untranslated Latin tunic
+3358|ru|Urethral word corrupted
+3361|ru|Testis mistaken for eggs
+3366|ru|Typhoid fever insufficiently distinguished from typhus
+3367|ru|Epidemic typhus mistaken for typhus epidemic event
+3372|ru|Nettle mistaken for lizard
+3374|ru|Erosion or use mistaken for excess
+3378|ru|Grape mistaken for vines
+3379|ru|Bearberry mistaken for bear
+3383|uz|Untranslated outer
+3384|ru|Femoral sheath mistaken for leather sheath
+3386|uz|Untranslated inner
+3389|ru|Tendon sheath mistaken for neck and untranslated muscle
+3390|ru|Tendon sheath and extensor pollicis longus corrupted
+3391|uz,ru|Ulnar extensor specificity lost and sheath mistaken for neck
+3392|ru|Tendon sheath mistaken for cervical with untranslated muscle
+3393|ru|Tendon sheath mistaken for cervical
+3395|ru|Tendon sheath mistaken for cervical and oblique mistaken for flexible
+3396|ru|Entire muscle phrase left in Latin
+3397|uz,ru|Untranslated extensor phrase and sheath mistranslated
+3398|ru|Dorsal wrist mistaken for spinal
+3401|uz|Untranslated toes
+3403|uz|Untranslated toes
+3404|ru|Tendon sheath mistaken for cervical tendon
+3405|uz,ru|Untranslated toes and sheath omitted
+3415|ru|Valve cusp mistaken for leaflet pamphlet
+3416|ru|Foramen ovale phrase corrupted
+3422|uz|Untranslated vessel
+3423|uz|Untranslated vessel
+3424|uz|Untranslated vessel
+3429|ru|Medullary velum noun corrupted
+3436|ru|Appendicular mistaken for targeted
+3437|ru|Arcuate mistaken for onion
+3442|ru|Vestibular bulb mistaken for light bulb
+3448|ru|Iliac mistaken for biliary
+3449|ru|Iliac mistaken for gastric
+3455|ru|Dorsal clitoral mistaken for spinal
+3459|ru|Cerebellar vermis mistaken for worms
+3460|uz|Untranslated supreme
+3461|ru|Interlobar mistaken for interfrontal
+3462|ru|Interlobular mistaken for interfrontal
+3463|ru|Interlobular mistaken for interfrontal
+3470|ru|Lobar mistaken for frontal
+3488|ru|Pubic specificity lost
+3491|ru|Recess and cerebral ventricle mistranslated
+3497|ru|Cerebellar vermis mistaken for worms
+3506|ru|Temporal mistaken for time
+3515|ru|Conjunctival mistaken for connecting
+3516|uz,ru|Gallbladder cystic veins mistaken for bladder and pathological cysts
+3518|ru|Dorsal tongue mistaken for spinal
+3519|uz,ru|Latin qualifier untranslated and dorsum of foot mistaken for spinal cavity
+3520|ru|Dorsal clitoral mistaken for spinal
+3523|ru|Cerebellar hemisphere mistaken for cerebral hemisphere
+3527|ru|Untranslated English intercostal
+3528|ru|Intercostal mistaken for interosseous
+3529|ru|Intercostal mistaken for interosseous
+3538|uz|Unadapted English labyrinthine
+3540|uz|Medulla oblongata phrase malformed
+3542|ru|Dorsal hand mistaken for spinal
+3545|ru|Cardiac ventricular mistaken for gastric
+3546|ru|Cardiac ventricular mistaken for gastric
+3553|ru|Duodenal component omitted
+3560|ru|Medial mistaken for middle
+3586|uz|Untranslated venules
+3591|ru|Direction toward mistaken for wrapped
+3592|ru|Vertebral adjective rendered as column noun
+3594|ru|True adjective mistaken for truth noun

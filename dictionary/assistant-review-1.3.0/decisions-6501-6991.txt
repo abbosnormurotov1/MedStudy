@@ -1,0 +1,10 @@
+6514|ru|Plane suture mistaken for tight
+6624|ru|Cerebellar tonsil mistaken for almond of brain
+6682|ru|Nerve trunk mistaken for corpus
+6716|uz|Unadapted English quadrate
+6760|ru|Umbilicus mistaken for bladder
+6872|ru|Ovarian mistaken for egg
+6898|ru|Testicular mistaken for egg
+6919|ru|Digital mistaken for numerical and dorsal foot mistaken for spinal
+6943|ru|Muscle belly mistaken for abdomen
+6947|ru|Muscle belly mistaken for abdomen

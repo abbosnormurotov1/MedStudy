@@ -1,0 +1,5319 @@
+[
+  {
+    "page": 119,
+    "raw": "bucca, ae,f — lunjga oid",
+    "reason": "noun/adjective glosses swapped; use reverse glossary p139"
+  },
+  {
+    "page": 119,
+    "raw": "buccalis, e — lunji (si)",
+    "reason": "noun/adjective glosses swapped; use reverse glossary p139"
+  },
+  {
+    "page": 125,
+    "raw": " crassum duodenum — yo‘g‘on ichak",
+    "reason": "contradictory intestinal phrase in source; not imported"
+  },
+  {
+    "page": 125,
+    "raw": " caecum duodenum — ko‘r ichak",
+    "reason": "contradictory intestinal phrase in source; not imported"
+  },
+  {
+    "page": 125,
+    "raw": " rectum duodenum — to‘g‘ri ichak",
+    "reason": "contradictory intestinal phrase in source; not imported"
+  },
+  {
+    "page": 125,
+    "raw": "ac, lactis, n. — sut",
+    "reason": "forward heading ac conflicts with lac in reverse glossary p143; use reverse source"
+  },
+  {
+    "page": 127,
+    "raw": "muriaticus sm. hydrochloricus musca, ae, f. ",
+    "reason": "uncertain headword or delimiter"
+  },
+  {
+    "page": 129,
+    "raw": "9 ",
+    "reason": "uncertain headword or delimiter"
+  },
+  {
+    "page": 133,
+    "raw": "ursus, i, m. — ayiku s i t a t u s , a, um — qo‘llaniladigan",
+    "reason": "merged ursus/usitatus lines in source; ursus held for review"
+  },
+  {
+    "page": 135,
+    "raw": "aloy —alo±,es f",
+    "reason": "ambiguous reverse form"
+  },
+  {
+    "page": 136,
+    "raw": "dumg‘aza sacroccygeus, a, um",
+    "reason": "missing reverse separator"
+  },
+  {
+    "page": 138,
+    "raw": "ichak — intestinum,i,n (enteron — yunon)",
+    "reason": "ambiguous reverse form"
+  },
+  {
+    "page": 139,
+    "raw": " m.levator,oris",
+    "reason": "uncertain headword or delimiter"
+  },
+  {
+    "page": 142,
+    "raw": " m.constrictor",
+    "reason": "uncertain headword or delimiter"
+  },
+  {
+    "page": 143,
+    "raw": "teshik ostium,i,n;porus,i,m",
+    "reason": "missing reverse separator"
+  },
+  {
+    "page": 143,
+    "raw": "tovon — katta boldir — calcaneotibialis,e",
+    "reason": "ambiguous reverse form"
+  },
+  {
+    "page": 144,
+    "raw": "tovon—kichik boldir — calcneofibularis,e",
+    "reason": "ambiguous reverse form"
+  },
+  {
+    "page": 144,
+    "raw": " (aqua) destillatus,a,um",
+    "reason": "uncertain headword or delimiter"
+  },
+  {
+    "page": 144,
+    "raw": " m.abductor",
+    "reason": "uncertain headword or delimiter"
+  },
+  {
+    "page": 145,
+    "raw": " m.adductor",
+    "reason": "uncertain headword or delimiter"
+  },
+  {
+    "page": 146,
+    "raw": " m.masseter",
+    "reason": "uncertain headword or delimiter"
+  },
+  {
+    "page": 139,
+    "raw": {
+      "latin": "abcendens",
+      "senses": [
+        {
+          "uz": "ko‘tariluvchi",
+          "page": 139,
+          "sourceForm": "abcendens,entis",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 144,
+    "raw": {
+      "latin": "abducens",
+      "senses": [
+        {
+          "uz": "uzoqlashtiruvchi",
+          "page": 144,
+          "sourceForm": "abducens,entis",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 142,
+    "raw": {
+      "latin": "accessorius",
+      "senses": [
+        {
+          "uz": "qo‘shimcha",
+          "page": 142,
+          "sourceForm": "accessorius,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 142,
+    "raw": {
+      "latin": "acromegalia",
+      "senses": [
+        {
+          "uz": "qo‘l oyoqning kattalashishi",
+          "page": 142,
+          "sourceForm": "acromegalia,ae f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 145,
+    "raw": {
+      "latin": "acromioclavicularis",
+      "senses": [
+        {
+          "uz": "yelka o‘mrovga oid",
+          "page": 145,
+          "sourceForm": "acromioclavicularis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 145,
+    "raw": {
+      "latin": "adducens",
+      "senses": [
+        {
+          "uz": "yaqinlashtiruvchi",
+          "page": 145,
+          "sourceForm": "adducens,entis",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 146,
+    "raw": {
+      "latin": "adi posus",
+      "senses": [
+        {
+          "uz": "yog‘li",
+          "page": 146,
+          "sourceForm": "adi posus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 135,
+    "raw": {
+      "latin": "aegrota",
+      "senses": [
+        {
+          "uz": "bemor ayol",
+          "page": 135,
+          "sourceForm": "aegrota,ae,f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 137,
+    "raw": {
+      "latin": "aer",
+      "senses": [
+        {
+          "uz": "havo",
+          "page": 137,
+          "sourceForm": "aer,aeris m",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 142,
+    "raw": {
+      "latin": "aesthesiologia",
+      "senses": [
+        {
+          "uz": "sezgi a’zolari haqidagi fan",
+          "page": 142,
+          "sourceForm": "aesthesiologia,ae,f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 139,
+    "raw": {
+      "latin": "afferens",
+      "senses": [
+        {
+          "uz": "keltiruvchi",
+          "page": 139,
+          "sourceForm": "afferens,entis",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 141,
+    "raw": {
+      "latin": "alaris",
+      "senses": [
+        {
+          "uz": "qanotsimon",
+          "page": 141,
+          "sourceForm": "alaris,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 135,
+    "raw": {
+      "latin": "allergia",
+      "senses": [
+        {
+          "uz": "allergiya",
+          "page": 135,
+          "sourceForm": "allergia,ae f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 135,
+    "raw": {
+      "latin": "aluminium",
+      "senses": [
+        {
+          "uz": "aluminiy",
+          "page": 135,
+          "sourceForm": "aluminium, i n",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 135,
+    "raw": {
+      "latin": "amidopyrinum",
+      "senses": [
+        {
+          "uz": "amidopirin",
+          "page": 135,
+          "sourceForm": "amidopyrinum, i n",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 143,
+    "raw": {
+      "latin": "amnion",
+      "senses": [
+        {
+          "uz": "suv pardasi",
+          "page": 143,
+          "sourceForm": "amnion,ii,n",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 138,
+    "raw": {
+      "latin": "anaemia",
+      "senses": [
+        {
+          "uz": "kamqonlik",
+          "page": 138,
+          "sourceForm": "anaemia,ae,f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 140,
+    "raw": {
+      "latin": "analis",
+      "senses": [
+        {
+          "uz": "orqa teshikka oid",
+          "page": 140,
+          "sourceForm": "analis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 144,
+    "raw": {
+      "latin": "anencephalia",
+      "senses": [
+        {
+          "uz": "tug‘ma miyasizlik",
+          "page": 144,
+          "sourceForm": "anencephalia,ae,f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 144,
+    "raw": {
+      "latin": "angiologia",
+      "senses": [
+        {
+          "uz": "tomirlar haqidagi fan",
+          "page": 144,
+          "sourceForm": "angiologia",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 144,
+    "raw": {
+      "latin": "angion",
+      "senses": [
+        {
+          "uz": "tomir",
+          "page": 144,
+          "sourceForm": "angion,n",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 136,
+    "raw": {
+      "latin": "angularis",
+      "senses": [
+        {
+          "uz": "burchakli",
+          "page": 136,
+          "sourceForm": "angularis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 143,
+    "raw": {
+      "latin": "anhydricus",
+      "senses": [
+        {
+          "uz": "suvsiz",
+          "page": 143,
+          "sourceForm": "anhydricus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 143,
+    "raw": {
+      "latin": "anococcygeus",
+      "senses": [
+        {
+          "uz": "tashqi teshik dumga oid",
+          "page": 143,
+          "sourceForm": "anococcygeus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 147,
+    "raw": {
+      "latin": "anomalia",
+      "senses": [
+        {
+          "uz": "g‘ayritabiiy holat",
+          "page": 147,
+          "sourceForm": "anomalia,ae f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 141,
+    "raw": {
+      "latin": "anonymus",
+      "senses": [
+        {
+          "uz": "otsiz",
+          "page": 141,
+          "sourceForm": "anonymus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 143,
+    "raw": {
+      "latin": "anosseus",
+      "senses": [
+        {
+          "uz": "suyaksiz",
+          "page": 143,
+          "sourceForm": "anosseus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 142,
+    "raw": {
+      "latin": "ansa",
+      "senses": [
+        {
+          "uz": "qovuzloq",
+          "page": 142,
+          "sourceForm": "ansa,ae f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 140,
+    "raw": {
+      "latin": "anthropos",
+      "senses": [
+        {
+          "uz": "odam",
+          "page": 140,
+          "sourceForm": "anthropos",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 141,
+    "raw": {
+      "latin": "anti",
+      "senses": [
+        {
+          "uz": "qarshi",
+          "page": 141,
+          "sourceForm": "anti,contra",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 146,
+    "raw": {
+      "latin": "antidotum",
+      "senses": [
+        {
+          "uz": "ziddi zahar",
+          "page": 146,
+          "sourceForm": "antidotum,i,n",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 146,
+    "raw": {
+      "latin": "antiventricularis",
+      "senses": [
+        {
+          "uz": "yurakning yuqori bo‘limi, qorinchasi",
+          "page": 146,
+          "sourceForm": "antiventricularis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 137,
+    "raw": {
+      "latin": "anularis",
+      "senses": [
+        {
+          "uz": "halqasimon",
+          "page": 137,
+          "sourceForm": "anularis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 137,
+    "raw": {
+      "latin": "anulus",
+      "senses": [
+        {
+          "uz": "gardish",
+          "page": 137,
+          "sourceForm": "anulus,i,m",
+          "section": "uzbek-latin"
+        },
+        {
+          "uz": "halqa",
+          "page": 137,
+          "sourceForm": "anulus,i m",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 143,
+    "raw": {
+      "latin": "apertura",
+      "senses": [
+        {
+          "uz": "teshik (eshik)",
+          "page": 143,
+          "sourceForm": "apertura,ae,f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 145,
+    "raw": {
+      "latin": "aphthae",
+      "senses": [
+        {
+          "uz": "yaracha",
+          "page": 145,
+          "sourceForm": "aphthae,arum f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 147,
+    "raw": {
+      "latin": "appendix",
+      "senses": [
+        {
+          "uz": "o‘siq",
+          "page": 147,
+          "sourceForm": "appendix,icis f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 136,
+    "raw": {
+      "latin": "arbor",
+      "senses": [
+        {
+          "uz": "daraxt",
+          "page": 136,
+          "sourceForm": "arbor,oris,f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 139,
+    "raw": {
+      "latin": "arsenicum",
+      "senses": [
+        {
+          "uz": "margumush",
+          "page": 139,
+          "sourceForm": "arsenicum,i,n",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 135,
+    "raw": {
+      "latin": "arteriosus",
+      "senses": [
+        {
+          "uz": "arteriyaga oid",
+          "page": 135,
+          "sourceForm": "arteriosus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 136,
+    "raw": {
+      "latin": "arthrologia",
+      "senses": [
+        {
+          "uz": "bo‘g‘inlar haqidagi ta’limot",
+          "page": 136,
+          "sourceForm": "arthrologia,ae,f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 118,
+    "raw": {
+      "latin": "ascendes",
+      "senses": [
+        {
+          "uz": "ko‘tariluvchi",
+          "page": 118,
+          "sourceForm": "ascendes, ntis",
+          "section": "latin-uzbek"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 146,
+    "raw": {
+      "latin": "atrium i n",
+      "senses": [
+        {
+          "uz": "yurak oldi",
+          "page": 146,
+          "sourceForm": "atrium i n",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 137,
+    "raw": {
+      "latin": "auditivus",
+      "senses": [
+        {
+          "uz": "eshitishga oid",
+          "page": 137,
+          "sourceForm": "auditivus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 142,
+    "raw": {
+      "latin": "auriculotemporalis",
+      "senses": [
+        {
+          "uz": "quloq chakkaga oid",
+          "page": 142,
+          "sourceForm": "auriculotemporalis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 137,
+    "raw": {
+      "latin": "auscultatio",
+      "senses": [
+        {
+          "uz": "eshitib ko‘rib kasallikni aniqlash",
+          "page": 137,
+          "sourceForm": "auscultatio,onis f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 147,
+    "raw": {
+      "latin": "autopsia",
+      "senses": [
+        {
+          "uz": "o‘likni ochib ko‘rish",
+          "page": 147,
+          "sourceForm": "autopsia,ae f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 142,
+    "raw": {
+      "latin": "axillaris",
+      "senses": [
+        {
+          "uz": "qo‘ltiq tagiga oid",
+          "page": 142,
+          "sourceForm": "axillaris,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 137,
+    "raw": {
+      "latin": "balanus",
+      "senses": [
+        {
+          "uz": "erkaklar tashqi jinsiy a’zosining katakchasi",
+          "page": 137,
+          "sourceForm": "balanus,i m",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 143,
+    "raw": {
+      "latin": "barba",
+      "senses": [
+        {
+          "uz": "soqol",
+          "page": 143,
+          "sourceForm": "barba,ae,f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 135,
+    "raw": {
+      "latin": "basilaris",
+      "senses": [
+        {
+          "uz": "asosiy",
+          "page": 135,
+          "sourceForm": "basilaris,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 138,
+    "raw": {
+      "latin": "bi",
+      "senses": [
+        {
+          "uz": "ikki marta",
+          "page": 138,
+          "sourceForm": "bi,bis",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 138,
+    "raw": {
+      "latin": "bicipitalis",
+      "senses": [
+        {
+          "uz": "ikki boshli muskulga oid",
+          "page": 138,
+          "sourceForm": "bicipitalis",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 138,
+    "raw": {
+      "latin": "bidens",
+      "senses": [
+        {
+          "uz": "ikki tishli",
+          "page": 138,
+          "sourceForm": "bidens,ntis",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 138,
+    "raw": {
+      "latin": "bidestillatus",
+      "senses": [
+        {
+          "uz": "ikki marta tozalangan",
+          "page": 138,
+          "sourceForm": "bidestillatus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 145,
+    "raw": {
+      "latin": "bismuthum",
+      "senses": [
+        {
+          "uz": "vismut",
+          "page": 145,
+          "sourceForm": "bismuthum,i,n",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 141,
+    "raw": {
+      "latin": "blastomeros",
+      "senses": [
+        {
+          "uz": "pusht hujayrasi",
+          "page": 141,
+          "sourceForm": "blastomeros",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 141,
+    "raw": {
+      "latin": "blastus",
+      "senses": [
+        {
+          "uz": "pusht",
+          "page": 141,
+          "sourceForm": "blastus,us,m",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 145,
+    "raw": {
+      "latin": "brachialis",
+      "senses": [
+        {
+          "uz": "yelkasimon",
+          "page": 145,
+          "sourceForm": "brachialis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 135,
+    "raw": {
+      "latin": "brachiradialis",
+      "senses": [
+        {
+          "uz": "bilak yelkaga oid",
+          "page": 135,
+          "sourceForm": "brachiradialis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 139,
+    "raw": {
+      "latin": "buccinator",
+      "senses": [
+        {
+          "uz": "lunj muskuli",
+          "page": 139,
+          "sourceForm": "buccinator,oris,",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 139,
+    "raw": {
+      "latin": "caecum",
+      "senses": [
+        {
+          "uz": "ko‘richak",
+          "page": 139,
+          "sourceForm": "caecum,i,n",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 141,
+    "raw": {
+      "latin": "calcarinus",
+      "senses": [
+        {
+          "uz": "pixga oid",
+          "page": 141,
+          "sourceForm": "calcarinus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 138,
+    "raw": {
+      "latin": "calidus",
+      "senses": [
+        {
+          "uz": "issiq",
+          "page": 138,
+          "sourceForm": "calidus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 138,
+    "raw": {
+      "latin": "carbolenum",
+      "senses": [
+        {
+          "uz": "karbolen",
+          "page": 138,
+          "sourceForm": "carbolenum,i,n",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 137,
+    "raw": {
+      "latin": "carno",
+      "senses": [
+        {
+          "uz": "go‘sht, go‘sht to‘qimasi",
+          "page": 137,
+          "sourceForm": "carno, carnis,f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 144,
+    "raw": {
+      "latin": "cartilagineus",
+      "senses": [
+        {
+          "uz": "tog‘ayga oid",
+          "page": 144,
+          "sourceForm": "cartilagineus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 142,
+    "raw": {
+      "latin": "cauda",
+      "senses": [
+        {
+          "uz": "quyruq",
+          "page": 142,
+          "sourceForm": "cauda,ae f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 137,
+    "raw": {
+      "latin": "caute",
+      "senses": [
+        {
+          "uz": "ehtiyotlik bilan",
+          "page": 137,
+          "sourceForm": "caute",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 147,
+    "raw": {
+      "latin": "cavema",
+      "senses": [
+        {
+          "uz": "g‘or",
+          "page": 147,
+          "sourceForm": "cavema,ae f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 140,
+    "raw": {
+      "latin": "cavum tympani",
+      "senses": [
+        {
+          "uz": "nog‘ora bo‘shlig‘i",
+          "page": 140,
+          "sourceForm": "cavum tympani",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 136,
+    "raw": {
+      "latin": "cavus",
+      "senses": [
+        {
+          "uz": "bo‘sh",
+          "page": 136,
+          "sourceForm": "cavus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 139,
+    "raw": {
+      "latin": "centrum",
+      "senses": [
+        {
+          "uz": "markaz",
+          "page": 139,
+          "sourceForm": "centrum,i,n",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 139,
+    "raw": {
+      "latin": "cerebellaris",
+      "senses": [
+        {
+          "uz": "kichik miyaga oid",
+          "page": 139,
+          "sourceForm": "cerebellaris,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 140,
+    "raw": {
+      "latin": "cerebrospinalis",
+      "senses": [
+        {
+          "uz": "orqa miyaga oid",
+          "page": 140,
+          "sourceForm": "cerebrospinalis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 145,
+    "raw": {
+      "latin": "cerhaliea",
+      "senses": [
+        {
+          "uz": "yelkaning tashqi vena qon tomiri",
+          "page": 145,
+          "sourceForm": "cerhaliea,era,f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 145,
+    "raw": {
+      "latin": "chloformium",
+      "senses": [
+        {
+          "uz": "xloroform",
+          "page": 145,
+          "sourceForm": "chloformium,i n",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 144,
+    "raw": {
+      "latin": "choledochus",
+      "senses": [
+        {
+          "uz": "umumiy o‘t",
+          "page": 144,
+          "sourceForm": "choledochus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 139,
+    "raw": {
+      "latin": "cilium",
+      "senses": [
+        {
+          "uz": "kiprik",
+          "page": 139,
+          "sourceForm": "cilium,i,n",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 136,
+    "raw": {
+      "latin": "cina",
+      "senses": [
+        {
+          "uz": "darmana",
+          "page": 136,
+          "sourceForm": "cina,ae,f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 135,
+    "raw": {
+      "latin": "circumflexus",
+      "senses": [
+        {
+          "uz": "aylanma",
+          "page": 135,
+          "sourceForm": "circumflexus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 147,
+    "raw": {
+      "latin": "clavipetoralis",
+      "senses": [
+        {
+          "uz": "o‘mrov ko‘krakka oid",
+          "page": 147,
+          "sourceForm": "clavipetoralis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 141,
+    "raw": {
+      "latin": "clavus",
+      "senses": [
+        {
+          "uz": "qavariq",
+          "page": 141,
+          "sourceForm": "clavus,i m",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 138,
+    "raw": {
+      "latin": "clinocephalis",
+      "senses": [
+        {
+          "uz": "kallaning egarsimon chuqurchasi",
+          "page": 138,
+          "sourceForm": "clinocephalis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 139,
+    "raw": {
+      "latin": "clitor",
+      "senses": [
+        {
+          "uz": "klitor (ayollarda erkak tashqi jinsining a’zosining qoldig‘i)",
+          "page": 139,
+          "sourceForm": "clitor,idis,f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 139,
+    "raw": {
+      "latin": "coeruleus",
+      "senses": [
+        {
+          "uz": "ko‘k zangori",
+          "page": 139,
+          "sourceForm": "coeruleus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 146,
+    "raw": {
+      "latin": "colicus",
+      "senses": [
+        {
+          "uz": "chambar ichakka oid",
+          "page": 146,
+          "sourceForm": "colicus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 144,
+    "raw": {
+      "latin": "compositio",
+      "senses": [
+        {
+          "uz": "tuzish",
+          "page": 144,
+          "sourceForm": "compositio,onis,f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 136,
+    "raw": {
+      "latin": "concavus",
+      "senses": [
+        {
+          "uz": "botiq",
+          "page": 136,
+          "sourceForm": "concavus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 136,
+    "raw": {
+      "latin": "connexio",
+      "senses": [
+        {
+          "uz": "bog‘lanish",
+          "page": 136,
+          "sourceForm": "connexio,onis,f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 142,
+    "raw": {
+      "latin": "constrictor",
+      "senses": [
+        {
+          "uz": "siquvchi",
+          "page": 142,
+          "sourceForm": "constrictor,oris,m",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 147,
+    "raw": {
+      "latin": "corneus",
+      "senses": [
+        {
+          "uz": "shoxsimon",
+          "page": 147,
+          "sourceForm": "corneus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 144,
+    "raw": {
+      "latin": "corona",
+      "senses": [
+        {
+          "uz": "toj",
+          "page": 144,
+          "sourceForm": "corona,ae,f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 144,
+    "raw": {
+      "latin": "coronarius",
+      "senses": [
+        {
+          "uz": "tojsimon",
+          "page": 144,
+          "sourceForm": "coronarius,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 144,
+    "raw": {
+      "latin": "corrigens",
+      "senses": [
+        {
+          "uz": "tuzatuvchi",
+          "page": 144,
+          "sourceForm": "corrigens,entis",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 136,
+    "raw": {
+      "latin": "coservatus",
+      "senses": [
+        {
+          "uz": "buzilmaydigan holat",
+          "page": 136,
+          "sourceForm": "coservatus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 146,
+    "raw": {
+      "latin": "crassum",
+      "senses": [
+        {
+          "uz": "yo‘g‘on ichak",
+          "page": 146,
+          "sourceForm": "crassum,i,n",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 136,
+    "raw": {
+      "latin": "crataegus",
+      "senses": [
+        {
+          "uz": "do‘lana",
+          "page": 136,
+          "sourceForm": "crataegus,i,f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 136,
+    "raw": {
+      "latin": "curatio",
+      "senses": [
+        {
+          "uz": "davolash",
+          "page": 136,
+          "sourceForm": "curatio,onis,f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 141,
+    "raw": {
+      "latin": "cysticus",
+      "senses": [
+        {
+          "uz": "pufakka oid",
+          "page": 141,
+          "sourceForm": "cysticus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 137,
+    "raw": {
+      "latin": "cytologia",
+      "senses": [
+        {
+          "uz": "hujayra haqidagi ta’limot",
+          "page": 137,
+          "sourceForm": "cytologia,ae f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 137,
+    "raw": {
+      "latin": "cytus",
+      "senses": [
+        {
+          "uz": "hujayra",
+          "page": 137,
+          "sourceForm": "cytus,i m",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 139,
+    "raw": {
+      "latin": "dacryocystis",
+      "senses": [
+        {
+          "uz": "ko‘z yoshi xaltasi",
+          "page": 139,
+          "sourceForm": "dacryocystis,is,f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 147,
+    "raw": {
+      "latin": "decem",
+      "senses": [
+        {
+          "uz": "o‘n",
+          "page": 147,
+          "sourceForm": "decem",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 147,
+    "raw": {
+      "latin": "decimus",
+      "senses": [
+        {
+          "uz": "o‘ninchi",
+          "page": 147,
+          "sourceForm": "decimus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 141,
+    "raw": {
+      "latin": "decoctum",
+      "senses": [
+        {
+          "uz": "qaynatma",
+          "page": 141,
+          "sourceForm": "decoctum,i n",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 136,
+    "raw": {
+      "latin": "deltodeopectoralis",
+      "senses": [
+        {
+          "uz": "deltasimon, ko‘krakka oid",
+          "page": 136,
+          "sourceForm": "deltodeopectoralis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 136,
+    "raw": {
+      "latin": "deltoideus",
+      "senses": [
+        {
+          "uz": "deltasimon",
+          "page": 136,
+          "sourceForm": "deltoideus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 143,
+    "raw": {
+      "latin": "dentalis",
+      "senses": [
+        {
+          "uz": "tishga oid",
+          "page": 143,
+          "sourceForm": "dentalis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 141,
+    "raw": {
+      "latin": "depressor",
+      "senses": [
+        {
+          "uz": "pastga tushiruvchi",
+          "page": 141,
+          "sourceForm": "depressor,oris,m",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 144,
+    "raw": {
+      "latin": "depuratus",
+      "senses": [
+        {
+          "uz": "tozalangan",
+          "page": 144,
+          "sourceForm": "depuratus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 144,
+    "raw": {
+      "latin": "descendens",
+      "senses": [
+        {
+          "uz": "tushuvchi",
+          "page": 144,
+          "sourceForm": "descendens,entis",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 141,
+    "raw": {
+      "latin": "diabetes",
+      "senses": [
+        {
+          "uz": "qand kasalligi",
+          "page": 141,
+          "sourceForm": "diabetes,ae f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 135,
+    "raw": {
+      "latin": "diagnosis",
+      "senses": [
+        {
+          "uz": "aniqlash",
+          "page": 135,
+          "sourceForm": "diagnosis,is f",
+          "section": "uzbek-latin"
+        },
+        {
+          "uz": "kasallikni aniqlash",
+          "page": 138,
+          "sourceForm": "diagnosis,is,f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 143,
+    "raw": {
+      "latin": "diaphoreticus",
+      "senses": [
+        {
+          "uz": "terlatuvchi",
+          "page": 143,
+          "sourceForm": "diaphoreticus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 146,
+    "raw": {
+      "latin": "diastole",
+      "senses": [
+        {
+          "uz": "yurakning kengayishi",
+          "page": 146,
+          "sourceForm": "diastole,es f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 141,
+    "raw": {
+      "latin": "difficilis",
+      "senses": [
+        {
+          "uz": "qiyin",
+          "page": 141,
+          "sourceForm": "difficilis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 146,
+    "raw": {
+      "latin": "diffusus",
+      "senses": [
+        {
+          "uz": "yoyilgan",
+          "page": 146,
+          "sourceForm": "diffusus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 137,
+    "raw": {
+      "latin": "digestorius",
+      "senses": [
+        {
+          "uz": "hazm qilishga doir",
+          "page": 137,
+          "sourceForm": "digestorius,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 138,
+    "raw": {
+      "latin": "dilatatio",
+      "senses": [
+        {
+          "uz": "kengayish",
+          "page": 138,
+          "sourceForm": "dilatatio,onis,f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 140,
+    "raw": {
+      "latin": "dispositio",
+      "senses": [
+        {
+          "uz": "moyillik",
+          "page": 140,
+          "sourceForm": "dispositio,onis,f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 143,
+    "raw": {
+      "latin": "divide in partes aequalis",
+      "senses": [
+        {
+          "uz": "teng qismlarga bo‘l",
+          "page": 143,
+          "sourceForm": "divide in partes aequalis",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 140,
+    "raw": {
+      "latin": "dorsolateralis",
+      "senses": [
+        {
+          "uz": "orqa yonli",
+          "page": 140,
+          "sourceForm": "dorsolateralis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 140,
+    "raw": {
+      "latin": "dorsomedialis",
+      "senses": [
+        {
+          "uz": "orqa o‘rtalik",
+          "page": 140,
+          "sourceForm": "dorsomedialis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 141,
+    "raw": {
+      "latin": "ductulus",
+      "senses": [
+        {
+          "uz": "oqimcha",
+          "page": 141,
+          "sourceForm": "ductulus,i,m",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 147,
+    "raw": {
+      "latin": "duodenalis",
+      "senses": [
+        {
+          "uz": "o‘n ikki barmoqli ichakka oid",
+          "page": 147,
+          "sourceForm": "duodenalis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 138,
+    "raw": {
+      "latin": "duplicatura",
+      "senses": [
+        {
+          "uz": "ikki hissa oshish",
+          "page": 138,
+          "sourceForm": "duplicatura,ae,f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 138,
+    "raw": {
+      "latin": "dysenteria",
+      "senses": [
+        {
+          "uz": "ichburug‘",
+          "page": 138,
+          "sourceForm": "dysenteria,ae,f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 140,
+    "raw": {
+      "latin": "dyspepsia",
+      "senses": [
+        {
+          "uz": "ovqat hazmning buzilishi",
+          "page": 140,
+          "sourceForm": "dyspepsia,ae,f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 140,
+    "raw": {
+      "latin": "embryo",
+      "senses": [
+        {
+          "uz": "ona qornidagi bola",
+          "page": 140,
+          "sourceForm": "embryo,onis,m",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 140,
+    "raw": {
+      "latin": "embryologia",
+      "senses": [
+        {
+          "uz": "ona qornidagi bolaning o‘sishi haqidagi fan",
+          "page": 140,
+          "sourceForm": "embryologia,ae,f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 140,
+    "raw": {
+      "latin": "encephalitis",
+      "senses": [
+        {
+          "uz": "miyaning yallig‘lanishi",
+          "page": 140,
+          "sourceForm": "encephalitis,itidis,f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 142,
+    "raw": {
+      "latin": "erythrocytus",
+      "senses": [
+        {
+          "uz": "qizil qon hujayrasi",
+          "page": 142,
+          "sourceForm": "erythrocytus,i m",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 147,
+    "raw": {
+      "latin": "ethmoidemaxillaris",
+      "senses": [
+        {
+          "uz": "g‘alvirsimon yuqori jag‘ga oid",
+          "page": 147,
+          "sourceForm": "ethmoidemaxillaris,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 147,
+    "raw": {
+      "latin": "ethmos",
+      "senses": [
+        {
+          "uz": "g‘alvir",
+          "page": 147,
+          "sourceForm": "ethmos",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 143,
+    "raw": {
+      "latin": "ex tempore",
+      "senses": [
+        {
+          "uz": "talab qilingan",
+          "page": 143,
+          "sourceForm": "ex tempore",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 135,
+    "raw": {
+      "latin": "femina",
+      "senses": [
+        {
+          "uz": "ayol",
+          "page": 135,
+          "sourceForm": "femina,ae f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 143,
+    "raw": {
+      "latin": "femoralis",
+      "senses": [
+        {
+          "uz": "songa oid",
+          "page": 143,
+          "sourceForm": "femoralis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 144,
+    "raw": {
+      "latin": "fibrionosus",
+      "senses": [
+        {
+          "uz": "tolasimon",
+          "page": 144,
+          "sourceForm": "fibrionosus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 136,
+    "raw": {
+      "latin": "flexura",
+      "senses": [
+        {
+          "uz": "bukilgan",
+          "page": 136,
+          "sourceForm": "flexura,ae,f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 147,
+    "raw": {
+      "latin": "fovea",
+      "senses": [
+        {
+          "uz": "chuqurcha",
+          "page": 147,
+          "sourceForm": "fovea,ae f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 139,
+    "raw": {
+      "latin": "frontoethmoidalis",
+      "senses": [
+        {
+          "uz": "manglay g‘alvirsimonga oid",
+          "page": 139,
+          "sourceForm": "frontoethmoidalis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 139,
+    "raw": {
+      "latin": "frontolacrimalis",
+      "senses": [
+        {
+          "uz": "manglay yoshga oid",
+          "page": 139,
+          "sourceForm": "frontolacrimalis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 139,
+    "raw": {
+      "latin": "frontomaxillaris",
+      "senses": [
+        {
+          "uz": "manglay yuqorigi jag‘ga oid",
+          "page": 139,
+          "sourceForm": "frontomaxillaris,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 137,
+    "raw": {
+      "latin": "furacilinum",
+      "senses": [
+        {
+          "uz": "furatsilin",
+          "page": 137,
+          "sourceForm": "furacilinum,i n",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 137,
+    "raw": {
+      "latin": "furazolidonum",
+      "senses": [
+        {
+          "uz": "furazolidon",
+          "page": 137,
+          "sourceForm": "furazolidonum,i n",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 144,
+    "raw": {
+      "latin": "ganglion",
+      "senses": [
+        {
+          "uz": "tugun (nerv)",
+          "page": 144,
+          "sourceForm": "ganglion,i,n",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 146,
+    "raw": {
+      "latin": "ganglionaris",
+      "senses": [
+        {
+          "uz": "chigalga oid",
+          "page": 146,
+          "sourceForm": "ganglionaris,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 141,
+    "raw": {
+      "latin": "gastrolienalis",
+      "senses": [
+        {
+          "uz": "oshqozon taloqqa oid",
+          "page": 141,
+          "sourceForm": "gastrolienalis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 140,
+    "raw": {
+      "latin": "gingivitis",
+      "senses": [
+        {
+          "uz": "milkning yallig‘lanishi",
+          "page": 140,
+          "sourceForm": "gingivitis,idis,f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 143,
+    "raw": {
+      "latin": "glosso",
+      "senses": [
+        {
+          "uz": "til",
+          "page": 143,
+          "sourceForm": "glosso",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 137,
+    "raw": {
+      "latin": "gluconas",
+      "senses": [
+        {
+          "uz": "glukonat",
+          "page": 137,
+          "sourceForm": "gluconas,atis,m",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 135,
+    "raw": {
+      "latin": "granatum",
+      "senses": [
+        {
+          "uz": "anor",
+          "page": 135,
+          "sourceForm": "granatum,i n",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 142,
+    "raw": {
+      "latin": "haemorrhagia",
+      "senses": [
+        {
+          "uz": "qon oqish",
+          "page": 142,
+          "sourceForm": "haemorrhagia,ae f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 140,
+    "raw": {
+      "latin": "hallex",
+      "senses": [
+        {
+          "uz": "oyoqning katta barmog‘i",
+          "page": 140,
+          "sourceForm": "hallex,icis,m",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 137,
+    "raw": {
+      "latin": "helmins",
+      "senses": [
+        {
+          "uz": "gijja",
+          "page": 137,
+          "sourceForm": "helmins,ntis,f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 138,
+    "raw": {
+      "latin": "hepaticus",
+      "senses": [
+        {
+          "uz": "jigarga oid",
+          "page": 138,
+          "sourceForm": "hepaticus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 138,
+    "raw": {
+      "latin": "hepatogastricus",
+      "senses": [
+        {
+          "uz": "jigar oshqozonga oid",
+          "page": 138,
+          "sourceForm": "hepatogastricus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 143,
+    "raw": {
+      "latin": "herpes",
+      "senses": [
+        {
+          "uz": "temiratki",
+          "page": 143,
+          "sourceForm": "herpes,etis,m",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 143,
+    "raw": {
+      "latin": "hidro",
+      "senses": [
+        {
+          "uz": "ter",
+          "page": 143,
+          "sourceForm": "hidro",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 146,
+    "raw": {
+      "latin": "hirudo",
+      "senses": [
+        {
+          "uz": "zuluk",
+          "page": 146,
+          "sourceForm": "hirudo,inis,f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 144,
+    "raw": {
+      "latin": "histologia",
+      "senses": [
+        {
+          "uz": "to‘qimalar haqidagi fan",
+          "page": 144,
+          "sourceForm": "histologia",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 136,
+    "raw": {
+      "latin": "hodie",
+      "senses": [
+        {
+          "uz": "bugun",
+          "page": 136,
+          "sourceForm": "hodie",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 145,
+    "raw": {
+      "latin": "humeralis",
+      "senses": [
+        {
+          "uz": "yelkaga oid",
+          "page": 145,
+          "sourceForm": "humeralis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 145,
+    "raw": {
+      "latin": "humeroradialis",
+      "senses": [
+        {
+          "uz": "yelka bilakka oid",
+          "page": 145,
+          "sourceForm": "humeroradialis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 143,
+    "raw": {
+      "latin": "hydro",
+      "senses": [
+        {
+          "uz": "suv",
+          "page": 143,
+          "sourceForm": "hydro",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 143,
+    "raw": {
+      "latin": "hyoideus",
+      "senses": [
+        {
+          "uz": "til ostiga oid (suyak nomi)",
+          "page": 143,
+          "sourceForm": "hyoideus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 147,
+    "raw": {
+      "latin": "hypertrophia",
+      "senses": [
+        {
+          "uz": "g‘ayritabiiy kattalashish",
+          "page": 147,
+          "sourceForm": "hypertrophia,ae f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 143,
+    "raw": {
+      "latin": "hypodermicus",
+      "senses": [
+        {
+          "uz": "teri ostiga oid",
+          "page": 143,
+          "sourceForm": "hypodermicus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 143,
+    "raw": {
+      "latin": "hypoglossus",
+      "senses": [
+        {
+          "uz": "til ostiga tegishli",
+          "page": 143,
+          "sourceForm": "hypoglossus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 142,
+    "raw": {
+      "latin": "hypotonia",
+      "senses": [
+        {
+          "uz": "qon bosimini pasayishi",
+          "page": 142,
+          "sourceForm": "hypotonia,ae f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 146,
+    "raw": {
+      "latin": "ictus",
+      "senses": [
+        {
+          "uz": "zarba",
+          "page": 146,
+          "sourceForm": "ictus,us,m",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 146,
+    "raw": {
+      "latin": "ileocaecalis",
+      "senses": [
+        {
+          "uz": "yonbosh va ko‘richakka oid",
+          "page": 146,
+          "sourceForm": "ileocaecalis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 146,
+    "raw": {
+      "latin": "iliacus",
+      "senses": [
+        {
+          "uz": "yonbosh ichakka oid",
+          "page": 146,
+          "sourceForm": "iliacus,a,um",
+          "section": "uzbek-latin"
+        },
+        {
+          "uz": "yonbosh ichak",
+          "page": 146,
+          "sourceForm": "iliacus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 147,
+    "raw": {
+      "latin": "infraclavicularis",
+      "senses": [
+        {
+          "uz": "o‘mrov osti",
+          "page": 147,
+          "sourceForm": "infraclavicularis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 142,
+    "raw": {
+      "latin": "infracostalis",
+      "senses": [
+        {
+          "uz": "qovurg‘a osti",
+          "page": 142,
+          "sourceForm": "infracostalis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 136,
+    "raw": {
+      "latin": "interarticularis",
+      "senses": [
+        {
+          "uz": "bo‘g‘inlararo",
+          "page": 136,
+          "sourceForm": "interarticularis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 142,
+    "raw": {
+      "latin": "intercostalis",
+      "senses": [
+        {
+          "uz": "qovurg‘alararo",
+          "page": 142,
+          "sourceForm": "intercostalis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 140,
+    "raw": {
+      "latin": "intermuscularis",
+      "senses": [
+        {
+          "uz": "muskul orasiga",
+          "page": 140,
+          "sourceForm": "intermuscularis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 145,
+    "raw": {
+      "latin": "internationalis",
+      "senses": [
+        {
+          "uz": "xalqaro",
+          "page": 145,
+          "sourceForm": "internationalis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 138,
+    "raw": {
+      "latin": "intestinalis",
+      "senses": [
+        {
+          "uz": "ichakka tegishli",
+          "page": 138,
+          "sourceForm": "intestinalis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 135,
+    "raw": {
+      "latin": "intraarterialis",
+      "senses": [
+        {
+          "uz": "arteriyalar ichiga oid",
+          "page": 135,
+          "sourceForm": "intraarterialis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 142,
+    "raw": {
+      "latin": "ischiadicus",
+      "senses": [
+        {
+          "uz": "quymuch suyagiga oid",
+          "page": 142,
+          "sourceForm": "ischiadicus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 142,
+    "raw": {
+      "latin": "ischium",
+      "senses": [
+        {
+          "uz": "quymuch suyagi",
+          "page": 142,
+          "sourceForm": "ischium,i n",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 138,
+    "raw": {
+      "latin": "isogenus",
+      "senses": [
+        {
+          "uz": "izogenli",
+          "page": 138,
+          "sourceForm": "isogenus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 136,
+    "raw": {
+      "latin": "iugularis",
+      "senses": [
+        {
+          "uz": "bo‘yinturuqqa oid",
+          "page": 136,
+          "sourceForm": "iugularis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 136,
+    "raw": {
+      "latin": "iugum",
+      "senses": [
+        {
+          "uz": "bo‘yinturuq",
+          "page": 136,
+          "sourceForm": "iugum,i,n",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 141,
+    "raw": {
+      "latin": "jejunalis",
+      "senses": [
+        {
+          "uz": "och ichakka oid",
+          "page": 141,
+          "sourceForm": "jejunalis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 139,
+    "raw": {
+      "latin": "labialis",
+      "senses": [
+        {
+          "uz": "labga maxsus",
+          "page": 139,
+          "sourceForm": "labialis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 139,
+    "raw": {
+      "latin": "lacrima",
+      "senses": [
+        {
+          "uz": "ko‘z yoshi",
+          "page": 139,
+          "sourceForm": "lacrima,ae,f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 137,
+    "raw": {
+      "latin": "laryngeus",
+      "senses": [
+        {
+          "uz": "hiqildoqqa oid",
+          "page": 137,
+          "sourceForm": "laryngeus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 138,
+    "raw": {
+      "latin": "latissimus",
+      "senses": [
+        {
+          "uz": "juda keng",
+          "page": 138,
+          "sourceForm": "latissimus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 140,
+    "raw": {
+      "latin": "lber",
+      "senses": [
+        {
+          "uz": "ozod",
+          "page": 140,
+          "sourceForm": "lber,era,erum",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 145,
+    "raw": {
+      "latin": "levis",
+      "senses": [
+        {
+          "uz": "yengil",
+          "page": 145,
+          "sourceForm": "levis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 142,
+    "raw": {
+      "latin": "lobulus",
+      "senses": [
+        {
+          "uz": "qismcha",
+          "page": 142,
+          "sourceForm": "lobulus,i m",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 147,
+    "raw": {
+      "latin": "localis",
+      "senses": [
+        {
+          "uz": "o‘rinli",
+          "page": 147,
+          "sourceForm": "localis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 138,
+    "raw": {
+      "latin": "longissimus",
+      "senses": [
+        {
+          "uz": "juda uzun",
+          "page": 138,
+          "sourceForm": "longissimus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 135,
+    "raw": {
+      "latin": "lumbus",
+      "senses": [
+        {
+          "uz": "bel",
+          "page": 135,
+          "sourceForm": "lumbus,i,m",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 138,
+    "raw": {
+      "latin": "major",
+      "senses": [
+        {
+          "uz": "kattaroq",
+          "page": 138,
+          "sourceForm": "major,jus",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 141,
+    "raw": {
+      "latin": "mandibularis",
+      "senses": [
+        {
+          "uz": "pastki jag‘ga oid",
+          "page": 141,
+          "sourceForm": "mandibularis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 136,
+    "raw": {
+      "latin": "manubrium",
+      "senses": [
+        {
+          "uz": "dasta",
+          "page": 136,
+          "sourceForm": "manubrium,i,n",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 126,
+    "raw": {
+      "latin": "manubtium",
+      "senses": [
+        {
+          "uz": "dasta",
+          "page": 126,
+          "sourceForm": "manubtium, ii, n",
+          "section": "latin-uzbek"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 146,
+    "raw": {
+      "latin": "maxillaris",
+      "senses": [
+        {
+          "uz": "yuqori jag‘ga oid",
+          "page": 146,
+          "sourceForm": "maxillaris,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 140,
+    "raw": {
+      "latin": "medullaris",
+      "senses": [
+        {
+          "uz": "miyaga oid",
+          "page": 140,
+          "sourceForm": "medullaris,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 140,
+    "raw": {
+      "latin": "meninx",
+      "senses": [
+        {
+          "uz": "miya pardasi",
+          "page": 140,
+          "sourceForm": "meninx,ngis,f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 138,
+    "raw": {
+      "latin": "mentalis",
+      "senses": [
+        {
+          "uz": "iyakka oid",
+          "page": 138,
+          "sourceForm": "mentalis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 140,
+    "raw": {
+      "latin": "metatarpus",
+      "senses": [
+        {
+          "uz": "oyoq kafti",
+          "page": 140,
+          "sourceForm": "metatarpus,i,m",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 141,
+    "raw": {
+      "latin": "morbilli",
+      "senses": [
+        {
+          "uz": "qizamiq",
+          "page": 141,
+          "sourceForm": "morbilli,orum m",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 137,
+    "raw": {
+      "latin": "motorius",
+      "senses": [
+        {
+          "uz": "harakatlantiruvchi",
+          "page": 137,
+          "sourceForm": "motorius,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 147,
+    "raw": {
+      "latin": "mucosus",
+      "senses": [
+        {
+          "uz": "shilliqsimon",
+          "page": 147,
+          "sourceForm": "mucosus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 136,
+    "raw": {
+      "latin": "mundus",
+      "senses": [
+        {
+          "uz": "dunyo",
+          "page": 136,
+          "sourceForm": "mundus,i,m",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 140,
+    "raw": {
+      "latin": "muscularis",
+      "senses": [
+        {
+          "uz": "muskulga oid",
+          "page": 140,
+          "sourceForm": "muscularis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 141,
+    "raw": {
+      "latin": "narcosis",
+      "senses": [
+        {
+          "uz": "og‘riqsizlantirish",
+          "page": 141,
+          "sourceForm": "narcosis,is,f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 140,
+    "raw": {
+      "latin": "narcoticus",
+      "senses": [
+        {
+          "uz": "narkotikka oid",
+          "page": 140,
+          "sourceForm": "narcoticus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 141,
+    "raw": {
+      "latin": "navicularis",
+      "senses": [
+        {
+          "uz": "qayiqsimon",
+          "page": 141,
+          "sourceForm": "navicularis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 138,
+    "raw": {
+      "latin": "necrosus",
+      "senses": [
+        {
+          "uz": "jonsizlanish",
+          "page": 138,
+          "sourceForm": "necrosus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 145,
+    "raw": {
+      "latin": "neonatus",
+      "senses": [
+        {
+          "uz": "yangi tug‘ilgan bola",
+          "page": 145,
+          "sourceForm": "neonatus,i m",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 135,
+    "raw": {
+      "latin": "nitricus",
+      "senses": [
+        {
+          "uz": "azotga oid",
+          "page": 135,
+          "sourceForm": "nitricus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 135,
+    "raw": {
+      "latin": "nitrosus",
+      "senses": [
+        {
+          "uz": "azotli",
+          "page": 135,
+          "sourceForm": "nitrosus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 144,
+    "raw": {
+      "latin": "nodus",
+      "senses": [
+        {
+          "uz": "tugun",
+          "page": 144,
+          "sourceForm": "nodus,i,m",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 147,
+    "raw": {
+      "latin": "nucleus",
+      "senses": [
+        {
+          "uz": "o‘zak",
+          "page": 147,
+          "sourceForm": "nucleus,i m",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 140,
+    "raw": {
+      "latin": "nutricius",
+      "senses": [
+        {
+          "uz": "oziqlantiruvchi",
+          "page": 140,
+          "sourceForm": "nutricius,a, um",
+          "section": "uzbek-latin"
+        },
+        {
+          "uz": "to‘yimli, oziqlantiruvchi",
+          "page": 144,
+          "sourceForm": "nutricius,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 142,
+    "raw": {
+      "latin": "obductus",
+      "senses": [
+        {
+          "uz": "qoplangan",
+          "page": 142,
+          "sourceForm": "obductus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 147,
+    "raw": {
+      "latin": "oblongatus",
+      "senses": [
+        {
+          "uz": "cho‘zinchoq",
+          "page": 147,
+          "sourceForm": "oblongatus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 136,
+    "raw": {
+      "latin": "obstetricus",
+      "senses": [
+        {
+          "uz": "doyalik",
+          "page": 136,
+          "sourceForm": "obstetricus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 143,
+    "raw": {
+      "latin": "odontalgia",
+      "senses": [
+        {
+          "uz": "tish og‘rig‘i",
+          "page": 143,
+          "sourceForm": "odontalgia",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 143,
+    "raw": {
+      "latin": "odontogenia",
+      "senses": [
+        {
+          "uz": "tish chiqishi",
+          "page": 143,
+          "sourceForm": "odontogenia",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 137,
+    "raw": {
+      "latin": "odor",
+      "senses": [
+        {
+          "uz": "hid",
+          "page": 137,
+          "sourceForm": "odor,oris m",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 147,
+    "raw": {
+      "latin": "oedema",
+      "senses": [
+        {
+          "uz": "shish",
+          "page": 147,
+          "sourceForm": "oedema,atis n",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 141,
+    "raw": {
+      "latin": "oesophageus",
+      "senses": [
+        {
+          "uz": "qizilo‘ngachga oid",
+          "page": 141,
+          "sourceForm": "oesophageus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 136,
+    "raw": {
+      "latin": "officinalis",
+      "senses": [
+        {
+          "uz": "dorivor",
+          "page": 136,
+          "sourceForm": "officinalis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 146,
+    "raw": {
+      "latin": "oleum olivarum",
+      "senses": [
+        {
+          "uz": "zaytun moyi",
+          "page": 146,
+          "sourceForm": "oleum olivarum",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 137,
+    "raw": {
+      "latin": "olfactio",
+      "senses": [
+        {
+          "uz": "hidlov",
+          "page": 137,
+          "sourceForm": "olfactio,onis f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 137,
+    "raw": {
+      "latin": "olfactorius",
+      "senses": [
+        {
+          "uz": "hidlovchi",
+          "page": 137,
+          "sourceForm": "olfactorius,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 141,
+    "raw": {
+      "latin": "oralis",
+      "senses": [
+        {
+          "uz": "og‘izga tegishli",
+          "page": 141,
+          "sourceForm": "oralis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 135,
+    "raw": {
+      "latin": "organum",
+      "senses": [
+        {
+          "uz": "a’zo",
+          "page": 135,
+          "sourceForm": "organum, i n",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 139,
+    "raw": {
+      "latin": "ostium",
+      "senses": [
+        {
+          "uz": "kirish (teshik)",
+          "page": 139,
+          "sourceForm": "ostium,i,n",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 144,
+    "raw": {
+      "latin": "ovalis",
+      "senses": [
+        {
+          "uz": "tugmachasimon",
+          "page": 144,
+          "sourceForm": "ovalis,e",
+          "section": "uzbek-latin"
+        },
+        {
+          "uz": "tuxumsimon",
+          "page": 144,
+          "sourceForm": "ovalis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 140,
+    "raw": {
+      "latin": "oxydum",
+      "senses": [
+        {
+          "uz": "oksid",
+          "page": 140,
+          "sourceForm": "oxydum,i,n",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 143,
+    "raw": {
+      "latin": "palatinus",
+      "senses": [
+        {
+          "uz": "tanglayga oid",
+          "page": 143,
+          "sourceForm": "palatinus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 139,
+    "raw": {
+      "latin": "pancreaticus",
+      "senses": [
+        {
+          "uz": "me’da osti beziga oid",
+          "page": 139,
+          "sourceForm": "pancreaticus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 137,
+    "raw": {
+      "latin": "papillaris",
+      "senses": [
+        {
+          "uz": "emchaksimon",
+          "page": 137,
+          "sourceForm": "papillaris,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 136,
+    "raw": {
+      "latin": "paranasalis",
+      "senses": [
+        {
+          "uz": "burun oldi",
+          "page": 136,
+          "sourceForm": "paranasalis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 136,
+    "raw": {
+      "latin": "paries",
+      "senses": [
+        {
+          "uz": "devor",
+          "page": 136,
+          "sourceForm": "paries,etis,m",
+          "section": "uzbek-latin"
+        },
+        {
+          "uz": "to‘siq, devor",
+          "page": 144,
+          "sourceForm": "paries,etis,m",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 142,
+    "raw": {
+      "latin": "parotis",
+      "senses": [
+        {
+          "uz": "quloq oldi bezi",
+          "page": 142,
+          "sourceForm": "parotis,idis f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 141,
+    "raw": {
+      "latin": "pars cardialis",
+      "senses": [
+        {
+          "uz": "oshqozonning kirish joyi",
+          "page": 141,
+          "sourceForm": "pars cardialis",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 144,
+    "raw": {
+      "latin": "per rectum",
+      "senses": [
+        {
+          "uz": "to‘g‘ri ichak orqali",
+          "page": 144,
+          "sourceForm": "per rectum",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 144,
+    "raw": {
+      "latin": "per se",
+      "senses": [
+        {
+          "uz": "toza holda",
+          "page": 144,
+          "sourceForm": "per se",
+          "section": "uzbek-latin"
+        },
+        {
+          "uz": "o‘zimga qo‘llash uchun",
+          "page": 147,
+          "sourceForm": "per se",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 144,
+    "raw": {
+      "latin": "percussio",
+      "senses": [
+        {
+          "uz": "to‘qillatib eshitib ko‘rish",
+          "page": 144,
+          "sourceForm": "percussio,onis,f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 140,
+    "raw": {
+      "latin": "peri",
+      "senses": [
+        {
+          "uz": "oldida (atrofida)",
+          "page": 140,
+          "sourceForm": "peri",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 146,
+    "raw": {
+      "latin": "pericardiacus",
+      "senses": [
+        {
+          "uz": "yurak oldi xaltasiga tegishli",
+          "page": 146,
+          "sourceForm": "pericardiacus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 146,
+    "raw": {
+      "latin": "pericarditis",
+      "senses": [
+        {
+          "uz": "yurak oldi xaltasining yallig‘lanishi",
+          "page": 146,
+          "sourceForm": "pericarditis,idis f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 141,
+    "raw": {
+      "latin": "perigastrium",
+      "senses": [
+        {
+          "uz": "oshqozon pardasi",
+          "page": 141,
+          "sourceForm": "perigastrium,ii,n",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 147,
+    "raw": {
+      "latin": "pestis",
+      "senses": [
+        {
+          "uz": "o‘lat",
+          "page": 147,
+          "sourceForm": "pestis,is m",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 144,
+    "raw": {
+      "latin": "petrosquamosus",
+      "senses": [
+        {
+          "uz": "toshsimon tangchali",
+          "page": 144,
+          "sourceForm": "petrosquamosus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 144,
+    "raw": {
+      "latin": "petrosus",
+      "senses": [
+        {
+          "uz": "toshsimon",
+          "page": 144,
+          "sourceForm": "petrosus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 135,
+    "raw": {
+      "latin": "phalanx",
+      "senses": [
+        {
+          "uz": "barmoq suyaklari",
+          "page": 135,
+          "sourceForm": "phalanx,ngis,f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 136,
+    "raw": {
+      "latin": "pharmaceuta",
+      "senses": [
+        {
+          "uz": "dorishunos",
+          "page": 136,
+          "sourceForm": "pharmaceuta,ae,f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 137,
+    "raw": {
+      "latin": "pharyngeus",
+      "senses": [
+        {
+          "uz": "halqumga oid",
+          "page": 137,
+          "sourceForm": "pharyngeus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 137,
+    "raw": {
+      "latin": "phenobarbitalum",
+      "senses": [
+        {
+          "uz": "fenobarbital",
+          "page": 137,
+          "sourceForm": "phenobarbitalum,i n",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 137,
+    "raw": {
+      "latin": "phenolum",
+      "senses": [
+        {
+          "uz": "fenol",
+          "page": 137,
+          "sourceForm": "phenolum,i n",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 137,
+    "raw": {
+      "latin": "phenoxymethylpenicillinum",
+      "senses": [
+        {
+          "uz": "fenoksimetilpenitsilin",
+          "page": 137,
+          "sourceForm": "phenoxymethylpenicillinum,i n",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 137,
+    "raw": {
+      "latin": "phenylii salicylas",
+      "senses": [
+        {
+          "uz": "fenilsalitsilat",
+          "page": 137,
+          "sourceForm": "phenylii salicylas(atis)",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 145,
+    "raw": {
+      "latin": "phlegmone",
+      "senses": [
+        {
+          "uz": "yiringli yallig‘lanish",
+          "page": 145,
+          "sourceForm": "phlegmone,es,f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 145,
+    "raw": {
+      "latin": "phlegmonosus",
+      "senses": [
+        {
+          "uz": "yiringli yallig‘lanishga oid",
+          "page": 145,
+          "sourceForm": "phlegmonosus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 137,
+    "raw": {
+      "latin": "phosphas",
+      "senses": [
+        {
+          "uz": "fosfat",
+          "page": 137,
+          "sourceForm": "phosphas,atis, m",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 137,
+    "raw": {
+      "latin": "phosphoricus",
+      "senses": [
+        {
+          "uz": "fosforli",
+          "page": 137,
+          "sourceForm": "phosphoricus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 137,
+    "raw": {
+      "latin": "phosphorus",
+      "senses": [
+        {
+          "uz": "fosfor",
+          "page": 137,
+          "sourceForm": "phosphorus,i m",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 142,
+    "raw": {
+      "latin": "plasma",
+      "senses": [
+        {
+          "uz": "qonning (suyak qismi)",
+          "page": 142,
+          "sourceForm": "plasma,atis n",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 141,
+    "raw": {
+      "latin": "pleuralis",
+      "senses": [
+        {
+          "uz": "plevraga oid",
+          "page": 141,
+          "sourceForm": "pleuralis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 146,
+    "raw": {
+      "latin": "plexus",
+      "senses": [
+        {
+          "uz": "chigal",
+          "page": 146,
+          "sourceForm": "plexus,us m",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 141,
+    "raw": {
+      "latin": "plica",
+      "senses": [
+        {
+          "uz": "qatlam",
+          "page": 141,
+          "sourceForm": "plica,ae f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 137,
+    "raw": {
+      "latin": "pneumaticus",
+      "senses": [
+        {
+          "uz": "havo bilan to‘lgan",
+          "page": 137,
+          "sourceForm": "pneumaticus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 145,
+    "raw": {
+      "latin": "populus",
+      "senses": [
+        {
+          "uz": "xalq",
+          "page": 145,
+          "sourceForm": "populus,i m",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 136,
+    "raw": {
+      "latin": "porta",
+      "senses": [
+        {
+          "uz": "darvoza",
+          "page": 136,
+          "sourceForm": "porta,ae,f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 138,
+    "raw": {
+      "latin": "positivus",
+      "senses": [
+        {
+          "uz": "ijobiy",
+          "page": 138,
+          "sourceForm": "positivus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 141,
+    "raw": {
+      "latin": "pterygoideus",
+      "senses": [
+        {
+          "uz": "qanotsimon",
+          "page": 141,
+          "sourceForm": "pterygoideus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 147,
+    "raw": {
+      "latin": "pulmonalis",
+      "senses": [
+        {
+          "uz": "o‘pkaga oid",
+          "page": 147,
+          "sourceForm": "pulmonalis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 144,
+    "raw": {
+      "latin": "puritus",
+      "senses": [
+        {
+          "uz": "tozalik",
+          "page": 144,
+          "sourceForm": "puritus,atis,f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 145,
+    "raw": {
+      "latin": "pus",
+      "senses": [
+        {
+          "uz": "yiring",
+          "page": 145,
+          "sourceForm": "pus,puris,n",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 141,
+    "raw": {
+      "latin": "pyloricus a um",
+      "senses": [
+        {
+          "uz": "pilorik",
+          "page": 141,
+          "sourceForm": "pyloricus a um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 141,
+    "raw": {
+      "latin": "pyloris",
+      "senses": [
+        {
+          "uz": "oshqozon chiqish joyi",
+          "page": 141,
+          "sourceForm": "pyloris,i,m",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 141,
+    "raw": {
+      "latin": "pyramidalis",
+      "senses": [
+        {
+          "uz": "piramidasimon",
+          "page": 141,
+          "sourceForm": "pyramidalis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 141,
+    "raw": {
+      "latin": "pyramis",
+      "senses": [
+        {
+          "uz": "piramida",
+          "page": 141,
+          "sourceForm": "pyramis,idis,f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 144,
+    "raw": {
+      "latin": "quadratus",
+      "senses": [
+        {
+          "uz": "to‘rt burchakli",
+          "page": 144,
+          "sourceForm": "quadratus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 138,
+    "raw": {
+      "latin": "radicularis",
+      "senses": [
+        {
+          "uz": "ildizli",
+          "page": 138,
+          "sourceForm": "radicularis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 146,
+    "raw": {
+      "latin": "raphe",
+      "senses": [
+        {
+          "uz": "chok",
+          "page": 146,
+          "sourceForm": "raphe,es f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 142,
+    "raw": {
+      "latin": "receptum",
+      "senses": [
+        {
+          "uz": "retsept",
+          "page": 142,
+          "sourceForm": "receptum,i,n",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 140,
+    "raw": {
+      "latin": "respiratio",
+      "senses": [
+        {
+          "uz": "nafas olish",
+          "page": 140,
+          "sourceForm": "respiratio,onis,f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 144,
+    "raw": {
+      "latin": "retecularis",
+      "senses": [
+        {
+          "uz": "to‘rsimon",
+          "page": 144,
+          "sourceForm": "retecularis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 135,
+    "raw": {
+      "latin": "rheumatismus",
+      "senses": [
+        {
+          "uz": "bod kasalligi",
+          "page": 135,
+          "sourceForm": "rheumatismus,i,n",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 146,
+    "raw": {
+      "latin": "rotundus",
+      "senses": [
+        {
+          "uz": "yumaloq",
+          "page": 146,
+          "sourceForm": "rotundus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 130,
+    "raw": {
+      "latin": "saccuso lacrimalis",
+      "senses": [
+        {
+          "uz": "ko‘z yosh xaltachasi",
+          "page": 130,
+          "sourceForm": "saccuso lacrimalis",
+          "section": "latin-uzbek"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 136,
+    "raw": {
+      "latin": "sacer",
+      "senses": [
+        {
+          "uz": "dumg‘azasimon",
+          "page": 136,
+          "sourceForm": "sacer,cra,crum",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 136,
+    "raw": {
+      "latin": "sacralis",
+      "senses": [
+        {
+          "uz": "dumg‘azaga tegishli",
+          "page": 136,
+          "sourceForm": "sacralis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 136,
+    "raw": {
+      "latin": "sacrospinosus",
+      "senses": [
+        {
+          "uz": "dumg‘aza qirraga oid",
+          "page": 136,
+          "sourceForm": "sacrospinosus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 136,
+    "raw": {
+      "latin": "sacrum",
+      "senses": [
+        {
+          "uz": "dumg‘aza",
+          "page": 136,
+          "sourceForm": "sacrum,i,n",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 136,
+    "raw": {
+      "latin": "sapientia",
+      "senses": [
+        {
+          "uz": "donolik",
+          "page": 136,
+          "sourceForm": "sapientia,ae,f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 131,
+    "raw": {
+      "uz": "ancha, íetarli",
+      "page": 131,
+      "sourceForm": "satis",
+      "section": "latin-uzbek"
+    },
+    "reason": "damaged source glyph; held for review"
+  },
+  {
+    "page": 141,
+    "raw": {
+      "latin": "scaphoideus",
+      "senses": [
+        {
+          "uz": "qayiqsimon",
+          "page": 141,
+          "sourceForm": "scaphoideus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 137,
+    "raw": {
+      "latin": "sella",
+      "senses": [
+        {
+          "uz": "egat",
+          "page": 137,
+          "sourceForm": "sella,ae f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 142,
+    "raw": {
+      "latin": "sensorius",
+      "senses": [
+        {
+          "uz": "sezgi a’zosiga oid",
+          "page": 142,
+          "sourceForm": "sensorius,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 145,
+    "raw": {
+      "latin": "septimus",
+      "senses": [
+        {
+          "uz": "yettinchi",
+          "page": 145,
+          "sourceForm": "septimus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 143,
+    "raw": {
+      "latin": "serratus",
+      "senses": [
+        {
+          "uz": "tishsimon",
+          "page": 143,
+          "sourceForm": "serratus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 121,
+    "raw": {
+      "latin": "soncha",
+      "senses": [
+        {
+          "uz": "chig‘anoq",
+          "page": 121,
+          "sourceForm": "soncha, ae, f",
+          "section": "latin-uzbek"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 136,
+    "raw": {
+      "latin": "spiralis",
+      "senses": [
+        {
+          "uz": "burmasimon",
+          "page": 136,
+          "sourceForm": "spiralis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 143,
+    "raw": {
+      "latin": "squma",
+      "senses": [
+        {
+          "uz": "tangachasimon teri",
+          "page": 143,
+          "sourceForm": "squma,ae,f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 121,
+    "raw": {
+      "latin": "srataegus",
+      "senses": [
+        {
+          "uz": "do‘lana",
+          "page": 121,
+          "sourceForm": "srataegus, i,f",
+          "section": "latin-uzbek"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 144,
+    "raw": {
+      "latin": "stenosis",
+      "senses": [
+        {
+          "uz": "torayish",
+          "page": 144,
+          "sourceForm": "stenosis",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 147,
+    "raw": {
+      "latin": "sti pes",
+      "senses": [
+        {
+          "uz": "shoxcha",
+          "page": 147,
+          "sourceForm": "sti pes,itis m",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 147,
+    "raw": {
+      "latin": "subclavius",
+      "senses": [
+        {
+          "uz": "o‘mrov suyagi ostida",
+          "page": 147,
+          "sourceForm": "subclavius,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 143,
+    "raw": {
+      "latin": "sublingualis",
+      "senses": [
+        {
+          "uz": "til osti",
+          "page": 143,
+          "sourceForm": "sublingualis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 140,
+    "raw": {
+      "latin": "tarsus",
+      "senses": [
+        {
+          "uz": "oyoq kaft oldi",
+          "page": 140,
+          "sourceForm": "tarsus,i,m",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 144,
+    "raw": {
+      "latin": "tegmem",
+      "senses": [
+        {
+          "uz": "tom",
+          "page": 144,
+          "sourceForm": "tegmem,inis,n",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 143,
+    "raw": {
+      "latin": "tensus",
+      "senses": [
+        {
+          "uz": "taranglashgan",
+          "page": 143,
+          "sourceForm": "tensus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 139,
+    "raw": {
+      "latin": "textus",
+      "senses": [
+        {
+          "uz": "mato (to‘qima)",
+          "page": 139,
+          "sourceForm": "textus,us,m",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 139,
+    "raw": {
+      "latin": "thoracicus",
+      "senses": [
+        {
+          "uz": "ko‘krak qafasiga oid",
+          "page": 139,
+          "sourceForm": "thoracicus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 146,
+    "raw": {
+      "latin": "toxicosus",
+      "senses": [
+        {
+          "uz": "zaharli",
+          "page": 146,
+          "sourceForm": "toxicosus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 145,
+    "raw": {
+      "latin": "tri partitus",
+      "senses": [
+        {
+          "uz": "uch bo‘lakli",
+          "page": 145,
+          "sourceForm": "tri partitus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 145,
+    "raw": {
+      "latin": "tricolor",
+      "senses": [
+        {
+          "uz": "uch rangli",
+          "page": 145,
+          "sourceForm": "tricolor,oris",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 145,
+    "raw": {
+      "latin": "trictio",
+      "senses": [
+        {
+          "uz": "uqalab surtish",
+          "page": 145,
+          "sourceForm": "trictio,onis f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 145,
+    "raw": {
+      "latin": "tricuspidalis",
+      "senses": [
+        {
+          "uz": "uch qopqoqli",
+          "page": 145,
+          "sourceForm": "tricuspidalis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 145,
+    "raw": {
+      "latin": "triennis",
+      "senses": [
+        {
+          "uz": "uch yoshli",
+          "page": 145,
+          "sourceForm": "triennis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 145,
+    "raw": {
+      "latin": "trigeminus",
+      "senses": [
+        {
+          "uz": "uch shoxli (asabga oid)",
+          "page": 145,
+          "sourceForm": "trigeminus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 145,
+    "raw": {
+      "latin": "triplex",
+      "senses": [
+        {
+          "uz": "uch marta katta",
+          "page": 145,
+          "sourceForm": "triplex,icis",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 139,
+    "raw": {
+      "latin": "trochanter",
+      "senses": [
+        {
+          "uz": "kust",
+          "page": 139,
+          "sourceForm": "trochanter,eris,m",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 140,
+    "raw": {
+      "latin": "tuba",
+      "senses": [
+        {
+          "uz": "nay",
+          "page": 140,
+          "sourceForm": "tuba,ae,f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 147,
+    "raw": {
+      "latin": "tuberositas",
+      "senses": [
+        {
+          "uz": "g‘adir-budir",
+          "page": 147,
+          "sourceForm": "tuberositas,atis f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 141,
+    "raw": {
+      "latin": "tunica",
+      "senses": [
+        {
+          "uz": "parda",
+          "page": 141,
+          "sourceForm": "tunica,ae,f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 140,
+    "raw": {
+      "latin": "tympanicus",
+      "senses": [
+        {
+          "uz": "nog‘oraga oid",
+          "page": 140,
+          "sourceForm": "tympanicus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 139,
+    "raw": {
+      "latin": "umbilicalis",
+      "senses": [
+        {
+          "uz": "kindikka oid",
+          "page": 139,
+          "sourceForm": "umbilicalis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 147,
+    "raw": {
+      "latin": "undecim",
+      "senses": [
+        {
+          "uz": "o‘n bir",
+          "page": 147,
+          "sourceForm": "undecim",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 142,
+    "raw": {
+      "latin": "urinarius",
+      "senses": [
+        {
+          "uz": "siydikka oid",
+          "page": 142,
+          "sourceForm": "urinarius,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 139,
+    "raw": {
+      "latin": "ustus",
+      "senses": [
+        {
+          "uz": "kuydirilgan",
+          "page": 139,
+          "sourceForm": "ustus,us,m",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 143,
+    "raw": {
+      "latin": "uvula",
+      "senses": [
+        {
+          "uz": "tilcha",
+          "page": 143,
+          "sourceForm": "uvula,ae,f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 142,
+    "raw": {
+      "latin": "vaginalis",
+      "senses": [
+        {
+          "uz": "qinga oid",
+          "page": 142,
+          "sourceForm": "vaginalis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 146,
+    "raw": {
+      "latin": "valva",
+      "senses": [
+        {
+          "uz": "yurak qon yo‘lini to‘suvchi qism",
+          "page": 146,
+          "sourceForm": "valva,ae f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 146,
+    "raw": {
+      "latin": "variola",
+      "senses": [
+        {
+          "uz": "chechak kasalligi",
+          "page": 146,
+          "sourceForm": "variola,ae f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 145,
+    "raw": {
+      "latin": "veritalis",
+      "senses": [
+        {
+          "uz": "voyaga yetganlik",
+          "page": 145,
+          "sourceForm": "veritalis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 135,
+    "raw": {
+      "latin": "verto",
+      "senses": [
+        {
+          "uz": "aylantirmoq",
+          "page": 135,
+          "sourceForm": "verto, ere 3",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 138,
+    "raw": {
+      "latin": "viscera",
+      "senses": [
+        {
+          "uz": "ichki a’zolar",
+          "page": 138,
+          "sourceForm": "viscera,um,n",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 145,
+    "raw": {
+      "latin": "vitaminium",
+      "senses": [
+        {
+          "uz": "vitamin",
+          "page": 145,
+          "sourceForm": "vitaminium,i,n",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 145,
+    "raw": {
+      "latin": "xi phoideus",
+      "senses": [
+        {
+          "uz": "xanjarsimon",
+          "page": 145,
+          "sourceForm": "xi phoideus,a,um",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 138,
+    "raw": {
+      "latin": "zona",
+      "senses": [
+        {
+          "uz": "kamar, belbog‘",
+          "page": 138,
+          "sourceForm": "zona,ae,f",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  },
+  {
+    "page": 138,
+    "raw": {
+      "latin": "zonalis",
+      "senses": [
+        {
+          "uz": "kamarga oid",
+          "page": 138,
+          "sourceForm": "zonalis,e",
+          "section": "uzbek-latin"
+        }
+      ]
+    },
+    "reason": "held for source/spelling review; reverse-only head not cross-validated or visible source defect"
+  }
+]

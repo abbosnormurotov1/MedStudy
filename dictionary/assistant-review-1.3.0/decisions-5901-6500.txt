@@ -1,0 +1,19 @@
+5918|ru|Lingual papillae mistaken for papillomas
+5937|ru|Medial mistaken for middle
+5950|ru|Alar qualifier omitted
+5977|ru|Muscle phrase merely transliterated
+5978|ru|Orbicularis oculi muscle phrase corrupted
+5993|ru|Tense part phrase merely transliterated
+6010|uz|Untranslated pedicle
+6020|ru|Perilymph mistaken for danger
+6026|ru|Foot specificity lost
+6101|ru|Acoustic opening mistaken for pores
+6103|uz|Untranslated anatomical position
+6121|ru|Calcaneal tuber mistaken for tuberculosis
+6147|ru|Splenic pulp mistaken for cellulose
+6229|ru|Articular recess mistaken for vascular time break
+6332|uz|Untranslated rotation
+6368|uz|Testicular septula phrase malformed
+6386|uz|Unadapted English sinuses
+6401|ru|Vena caval sinus mistaken for venous bladders
+6458|ru|Medial mistaken for middle

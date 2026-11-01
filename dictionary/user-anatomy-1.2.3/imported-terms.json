@@ -1,0 +1,3978 @@
+[
+  {
+    "latin": "musculus deltoideus",
+    "uz": "Deltasimon mushak",
+    "previousUz": "deltasimon mushak",
+    "action": "updated",
+    "suppliedLatin": "Musculus deltoideus",
+    "number": 461
+  },
+  {
+    "latin": "musculus supraspinatus",
+    "uz": "Qirra usti mushagi",
+    "previousUz": "supraspinatus mushak",
+    "action": "updated",
+    "suppliedLatin": "Musculus supraspinatus",
+    "number": 462
+  },
+  {
+    "latin": "musculus infraspinatus",
+    "uz": "Qirra osti mushagi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Musculus infraspinatus",
+    "number": 463
+  },
+  {
+    "latin": "musculus teres minor",
+    "uz": "Kichik yumaloq mushak",
+    "previousUz": "yumaloq kichik mushak",
+    "action": "updated",
+    "suppliedLatin": "Musculus teres minor",
+    "number": 464
+  },
+  {
+    "latin": "musculus teres major",
+    "uz": "Katta yumaloq mushak",
+    "previousUz": "yumaloq katta mushak",
+    "action": "updated",
+    "suppliedLatin": "Musculus teres major",
+    "number": 465
+  },
+  {
+    "latin": "musculus subscapularis",
+    "uz": "Kurak osti mushagi",
+    "previousUz": "subskapularis mushak",
+    "action": "updated",
+    "suppliedLatin": "Musculus subscapularis",
+    "number": 466
+  },
+  {
+    "latin": "musculus coracobrachialis",
+    "uz": "Tumshuqsimon-yelka mushagi",
+    "previousUz": "korakobraxialis mushak",
+    "action": "updated",
+    "suppliedLatin": "Musculus coracobrachialis",
+    "number": 467
+  },
+  {
+    "latin": "musculus biceps brachii",
+    "uz": "Yelkaning ikki boshli mushagi",
+    "previousUz": "ikki boshli yelka mushak",
+    "action": "updated",
+    "suppliedLatin": "Musculus biceps brachii",
+    "number": 468
+  },
+  {
+    "latin": "caput longum musculi bicipitis brachii",
+    "uz": "Ikki boshli yelka mushagining uzun boshi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Caput longum musculi bicipitis brachii",
+    "number": 469
+  },
+  {
+    "latin": "caput breve musculi bicipitis brachii",
+    "uz": "Ikki boshli yelka mushagining kalta boshi",
+    "previousUz": "ikki boshli yelkaning kalta boshi",
+    "action": "updated",
+    "suppliedLatin": "Caput breve musculi bicipitis brachii",
+    "number": 470
+  },
+  {
+    "latin": "musculus brachialis",
+    "uz": "Yelka mushagi",
+    "previousUz": "braxialis mushak",
+    "action": "updated",
+    "suppliedLatin": "Musculus brachialis",
+    "number": 471
+  },
+  {
+    "latin": "musculus triceps brachii",
+    "uz": "Yelkaning uch boshli mushagi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Musculus triceps brachii",
+    "number": 472
+  },
+  {
+    "latin": "caput longum musculi tricipitis brachii",
+    "uz": "Uch boshli yelka mushagining uzun boshi",
+    "previousUz": "triseps yelkaning uzun boshi",
+    "action": "updated",
+    "suppliedLatin": "Caput longum musculi tricipitis brachii",
+    "number": 473
+  },
+  {
+    "latin": "caput laterale musculi tricipitis brachii",
+    "uz": "Uch boshli yelka mushagining lateral boshi",
+    "previousUz": "triseps yelkaning yon boshi",
+    "action": "updated",
+    "suppliedLatin": "Caput laterale musculi tricipitis brachii",
+    "number": 474
+  },
+  {
+    "latin": "caput mediale musculi tricipitis brachii",
+    "uz": "Uch boshli yelka mushagining medial boshi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Caput mediale musculi tricipitis brachii",
+    "number": 475
+  },
+  {
+    "latin": "musculus anconeus",
+    "uz": "Tirsak mushagi",
+    "previousUz": "ankoneus mushak",
+    "action": "updated",
+    "suppliedLatin": "Musculus anconeus",
+    "number": 476
+  },
+  {
+    "latin": "musculus articularis humeri",
+    "uz": "Yelka bo‘g‘imining bo‘g‘im mushagi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Musculus articularis humeri",
+    "number": 477
+  },
+  {
+    "latin": "cuff rotatorius",
+    "uz": "Yelkani aylantiruvchi mushaklar majmuasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Cuff rotatorius",
+    "number": 478
+  },
+  {
+    "latin": "tendo musculi supraspinati",
+    "uz": "Qirra usti mushagining payi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Tendo musculi supraspinati",
+    "number": 479
+  },
+  {
+    "latin": "tendo musculi subscapularis",
+    "uz": "Kurak osti mushagining payi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Tendo musculi subscapularis",
+    "number": 480
+  },
+  {
+    "latin": "musculus pronator teres",
+    "uz": "Dumaloq pronator mushagi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Musculus pronator teres",
+    "number": 481
+  },
+  {
+    "latin": "musculus flexor carpi radialis",
+    "uz": "Bilakuzukni bukuvchi radial mushak",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Musculus flexor carpi radialis",
+    "number": 482
+  },
+  {
+    "latin": "musculus palmaris longus",
+    "uz": "Uzun kaft mushagi",
+    "previousUz": "palmaris uzun mushak",
+    "action": "updated",
+    "suppliedLatin": "Musculus palmaris longus",
+    "number": 483
+  },
+  {
+    "latin": "musculus flexor carpi ulnaris",
+    "uz": "Bilakuzukni bukuvchi ulnar mushak",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Musculus flexor carpi ulnaris",
+    "number": 484
+  },
+  {
+    "latin": "musculus flexor digitorum superficialis",
+    "uz": "Barmoqlarning yuzaki bukuvchi mushagi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Musculus flexor digitorum superficialis",
+    "number": 485
+  },
+  {
+    "latin": "musculus flexor digitorum profundus",
+    "uz": "Barmoqlarning chuqur bukuvchi mushagi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Musculus flexor digitorum profundus",
+    "number": 486
+  },
+  {
+    "latin": "musculus flexor pollicis longus",
+    "uz": "Bosh barmoqning uzun bukuvchi mushagi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Musculus flexor pollicis longus",
+    "number": 487
+  },
+  {
+    "latin": "musculus pronator quadratus",
+    "uz": "Kvadrat pronator mushagi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Musculus pronator quadratus",
+    "number": 488
+  },
+  {
+    "latin": "musculus flexor digitorum brevis",
+    "uz": "Barmoqlarning kalta bukuvchi mushagi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Musculus flexor digitorum brevis",
+    "number": 489
+  },
+  {
+    "latin": "tendines musculorum flexorum",
+    "uz": "Bukuvchi mushaklar paylari",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Tendines musculorum flexorum",
+    "number": 490
+  },
+  {
+    "latin": "musculus brachioradialis",
+    "uz": "Yelka-bilak mushagi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Musculus brachioradialis",
+    "number": 491
+  },
+  {
+    "latin": "musculus extensor carpi radialis longus",
+    "uz": "Bilakuzukning uzun radial yozuvchi mushagi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Musculus extensor carpi radialis longus",
+    "number": 492
+  },
+  {
+    "latin": "musculus extensor carpi radialis brevis",
+    "uz": "Bilakuzukning kalta radial yozuvchi mushagi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Musculus extensor carpi radialis brevis",
+    "number": 493
+  },
+  {
+    "latin": "musculus extensor digitorum",
+    "uz": "Barmoqlarni yozuvchi mushak",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Musculus extensor digitorum",
+    "number": 494
+  },
+  {
+    "latin": "musculus extensor digiti minimi",
+    "uz": "Jimjiloqni yozuvchi mushak",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Musculus extensor digiti minimi",
+    "number": 495
+  },
+  {
+    "latin": "musculus extensor carpi ulnaris",
+    "uz": "Bilakuzukning ulnar yozuvchi mushagi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Musculus extensor carpi ulnaris",
+    "number": 496
+  },
+  {
+    "latin": "musculus supinator",
+    "uz": "Supinator mushak",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Musculus supinator",
+    "number": 497
+  },
+  {
+    "latin": "musculus abductor pollicis longus",
+    "uz": "Bosh barmoqning uzun uzoqlashtiruvchi mushagi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Musculus abductor pollicis longus",
+    "number": 498
+  },
+  {
+    "latin": "musculus extensor pollicis brevis",
+    "uz": "Bosh barmoqning kalta yozuvchi mushagi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Musculus extensor pollicis brevis",
+    "number": 499
+  },
+  {
+    "latin": "musculus extensor pollicis longus",
+    "uz": "Bosh barmoqning uzun yozuvchi mushagi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Musculus extensor pollicis longus",
+    "number": 500
+  },
+  {
+    "latin": "musculus extensor indicis",
+    "uz": "Ko‘rsatkich barmoqni yozuvchi mushak",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Musculus extensor indicis",
+    "number": 501
+  },
+  {
+    "latin": "retinaculum extensorum",
+    "uz": "Yozuvchi paylar tutqichi",
+    "previousUz": "Yozuvchi paylar tutqichi",
+    "action": "unchanged",
+    "suppliedLatin": "Retinaculum extensorum",
+    "number": 502
+  },
+  {
+    "latin": "retinaculum flexorum",
+    "uz": "Bukuvchi paylar tutqichi",
+    "previousUz": "Bukuvchi paylar tutqichi",
+    "action": "unchanged",
+    "suppliedLatin": "Retinaculum flexorum",
+    "number": 503
+  },
+  {
+    "latin": "tendo musculi extensoris digitorum",
+    "uz": "Barmoqlarni yozuvchi mushak payi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Tendo musculi extensoris digitorum",
+    "number": 504
+  },
+  {
+    "latin": "tendo musculi flexoris digitorum profundi",
+    "uz": "Chuqur bukuvchi mushak payi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Tendo musculi flexoris digitorum profundus",
+    "number": 505
+  },
+  {
+    "latin": "musculus abductor pollicis brevis",
+    "uz": "Bosh barmoqning kalta uzoqlashtiruvchi mushagi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Musculus abductor pollicis brevis",
+    "number": 506
+  },
+  {
+    "latin": "musculus flexor pollicis brevis",
+    "uz": "Bosh barmoqning kalta bukuvchi mushagi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Musculus flexor pollicis brevis",
+    "number": 507
+  },
+  {
+    "latin": "musculus opponens pollicis",
+    "uz": "Bosh barmoqni qarshi qo‘yuvchi mushak",
+    "previousUz": "opponens qo‘l bosh barmog‘i mushak",
+    "action": "updated",
+    "suppliedLatin": "Musculus opponens pollicis",
+    "number": 508
+  },
+  {
+    "latin": "musculus adductor pollicis",
+    "uz": "Bosh barmoqni yaqinlashtiruvchi mushak",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Musculus adductor pollicis",
+    "number": 509
+  },
+  {
+    "latin": "musculus palmaris brevis",
+    "uz": "Kalta kaft mushagi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Musculus palmaris brevis",
+    "number": 510
+  },
+  {
+    "latin": "musculus abductor digiti minimi",
+    "uz": "Jimjiloqni uzoqlashtiruvchi mushak",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Musculus abductor digiti minimi",
+    "number": 511
+  },
+  {
+    "latin": "musculus flexor digiti minimi brevis",
+    "uz": "Jimjiloqning kalta bukuvchi mushagi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Musculus flexor digiti minimi brevis",
+    "number": 512
+  },
+  {
+    "latin": "musculus opponens digiti minimi",
+    "uz": "Jimjiloqni qarshi qo‘yuvchi mushak",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Musculus opponens digiti minimi",
+    "number": 513
+  },
+  {
+    "latin": "musculi lumbricales manus",
+    "uz": "Qo‘lning chuvalchangsimon mushaklari",
+    "previousUz": "qo‘l panjasining lumbrikal mushaklari",
+    "action": "updated",
+    "suppliedLatin": "Musculi lumbricales manus",
+    "number": 514
+  },
+  {
+    "latin": "musculi interossei palmares",
+    "uz": "Kaft tomondagi suyaklararo mushaklar",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Musculi interossei palmares",
+    "number": 515
+  },
+  {
+    "latin": "musculi interossei dorsales manus",
+    "uz": "Qo‘lning orqa suyaklararo mushaklari",
+    "previousUz": "qo‘l panjasining orqa interossei mushaklari",
+    "action": "updated",
+    "suppliedLatin": "Musculi interossei dorsales manus",
+    "number": 516
+  },
+  {
+    "latin": "eminentia thenaris",
+    "uz": "Bosh barmoq do‘ngligi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Eminentia thenaris",
+    "number": 517
+  },
+  {
+    "latin": "eminentia hypothenaris",
+    "uz": "Jimjiloq do‘ngligi",
+    "previousUz": "hipotenar tepalik",
+    "action": "updated",
+    "suppliedLatin": "Eminentia hypothenaris",
+    "number": 518
+  },
+  {
+    "latin": "aponeurosis palmaris",
+    "uz": "Kaft aponevrozi",
+    "previousUz": "kaft aponevrozi",
+    "action": "updated",
+    "suppliedLatin": "Aponeurosis palmaris",
+    "number": 519
+  },
+  {
+    "latin": "fascia dorsalis manus",
+    "uz": "Qo‘l panjasining orqa fassiyasi",
+    "previousUz": "qo‘l panjasining orqa fassiyasi",
+    "action": "updated",
+    "suppliedLatin": "Fascia dorsalis manus",
+    "number": 520
+  },
+  {
+    "latin": "musculus iliopsoas",
+    "uz": "Yonbosh-bel mushagi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Musculus iliopsoas",
+    "number": 521
+  },
+  {
+    "latin": "musculus psoas major",
+    "uz": "Katta bel mushagi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Musculus psoas major",
+    "number": 522
+  },
+  {
+    "latin": "musculus psoas minor",
+    "uz": "Kichik bel mushagi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Musculus psoas minor",
+    "number": 523
+  },
+  {
+    "latin": "musculus iliacus",
+    "uz": "Yonbosh mushagi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Musculus iliacus",
+    "number": 524
+  },
+  {
+    "latin": "musculus gluteus maximus",
+    "uz": "Katta dumba mushagi",
+    "previousUz": "dumba maximus mushak",
+    "action": "updated",
+    "suppliedLatin": "Musculus gluteus maximus",
+    "number": 525
+  },
+  {
+    "latin": "musculus gluteus medius",
+    "uz": "O‘rta dumba mushagi",
+    "previousUz": "dumba medius mushak",
+    "action": "updated",
+    "suppliedLatin": "Musculus gluteus medius",
+    "number": 526
+  },
+  {
+    "latin": "musculus gluteus minimus",
+    "uz": "Kichik dumba mushagi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Musculus gluteus minimus",
+    "number": 527
+  },
+  {
+    "latin": "musculus tensor fasciae latae",
+    "uz": "Keng fassiyani taranglovchi mushak",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Musculus tensor fasciae latae",
+    "number": 528
+  },
+  {
+    "latin": "musculus piriformis",
+    "uz": "Nok shaklidagi mushak",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Musculus piriformis",
+    "number": 529
+  },
+  {
+    "latin": "musculus obturatorius internus",
+    "uz": "Ichki yopqich mushak",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Musculus obturatorius internus",
+    "number": 530
+  },
+  {
+    "latin": "musculus obturatorius externus",
+    "uz": "Tashqi yopqich mushak",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Musculus obturatorius externus",
+    "number": 546
+  },
+  {
+    "latin": "musculus gemellus superior",
+    "uz": "Yuqori egizak mushak",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Musculus gemellus superior",
+    "number": 532
+  },
+  {
+    "latin": "musculus gemellus inferior",
+    "uz": "Pastki egizak mushak",
+    "previousUz": "pastki gemellus mushak",
+    "action": "updated",
+    "suppliedLatin": "Musculus gemellus inferior",
+    "number": 533
+  },
+  {
+    "latin": "musculus quadratus femoris",
+    "uz": "Sonning kvadrat mushagi",
+    "previousUz": "kvadratus son mushak",
+    "action": "updated",
+    "suppliedLatin": "Musculus quadratus femoris",
+    "number": 534
+  },
+  {
+    "latin": "musculus sartorius",
+    "uz": "Tikuvchilar mushagi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Musculus sartorius",
+    "number": 535
+  },
+  {
+    "latin": "musculus rectus femoris",
+    "uz": "Sonning to‘g‘ri mushagi",
+    "previousUz": "to‘g‘ri mushak son mushak",
+    "action": "updated",
+    "suppliedLatin": "Musculus rectus femoris",
+    "number": 536
+  },
+  {
+    "latin": "musculus vastus lateralis",
+    "uz": "Keng lateral mushak",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Musculus vastus lateralis",
+    "number": 537
+  },
+  {
+    "latin": "musculus vastus medialis",
+    "uz": "Keng medial mushak",
+    "previousUz": "vastus medialis mushak",
+    "action": "updated",
+    "suppliedLatin": "Musculus vastus medialis",
+    "number": 538
+  },
+  {
+    "latin": "musculus vastus intermedius",
+    "uz": "Oraliq keng mushak",
+    "previousUz": "vastus intermedius mushak",
+    "action": "updated",
+    "suppliedLatin": "Musculus vastus intermedius",
+    "number": 539
+  },
+  {
+    "latin": "musculus quadriceps femoris",
+    "uz": "Sonning to‘rt boshli mushagi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Musculus quadriceps femoris",
+    "number": 540
+  },
+  {
+    "latin": "musculus pectineus",
+    "uz": "Taroqsimon mushak",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Musculus pectineus",
+    "number": 541
+  },
+  {
+    "latin": "musculus adductor longus",
+    "uz": "Uzun yaqinlashtiruvchi mushak",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Musculus adductor longus",
+    "number": 542
+  },
+  {
+    "latin": "musculus adductor brevis",
+    "uz": "Kalta yaqinlashtiruvchi mushak",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Musculus adductor brevis",
+    "number": 543
+  },
+  {
+    "latin": "musculus adductor magnus",
+    "uz": "Katta yaqinlashtiruvchi mushak",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Musculus adductor magnus",
+    "number": 544
+  },
+  {
+    "latin": "musculus gracilis",
+    "uz": "Nozik mushak",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Musculus gracilis",
+    "number": 545
+  },
+  {
+    "latin": "musculus biceps femoris",
+    "uz": "Sonning ikki boshli mushagi",
+    "previousUz": "ikki boshli son mushak",
+    "action": "updated",
+    "suppliedLatin": "Musculus biceps femoris",
+    "number": 547
+  },
+  {
+    "latin": "musculus semitendinosus",
+    "uz": "Yarim payli mushak",
+    "previousUz": "semitendinosus mushak",
+    "action": "updated",
+    "suppliedLatin": "Musculus semitendinosus",
+    "number": 548
+  },
+  {
+    "latin": "musculus semimembranosus",
+    "uz": "Yarim pardali mushak",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Musculus semimembranosus",
+    "number": 549
+  },
+  {
+    "latin": "musculus articularis genus",
+    "uz": "Tizza bo‘g‘imi mushagi",
+    "previousUz": "artikularis genus mushak",
+    "action": "updated",
+    "suppliedLatin": "Musculus articularis genus",
+    "number": 550
+  },
+  {
+    "latin": "musculus tibialis anterior",
+    "uz": "Oldingi katta boldir mushagi",
+    "previousUz": "tibialis oldingi mushak",
+    "action": "updated",
+    "suppliedLatin": "Musculus tibialis anterior",
+    "number": 551
+  },
+  {
+    "latin": "musculus extensor hallucis longus",
+    "uz": "Oyoq bosh barmog‘ining uzun yozuvchi mushagi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Musculus extensor hallucis longus",
+    "number": 552
+  },
+  {
+    "latin": "musculus extensor digitorum longus",
+    "uz": "Oyoq barmoqlarining uzun yozuvchi mushagi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Musculus extensor digitorum longus",
+    "number": 553
+  },
+  {
+    "latin": "musculus fibularis longus",
+    "uz": "Uzun kichik boldir mushagi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Musculus fibularis longus",
+    "number": 554
+  },
+  {
+    "latin": "musculus fibularis brevis",
+    "uz": "Kalta kichik boldir mushagi",
+    "previousUz": "kichik boldir kalta mushak",
+    "action": "updated",
+    "suppliedLatin": "Musculus fibularis brevis",
+    "number": 555
+  },
+  {
+    "latin": "musculus gastrocnemius",
+    "uz": "Ikki qorinchali boldir mushagi",
+    "previousUz": "gastroknemius mushak",
+    "action": "updated",
+    "suppliedLatin": "Musculus gastrocnemius",
+    "number": 556
+  },
+  {
+    "latin": "musculus soleus",
+    "uz": "Kambalasimon mushak",
+    "previousUz": "soleus mushak",
+    "action": "updated",
+    "suppliedLatin": "Musculus soleus",
+    "number": 557
+  },
+  {
+    "latin": "musculus plantaris",
+    "uz": "Oyoq kafti mushagi",
+    "previousUz": "plantaris mushak",
+    "action": "updated",
+    "suppliedLatin": "Musculus plantaris",
+    "number": 558
+  },
+  {
+    "latin": "tendo calcaneus",
+    "uz": "Tovon payi (Axill payi)",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Tendo calcaneus",
+    "number": 559
+  },
+  {
+    "latin": "musculus tibialis posterior",
+    "uz": "Orqa katta boldir mushagi",
+    "previousUz": "tibialis orqa mushak",
+    "action": "updated",
+    "suppliedLatin": "Musculus tibialis posterior",
+    "number": 560
+  },
+  {
+    "latin": "angiologia",
+    "uz": "Qon va limfa tomirlari haqidagi fan",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Angiologia",
+    "number": 561
+  },
+  {
+    "latin": "cor",
+    "uz": "Yurak",
+    "previousUz": "yurak",
+    "action": "updated",
+    "suppliedLatin": "Cor",
+    "number": 562
+  },
+  {
+    "latin": "basis cordis",
+    "uz": "Yurak asosi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Basis cordis",
+    "number": 563
+  },
+  {
+    "latin": "apex cordis",
+    "uz": "Yurak uchi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Apex cordis",
+    "number": 564
+  },
+  {
+    "latin": "facies sternocostalis",
+    "uz": "To‘sh-qovurg‘a yuzasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Facies sternocostalis",
+    "number": 565
+  },
+  {
+    "latin": "facies diaphragmatica",
+    "uz": "Diafragmal yuza",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Facies diaphragmatica",
+    "number": 566
+  },
+  {
+    "latin": "facies pulmonalis",
+    "uz": "O‘pka yuzasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Facies pulmonalis",
+    "number": 567
+  },
+  {
+    "latin": "sulcus coronarius",
+    "uz": "Toj egati",
+    "previousUz": "toj egati",
+    "action": "updated",
+    "suppliedLatin": "Sulcus coronarius",
+    "number": 568
+  },
+  {
+    "latin": "sulcus interventricularis anterior",
+    "uz": "Oldingi qorinchalararo egat",
+    "previousUz": "oldingi qorinchalararo egat",
+    "action": "updated",
+    "suppliedLatin": "Sulcus interventricularis anterior",
+    "number": 569
+  },
+  {
+    "latin": "sulcus interventricularis posterior",
+    "uz": "Orqa qorinchalararo egat",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Sulcus interventricularis posterior",
+    "number": 570
+  },
+  {
+    "latin": "atrium dextrum",
+    "uz": "O‘ng bo‘lmacha",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Atrium dextrum",
+    "number": 571
+  },
+  {
+    "latin": "atrium sinistrum",
+    "uz": "Chap bo‘lmacha",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Atrium sinistrum",
+    "number": 572
+  },
+  {
+    "latin": "ventriculus dexter",
+    "uz": "O‘ng qorincha",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Ventriculus dexter",
+    "number": 573
+  },
+  {
+    "latin": "ventriculus sinister",
+    "uz": "Chap qorincha",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Ventriculus sinister",
+    "number": 574
+  },
+  {
+    "latin": "septum interatriale",
+    "uz": "Bo‘lmachalararo to‘siq",
+    "previousUz": "interatrial to‘siq",
+    "action": "updated",
+    "suppliedLatin": "Septum interatriale",
+    "number": 575
+  },
+  {
+    "latin": "septum interventriculare",
+    "uz": "Qorinchalararo to‘siq",
+    "previousUz": "qorinchalararo to‘siq",
+    "action": "updated",
+    "suppliedLatin": "Septum interventriculare",
+    "number": 576
+  },
+  {
+    "latin": "auricula dextra",
+    "uz": "O‘ng yurak quloqchasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Auricula dextra",
+    "number": 577
+  },
+  {
+    "latin": "auricula sinistra",
+    "uz": "Chap yurak quloqchasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Auricula sinistra",
+    "number": 578
+  },
+  {
+    "latin": "myocardium",
+    "uz": "Yurak mushak qavati",
+    "previousUz": "yurak muskuli",
+    "action": "updated",
+    "suppliedLatin": "Myocardium",
+    "number": 579
+  },
+  {
+    "latin": "endocardium",
+    "uz": "Yurakning ichki qavati",
+    "previousUz": "yurakning ichki pardasi",
+    "action": "updated",
+    "suppliedLatin": "Endocardium",
+    "number": 580
+  },
+  {
+    "latin": "epicardium",
+    "uz": "Yurakning tashqi seroz qavati",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Epicardium",
+    "number": 581
+  },
+  {
+    "latin": "pericardium",
+    "uz": "Yurak xaltasi",
+    "previousUz": "yurak oldi xaltasi",
+    "action": "updated",
+    "suppliedLatin": "Pericardium",
+    "number": 582
+  },
+  {
+    "latin": "cavitas pericardialis",
+    "uz": "Perikard bo‘shlig‘i",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Cavitas pericardialis",
+    "number": 583
+  },
+  {
+    "latin": "trabeculae carneae",
+    "uz": "Go‘shtdor trabekulalar",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Trabeculae carneae",
+    "number": 584
+  },
+  {
+    "latin": "musculi papillares",
+    "uz": "So‘rg‘ichsimon mushaklar",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Musculi papillares",
+    "number": 585
+  },
+  {
+    "latin": "valva tricuspidalis",
+    "uz": "Uch tavaqali klapan",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Valva tricuspidalis",
+    "number": 586
+  },
+  {
+    "latin": "valva mitralis",
+    "uz": "Mitral, ikki tavaqali klapan",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Valva mitralis",
+    "number": 587
+  },
+  {
+    "latin": "valva aortae",
+    "uz": "Aorta klapani",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Valva aortae",
+    "number": 588
+  },
+  {
+    "latin": "valva trunci pulmonalis",
+    "uz": "O‘pka poyasi klapani",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Valva trunci pulmonalis",
+    "number": 589
+  },
+  {
+    "latin": "valvulae semilunares",
+    "uz": "Yarimoysimon klapan tavaqalari",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Valvulae semilunares",
+    "number": 590
+  },
+  {
+    "latin": "chordae tendineae",
+    "uz": "Pay ipchalari",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Chordae tendineae",
+    "number": 591
+  },
+  {
+    "latin": "ostium atrioventriculare dextrum",
+    "uz": "O‘ng bo‘lmacha-qorincha teshigi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Ostium atrioventriculare dextrum",
+    "number": 592
+  },
+  {
+    "latin": "ostium atrioventriculare sinistrum",
+    "uz": "Chap bo‘lmacha-qorincha teshigi",
+    "previousUz": "chap bo‘lmacha-qorincha teshik",
+    "action": "updated",
+    "suppliedLatin": "Ostium atrioventriculare sinistrum",
+    "number": 593
+  },
+  {
+    "latin": "ostium aortae",
+    "uz": "Aorta teshigi",
+    "previousUz": "aorta teshik",
+    "action": "updated",
+    "suppliedLatin": "Ostium aortae",
+    "number": 594
+  },
+  {
+    "latin": "ostium trunci pulmonalis",
+    "uz": "O‘pka poyasi teshigi",
+    "previousUz": "o‘pka poyasining teshigi",
+    "action": "updated",
+    "suppliedLatin": "Ostium trunci pulmonalis",
+    "number": 595
+  },
+  {
+    "latin": "fossa ovalis",
+    "uz": "Oval chuqurcha",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Fossa ovalis",
+    "number": 596
+  },
+  {
+    "latin": "crista terminalis",
+    "uz": "Terminal qirra",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Crista terminalis",
+    "number": 597
+  },
+  {
+    "latin": "musculi pectinati",
+    "uz": "Taroqsimon mushaklar",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Musculi pectinati",
+    "number": 598
+  },
+  {
+    "latin": "trabecula septomarginalis",
+    "uz": "Septomarginal trabekula",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Trabecula septomarginalis",
+    "number": 599
+  },
+  {
+    "latin": "conus arteriosus",
+    "uz": "Arterial konus",
+    "previousUz": "konus arteriosus",
+    "action": "updated",
+    "suppliedLatin": "Conus arteriosus",
+    "number": 600
+  },
+  {
+    "latin": "nodus sinuatrialis",
+    "uz": "Sinoatrial tugun",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Nod us sinuatrialis",
+    "number": 601
+  },
+  {
+    "latin": "nodus atrioventricularis",
+    "uz": "Atrioventrikulyar tugun",
+    "previousUz": "bo‘lmacha-qorincha tugun",
+    "action": "updated",
+    "suppliedLatin": "Nodus atrioventricularis",
+    "number": 602
+  },
+  {
+    "latin": "fasciculus atrioventricularis",
+    "uz": "Atrioventrikulyar tutam",
+    "previousUz": "bo‘lmacha-qorincha tutam",
+    "action": "updated",
+    "suppliedLatin": "Fasciculus atrioventricularis",
+    "number": 603
+  },
+  {
+    "latin": "crus dextrum fasciculi atrioventricularis",
+    "uz": "Atrioventrikulyar tutamning o‘ng oyoqchasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Crus dextrum fasciculi atrioventricularis",
+    "number": 604
+  },
+  {
+    "latin": "crus sinistrum fasciculi atrioventricularis",
+    "uz": "Atrioventrikulyar tutamning chap oyoqchasi",
+    "previousUz": "chap tutam shox",
+    "action": "updated",
+    "suppliedLatin": "Crus sinistrum fasciculi atrioventricularis",
+    "number": 605
+  },
+  {
+    "latin": "fibrae purkinje",
+    "uz": "Purkinye tolalari",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Fibrae Purkinje",
+    "number": 606
+  },
+  {
+    "latin": "arteria coronaria dextra",
+    "uz": "O‘ng toj arteriyasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Arteria coronaria dextra",
+    "number": 607
+  },
+  {
+    "latin": "arteria coronaria sinistra",
+    "uz": "Chap toj arteriyasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Arteria coronaria sinistra",
+    "number": 608
+  },
+  {
+    "latin": "ramus interventricularis anterior",
+    "uz": "Oldingi qorinchalararo tarmoq",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Ramus interventricularis anterior",
+    "number": 609
+  },
+  {
+    "latin": "ramus circumflexus",
+    "uz": "Aylanib o‘tuvchi tarmoq",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Ramus circumflexus",
+    "number": 610
+  },
+  {
+    "latin": "vena cordis magna",
+    "uz": "Yurakning katta venasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Vena cordis magna",
+    "number": 611
+  },
+  {
+    "latin": "vena cordis media",
+    "uz": "Yurakning o‘rta venasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Vena cordis media",
+    "number": 612
+  },
+  {
+    "latin": "vena cordis parva",
+    "uz": "Yurakning kichik venasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Vena cordis parva",
+    "number": 613
+  },
+  {
+    "latin": "sinus coronarius",
+    "uz": "Toj venoz sinusi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Sinus coronarius",
+    "number": 614
+  },
+  {
+    "latin": "venae cordis minimae",
+    "uz": "Yurakning eng kichik venalari",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Venae cordis minimae",
+    "number": 615
+  },
+  {
+    "latin": "arteria",
+    "uz": "Arteriya",
+    "previousUz": "qizil qon tomiri; arteriya (qizil qon tomiri); o‘q tomir",
+    "action": "updated",
+    "suppliedLatin": "Arteria",
+    "number": 616
+  },
+  {
+    "latin": "aorta",
+    "uz": "Aorta",
+    "previousUz": "eng katta qizil qon tomiri, aorta; aorta; eng katta qon tomir",
+    "action": "updated",
+    "suppliedLatin": "Aorta",
+    "number": 617
+  },
+  {
+    "latin": "aorta ascendens",
+    "uz": "Ko‘tariluvchi aorta",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Aorta ascendens",
+    "number": 618
+  },
+  {
+    "latin": "arcus aortae",
+    "uz": "Aorta ravog‘i",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Arcus aortae",
+    "number": 619
+  },
+  {
+    "latin": "aorta descendens",
+    "uz": "Tushuvchi aorta",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Aorta descendens",
+    "number": 620
+  },
+  {
+    "latin": "truncus brachiocephalicus",
+    "uz": "Yelka-bosh poyasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Truncus brachiocephalicus",
+    "number": 621
+  },
+  {
+    "latin": "arteria carotis communis dextra",
+    "uz": "O‘ng umumiy uyqu arteriyasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Arteria carotis communis dextra",
+    "number": 622
+  },
+  {
+    "latin": "arteria carotis communis sinistra",
+    "uz": "Chap umumiy uyqu arteriyasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Arteria carotis communis sinistra",
+    "number": 623
+  },
+  {
+    "latin": "arteria carotis interna",
+    "uz": "Ichki uyqu arteriyasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Arteria carotis interna",
+    "number": 624
+  },
+  {
+    "latin": "arteria carotis externa",
+    "uz": "Tashqi uyqu arteriyasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Arteria carotis externa",
+    "number": 625
+  },
+  {
+    "latin": "arteria subclavia",
+    "uz": "O‘mrov osti arteriyasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Arteria subclavia",
+    "number": 626
+  },
+  {
+    "latin": "arteria vertebralis",
+    "uz": "Umurtqa arteriyasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Arteria vertebralis",
+    "number": 627
+  },
+  {
+    "latin": "arteria axillaris",
+    "uz": "Qo‘ltiq arteriyasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Arteria axillaris",
+    "number": 628
+  },
+  {
+    "latin": "arteria brachialis",
+    "uz": "Yelka arteriyasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Arteria brachialis",
+    "number": 629
+  },
+  {
+    "latin": "arteria radialis",
+    "uz": "Bilakning radial arteriyasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Arteria radialis",
+    "number": 630
+  },
+  {
+    "latin": "arteria ulnaris",
+    "uz": "Bilakning ulnar arteriyasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Arteria ulnaris",
+    "number": 631
+  },
+  {
+    "latin": "arcus palmaris superficialis",
+    "uz": "Yuzaki kaft ravog‘i",
+    "previousUz": "yuza kaft ravog‘i",
+    "action": "updated",
+    "suppliedLatin": "Arcus palmaris superficialis",
+    "number": 632
+  },
+  {
+    "latin": "arcus palmaris profundus",
+    "uz": "Chuqur kaft ravog‘i",
+    "previousUz": "chuqur kaft ravog‘i",
+    "action": "updated",
+    "suppliedLatin": "Arcus palmaris profundus",
+    "number": 633
+  },
+  {
+    "latin": "truncus pulmonalis",
+    "uz": "O‘pka poyasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Truncus pulmonalis",
+    "number": 634
+  },
+  {
+    "latin": "arteria pulmonalis dextra",
+    "uz": "O‘ng o‘pka arteriyasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Arteria pulmonalis dextra",
+    "number": 635
+  },
+  {
+    "latin": "arteria pulmonalis sinistra",
+    "uz": "Chap o‘pka arteriyasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Arteria pulmonalis sinistra",
+    "number": 636
+  },
+  {
+    "latin": "aorta abdominalis",
+    "uz": "Qorin aortasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Aorta abdominalis",
+    "number": 637
+  },
+  {
+    "latin": "truncus coeliacus",
+    "uz": "Qorin poyasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Truncus coeliacus",
+    "number": 638
+  },
+  {
+    "latin": "arteria gastrica sinistra",
+    "uz": "Chap me’da arteriyasi",
+    "previousUz": "chap me‘da arteriyasi",
+    "action": "updated",
+    "suppliedLatin": "Arteria gastrica sinistra",
+    "number": 639
+  },
+  {
+    "latin": "arteria hepatica communis",
+    "uz": "Umumiy jigar arteriyasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Arteria hepatica communis",
+    "number": 640
+  },
+  {
+    "latin": "arteria splenica",
+    "uz": "Taloq arteriyasi",
+    "previousUz": "taloq arteriyasi",
+    "action": "updated",
+    "suppliedLatin": "Arteria splenica",
+    "number": 641
+  },
+  {
+    "latin": "arteria mesenterica superior",
+    "uz": "Yuqori tutqich arteriyasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Arteria mesenterica superior",
+    "number": 642
+  },
+  {
+    "latin": "arteria mesenterica inferior",
+    "uz": "Pastki tutqich arteriyasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Arteria mesenterica inferior",
+    "number": 643
+  },
+  {
+    "latin": "arteria renalis",
+    "uz": "Buyrak arteriyasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Arteria renalis",
+    "number": 644
+  },
+  {
+    "latin": "arteria iliaca communis",
+    "uz": "Umumiy yonbosh arteriyasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Arteria iliaca communis",
+    "number": 645
+  },
+  {
+    "latin": "arteria iliaca interna",
+    "uz": "Ichki yonbosh arteriyasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Arteria iliaca interna",
+    "number": 646
+  },
+  {
+    "latin": "arteria iliaca externa",
+    "uz": "Tashqi yonbosh arteriyasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Arteria iliaca externa",
+    "number": 647
+  },
+  {
+    "latin": "arteria femoralis",
+    "uz": "Son arteriyasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Arteria femoralis",
+    "number": 648
+  },
+  {
+    "latin": "arteria profunda femoris",
+    "uz": "Sonning chuqur arteriyasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Arteria profunda femoris",
+    "number": 649
+  },
+  {
+    "latin": "arteria poplitea",
+    "uz": "Tizza osti arteriyasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Arteria poplitea",
+    "number": 650
+  },
+  {
+    "latin": "arteria tibialis anterior",
+    "uz": "Oldingi katta boldir arteriyasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Arteria tibialis anterior",
+    "number": 651
+  },
+  {
+    "latin": "arteria tibialis posterior",
+    "uz": "Orqa katta boldir arteriyasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Arteria tibialis posterior",
+    "number": 652
+  },
+  {
+    "latin": "arteria fibularis",
+    "uz": "Kichik boldir arteriyasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Arteria fibularis",
+    "number": 653
+  },
+  {
+    "latin": "arteria dorsalis pedis",
+    "uz": "Oyoq panjasining orqa arteriyasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Arteria dorsalis pedis",
+    "number": 654
+  },
+  {
+    "latin": "arteriae digitales plantares",
+    "uz": "Oyoq kaftining barmoq arteriyalari",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Arteriae digitales plantares",
+    "number": 655
+  },
+  {
+    "latin": "vena cava superior",
+    "uz": "Yuqori kovak vena",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Vena cava superior",
+    "number": 663
+  },
+  {
+    "latin": "vena cava inferior",
+    "uz": "Pastki kovak vena",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Vena cava inferior",
+    "number": 691
+  },
+  {
+    "latin": "vena jugularis interna",
+    "uz": "Ichki bo‘yinturuq vena",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Vena jugularis interna",
+    "number": 658
+  },
+  {
+    "latin": "vena jugularis externa",
+    "uz": "Tashqi bo‘yinturuq vena",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Vena jugularis externa",
+    "number": 659
+  },
+  {
+    "latin": "vena subclavia",
+    "uz": "O‘mrov osti vena",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Vena subclavia",
+    "number": 660
+  },
+  {
+    "latin": "vena brachiocephalica dextra",
+    "uz": "O‘ng yelka-bosh venasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Vena brachiocephalica dextra",
+    "number": 661
+  },
+  {
+    "latin": "vena brachiocephalica sinistra",
+    "uz": "Chap yelka-bosh venasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Vena brachiocephalica sinistra",
+    "number": 662
+  },
+  {
+    "latin": "vena azygos",
+    "uz": "Toq vena",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Vena azygos",
+    "number": 664
+  },
+  {
+    "latin": "vena hemiazygos",
+    "uz": "Yarim toq vena",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Vena hemiazygos",
+    "number": 665
+  },
+  {
+    "latin": "vena hemiazygos accessoria",
+    "uz": "Qo‘shimcha yarim toq vena",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Vena hemiazygos accessoria",
+    "number": 666
+  },
+  {
+    "latin": "vena vertebralis",
+    "uz": "Umurtqa venasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Vena vertebralis",
+    "number": 667
+  },
+  {
+    "latin": "vena cervicalis profunda",
+    "uz": "Chuqur bo‘yin venasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Vena cervicalis profunda",
+    "number": 668
+  },
+  {
+    "latin": "vena facialis",
+    "uz": "Yuz venasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Vena facialis",
+    "number": 669
+  },
+  {
+    "latin": "vena temporalis superficialis",
+    "uz": "Yuzaki chakka venasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Vena temporalis superficialis",
+    "number": 670
+  },
+  {
+    "latin": "vena maxillaris",
+    "uz": "Yuqori jag‘ venasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Vena maxillaris",
+    "number": 671
+  },
+  {
+    "latin": "vena retromandibularis",
+    "uz": "Pastki jag‘ orti venasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Vena retromandibularis",
+    "number": 672
+  },
+  {
+    "latin": "vena ophthalmica superior",
+    "uz": "Yuqori ko‘z venasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Vena ophthalmica superior",
+    "number": 673
+  },
+  {
+    "latin": "vena ophthalmica inferior",
+    "uz": "Pastki ko‘z venasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Vena ophthalmica inferior",
+    "number": 674
+  },
+  {
+    "latin": "sinus sagittalis superior",
+    "uz": "Yuqori sagittal sinus",
+    "previousUz": "yuqori o‘qsimon sinus",
+    "action": "updated",
+    "suppliedLatin": "Sinus sagittalis superior",
+    "number": 675
+  },
+  {
+    "latin": "sinus sagittalis inferior",
+    "uz": "Pastki sagittal sinus",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Sinus sagittalis inferior",
+    "number": 676
+  },
+  {
+    "latin": "sinus rectus",
+    "uz": "To‘g‘ri sinus",
+    "previousUz": "to‘g‘ri sinus",
+    "action": "updated",
+    "suppliedLatin": "Sinus rectus",
+    "number": 677
+  },
+  {
+    "latin": "sinus transversus",
+    "uz": "Ko‘ndalang sinus",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Sinus transversus",
+    "number": 678
+  },
+  {
+    "latin": "sinus sigmoideus",
+    "uz": "S shaklidagi sinus",
+    "previousUz": "sigmasimon sinus",
+    "action": "updated",
+    "suppliedLatin": "Sinus sigmoideus",
+    "number": 679
+  },
+  {
+    "latin": "sinus cavernosus",
+    "uz": "G‘orsimon sinus",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Sinus cavernosus",
+    "number": 680
+  },
+  {
+    "latin": "vena axillaris",
+    "uz": "Qo‘ltiq venasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Vena axillaris",
+    "number": 681
+  },
+  {
+    "latin": "vena brachialis",
+    "uz": "Yelka venasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Vena brachialis",
+    "number": 682
+  },
+  {
+    "latin": "vena radialis",
+    "uz": "Radial vena",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Vena radialis",
+    "number": 683
+  },
+  {
+    "latin": "vena ulnaris",
+    "uz": "Ulnar vena",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Vena ulnaris",
+    "number": 684
+  },
+  {
+    "latin": "vena cephalica",
+    "uz": "Tashqi teri osti vena",
+    "previousUz": "bosh venasi",
+    "action": "updated",
+    "suppliedLatin": "Vena cephalica",
+    "number": 685
+  },
+  {
+    "latin": "vena basilica",
+    "uz": "Ichki teri osti vena",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Vena basilica",
+    "number": 686
+  },
+  {
+    "latin": "vena mediana cubiti",
+    "uz": "Tirsakning o‘rta venasi",
+    "previousUz": "o‘rta chiziqdagi kubital vena",
+    "action": "updated",
+    "suppliedLatin": "Vena mediana cubiti",
+    "number": 687
+  },
+  {
+    "latin": "vena mediana antebrachii",
+    "uz": "Bilakning o‘rta venasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Vena mediana antebrachii",
+    "number": 688
+  },
+  {
+    "latin": "venae digitales palmares",
+    "uz": "Kaft barmoqlarining venalari",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Venae digitales palmares",
+    "number": 689
+  },
+  {
+    "latin": "venae metacarpales dorsales",
+    "uz": "Kaft suyaklarining orqa venalari",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Venae metacarpales dorsales",
+    "number": 690
+  },
+  {
+    "latin": "vena iliaca communis",
+    "uz": "Umumiy yonbosh venasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Vena iliaca communis",
+    "number": 692
+  },
+  {
+    "latin": "vena iliaca interna",
+    "uz": "Ichki yonbosh venasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Vena iliaca interna",
+    "number": 693
+  },
+  {
+    "latin": "vena iliaca externa",
+    "uz": "Tashqi yonbosh venasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Vena iliaca externa",
+    "number": 694
+  },
+  {
+    "latin": "vena femoralis",
+    "uz": "Son venasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Vena femoralis",
+    "number": 695
+  },
+  {
+    "latin": "vena profunda femoris",
+    "uz": "Sonning chuqur venasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Vena profunda femoris",
+    "number": 696
+  },
+  {
+    "latin": "vena poplitea",
+    "uz": "Tizza osti venasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Vena poplitea",
+    "number": 697
+  },
+  {
+    "latin": "vena tibialis anterior",
+    "uz": "Oldingi katta boldir venasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Vena tibialis anterior",
+    "number": 698
+  },
+  {
+    "latin": "vena tibialis posterior",
+    "uz": "Orqa katta boldir venasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Vena tibialis posterior",
+    "number": 699
+  },
+  {
+    "latin": "vena fibularis",
+    "uz": "Kichik boldir venasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Vena fibularis",
+    "number": 700
+  },
+  {
+    "latin": "vena saphena magna",
+    "uz": "Katta teri osti venasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Vena saphena magna",
+    "number": 701
+  },
+  {
+    "latin": "vena saphena parva",
+    "uz": "Kichik teri osti venasi",
+    "previousUz": "kichik teri osti vena",
+    "action": "updated",
+    "suppliedLatin": "Vena saphena parva",
+    "number": 702
+  },
+  {
+    "latin": "venae digitales dorsales pedis",
+    "uz": "Oyoq barmoqlarining orqa venalari",
+    "previousUz": "oyoq panjasining orqa barmoq venalari",
+    "action": "updated",
+    "suppliedLatin": "Venae digitales dorsales pedis",
+    "number": 703
+  },
+  {
+    "latin": "arcus venosus dorsalis pedis",
+    "uz": "Oyoq panjasining orqa venoz ravog‘i",
+    "previousUz": "oyoq panjasining orqa venoz ravog‘i",
+    "action": "updated",
+    "suppliedLatin": "Arcus venosus dorsalis pedis",
+    "number": 704
+  },
+  {
+    "latin": "venae plantares",
+    "uz": "Oyoq kafti venalari",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Venae plantares",
+    "number": 705
+  },
+  {
+    "latin": "vena portae hepatis",
+    "uz": "Jigar darvoza venasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Vena portae hepatis",
+    "number": 706
+  },
+  {
+    "latin": "vena mesenterica superior",
+    "uz": "Yuqori tutqich venasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Vena mesenterica superior",
+    "number": 707
+  },
+  {
+    "latin": "vena mesenterica inferior",
+    "uz": "Pastki tutqich venasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Vena mesenterica inferior",
+    "number": 708
+  },
+  {
+    "latin": "vena splenica",
+    "uz": "Taloq venasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Vena splenica",
+    "number": 709
+  },
+  {
+    "latin": "vena gastrica sinistra",
+    "uz": "Chap me’da venasi",
+    "previousUz": "chap me‘da venasi",
+    "action": "updated",
+    "suppliedLatin": "Vena gastrica sinistra",
+    "number": 710
+  },
+  {
+    "latin": "vena gastrica dextra",
+    "uz": "O‘ng me’da venasi",
+    "previousUz": "o‘ng me‘da venasi",
+    "action": "updated",
+    "suppliedLatin": "Vena gastrica dextra",
+    "number": 711
+  },
+  {
+    "latin": "vena cystica",
+    "uz": "O‘t pufagi venasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Vena cystica",
+    "number": 712
+  },
+  {
+    "latin": "venae paraumbilicales",
+    "uz": "Kindik atrofi venalari",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Venae paraumbilicales",
+    "number": 713
+  },
+  {
+    "latin": "vena hepatica dextra",
+    "uz": "O‘ng jigar venasi",
+    "previousUz": "o‘ng jigar venasi",
+    "action": "updated",
+    "suppliedLatin": "Vena hepatica dextra",
+    "number": 714
+  },
+  {
+    "latin": "vena hepatica media",
+    "uz": "O‘rta jigar venasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Vena hepatica media",
+    "number": 715
+  },
+  {
+    "latin": "vena hepatica sinistra",
+    "uz": "Chap jigar venasi",
+    "previousUz": "chap jigar venasi",
+    "action": "updated",
+    "suppliedLatin": "Vena hepatica sinistra",
+    "number": 716
+  },
+  {
+    "latin": "sinusoidei hepatici",
+    "uz": "Jigar sinusoidlari",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Sinusoidei hepatici",
+    "number": 717
+  },
+  {
+    "latin": "venula",
+    "uz": "Venula, kichik vena",
+    "previousUz": "venula",
+    "action": "updated",
+    "suppliedLatin": "Venula",
+    "number": 718
+  },
+  {
+    "latin": "venulae postcapillares",
+    "uz": "Kapillyardan keyingi venulalar",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Venulae postcapillares",
+    "number": 719
+  },
+  {
+    "latin": "vena centralis hepatis",
+    "uz": "Jigar markaziy venasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Vena centralis hepatis",
+    "number": 720
+  },
+  {
+    "latin": "systema lymphaticum",
+    "uz": "Limfa tizimi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Systema lymphaticum",
+    "number": 721
+  },
+  {
+    "latin": "lympha",
+    "uz": "Limfa",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Lympha",
+    "number": 722
+  },
+  {
+    "latin": "vas lymphaticum",
+    "uz": "Limfa tomiri",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Vas lymphaticum",
+    "number": 723
+  },
+  {
+    "latin": "capillare lymphaticum",
+    "uz": "Limfa kapillyari",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Capillare lymphaticum",
+    "number": 724
+  },
+  {
+    "latin": "vas lymphaticum afferens",
+    "uz": "Limfani tugunga olib keluvchi tomir",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Vas lymphaticum afferens",
+    "number": 725
+  },
+  {
+    "latin": "vas lymphaticum efferens",
+    "uz": "Limfani tugundan olib chiquvchi tomir",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Vas lymphaticum efferens",
+    "number": 726
+  },
+  {
+    "latin": "nodus lymphaticus",
+    "uz": "Limfa tuguni",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Nodus lymphaticus",
+    "number": 727
+  },
+  {
+    "latin": "capsula nodi lymphatici",
+    "uz": "Limfa tuguni kapsulasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Capsula nodi lymphatici",
+    "number": 728
+  },
+  {
+    "latin": "cortex nodi lymphatici",
+    "uz": "Limfa tugunining po‘stloq qismi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Cortex nodi lymphatici",
+    "number": 729
+  },
+  {
+    "latin": "medulla nodi lymphatici",
+    "uz": "Limfa tugunining mag‘iz qismi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Medulla nodi lymphatici",
+    "number": 730
+  },
+  {
+    "latin": "hilum nodi lymphatici",
+    "uz": "Limfa tugunining darvozasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Hilum nodi lymphatici",
+    "number": 731
+  },
+  {
+    "latin": "sinus lymphaticus",
+    "uz": "Limfa sinusi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Sinus lymphaticus",
+    "number": 732
+  },
+  {
+    "latin": "truncus lymphaticus",
+    "uz": "Limfa poyasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Truncus lymphaticus",
+    "number": 733
+  },
+  {
+    "latin": "ductus thoracicus",
+    "uz": "Ko‘krak limfa yo‘li",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Ductus thoracicus",
+    "number": 734
+  },
+  {
+    "latin": "ductus lymphaticus dexter",
+    "uz": "O‘ng limfa yo‘li",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Ductus lymphaticus dexter",
+    "number": 735
+  },
+  {
+    "latin": "truncus jugularis",
+    "uz": "Bo‘yinturuq limfa poyasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Truncus jugularis",
+    "number": 736
+  },
+  {
+    "latin": "truncus subclavius",
+    "uz": "O‘mrov osti limfa poyasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Truncus subclavius",
+    "number": 737
+  },
+  {
+    "latin": "truncus bronchomediastinalis",
+    "uz": "Bronx-ko‘ks oralig‘i limfa poyasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Truncus bronchomediastinalis",
+    "number": 738
+  },
+  {
+    "latin": "truncus intestinalis",
+    "uz": "Ichak limfa poyasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Truncus intestinalis",
+    "number": 739
+  },
+  {
+    "latin": "truncus lumbalis",
+    "uz": "Bel limfa poyasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Truncus lumbalis",
+    "number": 740
+  },
+  {
+    "latin": "cisterna chyli",
+    "uz": "Limfa sisternasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Cisterna chyli",
+    "number": 741
+  },
+  {
+    "latin": "tonsilla palatina",
+    "uz": "Tanglay murtagi",
+    "previousUz": "tanglay bodomchasi",
+    "action": "updated",
+    "suppliedLatin": "Tonsilla palatina",
+    "number": 742
+  },
+  {
+    "latin": "tonsilla pharyngealis",
+    "uz": "Halqum murtagi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Tonsilla pharyngealis",
+    "number": 743
+  },
+  {
+    "latin": "tonsilla lingualis",
+    "uz": "Til murtagi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Tonsilla lingualis",
+    "number": 744
+  },
+  {
+    "latin": "thymus",
+    "uz": "Ayrisimon bez",
+    "previousUz": "ayrisimon",
+    "action": "updated",
+    "suppliedLatin": "Thymus",
+    "number": 745
+  },
+  {
+    "latin": "splen",
+    "uz": "Taloq",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Splen",
+    "number": 746
+  },
+  {
+    "latin": "pulpa alba splenis",
+    "uz": "Taloqning oq pulpa qismi",
+    "previousUz": "oq pulpa",
+    "action": "updated",
+    "suppliedLatin": "Pulpa alba splenis",
+    "number": 747
+  },
+  {
+    "latin": "pulpa rubra splenis",
+    "uz": "Taloqning qizil pulpa qismi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Pulpa rubra splenis",
+    "number": 748
+  },
+  {
+    "latin": "folliculus lymphaticus",
+    "uz": "Limfatik follikula",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Folliculus lymphaticus",
+    "number": 749
+  },
+  {
+    "latin": "aggregata lymphoidea",
+    "uz": "Limfoid to‘plamlar",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Aggregata lymphoidea",
+    "number": 750
+  },
+  {
+    "latin": "nodi lymphatici cervicales",
+    "uz": "Bo‘yin limfa tugunlari",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Nodi lymphatici cervicales",
+    "number": 751
+  },
+  {
+    "latin": "nodi lymphatici submandibulares",
+    "uz": "Jag‘osti limfa tugunlari",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Nodi lymphatici submandibulares",
+    "number": 752
+  },
+  {
+    "latin": "nodi lymphatici submentales",
+    "uz": "Engakosti limfa tugunlari",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Nodi lymphatici submentales",
+    "number": 753
+  },
+  {
+    "latin": "nodi lymphatici axillares",
+    "uz": "Qo‘ltiq limfa tugunlari",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Nodi lymphatici axillares",
+    "number": 754
+  },
+  {
+    "latin": "nodi lymphatici pectorales",
+    "uz": "Ko‘krak limfa tugunlari",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Nodi lymphatici pectorales",
+    "number": 755
+  },
+  {
+    "latin": "nodi lymphatici tracheobronchiales",
+    "uz": "Traxeya-bronx limfa tugunlari",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Nodi lymphatici tracheobronchiales",
+    "number": 756
+  },
+  {
+    "latin": "nodi lymphatici mediastinales",
+    "uz": "Ko‘ks oralig‘i limfa tugunlari",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Nodi lymphatici mediastinales",
+    "number": 757
+  },
+  {
+    "latin": "nodi lymphatici mesenterici",
+    "uz": "Tutqich limfa tugunlari",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Nodi lymphatici mesenterici",
+    "number": 758
+  },
+  {
+    "latin": "nodi lymphatici iliaci",
+    "uz": "Yonbosh limfa tugunlari",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Nodi lymphatici iliaci",
+    "number": 759
+  },
+  {
+    "latin": "nodi lymphatici inguinales",
+    "uz": "Chov limfa tugunlari",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Nodi lymphatici inguinales",
+    "number": 760
+  },
+  {
+    "latin": "neurologia",
+    "uz": "Nerv tizimi haqidagi fan",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Neurologia",
+    "number": 761
+  },
+  {
+    "latin": "systema nervosum",
+    "uz": "Nerv tizimi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Systema nervosum",
+    "number": 762
+  },
+  {
+    "latin": "systema nervosum centrale",
+    "uz": "Markaziy nerv tizimi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Systema nervosum centrale",
+    "number": 763
+  },
+  {
+    "latin": "systema nervosum periphericum",
+    "uz": "Periferik nerv tizimi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Systema nervosum periphericum",
+    "number": 764
+  },
+  {
+    "latin": "systema nervosum autonomicum",
+    "uz": "Avtonom nerv tizimi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Systema nervosum autonomicum",
+    "number": 765
+  },
+  {
+    "latin": "encephalon",
+    "uz": "Bosh miya",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Encephalon",
+    "number": 766
+  },
+  {
+    "latin": "medulla spinalis",
+    "uz": "Orqa miya",
+    "previousUz": "orqa miya",
+    "action": "updated",
+    "suppliedLatin": "Medulla spinalis",
+    "number": 767
+  },
+  {
+    "latin": "cortex cerebri",
+    "uz": "Bosh miya po‘stlog‘i",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Cortex cerebri",
+    "number": 768
+  },
+  {
+    "latin": "substantia grisea",
+    "uz": "Kulrang modda",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Substantia grisea",
+    "number": 769
+  },
+  {
+    "latin": "substantia alba",
+    "uz": "Oq modda",
+    "previousUz": "oq modda",
+    "action": "updated",
+    "suppliedLatin": "Substantia alba",
+    "number": 770
+  },
+  {
+    "latin": "neuron",
+    "uz": "Neyron",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Neuron",
+    "number": 771
+  },
+  {
+    "latin": "neuroglia",
+    "uz": "Neyrogliya",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Neuroglia",
+    "number": 772
+  },
+  {
+    "latin": "dendritum",
+    "uz": "Dendrit",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Dendritum",
+    "number": 773
+  },
+  {
+    "latin": "axon",
+    "uz": "Akson",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Axon",
+    "number": 774
+  },
+  {
+    "latin": "synapsis",
+    "uz": "Sinaps",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Synapsis",
+    "number": 775
+  },
+  {
+    "latin": "ganglion nervosum",
+    "uz": "Nerv tuguni",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Ganglion nervosum",
+    "number": 776
+  },
+  {
+    "latin": "nucleus nervosus",
+    "uz": "Nerv yadrosi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Nucleus nervosus",
+    "number": 777
+  },
+  {
+    "latin": "tractus nervosus",
+    "uz": "Nerv yo‘li",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Tractus nervosus",
+    "number": 778
+  },
+  {
+    "latin": "fasciculus nervosus",
+    "uz": "Nerv tutami",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Fasciculus nervosus",
+    "number": 779
+  },
+  {
+    "latin": "commissura",
+    "uz": "Komissura, nerv tolalari kesishuvchi yoki bog‘lovchi tuzilma",
+    "previousUz": "birikma, bitishma; bitishma",
+    "action": "updated",
+    "suppliedLatin": "Commissura",
+    "number": 780
+  },
+  {
+    "latin": "cerebrum",
+    "uz": "Katta miya",
+    "previousUz": "miya; bosh miya",
+    "action": "updated",
+    "suppliedLatin": "Cerebrum",
+    "number": 781
+  },
+  {
+    "latin": "hemispherium cerebri",
+    "uz": "Katta miya yarimshari",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Hemispherium cerebri",
+    "number": 782
+  },
+  {
+    "latin": "hemispherium dextrum",
+    "uz": "O‘ng yarimshar",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Hemispherium dextrum",
+    "number": 783
+  },
+  {
+    "latin": "hemispherium sinistrum",
+    "uz": "Chap yarimshar",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Hemispherium sinistrum",
+    "number": 784
+  },
+  {
+    "latin": "diencephalon",
+    "uz": "Oraliq miya",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Diencephalon",
+    "number": 785
+  },
+  {
+    "latin": "mesencephalon",
+    "uz": "O‘rta miya",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Mesencephalon",
+    "number": 786
+  },
+  {
+    "latin": "rhombencephalon",
+    "uz": "Rombsimon miya",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Rhombencephalon",
+    "number": 787
+  },
+  {
+    "latin": "metencephalon",
+    "uz": "Orqa miyaning ko‘prik va miyacha hosil qiluvchi bo‘limi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Metencephalon",
+    "number": 788
+  },
+  {
+    "latin": "myelencephalon",
+    "uz": "Uzunchoq miya rivojlanadigan embrional bo‘lim",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Myelencephalon",
+    "number": 789
+  },
+  {
+    "latin": "truncus encephali",
+    "uz": "Miya ustuni",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Truncus encephali",
+    "number": 790
+  },
+  {
+    "latin": "pons",
+    "uz": "Miya ko‘prigi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Pons",
+    "number": 791
+  },
+  {
+    "latin": "medulla oblongata",
+    "uz": "Uzunchoq miya",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Medulla oblongata",
+    "number": 792
+  },
+  {
+    "latin": "cerebellum",
+    "uz": "Miyacha",
+    "previousUz": "miyacha",
+    "action": "updated",
+    "suppliedLatin": "Cerebellum",
+    "number": 793
+  },
+  {
+    "latin": "vermis cerebelli",
+    "uz": "Miyacha chuvalchangi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Vermis cerebelli",
+    "number": 794
+  },
+  {
+    "latin": "pedunculus cerebellaris superior",
+    "uz": "Miyachaning yuqori oyoqchasi",
+    "previousUz": "yuqori miyacha pedunklesi",
+    "action": "updated",
+    "suppliedLatin": "Pedunculus cerebellaris superior",
+    "number": 795
+  },
+  {
+    "latin": "pedunculus cerebellaris medius",
+    "uz": "Miyachaning o‘rta oyoqchasi",
+    "previousUz": "o‘rta miyacha pedunklesi",
+    "action": "updated",
+    "suppliedLatin": "Pedunculus cerebellaris medius",
+    "number": 796
+  },
+  {
+    "latin": "pedunculus cerebellaris inferior",
+    "uz": "Miyachaning pastki oyoqchasi",
+    "previousUz": "pastki miyacha pedunklesi",
+    "action": "updated",
+    "suppliedLatin": "Pedunculus cerebellaris inferior",
+    "number": 797
+  },
+  {
+    "latin": "tectum mesencephali",
+    "uz": "O‘rta miyaning tomi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Tectum mesencephali",
+    "number": 798
+  },
+  {
+    "latin": "tegmentum mesencephali",
+    "uz": "O‘rta miyaning qoplamasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Tegmentum mesencephali",
+    "number": 799
+  },
+  {
+    "latin": "aqueductus mesencephali",
+    "uz": "O‘rta miya suv yo‘li",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Aqueductus mesencephali",
+    "number": 800
+  },
+  {
+    "latin": "lobus frontalis",
+    "uz": "Peshona bo‘lagi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Lobus frontalis",
+    "number": 801
+  },
+  {
+    "latin": "lobus parietalis",
+    "uz": "Tepa bo‘lagi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Lobus parietalis",
+    "number": 802
+  },
+  {
+    "latin": "lobus temporalis",
+    "uz": "Chakka bo‘lagi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Lobus temporalis",
+    "number": 803
+  },
+  {
+    "latin": "lobus occipitalis",
+    "uz": "Ensa bo‘lagi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Lobus occipitalis",
+    "number": 804
+  },
+  {
+    "latin": "lobus insularis",
+    "uz": "Orolcha bo‘lagi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Lobus insularis",
+    "number": 805
+  },
+  {
+    "latin": "lobus limbicus",
+    "uz": "Limbik bo‘lak",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Lobus limbicus",
+    "number": 806
+  },
+  {
+    "latin": "sulcus centralis",
+    "uz": "Markaziy egat",
+    "previousUz": "markaziy egat",
+    "action": "updated",
+    "suppliedLatin": "Sulcus centralis",
+    "number": 807
+  },
+  {
+    "latin": "sulcus lateralis",
+    "uz": "Yon egat",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Sulcus lateralis",
+    "number": 808
+  },
+  {
+    "latin": "sulcus parietooccipitalis",
+    "uz": "Tepa-ensa egati",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Sulcus parietooccipitalis",
+    "number": 809
+  },
+  {
+    "latin": "gyrus precentralis",
+    "uz": "Markaz oldi pushtasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Gyrus precentralis",
+    "number": 810
+  },
+  {
+    "latin": "gyrus postcentralis",
+    "uz": "Markaz orti pushtasi",
+    "previousUz": "postsentral pushta",
+    "action": "updated",
+    "suppliedLatin": "Gyrus postcentralis",
+    "number": 811
+  },
+  {
+    "latin": "gyrus frontalis superior",
+    "uz": "Yuqori peshona pushtasi",
+    "previousUz": "yuqori peshona pushtasi",
+    "action": "updated",
+    "suppliedLatin": "Gyrus frontalis superior",
+    "number": 812
+  },
+  {
+    "latin": "gyrus frontalis medius",
+    "uz": "O‘rta peshona pushtasi",
+    "previousUz": "o‘rta peshona pushtasi",
+    "action": "updated",
+    "suppliedLatin": "Gyrus frontalis medius",
+    "number": 813
+  },
+  {
+    "latin": "gyrus frontalis inferior",
+    "uz": "Pastki peshona pushtasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Gyrus frontalis inferior",
+    "number": 814
+  },
+  {
+    "latin": "gyrus temporalis superior",
+    "uz": "Yuqori chakka pushtasi",
+    "previousUz": "yuqori chakka pushtasi",
+    "action": "updated",
+    "suppliedLatin": "Gyrus temporalis superior",
+    "number": 815
+  },
+  {
+    "latin": "gyrus temporalis medius",
+    "uz": "O‘rta chakka pushtasi",
+    "previousUz": "o‘rta chakka pushtasi",
+    "action": "updated",
+    "suppliedLatin": "Gyrus temporalis medius",
+    "number": 816
+  },
+  {
+    "latin": "gyrus temporalis inferior",
+    "uz": "Pastki chakka pushtasi",
+    "previousUz": "pastki chakka pushtasi",
+    "action": "updated",
+    "suppliedLatin": "Gyrus temporalis inferior",
+    "number": 817
+  },
+  {
+    "latin": "gyrus cinguli",
+    "uz": "Belbog‘ pushtasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Gyrus cinguli",
+    "number": 818
+  },
+  {
+    "latin": "precuneus",
+    "uz": "Ponasimonoldi sohasi",
+    "previousUz": "prekuneus",
+    "action": "updated",
+    "suppliedLatin": "Precuneus",
+    "number": 819
+  },
+  {
+    "latin": "cuneus",
+    "uz": "Ponasimon bo‘lakcha",
+    "previousUz": "kuneus",
+    "action": "updated",
+    "suppliedLatin": "Cuneus",
+    "number": 820
+  },
+  {
+    "latin": "thalamus",
+    "uz": "Talamus",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Thalamus",
+    "number": 821
+  },
+  {
+    "latin": "hypothalamus",
+    "uz": "Gipotalamus",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Hypothalamus",
+    "number": 822
+  },
+  {
+    "latin": "epithalamus",
+    "uz": "Epitalamus",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Epithalamus",
+    "number": 823
+  },
+  {
+    "latin": "subthalamus",
+    "uz": "Subtalamus",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Subthalamus",
+    "number": 824
+  },
+  {
+    "latin": "corpus pineale",
+    "uz": "G‘urrasimon bez",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Corpus pineale",
+    "number": 825
+  },
+  {
+    "latin": "glandula pinealis",
+    "uz": "Epifiz bezi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Glandula pinealis",
+    "number": 826
+  },
+  {
+    "latin": "hypophysis",
+    "uz": "Gipofiz",
+    "previousUz": "miya ortig‘i, gipofiz",
+    "action": "updated",
+    "suppliedLatin": "Hypophysis",
+    "number": 827
+  },
+  {
+    "latin": "infundibulum",
+    "uz": "Gipofiz voronkasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Infundibulum",
+    "number": 828
+  },
+  {
+    "latin": "chiasma opticum",
+    "uz": "Ko‘ruv nervlari kesishmasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Chiasma opticum",
+    "number": 829
+  },
+  {
+    "latin": "corpus geniculatum laterale",
+    "uz": "Lateral tizzasimon tana",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Corpus geniculatum laterale",
+    "number": 830
+  },
+  {
+    "latin": "corpus geniculatum mediale",
+    "uz": "Medial tizzasimon tana",
+    "previousUz": "medial genikulate tana",
+    "action": "updated",
+    "suppliedLatin": "Corpus geniculatum mediale",
+    "number": 831
+  },
+  {
+    "latin": "nucleus caudatus",
+    "uz": "Dumli yadro",
+    "previousUz": "dumsimon yadro",
+    "action": "updated",
+    "suppliedLatin": "Nucleus caudatus",
+    "number": 832
+  },
+  {
+    "latin": "nucleus lentiformis",
+    "uz": "Yasmiqsimon yadro",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Nucleus lentiformis",
+    "number": 833
+  },
+  {
+    "latin": "putamen",
+    "uz": "Putamen, yasmiqsimon yadroning tashqi qismi",
+    "previousUz": "putamen",
+    "action": "updated",
+    "suppliedLatin": "Putamen",
+    "number": 834
+  },
+  {
+    "latin": "globus pallidus",
+    "uz": "Oqartusimon shar",
+    "previousUz": "globus pallidus",
+    "action": "updated",
+    "suppliedLatin": "Globus pallidus",
+    "number": 835
+  },
+  {
+    "latin": "claustrum",
+    "uz": "To‘siq",
+    "previousUz": "klaustrum",
+    "action": "updated",
+    "suppliedLatin": "Claustrum",
+    "number": 836
+  },
+  {
+    "latin": "corpus striatum",
+    "uz": "Targ‘il tana",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Corpus striatum",
+    "number": 837
+  },
+  {
+    "latin": "hippocampus",
+    "uz": "Gippokamp",
+    "previousUz": "hippokampus",
+    "action": "updated",
+    "suppliedLatin": "Hippocampus",
+    "number": 838
+  },
+  {
+    "latin": "amygdala",
+    "uz": "Bodomsimon tana",
+    "previousUz": "bodom",
+    "action": "updated",
+    "suppliedLatin": "Amygdala",
+    "number": 839
+  },
+  {
+    "latin": "corpus callosum",
+    "uz": "Qadoqsimon tana",
+    "previousUz": "tana qadoqsimon",
+    "action": "updated",
+    "suppliedLatin": "Corpus callosum",
+    "number": 840
+  },
+  {
+    "latin": "meninges",
+    "uz": "Miya pardalari",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Meninges",
+    "number": 841
+  },
+  {
+    "latin": "dura mater encephali",
+    "uz": "Bosh miyaning qattiq pardasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Dura mater encephali",
+    "number": 842
+  },
+  {
+    "latin": "arachnoidea mater",
+    "uz": "O‘rgimchaksimon parda",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Arachnoidea mater",
+    "number": 843
+  },
+  {
+    "latin": "pia mater",
+    "uz": "Yumshoq parda",
+    "previousUz": "miyaning yumshoq pardasi; yumshoq miya pardasi",
+    "action": "updated",
+    "suppliedLatin": "Pia mater",
+    "number": 844
+  },
+  {
+    "latin": "spatium subarachnoideum",
+    "uz": "O‘rgimchaksimon parda osti bo‘shlig‘i",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Spatium subarachnoideum",
+    "number": 845
+  },
+  {
+    "latin": "liquor cerebrospinalis",
+    "uz": "Orqa miya suyuqligi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Liquor cerebrospinalis",
+    "number": 846
+  },
+  {
+    "latin": "ventriculus lateralis",
+    "uz": "Yon qorincha",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Ventriculus lateralis",
+    "number": 847
+  },
+  {
+    "latin": "ventriculus tertius",
+    "uz": "Uchinchi qorincha",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Ventriculus tertius",
+    "number": 848
+  },
+  {
+    "latin": "ventriculus quartus",
+    "uz": "To‘rtinchi qorincha",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Ventriculus quartus",
+    "number": 849
+  },
+  {
+    "latin": "plexus choroideus",
+    "uz": "Tomirli chigal",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Plexus choroideus",
+    "number": 850
+  },
+  {
+    "latin": "canalis centralis medullae spinalis",
+    "uz": "Orqa miyaning markaziy kanali",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Canalis centralis medullae spinalis",
+    "number": 851
+  },
+  {
+    "latin": "intumescentia cervicalis",
+    "uz": "Bo‘yin kengaymasi",
+    "previousUz": "bo‘yin enlargementi",
+    "action": "updated",
+    "suppliedLatin": "Intumescentia cervicalis",
+    "number": 852
+  },
+  {
+    "latin": "intumescentia lumbosacralis",
+    "uz": "Bel-dumg‘aza kengaymasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Intumescentia lumbosacralis",
+    "number": 853
+  },
+  {
+    "latin": "conus medullaris",
+    "uz": "Orqa miyaning konussimon uchi",
+    "previousUz": "konus medullaris",
+    "action": "updated",
+    "suppliedLatin": "Conus medullaris",
+    "number": 854
+  },
+  {
+    "latin": "filum terminale",
+    "uz": "Oxirgi ip",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Filum terminale",
+    "number": 855
+  },
+  {
+    "latin": "cauda equina",
+    "uz": "Ot dumi",
+    "previousUz": "kauda ekvina",
+    "action": "updated",
+    "suppliedLatin": "Cauda equina",
+    "number": 856
+  },
+  {
+    "latin": "fissura mediana anterior",
+    "uz": "Oldingi o‘rta yoriq",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Fissura mediana anterior",
+    "number": 857
+  },
+  {
+    "latin": "sulcus medianus posterior",
+    "uz": "Orqa o‘rta egat",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Sulcus medianus posterior",
+    "number": 858
+  },
+  {
+    "latin": "cornu anterius medullae spinalis",
+    "uz": "Orqa miyaning oldingi shoxi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Cornu anterius medullae spinalis",
+    "number": 859
+  },
+  {
+    "latin": "cornu posterius medullae spinalis",
+    "uz": "Orqa miyaning orqa shoxi",
+    "previousUz": "orqa miyaning orqa shoxi",
+    "action": "updated",
+    "suppliedLatin": "Cornu posterius medullae spinalis",
+    "number": 860
+  },
+  {
+    "latin": "nervus olfactorius",
+    "uz": "Hid bilish nervi (I)",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Nervus olfactorius",
+    "number": 861
+  },
+  {
+    "latin": "nervus opticus",
+    "uz": "Ko‘ruv nervi (II)",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Nervus opticus",
+    "number": 862
+  },
+  {
+    "latin": "nervus oculomotorius",
+    "uz": "Ko‘zni harakatlantiruvchi nerv (III)",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Nervus oculomotorius",
+    "number": 863
+  },
+  {
+    "latin": "nervus trochlearis",
+    "uz": "G‘altak nervi (IV)",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Nervus trochlearis",
+    "number": 864
+  },
+  {
+    "latin": "nervus trigeminus",
+    "uz": "Uch shoxli nerv (V)",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Nervus trigeminus",
+    "number": 865
+  },
+  {
+    "latin": "nervus abducens",
+    "uz": "Uzoqlashtiruvchi nerv (VI)",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Nervus abducens",
+    "number": 866
+  },
+  {
+    "latin": "nervus facialis",
+    "uz": "Yuz nervi (VII)",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Nervus facialis",
+    "number": 867
+  },
+  {
+    "latin": "nervus vestibulocochlearis",
+    "uz": "Dahliz-chig‘anoq nervi (VIII)",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Nervus vestibulocochlearis",
+    "number": 868
+  },
+  {
+    "latin": "nervus glossopharyngeus",
+    "uz": "Til-halqum nervi (IX)",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Nervus glossopharyngeus",
+    "number": 869
+  },
+  {
+    "latin": "nervus vagus",
+    "uz": "Adashgan nerv (X)",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Nervus vagus",
+    "number": 870
+  },
+  {
+    "latin": "nervus accessorius",
+    "uz": "Qo‘shimcha nerv (XI)",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Nervus accessorius",
+    "number": 871
+  },
+  {
+    "latin": "nervus hypoglossus",
+    "uz": "Tilosti nervi (XII)",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Nervus hypoglossus",
+    "number": 872
+  },
+  {
+    "latin": "ganglion trigeminale",
+    "uz": "Uch shoxli nerv tuguni",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Ganglion trigeminale",
+    "number": 873
+  },
+  {
+    "latin": "nervus ophthalmicus",
+    "uz": "Ko‘z nervi (V1)",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Nervus ophthalmicus",
+    "number": 874
+  },
+  {
+    "latin": "nervus maxillaris",
+    "uz": "Yuqori jag‘ nervi (V2)",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Nervus maxillaris",
+    "number": 875
+  },
+  {
+    "latin": "nervus mandibularis",
+    "uz": "Pastki jag‘ nervi (V3)",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Nervus mandibularis",
+    "number": 876
+  },
+  {
+    "latin": "nervus supraorbitalis",
+    "uz": "Ko‘z kosasi usti nervi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Nervus supraorbitalis",
+    "number": 877
+  },
+  {
+    "latin": "nervus supratrochlearis",
+    "uz": "G‘altak usti nervi",
+    "previousUz": "supratroxlear nerv",
+    "action": "updated",
+    "suppliedLatin": "Nervus supratrochlearis",
+    "number": 878
+  },
+  {
+    "latin": "nervus infraorbitalis",
+    "uz": "Ko‘z kosasi osti nervi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Nervus infraorbitalis",
+    "number": 879
+  },
+  {
+    "latin": "nervus mentalis",
+    "uz": "Engak nervi",
+    "previousUz": "engak nerv",
+    "action": "updated",
+    "suppliedLatin": "Nervus mentalis",
+    "number": 880
+  },
+  {
+    "latin": "nervus alveolaris inferior",
+    "uz": "Pastki alveolyar nerv",
+    "previousUz": "pastki alveolyar nerv",
+    "action": "updated",
+    "suppliedLatin": "Nervus alveolaris inferior",
+    "number": 881
+  },
+  {
+    "latin": "nervus lingualis",
+    "uz": "Til nervi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Nervus lingualis",
+    "number": 882
+  },
+  {
+    "latin": "nervus buccalis",
+    "uz": "Lunj nervi",
+    "previousUz": "lunj nervi",
+    "action": "updated",
+    "suppliedLatin": "Nervus buccalis",
+    "number": 883
+  },
+  {
+    "latin": "nervus auriculotemporalis",
+    "uz": "Quloq-chakka nervi",
+    "previousUz": "quloq-chakka nerv",
+    "action": "updated",
+    "suppliedLatin": "Nervus auriculotemporalis",
+    "number": 884
+  },
+  {
+    "latin": "nervus nasociliaris",
+    "uz": "Burun-ko‘z nervi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Nervus nasociliaris",
+    "number": 885
+  },
+  {
+    "latin": "ganglion ciliare",
+    "uz": "Kipriksimon nerv tuguni",
+    "previousUz": "kipriksimon gangliy",
+    "action": "updated",
+    "suppliedLatin": "Ganglion ciliare",
+    "number": 886
+  },
+  {
+    "latin": "ganglion pterygopalatinum",
+    "uz": "Qanot-tanglay nerv tuguni",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Ganglion pterygopalatinum",
+    "number": 887
+  },
+  {
+    "latin": "ganglion submandibulare",
+    "uz": "Jag‘osti nerv tuguni",
+    "previousUz": "pastki jag‘ osti gangliy",
+    "action": "updated",
+    "suppliedLatin": "Ganglion submandibulare",
+    "number": 888
+  },
+  {
+    "latin": "ganglion oticum",
+    "uz": "Quloq nerv tuguni",
+    "previousUz": "otik gangliy",
+    "action": "updated",
+    "suppliedLatin": "Ganglion oticum",
+    "number": 889
+  },
+  {
+    "latin": "chorda tympani",
+    "uz": "Nog‘ora tori",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Chorda tympani",
+    "number": 890
+  },
+  {
+    "latin": "nervus petrosus major",
+    "uz": "Katta toshsimon nerv",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Nervus petrosus major",
+    "number": 891
+  },
+  {
+    "latin": "nervus stapedius",
+    "uz": "Uzangi mushagi nervi",
+    "previousUz": "stapedius mushakga boruvchi nerv",
+    "action": "updated",
+    "suppliedLatin": "Nervus stapedius",
+    "number": 892
+  },
+  {
+    "latin": "nervus auricularis posterior",
+    "uz": "Orqa quloq nervi",
+    "previousUz": "orqa quloq nervi",
+    "action": "updated",
+    "suppliedLatin": "Nervus auricularis posterior",
+    "number": 893
+  },
+  {
+    "latin": "ramus temporalis nervi facialis",
+    "uz": "Yuz nervining chakka tarmog‘i",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Ramus temporalis nervi facialis",
+    "number": 894
+  },
+  {
+    "latin": "ramus zygomaticus nervi facialis",
+    "uz": "Yuz nervining yonoq tarmog‘i",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Ramus zygomaticus nervi facialis",
+    "number": 895
+  },
+  {
+    "latin": "ramus buccalis nervi facialis",
+    "uz": "Yuz nervining lunj tarmog‘i",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Ramus buccalis nervi facialis",
+    "number": 896
+  },
+  {
+    "latin": "ramus marginalis mandibulae",
+    "uz": "Pastki jag‘ cheti tarmog‘i",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Ramus marginalis mandibulae",
+    "number": 897
+  },
+  {
+    "latin": "ramus colli nervi facialis",
+    "uz": "Yuz nervining bo‘yin tarmog‘i",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Ramus colli nervi facialis",
+    "number": 898
+  },
+  {
+    "latin": "nervus vestibularis",
+    "uz": "Dahliz nervi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Nervus vestibularis",
+    "number": 899
+  },
+  {
+    "latin": "nervus cochlearis",
+    "uz": "Chig‘anoq nervi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Nervus cochlearis",
+    "number": 900
+  },
+  {
+    "latin": "nervus tympanicus",
+    "uz": "Nog‘ora nervi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Nervus tympanicus",
+    "number": 901
+  },
+  {
+    "latin": "nervus laryngeus superior",
+    "uz": "Yuqori hiqildoq nervi",
+    "previousUz": "yuqori hiqildoq nervi",
+    "action": "updated",
+    "suppliedLatin": "Nervus laryngeus superior",
+    "number": 902
+  },
+  {
+    "latin": "nervus laryngeus recurrens",
+    "uz": "Qaytuvchi hiqildoq nervi",
+    "previousUz": "qaytuvchi hiqildoq nervi",
+    "action": "updated",
+    "suppliedLatin": "Nervus laryngeus recurrens",
+    "number": 903
+  },
+  {
+    "latin": "nervus accessorius spinalis",
+    "uz": "Qo‘shimcha nervning orqa miya qismi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Nervus accessorius spinalis",
+    "number": 904
+  },
+  {
+    "latin": "radix cranialis nervi accessorii",
+    "uz": "Qo‘shimcha nervning kalla ildizi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Radix cranialis nervi accessorii",
+    "number": 905
+  },
+  {
+    "latin": "nervus spinalis",
+    "uz": "Orqa miya nervi",
+    "previousUz": "orqa miya nervi",
+    "action": "updated",
+    "suppliedLatin": "Nervus spinalis",
+    "number": 906
+  },
+  {
+    "latin": "radix anterior nervi spinalis",
+    "uz": "Orqa miya nervining oldingi ildizi",
+    "previousUz": "orqa miya nervining oldingi ildizi",
+    "action": "updated",
+    "suppliedLatin": "Radix anterior nervi spinalis",
+    "number": 907
+  },
+  {
+    "latin": "radix posterior nervi spinalis",
+    "uz": "Orqa miya nervining orqa ildizi",
+    "previousUz": "orqa miya nervining orqa ildizi",
+    "action": "updated",
+    "suppliedLatin": "Radix posterior nervi spinalis",
+    "number": 908
+  },
+  {
+    "latin": "ganglion spinale",
+    "uz": "Orqa miya nervi tuguni",
+    "previousUz": "orqa miya gangliyi",
+    "action": "updated",
+    "suppliedLatin": "Ganglion spinale",
+    "number": 909
+  },
+  {
+    "latin": "ramus anterior nervi spinalis",
+    "uz": "Orqa miya nervining oldingi tarmog‘i",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Ramus anterior nervi spinalis",
+    "number": 910
+  },
+  {
+    "latin": "ramus posterior nervi spinalis",
+    "uz": "Orqa miya nervining orqa tarmog‘i",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Ramus posterior nervi spinalis",
+    "number": 911
+  },
+  {
+    "latin": "ramus communicans albus",
+    "uz": "Oq biriktiruvchi tarmoq",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Ramus communicans albus",
+    "number": 912
+  },
+  {
+    "latin": "ramus communicans griseus",
+    "uz": "Kulrang biriktiruvchi tarmoq",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Ramus communicans griseus",
+    "number": 913
+  },
+  {
+    "latin": "nervi cervicales",
+    "uz": "Bo‘yin nervlari",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Nervi cervicales",
+    "number": 914
+  },
+  {
+    "latin": "nervi thoracici",
+    "uz": "Ko‘krak nervlari",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Nervi thoracici",
+    "number": 915
+  },
+  {
+    "latin": "nervi lumbales",
+    "uz": "Bel nervlari",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Nervi lumbales",
+    "number": 916
+  },
+  {
+    "latin": "nervi sacrales",
+    "uz": "Dumg‘aza nervlari",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Nervi sacrales",
+    "number": 917
+  },
+  {
+    "latin": "nervus coccygeus",
+    "uz": "Dum nervi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Nervus coccygeus",
+    "number": 918
+  },
+  {
+    "latin": "nervi intercostales",
+    "uz": "Qovurg‘alararo nervlar",
+    "previousUz": "qovurg‘alararo nervlar",
+    "action": "updated",
+    "suppliedLatin": "Nervi intercostales",
+    "number": 919
+  },
+  {
+    "latin": "nervus subcostalis",
+    "uz": "Qovurg‘aosti nervi",
+    "previousUz": "qovurg‘a osti nerv",
+    "action": "updated",
+    "suppliedLatin": "Nervus subcostalis",
+    "number": 920
+  },
+  {
+    "latin": "plexus cervicalis",
+    "uz": "Bo‘yin nerv chigali",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Plexus cervicalis",
+    "number": 921
+  },
+  {
+    "latin": "ansa cervicalis",
+    "uz": "Bo‘yin nerv halqasi",
+    "previousUz": "halqa servikalis",
+    "action": "updated",
+    "suppliedLatin": "Ansa cervicalis",
+    "number": 922
+  },
+  {
+    "latin": "nervus phrenicus",
+    "uz": "Diafragma nervi",
+    "previousUz": "diafragma nerv",
+    "action": "updated",
+    "suppliedLatin": "Nervus phrenicus",
+    "number": 923
+  },
+  {
+    "latin": "plexus brachialis",
+    "uz": "Yelka nerv chigali",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Plexus brachialis",
+    "number": 924
+  },
+  {
+    "latin": "truncus superior plexus brachialis",
+    "uz": "Yelka chigalining yuqori poyasi",
+    "previousUz": "yelka chigalining yuqori poyasi",
+    "action": "updated",
+    "suppliedLatin": "Truncus superior plexus brachialis",
+    "number": 925
+  },
+  {
+    "latin": "truncus medius plexus brachialis",
+    "uz": "Yelka chigalining o‘rta poyasi",
+    "previousUz": "yelka chigalining o‘rta poyasi",
+    "action": "updated",
+    "suppliedLatin": "Truncus medius plexus brachialis",
+    "number": 926
+  },
+  {
+    "latin": "truncus inferior plexus brachialis",
+    "uz": "Yelka chigalining pastki poyasi",
+    "previousUz": "yelka chigalining pastki poyasi",
+    "action": "updated",
+    "suppliedLatin": "Truncus inferior plexus brachialis",
+    "number": 927
+  },
+  {
+    "latin": "fasciculus lateralis plexus brachialis",
+    "uz": "Yelka chigalining lateral tutami",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Fasciculus lateralis plexus brachialis",
+    "number": 928
+  },
+  {
+    "latin": "fasciculus medialis plexus brachialis",
+    "uz": "Yelka chigalining medial tutami",
+    "previousUz": "yelka chigalining medial tizimchasi",
+    "action": "updated",
+    "suppliedLatin": "Fasciculus medialis plexus brachialis",
+    "number": 929
+  },
+  {
+    "latin": "fasciculus posterior plexus brachialis",
+    "uz": "Yelka chigalining orqa tutami",
+    "previousUz": "yelka chigalining orqa tizimchasi",
+    "action": "updated",
+    "suppliedLatin": "Fasciculus posterior plexus brachialis",
+    "number": 930
+  },
+  {
+    "latin": "nervus axillaris",
+    "uz": "Qo‘ltiq nervi",
+    "previousUz": "qo‘ltiq nervi",
+    "action": "updated",
+    "suppliedLatin": "Nervus axillaris",
+    "number": 931
+  },
+  {
+    "latin": "nervus musculocutaneus",
+    "uz": "Mushak-teri nervi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Nervus musculocutaneus",
+    "number": 932
+  },
+  {
+    "latin": "nervus medianus",
+    "uz": "O‘rta nerv",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Nervus medianus",
+    "number": 933
+  },
+  {
+    "latin": "nervus ulnaris",
+    "uz": "Tirsak nervi",
+    "previousUz": "tirsak nervi",
+    "action": "updated",
+    "suppliedLatin": "Nervus ulnaris",
+    "number": 934
+  },
+  {
+    "latin": "nervus radialis",
+    "uz": "Radial nerv",
+    "previousUz": "bilak nervi",
+    "action": "updated",
+    "suppliedLatin": "Nervus radialis",
+    "number": 935
+  },
+  {
+    "latin": "plexus lumbalis",
+    "uz": "Bel nerv chigali",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Plexus lumbalis",
+    "number": 936
+  },
+  {
+    "latin": "nervus femoralis",
+    "uz": "Son nervi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Nervus femoralis",
+    "number": 937
+  },
+  {
+    "latin": "nervus obturatorius",
+    "uz": "Yopqich nerv",
+    "previousUz": "yopqich nerv",
+    "action": "updated",
+    "suppliedLatin": "Nervus obturatorius",
+    "number": 938
+  },
+  {
+    "latin": "plexus sacralis",
+    "uz": "Dumg‘aza nerv chigali",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Plexus sacralis",
+    "number": 939
+  },
+  {
+    "latin": "nervus ischiadicus",
+    "uz": "O‘tirg‘ich nervi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Nervus ischiadicus",
+    "number": 940
+  },
+  {
+    "latin": "nervus tibialis",
+    "uz": "Katta boldir nervi",
+    "previousUz": "katta boldir nervi",
+    "action": "updated",
+    "suppliedLatin": "Nervus tibialis",
+    "number": 941
+  },
+  {
+    "latin": "nervus fibularis communis",
+    "uz": "Umumiy kichik boldir nervi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Nervus fibularis communis",
+    "number": 942
+  },
+  {
+    "latin": "nervus fibularis superficialis",
+    "uz": "Yuzaki kichik boldir nervi",
+    "previousUz": "yuza kichik boldir nervi",
+    "action": "updated",
+    "suppliedLatin": "Nervus fibularis superficialis",
+    "number": 943
+  },
+  {
+    "latin": "nervus fibularis profundus",
+    "uz": "Chuqur kichik boldir nervi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Nervus fibularis profundus",
+    "number": 944
+  },
+  {
+    "latin": "nervus suralis",
+    "uz": "Boldirning orqa-yon teri nervi",
+    "previousUz": "boldir nerv",
+    "action": "updated",
+    "suppliedLatin": "Nervus suralis",
+    "number": 945
+  },
+  {
+    "latin": "nervus saphenus",
+    "uz": "Teri osti nervi",
+    "previousUz": "teri osti nerv",
+    "action": "updated",
+    "suppliedLatin": "Nervus saphenus",
+    "number": 946
+  },
+  {
+    "latin": "nervus plantaris medialis",
+    "uz": "Medial kaft nervi",
+    "previousUz": "medial oyoq kafti nervi",
+    "action": "updated",
+    "suppliedLatin": "Nervus plantaris medialis",
+    "number": 947
+  },
+  {
+    "latin": "nervus plantaris lateralis",
+    "uz": "Lateral kaft nervi",
+    "previousUz": "yon oyoq kafti nervi",
+    "action": "updated",
+    "suppliedLatin": "Nervus plantaris lateralis",
+    "number": 948
+  },
+  {
+    "latin": "systema nervosum sympathicum",
+    "uz": "Simpatik nerv tizimi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Systema nervosum sympathicum",
+    "number": 949
+  },
+  {
+    "latin": "systema nervosum parasympathicum",
+    "uz": "Parasimpatik nerv tizimi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Systema nervosum parasympathicum",
+    "number": 950
+  },
+  {
+    "latin": "truncus sympathicus",
+    "uz": "Simpatik poya",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Truncus sympathicus",
+    "number": 951
+  },
+  {
+    "latin": "ganglion cervicale superius",
+    "uz": "Yuqori bo‘yin simpatik tuguni",
+    "previousUz": "yuqori bo‘yin gangliyi",
+    "action": "updated",
+    "suppliedLatin": "Ganglion cervicale superius",
+    "number": 952
+  },
+  {
+    "latin": "ganglion cervicale medium",
+    "uz": "O‘rta bo‘yin simpatik tuguni",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Ganglion cervicale medium",
+    "number": 953
+  },
+  {
+    "latin": "ganglion cervicale inferius",
+    "uz": "Pastki bo‘yin simpatik tuguni",
+    "previousUz": "pastki bo‘yin gangliyi",
+    "action": "updated",
+    "suppliedLatin": "Ganglion cervicale inferius",
+    "number": 954
+  },
+  {
+    "latin": "ganglion stellatum",
+    "uz": "Yulduzsimon nerv tuguni",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Ganglion stellatum",
+    "number": 955
+  },
+  {
+    "latin": "plexus cardiacus",
+    "uz": "Yurak nerv chigali",
+    "previousUz": "yurak chigali",
+    "action": "updated",
+    "suppliedLatin": "Plexus cardiacus",
+    "number": 956
+  },
+  {
+    "latin": "plexus pulmonalis",
+    "uz": "O‘pka nerv chigali",
+    "previousUz": "o‘pka chigali",
+    "action": "updated",
+    "suppliedLatin": "Plexus pulmonalis",
+    "number": 957
+  },
+  {
+    "latin": "plexus coeliacus",
+    "uz": "Qorin poyasi atrofidagi nerv chigali",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Plexus coeliacus",
+    "number": 958
+  },
+  {
+    "latin": "plexus hypogastricus inferior",
+    "uz": "Pastki gipogastrik nerv chigali",
+    "previousUz": "pastki hipogastrik chigal",
+    "action": "updated",
+    "suppliedLatin": "Plexus hypogastricus inferior",
+    "number": 959
+  },
+  {
+    "latin": "nervi splanchnici",
+    "uz": "Ichki a’zolarga boruvchi splanxnik nervlar",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Nervi splanchnici",
+    "number": 960
+  }
+]

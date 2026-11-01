@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.medstudy.app.DictionaryVisualTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-10-29T17:38:57" hostname="59f879db6c79" time="3.546">
+  <properties/>
+  <testcase name="fullCorpusSearchDisplaysWordAndPhraseResults" classname="com.medstudy.app.DictionaryVisualTest" time="3.009"/>
+  <testcase name="russianOnlyEntryDisplaysWithoutBlankComparison" classname="com.medstudy.app.DictionaryVisualTest" time="0.537"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

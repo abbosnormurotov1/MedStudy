@@ -1,0 +1,810 @@
+0	thoracic muscles	мышцы груди
+1	levatores costarum muscles	мышцы, поднимающие рёбра
+2	rectus thoracis muscle	прямая мышца груди
+3	sternal part of diaphragm	грудинная часть диафрагмы
+4	costal part of diaphragm	рёберная часть диафрагмы
+5	lumbar part of diaphragm	поясничная часть диафрагмы
+6	central tendon	сухожильный центр
+7	right crus of diaphragm	правая ножка диафрагмы
+8	aortic hiatus	аортальное отверстие
+9	medial arcuate ligament	медиальная дугообразная связка
+10	lateral arcuate ligament	латеральная дугообразная связка
+11	sternocostal triangle	грудино-рёберный треугольник
+12	lumbocostal triangle	пояснично-рёберный треугольник
+13	semilunar line	полулунная линия
+14	aponeurosis of external abdominal oblique muscle	апоневроз наружной косой мышцы живота
+15	psoas fascia	фасция поясничной мышцы
+16	conjoint tendon	соединённое сухожилие
+17	pectineal ligament	гребенчатая связка
+18	pelvic diaphragm	диафрагма таза
+19	levator ani muscle	мышца, поднимающая задний проход
+20	puborectalis muscle	лобково-прямокишечная мышца
+21	iliococcygeus muscle	подвздошно-копчиковая мышца
+22	tendinous arch of levator ani	сухожильная дуга мышцы, поднимающей задний проход
+23	anal hiatus	заднепроходное отверстие
+24	perineal body	сухожильный центр промежности
+25	external anal sphincter muscle	наружный сфинктер заднего прохода
+26	subcutaneous part of external anal sphincter	подкожная часть наружного сфинктера заднего прохода
+27	superficial part of external anal sphincter	поверхностная часть наружного сфинктера заднего прохода
+28	deep part of external anal sphincter	глубокая часть наружного сфинктера заднего прохода
+29	internal anal sphincter muscle	внутренний сфинктер заднего прохода
+30	superficial transverse perineal muscle	поверхностная поперечная мышца промежности
+31	deep transverse perineal muscle	глубокая поперечная мышца промежности
+32	bulbospongiosus muscle	луковично-губчатая мышца
+33	compressor urethrae muscle	мышца, сжимающая мочеиспускательный канал
+34	external urethral sphincter muscle	наружный сфинктер мочеиспускательного канала
+35	urethrovaginal muscle	уретровлагалищная мышца
+36	rectourethral muscle	прямокишечно-уретральная мышца
+37	superficial perineal fascia	поверхностная фасция промежности
+38	deep perineal fascia	глубокая фасция промежности
+39	perineal membrane	мембрана промежности
+40	ischioanal fossa	седалищно-анальная ямка
+41	rectovaginal septum	прямокишечно-влагалищная перегородка
+42	rectoprostatic septum	прямокишечно-предстательная перегородка
+43	anococcygeal raphe	заднепроходно-копчиковый шов
+44	abdominal pressure	внутрибрюшное давление
+45	muscle tone	мышечный тонус
+46	muscle relaxation	расслабление мышцы
+47	muscle spasm	мышечный спазм
+48	muscle paralysis	паралич мышцы
+49	abdominal hernia	грыжа живота
+50	diastasis of rectus abdominis muscles	диастаз прямых мышц живота
+51	muscles of upper limb	мышцы верхней конечности
+52	clavicular part of deltoid muscle	ключичная часть дельтовидной мышцы
+53	spinal part of deltoid muscle	остистая часть дельтовидной мышцы
+54	deep brachialis muscle	глубокая плечевая мышца
+55	muscles of hand	мышцы кисти
+56	oblique head of adductor pollicis	косая головка мышцы, приводящей большой палец кисти
+57	transverse head of adductor pollicis	поперечная головка мышцы, приводящей большой палец кисти
+58	muscles of lower limb	мышцы нижней конечности
+59	long head of biceps femoris	длинная головка двуглавой мышцы бедра
+60	tendon of gluteus medius muscle	сухожилие средней ягодичной мышцы
+61	trochanteric bursa	вертельная сумка
+62	ischial bursa	седалищная сумка
+63	lesser sciatic foramen	малое седалищное отверстие
+64	popliteus muscle	подколенная мышца
+65	flexor digitorum longus muscle	длинный сгибатель пальцев стопы
+66	flexor hallucis longus muscle	длинный сгибатель большого пальца стопы
+67	medial head of gastrocnemius	медиальная головка икроножной мышцы
+68	triceps surae muscle	трёхглавая мышца голени
+69	tendon of tibialis posterior muscle	сухожилие задней большеберцовой мышцы
+70	tendon of flexor digitorum longus	сухожилие длинного сгибателя пальцев
+71	tendon of flexor hallucis longus	сухожилие длинного сгибателя большого пальца стопы
+72	crural chiasm	перекрёст сухожилий голени
+73	plantar chiasm	подошвенный перекрёст сухожилий
+74	malleolar canal	лодыжковый канал
+75	flexor retinaculum	удерживатель сухожилий мышц-сгибателей
+76	superior extensor retinaculum	верхний удерживатель сухожилий мышц-разгибателей
+77	inferior extensor retinaculum	нижний удерживатель сухожилий мышц-разгибателей
+78	superior fibular retinaculum	верхний удерживатель сухожилий малоберцовых мышц
+79	extensor digitorum brevis muscle	короткий разгибатель пальцев стопы
+80	extensor hallucis brevis muscle	короткий разгибатель большого пальца стопы
+81	belly of extensor digitorum brevis	брюшко короткого разгибателя пальцев
+82	tendon of extensor digitorum brevis	сухожилие короткого разгибателя пальцев
+83	tendon of extensor hallucis brevis	сухожилие короткого разгибателя большого пальца стопы
+84	dorsal aponeurosis of foot	тыльный апоневроз стопы
+85	extensor tendons	сухожилия разгибателей
+86	sheaths of extensor tendons	влагалища сухожилий разгибателей
+87	abductor hallucis muscle	мышца, отводящая большой палец стопы
+88	head of abductor hallucis muscle	головка мышцы, отводящей большой палец стопы
+89	tendon of flexor digitorum brevis	сухожилие короткого сгибателя пальцев
+90	tendon of abductor digiti minimi muscle	сухожилие мышцы, отводящей мизинец
+91	calcaneal tubercle	бугорок пяточной кости
+92	medial process of calcaneal tuberosity	медиальный отросток пяточного бугра
+93	plantar aponeurosis	подошвенный апоневроз
+94	lumbrical muscles of foot	червеобразные мышцы стопы
+95	flexor hallucis brevis muscle	короткий сгибатель большого пальца стопы
+96	adductor hallucis muscle	мышца, приводящая большой палец стопы
+97	oblique head of adductor hallucis	косая головка мышцы, приводящей большой палец стопы
+98	transverse head of adductor hallucis	поперечная головка мышцы, приводящей большой палец стопы
+99	interosseous muscles	межкостные мышцы
+100	tendon of quadratus plantae muscle	сухожилие квадратной мышцы подошвы
+101	tendons of lumbrical muscles	сухожилия червеобразных мышц
+102	plantar fascia	подошвенная фасция
+103	intermuscular septum of sole	межмышечная перегородка подошвы
+104	fibrous sheath of tendon	фиброзное влагалище сухожилия
+105	mesotendon	брыжейка сухожилия
+106	paratenon	околосухожильная ткань
+107	common tendon	общее сухожилие
+108	terminal tendon	конечное сухожилие
+109	perforating tendon	прободающее сухожилие
+110	perforated tendon	прободённое сухожилие
+111	inferior fibular retinaculum	нижний удерживатель сухожилий малоберцовых мышц
+112	tendon groove	борозда сухожилия
+113	trochlea of fibularis longus	блок длинной малоберцовой мышцы
+114	sesamoid bones of great toe	сесамовидные кости большого пальца стопы
+115	medial longitudinal arch of foot	медиальный продольный свод стопы
+116	lateral longitudinal arch of foot	латеральный продольный свод стопы
+117	internal rotation	внутреннее вращение
+118	external rotation	наружное вращение
+119	inversion of foot	инверсия стопы
+120	eversion of foot	эверсия стопы
+121	dorsiflexion of foot	тыльное сгибание стопы
+122	plantar flexion	подошвенное сгибание
+123	flexion of digits	сгибание пальцев
+124	extension of digits	разгибание пальцев
+125	stabilisation	стабилизация
+126	agonist muscle	мышца-агонист
+127	antagonist muscle	мышца-антагонист
+128	synergist muscle	мышца-синергист
+129	cardiac cavity	полость сердца
+130	muscular part of interventricular septum	мышечная часть межжелудочковой перегородки
+131	limbus of fossa ovalis	край овальной ямки
+132	right atrioventricular valve	правый предсердно-желудочковый клапан
+133	left atrioventricular valve	левый предсердно-желудочковый клапан
+134	anterior cusp of tricuspid valve	передняя створка трёхстворчатого клапана
+135	posterior cusp of tricuspid valve	задняя створка трёхстворчатого клапана
+136	septal cusp of tricuspid valve	перегородочная створка трёхстворчатого клапана
+137	anterior cusp of mitral valve	передняя створка митрального клапана
+138	posterior cusp of mitral valve	задняя створка митрального клапана
+139	semilunar cusp	полулунная заслонка
+140	nodule of semilunar cusp	узелок полулунной заслонки
+141	lunule of semilunar cusp	луночка полулунной заслонки
+142	anterior papillary muscle	передняя сосочковая мышца
+143	posterior papillary muscle	задняя сосочковая мышца
+144	septal papillary muscle	перегородочная сосочковая мышца
+145	fibrous ring of heart	фиброзное кольцо сердца
+146	cardiac conduction system	проводящая система сердца
+147	trunk of atrioventricular bundle	ствол предсердно-желудочкового пучка
+148	right branch	правая ветвь
+149	left branch	левая ветвь
+150	subendocardial part	подэндокардиальная часть
+151	membranous part	перепончатая часть
+152	atrial myocardium	миокард предсердий
+153	ventricular myocardium	миокард желудочков
+154	atrial systole	систола предсердий
+155	ventricular systole	систола желудочков
+156	cardiac diastole	диастола сердца
+157	cardiac excitation	возбуждение сердца
+158	conduction of excitation	проведение возбуждения
+159	cardiac automaticity	автоматия сердца
+160	right marginal branch	правая краевая ветвь
+161	left marginal branch	левая краевая ветвь
+162	posterior interventricular branch	задняя межжелудочковая ветвь
+163	sinoatrial nodal branch	ветвь синоатриального узла
+164	atrioventricular nodal branch	ветвь атриовентрикулярного узла
+165	interventricular septal branches	межжелудочковые перегородочные ветви
+166	atrial branches	предсердные ветви
+167	ventricular branches	желудочковые ветви
+168	diagonal branches	диагональные ветви
+169	branches of conus arteriosus	ветви артериального конуса
+170	coronary anastomoses	венечные анастомозы
+171	coronary circulation	коронарное кровообращение
+172	myocardial perfusion	перфузия миокарда
+173	myocardial ischaemia	ишемия миокарда
+174	coronary artery stenosis	стеноз венечной артерии
+175	coronary thrombosis	коронарный тромбоз
+176	anterior cardiac veins	передние вены сердца
+177	smallest cardiac veins	наименьшие вены сердца
+178	posterior vein of left ventricle	задняя вена левого желудочка
+179	posterior interventricular vein	задняя межжелудочковая вена
+180	left marginal vein	левая краевая вена
+181	right marginal vein	правая краевая вена
+182	atrial veins	предсердные вены
+183	ventricular veins	желудочковые вены
+184	venous reflux	венозный рефлюкс
+185	venous pressure	венозное давление
+186	valvular insufficiency	недостаточность клапана
+187	blood regurgitation	регургитация крови
+188	thoracic part of aorta	грудная часть аорты
+189	abdominal part of aorta	брюшная часть аорты
+190	aortic root	корень аорты
+191	aortic bulb	луковица аорты
+192	right subclavian artery	правая подключичная артерия
+193	left subclavian artery	левая подключичная артерия
+194	aortic isthmus	перешеек аорты
+195	ligamentum arteriosum	артериальная связка
+196	branches of aorta	ветви аорты
+197	aortic bifurcation	бифуркация аорты
+198	terminal part of aorta	конечная часть аорты
+199	carotid sinus	сонный синус
+200	carotid body	сонный клубочек
+201	superior thyroid artery	верхняя щитовидная артерия
+202	lingual artery	язычная артерия
+203	facial artery	лицевая артерия
+204	occipital artery	затылочная артерия
+205	posterior auricular artery	задняя ушная артерия
+206	ascending pharyngeal artery	восходящая глоточная артерия
+207	superficial temporal artery	поверхностная височная артерия
+208	maxillary artery	верхнечелюстная артерия
+209	infraorbital artery	подглазничная артерия
+210	inferior thyroid artery	нижняя щитовидная артерия
+211	basilar artery	базилярная артерия
+212	anterior cerebral artery	передняя мозговая артерия
+213	middle cerebral artery	средняя мозговая артерия
+214	posterior cerebral artery	задняя мозговая артерия
+215	superior cerebellar artery	верхняя мозжечковая артерия
+216	anterior inferior cerebellar artery	передняя нижняя мозжечковая артерия
+217	posterior inferior cerebellar artery	задняя нижняя мозжечковая артерия
+218	cerebral arterial circle	артериальный круг большого мозга
+219	anterior spinal artery	передняя спинномозговая артерия
+220	posterior spinal artery	задняя спинномозговая артерия
+221	spinal branches	спинномозговые ветви
+222	ophthalmic artery	глазная артерия
+223	lacrimal artery	слёзная артерия
+224	supraorbital artery	надглазничная артерия
+225	supratrochlear artery	надблоковая артерия
+226	internal thoracic artery	внутренняя грудная артерия
+227	superior thoracic artery	верхняя грудная артерия
+228	thyrocervical trunk	щитошейный ствол
+229	costocervical trunk	рёберно-шейный ствол
+230	dorsal scapular artery	дорсальная артерия лопатки
+231	transverse cervical artery	поперечная артерия шеи
+232	circumflex scapular artery	артерия, огибающая лопатку
+233	thoracoacromial artery	грудоакромиальная артерия
+234	anterior circumflex humeral artery	передняя артерия, огибающая плечевую кость
+235	posterior circumflex humeral artery	задняя артерия, огибающая плечевую кость
+236	radial collateral artery	лучевая коллатеральная артерия
+237	elbow articular network	суставная сеть локтя
+238	radial recurrent artery	лучевая возвратная артерия
+239	anterior interosseous artery	передняя межкостная артерия
+240	palmar carpal branch	ладонная запястная ветвь
+241	dorsal carpal branch	тыльная запястная ветвь
+242	common palmar digital arteries	общие ладонные пальцевые артерии
+243	palmar metacarpal arteries	ладонные пястные артерии
+244	dorsal metacarpal arteries	тыльные пястные артерии
+245	principal artery of thumb	главная артерия большого пальца кисти
+246	bronchial arteries	бронхиальные артерии
+247	oesophageal arteries	пищеводные артерии
+248	pericardial branches	перикардиальные ветви
+249	mediastinal branches	средостенные ветви
+250	aortic branches	аортальные ветви
+251	superior phrenic arteries	верхние диафрагмальные артерии
+252	dorsal branches	дорсальные ветви
+253	spinal branches of intercostal arteries	спинномозговые ветви межрёберных артерий
+254	lateral cutaneous branch	латеральная кожная ветвь
+255	medial cutaneous branch	медиальная кожная ветвь
+256	superior epigastric artery	верхняя надчревная артерия
+257	proper hepatic artery	собственная печёночная артерия
+258	right gastroomental artery	правая желудочно-сальниковая артерия
+259	left gastroomental artery	левая желудочно-сальниковая артерия
+260	cystic artery	пузырная артерия
+261	renal arteries	почечные артерии
+262	middle suprarenal arteries	средние надпочечниковые артерии
+263	inferior phrenic arteries	нижние диафрагмальные артерии
+264	lumbar arteries	поясничные артерии
+265	testicular arteries	яичковые артерии
+266	ovarian arteries	яичниковые артерии
+267	inferior pancreaticoduodenal artery	нижняя поджелудочно-двенадцатиперстная артерия
+268	jejunal arteries	тощекишечные артерии
+269	ileocolic artery	подвздошно-ободочная артерия
+270	superior rectal artery	верхняя прямокишечная артерия
+271	hepatic branches	печёночные ветви
+272	pancreatic branches	поджелудочные ветви
+273	gastric branches	желудочные ветви
+274	duodenal branches	двенадцатиперстные ветви
+275	colic branches	ободочные ветви
+276	arterial arch	артериальная дуга
+277	arterial arcades	артериальные аркады
+278	straight vessels of intestine	прямые сосуды кишечника
+279	obturator artery	запирательная артерия
+280	superior gluteal artery	верхняя ягодичная артерия
+281	inferior gluteal artery	нижняя ягодичная артерия
+282	internal pudendal artery	внутренняя половая артерия
+283	middle rectal artery	средняя прямокишечная артерия
+284	superior vesical artery	верхняя мочепузырная артерия
+285	inferior vesical artery	нижняя мочепузырная артерия
+286	vaginal artery	влагалищная артерия
+287	deferential artery	артерия семявыносящего протока
+288	inferior rectal artery	нижняя прямокишечная артерия
+289	dorsal artery of clitoris	дорсальная артерия клитора
+290	deep artery of penis	глубокая артерия полового члена
+291	medial circumflex femoral artery	медиальная артерия, огибающая бедренную кость
+292	lateral circumflex femoral artery	латеральная артерия, огибающая бедренную кость
+293	superior medial and lateral genicular arteries	верхние медиальная и латеральная коленные артерии
+294	inferior medial and lateral genicular arteries	нижние медиальная и латеральная коленные артерии
+295	medial plantar artery	медиальная подошвенная артерия
+296	lateral plantar artery	латеральная подошвенная артерия
+297	deep plantar arch	глубокая подошвенная дуга
+298	common plantar digital arteries	общие подошвенные пальцевые артерии
+299	plantar metatarsal arteries	подошвенные плюсневые артерии
+300	dorsal metatarsal arteries	тыльные плюсневые артерии
+301	collateral artery	коллатеральная артерия
+302	arterial anastomosis	артериальный анастомоз
+303	vasoconstriction	сужение сосудов
+304	vasodilatation	расширение сосудов
+305	lingual vein	язычная вена
+306	superior thyroid vein	верхняя щитовидная вена
+307	middle thyroid vein	средняя щитовидная вена
+308	inferior thyroid vein	нижняя щитовидная вена
+309	confluence of sinuses	сток синусов
+310	great cerebral vein	большая вена мозга
+311	internal cerebral vein	внутренняя мозговая вена
+312	superficial middle cerebral vein	поверхностная средняя мозговая вена
+313	superior cerebral veins	верхние мозговые вены
+314	inferior cerebral veins	нижние мозговые вены
+315	labyrinthine vein	вена лабиринта
+316	emissary vein	эмиссарная вена
+317	posterior intercostal veins	задние межрёберные вены
+318	internal thoracic vein	внутренняя грудная вена
+319	bronchial veins	бронхиальные вены
+320	oesophageal veins	пищеводные вены
+321	interosseous veins of forearm	межкостные вены предплечья
+322	deep palmar venous arch	глубокая ладонная венозная дуга
+323	dorsal venous network of hand	тыльная венозная сеть кисти
+324	left suprarenal vein	левая надпочечниковая вена
+325	inferior phrenic vein	нижняя диафрагмальная вена
+326	lumbar vein	поясничная вена
+327	left testicular vein	левая яичковая вена
+328	right ovarian vein	правая яичниковая вена
+329	lumbar veins	поясничные вены
+330	deep circumflex iliac vein	глубокая вена, огибающая подвздошную кость
+331	superior epigastric vein	верхняя надчревная вена
+332	right gastroomental vein	правая желудочно-сальниковая вена
+333	left gastroomental vein	левая желудочно-сальниковая вена
+334	ileal veins	подвздошно-кишечные вены
+335	ileocolic vein	подвздошно-ободочная вена
+336	middle colic vein	средняя ободочная вена
+337	superior rectal vein	верхняя прямокишечная вена
+338	portocaval anastomoses	портокавальные анастомозы
+339	portal circulation	портальное кровообращение
+340	medial circumflex femoral vein	медиальная вена, огибающая бедренную кость
+341	lateral circumflex femoral vein	латеральная вена, огибающая бедренную кость
+342	superficial circumflex iliac vein	поверхностная вена, огибающая подвздошную кость
+343	external pudendal vein	наружная половая вена
+344	superior gluteal veins	верхние ягодичные вены
+345	obturator vein	запирательная вена
+346	internal pudendal vein	внутренняя половая вена
+347	middle rectal vein	средняя прямокишечная вена
+348	inferior rectal vein	нижняя прямокишечная вена
+349	uterine vein	маточная вена
+350	vaginal vein	влагалищная вена
+351	sural veins	вены голени
+352	gastrocnemial veins	вены икроножной мышцы
+353	soleal veins	вены камбаловидной мышцы
+354	articular veins of knee	суставные вены колена
+355	medial malleolar veins	медиальные лодыжковые вены
+356	lateral malleolar veins	латеральные лодыжковые вены
+357	dorsal metatarsal veins	тыльные плюсневые вены
+358	plantar metatarsal veins	подошвенные плюсневые вены
+359	medial plantar vein	медиальная подошвенная вена
+360	lateral plantar vein	латеральная подошвенная вена
+361	medial marginal vein	медиальная краевая вена
+362	lateral marginal vein	латеральная краевая вена
+363	lymphatic capillaries	лимфатические капилляры
+364	superficial lymphatic vessels	поверхностные лимфатические сосуды
+365	deep lymphatic vessels	глубокие лимфатические сосуды
+366	regional lymph nodes	регионарные лимфатические узлы
+367	afferent vessels	приносящие сосуды
+368	efferent vessels	выносящие сосуды
+369	trabeculae of lymph node	трабекулы лимфатического узла
+370	occipital lymph nodes	затылочные лимфатические узлы
+371	mastoid lymph nodes	сосцевидные лимфатические узлы
+372	parotid lymph nodes	околоушные лимфатические узлы
+373	facial lymph nodes	лицевые лимфатические узлы
+374	superficial cervical lymph nodes	поверхностные шейные лимфатические узлы
+375	deep cervical lymph nodes	глубокие шейные лимфатические узлы
+376	supraclavicular lymph nodes	надключичные лимфатические узлы
+377	subscapular lymph nodes	подлопаточные лимфатические узлы
+378	humeral lymph nodes	плечевые лимфатические узлы
+379	central lymph nodes	центральные лимфатические узлы
+380	apical lymph nodes	верхушечные лимфатические узлы
+381	cubital lymph nodes	локтевые лимфатические узлы
+382	interpectoral lymph nodes	межгрудные лимфатические узлы
+383	parasternal lymph nodes	окологрудинные лимфатические узлы
+384	coeliac lymph nodes	чревные лимфатические узлы
+385	gastric lymph nodes	желудочные лимфатические узлы
+386	hepatic lymph nodes	печёночные лимфатические узлы
+387	pancreatic lymph nodes	поджелудочные лимфатические узлы
+388	splenic lymph nodes	селезёночные лимфатические узлы
+389	superior mesenteric lymph nodes	верхние брыжеечные лимфатические узлы
+390	inferior mesenteric lymph nodes	нижние брыжеечные лимфатические узлы
+391	paraaortic lymph nodes	парааортальные лимфатические узлы
+392	renal lymph nodes	почечные лимфатические узлы
+393	common iliac lymph nodes	общие подвздошные лимфатические узлы
+394	internal iliac lymph nodes	внутренние подвздошные лимфатические узлы
+395	external iliac lymph nodes	наружные подвздошные лимфатические узлы
+396	sacral lymph nodes	крестцовые лимфатические узлы
+397	superficial inguinal lymph nodes	поверхностные паховые лимфатические узлы
+398	deep inguinal lymph nodes	глубокие паховые лимфатические узлы
+399	popliteal lymph nodes	подколенные лимфатические узлы
+400	tibial lymph nodes	большеберцовые лимфатические узлы
+401	right lobe of thymus	правая доля тимуса
+402	left lobe of thymus	левая доля тимуса
+403	capsule of thymus	капсула тимуса
+404	septum of thymus	перегородка тимуса
+405	thymic lobules	дольки тимуса
+406	thymic corpuscle	тимическое тельце
+407	Hassall corpuscles	тельца Гассаля
+408	diaphragmatic surface of spleen	диафрагмальная поверхность селезёнки
+409	visceral surface of spleen	висцеральная поверхность селезёнки
+410	anterior extremity of spleen	передний конец селезёнки
+411	posterior extremity of spleen	задний конец селезёнки
+412	superior border of spleen	верхний край селезёнки
+413	inferior border of spleen	нижний край селезёнки
+414	hilum of spleen	ворота селезёнки
+415	capsule of spleen	капсула селезёнки
+416	splenic trabeculae	трабекулы селезёнки
+417	white pulp of spleen	белая пульпа селезёнки
+418	red pulp of spleen	красная пульпа селезёнки
+419	lymphatic follicles of spleen	лимфатические фолликулы селезёнки
+420	central artery	центральная артерия
+421	central arteriole	центральная артериола
+422	marginal zone	краевая зона
+423	splenic sinuses	синусы селезёнки
+424	splenic cords	тяжи селезёнки
+425	splenic reticulum	ретикулярная сеть селезёнки
+426	splenic macrophages	макрофаги селезёнки
+427	T lymphocytes	Т-лимфоциты
+428	B lymphocytes	В-лимфоциты
+429	plasma cells	плазматические клетки
+430	dendritic cells	дендритные клетки
+431	phagocytosis	фагоцитоз
+432	haemopoiesis	кроветворение
+433	haemolysis	гемолиз
+434	sequestration of blood	секвестрация крови
+435	immunity	иммунитет
+436	immune response	иммунный ответ
+437	pharyngeal lymphoid ring	глоточное лимфоидное кольцо
+438	tonsillar crypts	крипты миндалин
+439	lymphatic follicles of tonsil	лимфатические фолликулы миндалины
+440	lamina propria of mucosa	собственная пластинка слизистой оболочки
+441	tonsillar epithelium	эпителий миндалины
+442	tonsillitis	тонзиллит
+443	tonsillar hypertrophy	гипертрофия миндалины
+444	adenoids	аденоиды
+445	adenoidectomy	аденотомия
+446	tonsillectomy	тонзиллэктомия
+447	lymphadenitis	лимфаденит
+448	lymphadenopathy	лимфаденопатия
+449	solitary lymphatic nodules	одиночные лимфоидные узелки
+450	aggregated lymphatic nodules	скопления лимфоидных узелков
+451	Peyer's patches	пейеровы бляшки
+452	intestinal lymphatic follicles	лимфатические фолликулы кишечника
+453	intestinal tonsil	кишечная миндалина
+454	intestinal mucosa	слизистая оболочка кишечника
+455	lamina propria of intestinal mucosa	собственная пластинка слизистой оболочки кишечника
+456	lamina propria of colonic mucosa	собственная пластинка слизистой оболочки ободочной кишки
+457	M cells	М-клетки
+458	lymphoid plaques	лимфоидные бляшки
+459	mucosal lymphatic tissue	лимфоидная ткань слизистой оболочки
+460	submucosal lymphatic tissue	лимфоидная ткань подслизистой основы
+461	mucosal immunity	иммунитет слизистых оболочек
+462	immunoglobulin A	иммуноглобулин А
+463	secretion of immunoglobulin A	секреция иммуноглобулина А
+464	antigen	антиген
+465	antibody	антитело
+466	antigen-antibody complex	комплекс антиген–антитело
+467	immunological memory	иммунологическая память
+468	leukocytes	лейкоциты
+469	granulocytes	гранулоциты
+470	neutrophils	нейтрофилы
+471	eosinophils	эозинофилы
+472	basophils	базофилы
+473	monocytes	моноциты
+474	macrophages	макрофаги
+475	lymphocytes	лимфоциты
+476	natural killer cells	естественные киллерные клетки
+477	antigen-presenting cells	антигенпрезентирующие клетки
+478	cytokine	цитокин
+479	interleukin	интерлейкин
+480	interferon	интерферон
+481	complement system	система комплемента
+482	innate immunity	врождённый иммунитет
+483	adaptive immunity	адаптивный иммунитет
+484	humoral immunity	гуморальный иммунитет
+485	cellular immunity	клеточный иммунитет
+486	cellular phagocytosis	клеточный фагоцитоз
+487	endocrine system	эндокринная система
+488	endocrine gland	железа внутренней секреции
+489	exocrine gland	железа внешней секреции
+490	mixed gland	железа смешанной секреции
+491	hormone	гормон
+492	internal secretion	внутренняя секреция
+493	endocrine cell	эндокринная клетка
+494	endocrine tissue	эндокринная ткань
+495	fenestrated capillaries	фенестрированные капилляры
+496	negative feedback	отрицательная обратная связь
+497	positive feedback	положительная обратная связь
+498	hormone receptor	гормональный рецептор
+499	hypothalamic-pituitary axis	гипоталамо-гипофизарная ось
+500	endocrine regulation	эндокринная регуляция
+501	homeostasis	гомеостаз
+502	hypersecretion	гиперсекреция
+503	hyposecretion	гипосекреция
+504	endocrinopathy	эндокринопатия
+505	tropic hormone	тропный гормон
+506	target cell	клетка-мишень
+507	anterior lobe of pituitary	передняя доля гипофиза
+508	posterior lobe of pituitary	задняя доля гипофиза
+509	intermediate part of pituitary	промежуточная часть гипофиза
+510	pituitary infundibulum	воронка гипофиза
+511	pituitary stalk	ножка гипофиза
+512	supraoptic nucleus	супраоптическое ядро
+513	paraventricular nucleus	паравентрикулярное ядро
+514	growth hormone	соматотропный гормон
+515	thyroid-stimulating hormone	тиреотропный гормон
+516	adrenocorticotropic hormone	адренокортикотропный гормон
+517	follicle-stimulating hormone	фолликулостимулирующий гормон
+518	luteinising hormone	лютеинизирующий гормон
+519	prolactin	пролактин
+520	melatonin	мелатонин
+521	thyroid gland	щитовидная железа
+522	right lobe of thyroid gland	правая доля щитовидной железы
+523	left lobe of thyroid gland	левая доля щитовидной железы
+524	isthmus of thyroid gland	перешеек щитовидной железы
+525	pyramidal lobe of thyroid gland	пирамидальная доля щитовидной железы
+526	fibrous capsule of thyroid gland	фиброзная капсула щитовидной железы
+527	thyroid follicle	фолликул щитовидной железы
+528	thyroid colloid	коллоид щитовидной железы
+529	thyrocyte	тироцит
+530	parafollicular cell	парафолликулярная клетка
+531	thyroxine; T4	тироксин; Т4
+532	triiodothyronine; T3	трийодтиронин; Т3
+533	calcitonin	кальцитонин
+534	goitre	зоб
+535	thyroiditis	тиреоидит
+536	hyperthyroidism	гипертиреоз
+537	hypothyroidism	гипотиреоз
+538	parathyroid gland	околощитовидная железа
+539	superior parathyroid glands	верхние околощитовидные железы
+540	inferior parathyroid glands	нижние околощитовидные железы
+541	chief cell	главная клетка
+542	oxyphil cell	оксифильная клетка
+543	parathyroid hormone	паратгормон
+544	adrenal gland	надпочечник
+545	adrenal medulla	мозговое вещество надпочечника
+546	zona glomerulosa	клубочковая зона
+547	zona fasciculata	пучковая зона
+548	zona reticularis	сетчатая зона
+549	chromaffin cells	хромаффинные клетки
+550	aldosterone	альдостерон
+551	cortisol	кортизол
+552	adrenal androgens	андрогены надпочечников
+553	adrenaline	адреналин
+554	noradrenaline	норадреналин
+555	hyperaldosteronism	гиперальдостеронизм
+556	adrenal insufficiency	надпочечниковая недостаточность
+557	endocrine pancreas	эндокринная часть поджелудочной железы
+558	islets of Langerhans	островки Лангерганса
+559	alpha cell	альфа-клетка
+560	beta cell	бета-клетка
+561	delta cell	дельта-клетка
+562	PP cell	РР-клетка
+563	insulin	инсулин
+564	glucagon	глюкагон
+565	somatostatin	соматостатин
+566	pancreatic polypeptide	панкреатический полипептид
+567	gonad	половая железа
+568	Leydig cells	клетки Лейдига
+569	Sertoli cells	клетки Сертоли
+570	testosterone	тестостерон
+571	oestrogens	эстрогены
+572	progesterone	прогестерон
+573	right cerebral hemisphere	правое полушарие большого мозга
+574	left cerebral hemisphere	левое полушарие большого мозга
+575	primary motor area	первичная двигательная область
+576	primary somatosensory area	первичная соматосенсорная область
+577	primary visual area	первичная зрительная область
+578	primary auditory area	первичная слуховая область
+579	olfactory area	обонятельная область
+580	gustatory area	вкусовая область
+581	premotor area	премоторная область
+582	supplementary motor area	дополнительная двигательная область
+583	association area	ассоциативная область
+584	Broca area	область Брока
+585	Wernicke area	область Вернике
+586	centrum semiovale	полуовальный центр
+587	extreme capsule	крайняя капсула
+588	genu of corpus callosum	колено мозолистого тела
+589	splenium of corpus callosum	валик мозолистого тела
+590	basal nuclei	базальные ядра
+591	dorsal striatum	дорсальный стриатум
+592	pallidum	паллидум
+593	pars compacta of substantia nigra	компактная часть чёрной субстанции
+594	pars reticulata of substantia nigra	сетчатая часть чёрной субстанции
+595	internal globus pallidus	внутренний сегмент бледного шара
+596	external globus pallidus	наружный сегмент бледного шара
+597	internal medullary lamina	внутренняя мозговая пластинка
+598	external medullary lamina	наружная мозговая пластинка
+599	metathalamus	метаталамус
+600	anterior thalamic nucleus	переднее ядро таламуса
+601	ventral thalamic nuclei	вентральные ядра таламуса
+602	interthalamic adhesion	межталамическое сращение
+603	mammillary bodies	сосцевидные тела
+604	supraoptic nucleus of hypothalamus	супраоптическое ядро гипоталамуса
+605	paraventricular nucleus of hypothalamus	паравентрикулярное ядро гипоталамуса
+606	limbic system	лимбическая система
+607	subiculum of hippocampus	субикулум гиппокампа
+608	fimbria of hippocampus	бахромка гиппокампа
+609	crus of fornix	ножка свода
+610	septal area	септальная область
+611	amygdaloid nucleus	миндалевидное ядро
+612	stria terminalis	конечная полоска
+613	olfactory tract	обонятельный тракт
+614	mammillothalamic tract	сосцевидно-таламический пучок
+615	Papez circuit	круг Пейпца
+616	declarative memory	декларативная память
+617	pyramid of medulla oblongata	пирамида продолговатого мозга
+618	pyramidal decussation	перекрёст пирамид
+619	olive of medulla oblongata	олива продолговатого мозга
+620	inferior olivary nucleus	нижнее оливное ядро
+621	gracile nucleus	тонкое ядро
+622	cuneate tubercle	клиновидный бугорок
+623	cuneate fasciculus	клиновидный пучок
+624	dorsal nucleus of vagus nerve	дорсальное ядро блуждающего нерва
+625	reticular formation of medulla oblongata	ретикулярная формация продолговатого мозга
+626	anterior median sulcus	передняя срединная борозда
+627	posterolateral sulcus	заднелатеральная борозда
+628	base of pons	основание моста
+629	tegmentum of pons	покрышка моста
+630	basilar sulcus of pons	базилярная борозда моста
+631	pontine nuclei	ядра моста
+632	pontocerebellar fibres	мостомозжечковые волокна
+633	cerebral peduncles	ножки мозга
+634	inferior colliculus	нижний холмик
+635	brachium of inferior colliculus	ручка нижнего холмика
+636	central grey matter	центральное серое вещество
+637	oculomotor nucleus	ядро глазодвигательного нерва
+638	cerebellar hemisphere	полушарие мозжечка
+639	arbor vitae of cerebellum	древо жизни мозжечка
+640	fastigial nucleus	ядро шатра
+641	cerebellar nuclei	ядра мозжечка
+642	anterior lobe of cerebellum	передняя доля мозжечка
+643	flocculonodular lobe	клочково-узелковая доля
+644	cerebellar nodule	узелок мозжечка
+645	cerebellar folium	листок мозжечка
+646	quadrangular lobule	четырёхугольная долька
+647	raphe nuclei	ядра шва
+648	nucleus raphe magnus	большое ядро шва
+649	locus coeruleus	голубое пятно
+650	pontine reticular nucleus	ретикулярное ядро моста
+651	reticular nucleus of medulla oblongata	ретикулярное ядро продолговатого мозга
+652	reticular substance	ретикулярное вещество
+653	reticular activating system	ретикулярная активирующая система
+654	lateral vestibular nucleus	латеральное вестибулярное ядро
+655	medial vestibular nucleus	медиальное вестибулярное ядро
+656	anterior cochlear nucleus	переднее улитковое ядро
+657	spinal trigeminal nucleus	спинномозговое ядро тройничного нерва
+658	inferior salivatory nucleus	нижнее слюноотделительное ядро
+659	corticospinal tract	корково-спинномозговой путь
+660	corticonuclear tract	корково-ядерный путь
+661	vestibulospinal tract	вестибулоспинальный путь
+662	reticulospinal tract	ретикулоспинальный путь
+663	spinothalamic tract	спиноталамический путь
+664	anterior spinothalamic tract	передний спиноталамический путь
+665	posterior spinocerebellar tract	задний спинно-мозжечковый путь
+666	spinoolivary tract	спинно-оливный путь
+667	spinal lemniscus	спинномозговая петля
+668	tegmental decussation	перекрёст покрышки
+669	decussation of lemnisci	перекрёст петель
+670	solitary tract	одиночный путь
+671	spinal cord segment	сегмент спинного мозга
+672	external filum terminale	наружная концевая нить
+673	anterolateral sulcus	переднелатеральная борозда
+674	grey matter of spinal cord	серое вещество спинного мозга
+675	white matter of spinal cord	белое вещество спинного мозга
+676	anterior horn	передний рог
+677	posterior horn	задний рог
+678	lateral horn	боковой рог
+679	grey commissure	серая спайка
+680	white rami communicantes	белые соединительные ветви
+681	grey rami communicantes	серые соединительные ветви
+682	coccygeal plexus	копчиковое сплетение
+683	lesser occipital nerve	малый затылочный нерв
+684	suprascapular nerve	надлопаточный нерв
+685	medial and lateral pectoral nerves	медиальный и латеральный грудные нервы
+686	ilioinguinal nerve	подвздошно-паховый нерв
+687	lateral femoral cutaneous nerve	латеральный кожный нерв бедра
+688	lumbosacral trunk	пояснично-крестцовый ствол
+689	superior gluteal nerve	верхний ягодичный нерв
+690	posterior femoral cutaneous nerve	задний кожный нерв бедра
+691	pudendal nerve	половой нерв
+692	medial and lateral plantar nerves	медиальный и латеральный подошвенные нервы
+693	plantar digital nerves	подошвенные пальцевые нервы
+694	dermatome	дерматом
+695	cervical dermatome	шейный дерматом
+696	thoracic dermatome	грудной дерматом
+697	lumbar dermatome	поясничный дерматом
+698	sacral dermatome	крестцовый дерматом
+699	cutaneous innervation	иннервация кожи
+700	superficial sensation	поверхностная чувствительность
+701	deep sensation	глубокая чувствительность
+702	tactile sensation	тактильная чувствительность
+703	pain sensation	болевая чувствительность
+704	thermal sensation	температурная чувствительность
+705	proprioception	проприоцепция
+706	exteroception	экстероцепция
+707	interoception	интероцепция
+708	hypoaesthesia	гипестезия
+709	anaesthesia	анестезия
+710	hyperaesthesia	гиперестезия
+711	paraesthesia	парестезия
+712	neuralgia	невралгия
+713	neuropathy	нейропатия
+714	reflex arc	рефлекторная дуга
+715	receptor	рецептор
+716	sensory receptor	чувствительный рецептор
+717	afferent neuron	афферентный нейрон
+718	efferent neuron	эфферентный нейрон
+719	interneuron	вставочный нейрон
+720	nerve centre	нервный центр
+721	effector	эффектор
+722	effector organ	исполнительный орган
+723	chemical synapse	химический синапс
+724	electrical synapse	электрический синапс
+725	excitatory synapse	возбуждающий синапс
+726	inhibitory synapse	тормозный синапс
+727	neurotransmitter	нейромедиатор
+728	acetylcholine	ацетилхолин
+729	cholinergic receptor	холинергический рецептор
+730	adrenergic receptor	адренергический рецептор
+731	synaptic transmission	синаптическая передача
+732	reflex latency	латентный период рефлекса
+733	spinal reflex	спинномозговой рефлекс
+734	stretch reflex	рефлекс растяжения
+735	tendon reflex	сухожильный рефлекс
+736	patellar reflex	коленный рефлекс
+737	Achilles reflex	ахиллов рефлекс
+738	biceps reflex	рефлекс с двуглавой мышцы плеча
+739	triceps reflex	рефлекс с трёхглавой мышцы плеча
+740	flexor reflex	сгибательный рефлекс
+741	extensor reflex	разгибательный рефлекс
+742	nociceptive reflex	ноцицептивный рефлекс
+743	withdrawal reflex	рефлекс отдёргивания
+744	crossed extensor reflex	перекрёстный разгибательный рефлекс
+745	segmental reflex	сегментарный рефлекс
+746	monosynaptic reflex	моносинаптический рефлекс
+747	polysynaptic reflex	полисинаптический рефлекс
+748	deep reflex	глубокий рефлекс
+749	superficial reflex	поверхностный рефлекс
+750	abdominal cutaneous reflex	брюшной кожный рефлекс
+751	plantar reflex	подошвенный рефлекс
+752	Babinski sign	симптом Бабинского
+753	mechanoreceptor	механорецептор
+754	thermoreceptor	терморецептор
+755	nociceptor	ноцицептор
+756	photoreceptor	фоторецептор
+757	chemoreceptor	хеморецептор
+758	proprioceptor	проприорецептор
+759	muscle spindle	мышечное веретено
+760	Golgi tendon organ	сухожильный орган Гольджи
+761	Pacinian corpuscle	тельце Пачини
+762	Meissner corpuscle	тельце Мейснера
+763	Merkel tactile discs	тактильные диски Меркеля
+764	Ruffini corpuscle	тельце Руффини
+765	sensory ganglion	чувствительный нервный узел
+766	ascending tract	восходящий путь
+767	descending tract	нисходящий путь
+768	spinothalamic pathway	спиноталамический путь
+769	lemniscal pathway	лемнисковый путь
+770	sensory decussation	чувствительный перекрёст
+771	conscious proprioception	осознанная проприоцепция
+772	motor function	двигательная функция
+773	voluntary movement	произвольное движение
+774	involuntary movement	непроизвольное движение
+775	motor neuron	мотонейрон
+776	alpha motor neuron	альфа-мотонейрон
+777	gamma motor neuron	гамма-мотонейрон
+778	motor unit	двигательная единица
+779	neuromuscular junction	нервно-мышечное соединение
+780	muscular hypotonia	мышечная гипотония
+781	muscular hypertonia	мышечная гипертония
+782	spasticity	спастичность
+783	muscular rigidity	мышечная ригидность
+784	paresis	парез
+785	paralysis	паралич
+786	hemiparesis	гемипарез
+787	hemiplegia	гемиплегия
+788	paraplegia	параплегия
+789	tetraplegia	тетраплегия
+790	ataxia	атаксия
+791	autonomic reflex	вегетативный рефлекс
+792	sympathetic system	симпатическая система
+793	parasympathetic system	парасимпатическая система
+794	autonomic ganglion	вегетативный нервный узел
+795	preganglionic neuron	преганглионарный нейрон
+796	postganglionic neuron	постганглионарный нейрон
+797	sympathetic fibres	симпатические волокна
+798	parasympathetic fibres	парасимпатические волокна
+799	pupillary reflex	зрачковый рефлекс
+800	corneal reflex	роговичный рефлекс
+801	pupillary light reflex	зрачковый рефлекс на свет
+802	accommodation reflex	рефлекс аккомодации
+803	baroreceptor reflex	барорецепторный рефлекс
+804	chemoreceptor reflex	хеморецепторный рефлекс
+805	cough reflex	кашлевой рефлекс
+806	sneeze reflex	чихательный рефлекс
+807	swallowing reflex	глотательный рефлекс
+808	micturition reflex	рефлекс мочеиспускания
+809	defaecation reflex	дефекационный рефлекс

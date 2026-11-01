@@ -1,0 +1,328 @@
+0	splanchnology	спланхнология
+1	digestive system	пищеварительная система
+2	digestive tract	пищеварительный тракт
+3	oral cavity	полость рта
+4	oral vestibule	преддверие рта
+5	upper lip	верхняя губа
+6	lower lip	нижняя губа
+7	commissure of lips	спайка губ
+8	soft palate	мягкое нёбо
+9	palatoglossal arch	нёбно-язычная дужка
+10	palatopharyngeal arch	нёбно-глоточная дужка
+11	frenulum of upper lip	уздечка верхней губы
+12	permanent teeth	постоянные зубы
+13	incisor tooth	резец
+14	premolar tooth	малый коренной зуб
+15	neck of tooth	шейка зуба
+16	cavity of tooth	полость зуба
+17	dentine	дентин
+18	apex of tooth root	верхушка корня зуба
+19	upper dental arch	верхняя зубная дуга
+20	lower dental arch	нижняя зубная дуга
+21	apex of tongue	верхушка языка
+22	filiform papillae	нитевидные сосочки
+23	vallate papillae	желобовидные сосочки
+24	parotid gland	околоушная слюнная железа
+25	submandibular duct	поднижнечелюстной проток
+26	major sublingual duct	большой подъязычный проток
+27	lingual glands	железы языка
+28	saliva	слюна
+29	nasopharynx	носовая часть глотки
+30	oropharynx	ротовая часть глотки
+31	laryngopharynx	гортанная часть глотки
+32	pharyngeal opening of auditory tube	глоточное отверстие слуховой трубы
+33	cervical part of oesophagus	шейная часть пищевода
+34	thoracic part of oesophagus	грудная часть пищевода
+35	abdominal part of oesophagus	брюшная часть пищевода
+36	mucosa of oesophagus	слизистая оболочка пищевода
+37	muscular coat of oesophagus	мышечная оболочка пищевода
+38	adventitia of oesophagus	адвентициальная оболочка пищевода
+39	oesophageal hiatus	пищеводное отверстие
+40	cardiac orifice	кардиальное отверстие
+41	upper oesophageal sphincter	верхний пищеводный сфинктер
+42	lower oesophageal sphincter	нижний пищеводный сфинктер
+43	swallowing	глотание
+44	peristalsis	перистальтика
+45	oesophageal glands	железы пищевода
+46	cardia	кардиальная часть желудка
+47	fundus of stomach	дно желудка
+48	body of stomach	тело желудка
+49	pyloric part	привратниковая часть
+50	pyloric antrum	привратниковая пещера
+51	greater curvature	большая кривизна
+52	lesser curvature	малая кривизна
+53	anterior wall	передняя стенка
+54	posterior wall	задняя стенка
+55	gastric mucosa	слизистая оболочка желудка
+56	gastric submucosa	подслизистая основа желудка
+57	muscular coat of stomach	мышечная оболочка желудка
+58	serous coat of stomach	серозная оболочка желудка
+59	gastric glands	железы желудка
+60	gastric mucus	желудочная слизь
+61	small intestine	тонкая кишка
+62	superior part of duodenum	верхняя часть двенадцатиперстной кишки
+63	descending part of duodenum	нисходящая часть двенадцатиперстной кишки
+64	horizontal part of duodenum	горизонтальная часть двенадцатиперстной кишки
+65	superior duodenal flexure	верхний изгиб двенадцатиперстной кишки
+66	intestinal villi	кишечные ворсинки
+67	microvilli	микроворсинки
+68	intestinal crypts	кишечные крипты
+69	intestinal glands	кишечные железы
+70	aggregated lymphoid nodules	скопления лимфоидных узелков
+71	Peyer's patches	пейеровы бляшки
+72	muscular coat of intestine	мышечная оболочка кишки
+73	large intestine	толстая кишка
+74	caecum	слепая кишка
+75	right colic flexure	правый изгиб ободочной кишки
+76	transverse colon	поперечная ободочная кишка
+77	left colic flexure	левый изгиб ободочной кишки
+78	sigmoid colon	сигмовидная ободочная кишка
+79	anal canal	анальный канал
+80	taeniae coli	ленты ободочной кишки
+81	haustra of colon	гаустры ободочной кишки
+82	epiploic appendages	сальниковые отростки
+83	rectal ampulla	ампула прямой кишки
+84	anal valves	анальные заслонки
+85	internal anal sphincter	внутренний сфинктер заднего прохода
+86	external anal sphincter	наружный сфинктер заднего прохода
+87	right lobe of liver	правая доля печени
+88	left lobe of liver	левая доля печени
+89	caudate lobe	хвостатая доля
+90	porta hepatis	ворота печени
+91	falciform ligament of liver	серповидная связка печени
+92	round ligament of liver	круглая связка печени
+93	coronary ligament of liver	венечная связка печени
+94	left triangular ligament	левая треугольная связка
+95	hepatic lobule	печёночная долька
+96	hepatocyte	гепатоцит
+97	portal triad	портальная триада
+98	common hepatic duct	общий печёночный проток
+99	bile	жёлчь
+100	gallbladder	жёлчный пузырь
+101	body of gallbladder	тело жёлчного пузыря
+102	cystic duct	пузырный проток
+103	common bile duct	общий жёлчный проток
+104	sphincter of hepatopancreatic ampulla	сфинктер печёночно-поджелудочной ампулы
+105	major duodenal papilla	большой сосочек двенадцатиперстной кишки
+106	minor duodenal papilla	малый сосочек двенадцатиперстной кишки
+107	bile ductules	жёлчные проточки
+108	bile canaliculi	жёлчные канальцы
+109	hepatorenal recess	печёночно-почечное углубление
+110	uncinate process of pancreas	крючковидный отросток поджелудочной железы
+111	body of pancreas	тело поджелудочной железы
+112	pancreatic acini	ацинусы поджелудочной железы
+113	pancreatic islets	островки поджелудочной железы
+114	islets of Langerhans	островки Лангерганса
+115	alpha cells	альфа-клетки
+116	beta cells	бета-клетки
+117	delta cells	дельта-клетки
+118	exocrine part of pancreas	экзокринная часть поджелудочной железы
+119	parietal peritoneum	париетальная брюшина
+120	visceral peritoneum	висцеральная брюшина
+121	peritoneal cavity	полость брюшины
+122	greater omentum	большой сальник
+123	lesser omentum	малый сальник
+124	hepatoduodenal ligament	печёночно-двенадцатиперстная связка
+125	respiratory system	дыхательная система
+126	respiratory passages	дыхательные пути
+127	upper respiratory tract	верхние дыхательные пути
+128	lower respiratory tract	нижние дыхательные пути
+129	respiration	дыхание
+130	inspiration	вдох
+131	expiration	выдох
+132	external nares	наружные носовые отверстия
+133	choanae	хоаны
+134	nasal septum	перегородка носа
+135	superior nasal meatus	верхний носовой ход
+136	middle nasal meatus	средний носовой ход
+137	inferior nasal meatus	нижний носовой ход
+138	common nasal meatus	общий носовой ход
+139	paranasal sinuses	околоносовые пазухи
+140	maxillary sinus	верхнечелюстная пазуха
+141	sphenoidal sinus	клиновидная пазуха
+142	ethmoidal cells	ячейки решётчатой кости
+143	ethmoidal bulla	решётчатый пузырёк
+144	ethmoidal infundibulum	решётчатая воронка
+145	semilunar hiatus	полулунная щель
+146	sphenoethmoidal recess	клиновидно-решётчатое углубление
+147	opening of maxillary sinus	отверстие верхнечелюстной пазухи
+148	nasal mucosa	слизистая оболочка носа
+149	olfactory region	обонятельная область
+150	respiratory region	дыхательная область
+151	nasal venous plexus	венозное сплетение носа
+152	cribriform plate	решётчатая пластинка
+153	thyroid cartilage	щитовидный хрящ
+154	cricoid cartilage	перстневидный хрящ
+155	epiglottic cartilage	хрящ надгортанника
+156	arytenoid cartilage	черпаловидный хрящ
+157	corniculate cartilage	рожковидный хрящ
+158	epiglottis	надгортанник
+159	glottis	голосовые складки и голосовая щель
+160	vestibular fold	складка преддверия
+161	laryngeal ventricle	желудочек гортани
+162	thyrohyoid membrane	щитоподъязычная мембрана
+163	vocal ligament	голосовая связка
+164	tracheal bifurcation	бифуркация трахеи
+165	annular ligaments	кольцевые связки
+166	membranous wall of trachea	перепончатая стенка трахеи
+167	right main bronchus	правый главный бронх
+168	left main bronchus	левый главный бронх
+169	right superior lobar bronchus	правый верхний долевой бронх
+170	right middle lobar bronchus	правый средний долевой бронх
+171	right inferior lobar bronchus	правый нижний долевой бронх
+172	left inferior lobar bronchus	левый нижний долевой бронх
+173	bronchioles	бронхиолы
+174	terminal bronchioles	концевые бронхиолы
+175	respiratory bronchioles	дыхательные бронхиолы
+176	alveolar ducts	альвеолярные ходы
+177	alveolar sacs	альвеолярные мешочки
+178	pulmonary alveoli	альвеолы лёгких
+179	right lung	правое лёгкое
+180	left lung	левое лёгкое
+181	costal surface	рёберная поверхность
+182	mediastinal surface	средостенная поверхность
+183	inferior border of lung	нижний край лёгкого
+184	oblique fissure of lung	косая щель лёгкого
+185	horizontal fissure of lung	горизонтальная щель лёгкого
+186	superior lobe of lung	верхняя доля лёгкого
+187	middle lobe of right lung	средняя доля правого лёгкого
+188	inferior lobe of lung	нижняя доля лёгкого
+189	pulmonary lobule	лёгочная долька
+190	interalveolar septum	межальвеолярная перегородка
+191	alveolocapillary membrane	альвеолярно-капиллярная мембрана
+192	parietal pleura	париетальная плевра
+193	visceral pleura	висцеральная плевра
+194	pleural cavity	плевральная полость
+195	urinary system	мочевая система
+196	right kidney	правая почка
+197	left kidney	левая почка
+198	posterior surface of kidney	задняя поверхность почки
+199	lateral border of kidney	латеральный край почки
+200	renal hilum	ворота почки
+201	fibrous capsule of kidney	фиброзная капсула почки
+202	renal pyramids	почечные пирамиды
+203	renal columns	почечные столбы
+204	minor renal calyx	малая почечная чашечка
+205	major renal calyx	большая почечная чашечка
+206	nephron	нефрон
+207	renal corpuscle	почечное тельце
+208	glomerulus	клубочек
+209	glomerular capsule	капсула клубочка
+210	parietal layer of glomerular capsule	париетальный листок капсулы клубочка
+211	visceral layer of glomerular capsule	висцеральный листок капсулы клубочка
+212	capsular space	полость капсулы
+213	afferent arteriole	приносящая артериола
+214	efferent arteriole	выносящая артериола
+215	renal tubule	почечный каналец
+216	proximal convoluted tubule	проксимальный извитой каналец
+217	nephron loop	петля нефрона
+218	descending limb of nephron loop	нисходящее колено петли нефрона
+219	ascending limb of nephron loop	восходящее колено петли нефрона
+220	distal convoluted tubule	дистальный извитой каналец
+221	connecting tubule	соединительный каналец
+222	collecting tubule	собирательный каналец
+223	papillary duct	сосочковый проток
+224	juxtaglomerular apparatus	юкстагломерулярный аппарат
+225	macula densa	плотное пятно
+226	right ureter	правый мочеточник
+227	left ureter	левый мочеточник
+228	pelvic part of ureter	тазовая часть мочеточника
+229	urinary bladder	мочевой пузырь
+230	apex of urinary bladder	верхушка мочевого пузыря
+231	body of urinary bladder	тело мочевого пузыря
+232	fundus of urinary bladder	дно мочевого пузыря
+233	neck of urinary bladder	шейка мочевого пузыря
+234	trigone of bladder	треугольник мочевого пузыря
+235	internal urethral orifice	внутреннее отверстие мочеиспускательного канала
+236	mucosa of urinary bladder	слизистая оболочка мочевого пузыря
+237	muscular coat of urinary bladder	мышечная оболочка мочевого пузыря
+238	detrusor muscle of bladder	мышца, выталкивающая мочу
+239	external urethral orifice	наружное отверстие мочеиспускательного канала
+240	external urethral sphincter	наружный сфинктер мочеиспускательного канала
+241	male genital system	мужская половая система
+242	testis	яичко
+243	right testis	правое яичко
+244	left testis	левое яичко
+245	scrotum	мошонка
+246	septum of scrotum	перегородка мошонки
+247	tunica vaginalis of testis	влагалищная оболочка яичка
+248	mediastinum of testis	средостение яичка
+249	straight seminiferous tubules	прямые семенные канальцы
+250	epididymis	придаток яичка
+251	head of epididymis	головка придатка яичка
+252	tail of epididymis	хвост придатка яичка
+253	ductus deferens	семявыносящий проток
+254	seminal vesicle	семенной пузырёк
+255	excretory duct of seminal vesicle	выводной проток семенного пузырька
+256	ejaculatory duct	семявыбрасывающий проток
+257	base of prostate	основание предстательной железы
+258	right lobe of prostate	правая доля предстательной железы
+259	left lobe of prostate	левая доля предстательной железы
+260	isthmus of prostate	перешеек предстательной железы
+261	bulbourethral gland	бульбоуретральная железа
+262	body of penis	тело полового члена
+263	prepuce of penis	крайняя плоть полового члена
+264	corpus cavernosum of penis	пещеристое тело полового члена
+265	corpus spongiosum of penis	губчатое тело полового члена
+266	bulb of penis	луковица полового члена
+267	female genital system	женская половая система
+268	ovary	яичник
+269	ovarian cortex	корковое вещество яичника
+270	ovarian follicle	фолликул яичника
+271	primordial follicle	примордиальный фолликул
+272	primary follicle	первичный фолликул
+273	secondary follicle	вторичный фолликул
+274	mature follicle	зрелый фолликул
+275	corpus albicans	белое тело
+276	proper ovarian ligament	собственная связка яичника
+277	uterine tube	маточная труба
+278	fimbriae of uterine tube	бахромки маточной трубы
+279	ampulla of uterine tube	ампула маточной трубы
+280	uterine ostium of uterine tube	маточное отверстие маточной трубы
+281	mucosa of uterine tube	слизистая оболочка маточной трубы
+282	folds of uterine tube	складки маточной трубы
+283	cilia of tubal epithelium	реснички эпителия маточной трубы
+284	cervix of uterus	шейка матки
+285	uterine cavity	полость матки
+286	internal uterine ostium	внутренний зев матки
+287	external uterine ostium	наружный зев матки
+288	wall of uterus	стенка матки
+289	vaginal part of cervix	влагалищная часть шейки матки
+290	angle of uterus	угол матки
+291	horn of uterus	рог матки
+292	round ligament of uterus	круглая связка матки
+293	broad ligament of uterus	широкая связка матки
+294	uterosacral ligament	крестцово-маточная связка
+295	flexure of uterus	изгиб матки
+296	anteversion of uterus	антеверсия матки
+297	retroversion of uterus	ретроверсия матки
+298	anterior vaginal fornix	передний свод влагалища
+299	posterior vaginal fornix	задний свод влагалища
+300	posterior wall of vagina	задняя стенка влагалища
+301	vaginal rugae	складки влагалища
+302	anterior column of rugae	передний столб складок
+303	posterior column of rugae	задний столб складок
+304	vulva	наружные женские половые органы
+305	labium majus	большая половая губа
+306	labium minus	малая половая губа
+307	pudendal cleft	половая щель
+308	clitoris	клитор
+309	glans of clitoris	головка клитора
+310	prepuce of clitoris	крайняя плоть клитора
+311	lesser vestibular gland	малая железа преддверия
+312	duct of greater vestibular gland	проток большой железы преддверия
+313	female external urethral orifice	наружное отверстие женского мочеиспускательного канала
+314	navicular fossa of vestibule	ладьевидная ямка преддверия
+315	anterior commissure of labia	передняя спайка половых губ
+316	posterior commissure of labia	задняя спайка половых губ
+317	frenulum of labia	уздечка половых губ
+318	paraurethral glands	парауретральные железы
+319	paraurethral ducts	парауретральные протоки
+320	spongy body of clitoris	губчатое тело клитора
+321	mammary gland	молочная железа
+322	lobe of mammary gland	доля молочной железы
+323	lobule of mammary gland	долька молочной железы
+324	lactiferous duct	млечный проток
+325	lactiferous sinus	млечный синус
+326	placenta	плацента
+327	umbilical cord	пуповина

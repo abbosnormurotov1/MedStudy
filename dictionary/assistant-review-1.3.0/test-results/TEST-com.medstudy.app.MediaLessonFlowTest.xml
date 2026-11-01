@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.medstudy.app.MediaLessonFlowTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-10-29T17:39:06" hostname="59f879db6c79" time="1.427">
+  <properties/>
+  <testcase name="opensSuppliedPdfChangesPageZoomsAndRestoresPosition" classname="com.medstudy.app.MediaLessonFlowTest" time="1.427"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

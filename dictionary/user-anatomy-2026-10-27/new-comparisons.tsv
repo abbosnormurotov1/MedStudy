@@ -1,0 +1,239 @@
+0	upper limb	верхняя конечность
+1	lower limb	нижняя конечность
+2	position	положение
+3	organ	орган
+4	apparatus	аппарат
+5	tissue	ткань
+6	small pit; fovea	ямочка
+7	plate; lamina	пластинка
+8	lumen	просвет
+9	wall	стенка
+10	corpuscle	тельце
+11	tuberosity	бугристость
+12	eminence	возвышение
+13	condyle	мыщелок
+14	epicondyle	надмыщелок
+15	trochanter	вертел
+16	head of bone	головка кости
+17	neck of bone	шейка кости
+18	body of bone	тело кости
+19	greater	большой
+20	osteology	остеология
+21	skeleton	скелет
+22	skeletal system	скелетная система
+23	flat bone	плоская кость
+24	pneumatic bone	воздухоносная кость
+25	red bone marrow	красный костный мозг
+26	yellow bone marrow	жёлтый костный мозг
+27	frontal bone	лобная кость
+28	parietal bone	теменная кость
+29	temporal bone	височная кость
+30	occipital bone	затылочная кость
+31	sphenoid bone	клиновидная кость
+32	ethmoid bone	решётчатая кость
+33	nasal bone	носовая кость
+34	lacrimal bone	слёзная кость
+35	zygomatic bone	скуловая кость
+36	palatine bone	нёбная кость
+37	inferior nasal concha	нижняя носовая раковина
+38	hyoid bone	подъязычная кость
+39	nasal cavity	полость носа
+40	cranial cavity	полость черепа
+41	foramen magnum	большое затылочное отверстие
+42	sella turcica	турецкое седло
+43	anterior cranial fossa	передняя черепная ямка
+44	middle cranial fossa	средняя черепная ямка
+45	posterior cranial fossa	задняя черепная ямка
+46	styloid process	шиловидный отросток
+47	cervical vertebra	шейный позвонок
+48	thoracic vertebra	грудной позвонок
+49	lumbar vertebra	поясничный позвонок
+50	sacrum	крестец
+51	coccyx	копчик
+52	vertebral foramen	позвоночное отверстие
+53	vertebral canal	позвоночный канал
+54	superior articular process	верхний суставной отросток
+55	inferior articular process	нижний суставной отросток
+56	bony thorax	костная грудная клетка
+57	manubrium of sternum	рукоятка грудины
+58	xiphoid process	мечевидный отросток
+59	true ribs	истинные рёбра
+60	false ribs	ложные рёбра
+61	costal cartilage	рёберный хрящ
+62	pectoral girdle	пояс верхней конечности
+63	glenoid cavity	суставная впадина лопатки
+64	surgical neck	хирургическая шейка
+65	greater tubercle	большой бугорок
+66	medial epicondyle	медиальный надмыщелок
+67	lateral epicondyle	латеральный надмыщелок
+68	carpal bones	кости запястья
+69	pisiform bone	гороховидная кость
+70	hamate bone	крючковидная кость
+71	metacarpal bones	пястные кости
+72	first metacarpal bone	первая пястная кость
+73	proximal phalanx	проксимальная фаланга
+74	middle phalanx	средняя фаланга
+75	distal phalanx	дистальная фаланга
+76	middle finger	средний палец
+77	ring finger	безымянный палец
+78	little finger	мизинец
+79	radiocarpal joint	лучезапястный сустав
+80	pelvic girdle	пояс нижней конечности
+81	hip bone	тазовая кость
+82	ilium	подвздошная кость
+83	ischium	седалищная кость
+84	pubis	лобковая кость
+85	anterior inferior iliac spine	передняя нижняя подвздошная ость
+86	pubic symphysis	лобковый симфиз
+87	head of femur	головка бедренной кости
+88	neck of femur	шейка бедренной кости
+89	medial condyle of tibia	медиальный мыщелок большеберцовой кости
+90	tarsal bones	кости предплюсны
+91	navicular bone	ладьевидная кость
+92	cuboid bone	кубовидная кость
+93	medial cuneiform bone	медиальная клиновидная кость
+94	intermediate cuneiform bone	промежуточная клиновидная кость
+95	lateral cuneiform bone	латеральная клиновидная кость
+96	metatarsal bones	плюсневые кости
+97	phalanges of toes	фаланги пальцев стопы
+98	longitudinal arch of foot	продольный свод стопы
+99	transverse arch of foot	поперечный свод стопы
+100	hip joint	тазобедренный сустав
+101	knee joint	коленный сустав
+102	arthrology	артрология
+103	joints of bones	соединения костей
+104	synovial joint	синовиальный сустав
+105	fibrous joint	фиброзное соединение
+106	cartilaginous joint	хрящевое соединение
+107	amphiarthrosis	амфиартроз
+108	diarthrosis	диартроз
+109	fibrous membrane	фиброзная мембрана
+110	synovial membrane	синовиальная мембрана
+111	synovial fluid	синовиальная жидкость
+112	extracapsular ligament	внекапсульная связка
+113	articular disc	суставной диск
+114	synovial sheath of tendon	синовиальное влагалище сухожилия
+115	fat pad	жировая подушка
+116	articular surface	суставная поверхность
+117	articular contact	соприкосновение суставных поверхностей
+118	joint stability	стабильность сустава
+119	ball-and-socket joint	шаровидный сустав
+120	cotyloid joint	чашеобразный сустав
+121	condylar joint	мыщелковый сустав
+122	saddle joint	седловидный сустав
+123	hinge joint	блоковидный сустав
+124	compound joint	сложный сустав
+125	complex joint	комплексный сустав
+126	combined joint	комбинированный сустав
+127	uniaxial joint	одноосный сустав
+128	biaxial joint	двуосный сустав
+129	multiaxial joint	многоосный сустав
+130	ellipsoid radiocarpal joint	эллипсовидный лучезапястный сустав
+131	shoulder joint	плечевой сустав
+132	elbow joint	локтевой сустав
+133	proximal radioulnar joint	проксимальный лучелоктевой сустав
+134	distal radioulnar joint	дистальный лучелоктевой сустав
+135	midcarpal joint	среднезапястный сустав
+136	carpometacarpal joints	запястно-пястные суставы
+137	metacarpophalangeal joints	пястно-фаланговые суставы
+138	interphalangeal joints of hand	межфаланговые суставы кисти
+139	sacroiliac joint	крестцово-подвздошный сустав
+140	ankle joint	голеностопный сустав
+141	zygapophysial joints	дугоотростчатые суставы
+142	intervertebral symphysis	межпозвоночный симфиз
+143	atlanto-occipital joint	атлантозатылочный сустав
+144	median atlanto-axial joint	срединный атлантоосевой сустав
+145	lateral atlanto-axial joints	латеральные атлантоосевые суставы
+146	temporomandibular joint	височно-нижнечелюстной сустав
+147	coronal suture	венечный шов
+148	lambdoid suture	ламбдовидный шов
+149	squamous suture	чешуйчатый шов
+150	spheno-occipital synchondrosis	клиновидно-затылочный синхондроз
+151	sternocostal joints	грудино-рёберные суставы
+152	costovertebral joints	рёберно-позвоночные суставы
+153	costotransverse joints	рёберно-поперечные суставы
+154	sternoclavicular joint	грудино-ключичный сустав
+155	acromioclavicular joint	акромиально-ключичный сустав
+156	posterior longitudinal ligament	задняя продольная связка
+157	ligamenta flava	жёлтые связки
+158	supraspinous ligament	надостистая связка
+159	coracoacromial ligament	клювовидно-акромиальная связка
+160	transverse humeral ligament	поперечная связка плеча
+161	middle glenohumeral ligament	средняя суставно-плечевая связка
+162	ulnar collateral ligament	локтевая коллатеральная связка
+163	radial collateral ligament	лучевая коллатеральная связка
+164	quadrate ligament	квадратная связка
+165	interosseous membrane of forearm	межкостная перепонка предплечья
+166	flexor retinaculum	удерживатель сгибателей
+167	extensor retinaculum	удерживатель разгибателей
+168	palmar radiocarpal ligament	ладонная лучезапястная связка
+169	dorsal radiocarpal ligament	тыльная лучезапястная связка
+170	ulnar collateral ligament of wrist	локтевая коллатеральная связка запястья
+171	radial collateral ligament of wrist	лучевая коллатеральная связка запястья
+172	deep transverse metacarpal ligament	глубокая поперечная пястная связка
+173	collateral ligaments of fingers	коллатеральные связки пальцев
+174	striated skeletal muscle	поперечнополосатая скелетная мышца
+175	striated cardiac muscle	поперечнополосатая сердечная мышца
+176	smooth muscle tissue	гладкая мышечная ткань
+177	belly of muscle	брюшко мышцы
+178	origin of muscle	начало мышцы
+179	insertion of muscle	место прикрепления мышцы
+180	tail of muscle	хвост мышцы
+181	tendon of muscle	сухожилие мышцы
+182	deep fascia	глубокая фасция
+183	superficial fascia	поверхностная фасция
+184	muscle fibre	мышечное волокно
+185	muscle contraction	мышечное сокращение
+186	masseter muscle	жевательная мышца
+187	lateral pterygoid muscle	латеральная крыловидная мышца
+188	frontal belly	лобное брюшко
+189	occipital belly	затылочное брюшко
+190	corrugator supercilii muscle	мышца, сморщивающая бровь
+191	buccinator muscle	щёчная мышца
+192	zygomaticus major muscle	большая скуловая мышца
+193	levator labii superioris muscle	мышца, поднимающая верхнюю губу
+194	depressor labii inferioris muscle	мышца, опускающая нижнюю губу
+195	depressor anguli oris muscle	мышца, опускающая угол рта
+196	platysma	подкожная мышца шеи
+197	stylohyoid muscle	шилоподъязычная мышца
+198	geniohyoid muscle	подбородочно-подъязычная мышца
+199	sternothyroid muscle	грудино-щитовидная мышца
+200	thyrohyoid muscle	щитоподъязычная мышца
+201	scalenus anterior muscle	передняя лестничная мышца
+202	longus capitis muscle	длинная мышца головы
+203	rectus capitis anterior muscle	передняя прямая мышца головы
+204	rectus capitis lateralis muscle	латеральная прямая мышца головы
+205	splenius cervicis muscle	ременная мышца шеи
+206	levator scapulae muscle	мышца, поднимающая лопатку
+207	latissimus dorsi muscle	широчайшая мышца спины
+208	rhomboid minor muscle	малая ромбовидная мышца
+209	serratus posterior superior muscle	верхняя задняя зубчатая мышца
+210	erector spinae muscle	мышца, выпрямляющая позвоночник
+211	iliocostalis muscle	подвздошно-рёберная мышца
+212	longissimus muscle	длиннейшая мышца
+213	spinalis muscle	остистая мышца
+214	semispinalis muscle	полуостистая мышца
+215	multifidus muscle	многораздельная мышца
+216	rotatores muscles	мышцы-вращатели
+217	interspinales muscles	межостистые мышцы
+218	intertransversarii muscles	межпоперечные мышцы
+219	quadratus lumborum muscle	квадратная мышца поясницы
+220	suboccipital muscle	подзатылочная мышца
+221	rectus capitis posterior major muscle	большая задняя прямая мышца головы
+222	rectus capitis posterior minor muscle	малая задняя прямая мышца головы
+223	obliquus capitis superior muscle	верхняя косая мышца головы
+224	serratus anterior muscle	передняя зубчатая мышца
+225	internal intercostal muscles	внутренние межрёберные мышцы
+226	transversus thoracis muscle	поперечная мышца груди
+227	central tendon of diaphragm	сухожильный центр диафрагмы
+228	external abdominal oblique muscle	наружная косая мышца живота
+229	internal abdominal oblique muscle	внутренняя косая мышца живота
+230	linea alba	белая линия живота
+231	arcuate line	дугообразная линия
+232	rectus sheath	влагалище прямой мышцы живота
+233	superficial inguinal ring	поверхностное паховое кольцо
+234	deep inguinal ring	глубокое паховое кольцо
+235	rotation	вращение
+236	plantar flexion	подошвенное сгибание
+237	lateral flexion	боковое сгибание
+238	anteversion	наклон вперёд

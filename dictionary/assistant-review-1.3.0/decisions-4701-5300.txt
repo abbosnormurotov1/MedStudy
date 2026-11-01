@@ -1,0 +1,20 @@
+4711|ru|Entire Latin phrase untranslated
+4716|uz|Round ligament phrase incomplete
+4758|uz|Oval opening qualifier untranslated
+4761|uz|Transverse qualifier untranslated
+4811|ru|Untranslated frenulum
+4816|ru|Fundus contains unrelated fund meaning
+4893|uz|Untranslated corrupted hook
+4955|ru|Incisive mistaken for sharp
+4958|uz|Untranslated angular incisure
+4972|uz|Untranslated notches
+5051|ru|Lanugo mistaken for shortened hair
+5106|uz|Unadapted English bifurcate
+5109|ru|Ligament mistaken for connection
+5119|uz|Unadapted English transverse
+5121|uz|Unadapted English transverse
+5135|ru|Ligament mistaken for connection
+5152|uz|Unadapted English radiate
+5183|uz|Entire Latin phrase untranslated
+5233|ru|Cerebellar posterior lobe mistaken for posterior forehead of brain
+5293|ru|Iris margin mistaken for coat

@@ -1,0 +1,92 @@
+2601|ru|Temporal mistaken for time
+2604|ru|Lesser mistaken for lower
+2606|ru|Ovarian mistaken for egg
+2607|ru|Ureteral mistaken for urethral
+2610|ru|Vesical adjective corrupted
+2615|ru|Medial mistaken for middle
+2616|ru|Obturator adjective corrupted
+2624|ru|Spinal cord branch confused with vertebral branch
+2625|ru|Temporomandibular mistaken for temporary
+2627|ru|Medial mistaken for middle
+2632|ru|Occipital artery specificity lost
+2634|ru|Dorsal hand mistaken for spinal
+2635|ru|Dorsal hand mistaken for spinal
+2639|ru|Medial mistaken for middle
+2642|ru|Collateral mistaken for concomitant
+2643|ru|Collateral mistaken for concomitant
+2646|ru|Neck mistaken for uterine cervix
+2647|ru|Temporal mistaken for time
+2648|uz|Untranslated corrupted connector
+2650|ru|Conal mistaken for terminal
+2655|ru|Intercostal mistaken for interosseous
+2656|ru|Intercostal mistaken for interosseous
+2658|ru|Intercostal mistaken for interosseous
+2665|ru|Occipital adjective corrupted
+2670|ru|Untranslated English artery phrase
+2671|ru|Intercostal mistaken for interosseous
+2673|ru|Temporal mistaken for time
+2677|ru|Temporal mistaken for time
+2679|ru|Glandular mistaken for iron
+2680|ru|Glandular mistaken for iron
+2684|ru|Mixed scripts and wrong qualifier
+2691|uz,ru|Untranslated cingulate sulcus
+2692|ru|Medial mistranslated and bile duct omitted
+2695|ru|Occipital artery specificity lost
+2697|ru|Maxillary mistaken for muscular
+2700|ru|Nodal adjective corrupted
+2701|ru|Nodal adjective corrupted
+2702|ru|Occipital mistaken for focal
+2705|ru|Untranslated English temporal artery
+2712|ru|Hepatic duct omitted
+2714|ru|Medial and ramus mistranslated
+2715|uz|Untranslated great
+2717|ru|Medial mistaken for middle
+2719|ru|Medial mistaken for middle
+2730|ru|Intercostal mistaken for interosseous
+2733|ru|Inferior cerebellar artery name lost
+2737|ru|Medial mistaken for middle
+2739|ru|Medial mistaken for middle
+2751|ru|Pelvic diaphragm raphe phrase corrupted
+2752|uz|Medulla oblongata phrase malformed
+2754|ru|Raphe noun corrupted
+2760|ru|Recess mistaken for detachment
+2763|ru|Recess and cerebral ventricle mistranslated
+2765|uz|Untranslated gutters
+2767|ru|Recess mistaken for detachment
+2768|ru|Recess mistaken for detachment
+2769|ru|Recess mistaken for time break
+2770|ru|Splenic recess mistaken for back break
+2773|ru|Recess mistaken for time break with untranslated English
+2775|ru|Recess mistaken for time break
+2783|uz|Untranslated wrist
+2786|uz|Untranslated knee
+2791|uz|Untranslated leg
+2803|uz|Untranslated leg
+2804|uz|Untranslated thigh
+2805|ru|Presternal mistaken for western
+2811|uz|Untranslated regions
+2812|uz,ru|Untranslated regions and digital mistaken for numerical
+2813|uz|Face region phrase untranslated
+2815|ru|Renal adjective rendered as noun
+2824|uz,ru|Capillary component omitted
+2827|uz|Entire phrase untranslated
+2831|uz|Caudal qualifier untranslated
+2832|ru|Extensor retinaculum mistranslated
+2834|uz|Untranslated wrist
+2837|uz,ru|Tendon component omitted
+2838|ru|Rhubarb plant name corrupted
+2840|ru|Castor plant name corrupted
+2841|uz|Entire Latin phrase untranslated
+2843|uz,ru|Lacrimal rivulet phrase merely transliterated
+2845|ru|Rostrum mistaken for solution
+2846|ru|Rostrum mistaken for side
+2849|ru|Neck rotator muscle name corrupted
+2850|ru|Lumbar qualifier not translated
+2873|ru|Scabies mistaken for cough
+2874|uz|Entire Latin phrase untranslated
+2882|ru|Ergot mistaken for ergo
+2888|uz,ru|Right qualifier omitted
+2890|uz,ru|Right qualifier omitted
+2893|ru|Apical adjective corrupted
+2898|ru|Medial mistaken for middle
+2899|ru|Medial mistaken for middle

@@ -1,0 +1,71 @@
+102|ru|Corrupted infrasternal location
+103|ru|Medial rendered as middle
+104|ru|Parietal bone rendered as hard bone
+106|ru|Parietal bone rendered as hard bone
+112|uz|Untranslated anatomical qualifier
+113|uz,ru|Untranslated anatomical phrase
+116|uz|English qualifier left untranslated
+120|ru|Nasolacrimal term corrupted
+121|ru|Carotid canal anatomy mistranslated
+123|uz|Malformed aperture rendering
+125|ru|English canal phrase in Russian
+126|ru|Cerebral ventricle rendered as stomach
+128|uz,ru|Pelvic inlet mistranslated
+129|uz|Malformed aperture rendering
+131|uz,ru|Axis tooth anatomy corrupted
+135|uz,ru|Erector spinae muscle term corrupted
+136|uz,ru|Untranslated expansion and incoherent Russian
+137|uz,ru|Untranslated expansion and incoherent Russian
+138|uz,ru|Gluteal term corrupted
+139|ru|Thoracolumbar rendered as thoracic cavity
+141|uz,ru|Appendages mistranslated
+142|uz|Untranslated appendages
+143|uz|Insufficient anatomical equivalent
+150|ru|Mandibular qualifier lost
+151|ru|Dental arch rendered as dentistry arch
+156|ru|Tendinous arch mistranslated
+157|ru|Transverse rendered as transitional
+158|ru|Transverse rendered as transitional
+161|uz|Hypothalamic adjective corrupted
+164|ru|Intercondylar adjective malformed
+165|uz|Facial nerve qualifier omitted
+170|ru|Arsenous rendered as arsenal
+174|ru|Intercolic relation corrupted
+176|ru|Auricular artery rendered as auditory artery
+177|ru|Uncertain nonstandard artery equivalent
+182|uz|English tail left untranslated
+184|ru|Circumflex femoral artery phrase incomplete
+185|ru|Medial rendered as middle
+188|uz,ru|Unreliable accompanying artery phrase
+189|uz,ru|Median nerve relation lost
+190|ru|Caudate lobe term malformed
+193|ru|Ethmoidal adjective corrupted
+207|ru|Lobar rendered as frontal
+208|ru|Lobar rendered as frontal
+209|ru|Lobar rendered as frontal
+210|ru|Lobar rendered as frontal
+218|ru|Accessory rendered as accessory item
+219|ru|Occipital rendered as posterior
+220|ru|Occipital rendered as posterior and medial as middle
+225|ru|Duodenal part of compound omitted
+226|ru|Inferior qualifier omitted and compound corrupted
+234|uz|Untranslated Latin instead of index finger equivalent
+235|ru|Radicular rendered as radical
+236|ru|Recurrent artery rendered as disease relapse
+253|uz|English anatomical adjective retained
+255|ru|Medial rendered as middle
+261|ru|Dorsal component omitted
+262|uz,ru|Lowest thyroid artery qualifier lost
+267|ru|Urethral rendered as urinary
+274|ru|Digital rendered as numerical
+275|ru|Digital rendered as numerical
+279|uz|Entire Latin phrase repeated
+280|ru|Dorsum of hand rendered as back/spinal
+281|uz|Plantar component lost in repeated foot phrase
+282|ru|Bone qualifier malformed
+285|ru|Radicular rendered as radical
+292|ru|Medial rendered as middle
+294|ru|Temporal rendered as time related
+295|uz|English plural left untranslated
+296|ru|Articular rendered as vascular
+298|uz|English thumb fragment left untranslated

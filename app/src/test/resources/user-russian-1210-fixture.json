@@ -1,0 +1,6890 @@
+[
+  {
+    "latin": "musculus deltoideus",
+    "ru": "Дельтовидная мышца",
+    "providedMeanings": [
+      "Дельтовидная мышца"
+    ]
+  },
+  {
+    "latin": "musculus supraspinatus",
+    "ru": "Надостная мышца",
+    "providedMeanings": [
+      "Надостная мышца"
+    ]
+  },
+  {
+    "latin": "musculus infraspinatus",
+    "ru": "Подостная мышца",
+    "providedMeanings": [
+      "Подостная мышца"
+    ]
+  },
+  {
+    "latin": "musculus teres minor",
+    "ru": "Малая круглая мышца",
+    "providedMeanings": [
+      "Малая круглая мышца"
+    ]
+  },
+  {
+    "latin": "musculus teres major",
+    "ru": "Большая круглая мышца",
+    "providedMeanings": [
+      "Большая круглая мышца"
+    ]
+  },
+  {
+    "latin": "musculus subscapularis",
+    "ru": "Подлопаточная мышца",
+    "providedMeanings": [
+      "Подлопаточная мышца"
+    ]
+  },
+  {
+    "latin": "musculus latissimus dorsi",
+    "ru": "Широчайшая мышца спины",
+    "providedMeanings": [
+      "Широчайшая мышца спины"
+    ]
+  },
+  {
+    "latin": "musculus trapezius",
+    "ru": "Трапециевидная мышца",
+    "providedMeanings": [
+      "Трапециевидная мышца"
+    ]
+  },
+  {
+    "latin": "musculus levator scapulae",
+    "ru": "Мышца, поднимающая лопатку",
+    "providedMeanings": [
+      "Мышца, поднимающая лопатку"
+    ]
+  },
+  {
+    "latin": "musculus rhomboideus minor",
+    "ru": "Малая ромбовидная мышца",
+    "providedMeanings": [
+      "Малая ромбовидная мышца"
+    ]
+  },
+  {
+    "latin": "musculus rhomboideus major",
+    "ru": "Большая ромбовидная мышца",
+    "providedMeanings": [
+      "Большая ромбовидная мышца"
+    ]
+  },
+  {
+    "latin": "musculus serratus anterior",
+    "ru": "Передняя зубчатая мышца",
+    "providedMeanings": [
+      "Передняя зубчатая мышца"
+    ]
+  },
+  {
+    "latin": "musculus pectoralis major",
+    "ru": "Большая грудная мышца",
+    "providedMeanings": [
+      "Большая грудная мышца"
+    ]
+  },
+  {
+    "latin": "musculus pectoralis minor",
+    "ru": "Малая грудная мышца",
+    "providedMeanings": [
+      "Малая грудная мышца"
+    ]
+  },
+  {
+    "latin": "musculus subclavius",
+    "ru": "Подключичная мышца",
+    "providedMeanings": [
+      "Подключичная мышца"
+    ]
+  },
+  {
+    "latin": "musculus coracobrachialis",
+    "ru": "Клювовидно-плечевая мышца",
+    "providedMeanings": [
+      "Клювовидно-плечевая мышца"
+    ]
+  },
+  {
+    "latin": "musculus biceps brachii",
+    "ru": "Двуглавая мышца плеча",
+    "providedMeanings": [
+      "Двуглавая мышца плеча"
+    ]
+  },
+  {
+    "latin": "caput longum musculi bicipitis brachii",
+    "ru": "Длинная головка двуглавой мышцы плеча",
+    "providedMeanings": [
+      "Длинная головка двуглавой мышцы плеча"
+    ]
+  },
+  {
+    "latin": "caput breve musculi bicipitis brachii",
+    "ru": "Короткая головка двуглавой мышцы плеча",
+    "providedMeanings": [
+      "Короткая головка двуглавой мышцы плеча"
+    ]
+  },
+  {
+    "latin": "musculus brachialis",
+    "ru": "Плечевая мышца",
+    "providedMeanings": [
+      "Плечевая мышца"
+    ]
+  },
+  {
+    "latin": "musculus triceps brachii",
+    "ru": "Трёхглавая мышца плеча",
+    "providedMeanings": [
+      "Трёхглавая мышца плеча"
+    ]
+  },
+  {
+    "latin": "caput longum musculi tricipitis brachii",
+    "ru": "Длинная головка трёхглавой мышцы плеча",
+    "providedMeanings": [
+      "Длинная головка трёхглавой мышцы плеча"
+    ]
+  },
+  {
+    "latin": "caput laterale musculi tricipitis brachii",
+    "ru": "Латеральная головка трёхглавой мышцы плеча",
+    "providedMeanings": [
+      "Латеральная головка трёхглавой мышцы плеча"
+    ]
+  },
+  {
+    "latin": "caput mediale musculi tricipitis brachii",
+    "ru": "Медиальная головка трёхглавой мышцы плеча",
+    "providedMeanings": [
+      "Медиальная головка трёхглавой мышцы плеча"
+    ]
+  },
+  {
+    "latin": "musculus anconeus",
+    "ru": "Локтевая мышца",
+    "providedMeanings": [
+      "Локтевая мышца"
+    ]
+  },
+  {
+    "latin": "musculus pronator teres",
+    "ru": "Круглый пронатор",
+    "providedMeanings": [
+      "Круглый пронатор"
+    ]
+  },
+  {
+    "latin": "musculus flexor carpi radialis",
+    "ru": "Лучевой сгибатель запястья",
+    "providedMeanings": [
+      "Лучевой сгибатель запястья"
+    ]
+  },
+  {
+    "latin": "musculus palmaris longus",
+    "ru": "Длинная ладонная мышца",
+    "providedMeanings": [
+      "Длинная ладонная мышца"
+    ]
+  },
+  {
+    "latin": "musculus flexor carpi ulnaris",
+    "ru": "Локтевой сгибатель запястья",
+    "providedMeanings": [
+      "Локтевой сгибатель запястья"
+    ]
+  },
+  {
+    "latin": "musculus flexor digitorum superficialis",
+    "ru": "Поверхностный сгибатель пальцев",
+    "providedMeanings": [
+      "Поверхностный сгибатель пальцев"
+    ]
+  },
+  {
+    "latin": "musculus flexor digitorum profundus",
+    "ru": "Глубокий сгибатель пальцев",
+    "providedMeanings": [
+      "Глубокий сгибатель пальцев"
+    ]
+  },
+  {
+    "latin": "musculus flexor pollicis longus",
+    "ru": "Длинный сгибатель большого пальца кисти",
+    "providedMeanings": [
+      "Длинный сгибатель большого пальца кисти"
+    ]
+  },
+  {
+    "latin": "musculus pronator quadratus",
+    "ru": "Квадратный пронатор",
+    "providedMeanings": [
+      "Квадратный пронатор"
+    ]
+  },
+  {
+    "latin": "musculus brachioradialis",
+    "ru": "Плечелучевая мышца",
+    "providedMeanings": [
+      "Плечелучевая мышца"
+    ]
+  },
+  {
+    "latin": "musculus extensor carpi radialis longus",
+    "ru": "Длинный лучевой разгибатель запястья",
+    "providedMeanings": [
+      "Длинный лучевой разгибатель запястья"
+    ]
+  },
+  {
+    "latin": "musculus extensor carpi radialis brevis",
+    "ru": "Короткий лучевой разгибатель запястья",
+    "providedMeanings": [
+      "Короткий лучевой разгибатель запястья"
+    ]
+  },
+  {
+    "latin": "musculus extensor digitorum",
+    "ru": "Разгибатель пальцев",
+    "providedMeanings": [
+      "Разгибатель пальцев"
+    ]
+  },
+  {
+    "latin": "musculus extensor digiti minimi",
+    "ru": "Разгибатель мизинца",
+    "providedMeanings": [
+      "Разгибатель мизинца"
+    ]
+  },
+  {
+    "latin": "musculus extensor carpi ulnaris",
+    "ru": "Локтевой разгибатель запястья",
+    "providedMeanings": [
+      "Локтевой разгибатель запястья"
+    ]
+  },
+  {
+    "latin": "musculus supinator",
+    "ru": "Супинатор",
+    "providedMeanings": [
+      "Супинатор"
+    ]
+  },
+  {
+    "latin": "musculus abductor pollicis longus",
+    "ru": "Длинная мышца, отводящая большой палец кисти",
+    "providedMeanings": [
+      "Длинная мышца, отводящая большой палец кисти"
+    ]
+  },
+  {
+    "latin": "musculus extensor pollicis brevis",
+    "ru": "Короткий разгибатель большого пальца кисти",
+    "providedMeanings": [
+      "Короткий разгибатель большого пальца кисти"
+    ]
+  },
+  {
+    "latin": "musculus extensor pollicis longus",
+    "ru": "Длинный разгибатель большого пальца кисти",
+    "providedMeanings": [
+      "Длинный разгибатель большого пальца кисти"
+    ]
+  },
+  {
+    "latin": "musculus extensor indicis",
+    "ru": "Разгибатель указательного пальца",
+    "providedMeanings": [
+      "Разгибатель указательного пальца"
+    ]
+  },
+  {
+    "latin": "musculus abductor pollicis brevis",
+    "ru": "Короткая мышца, отводящая большой палец кисти",
+    "providedMeanings": [
+      "Короткая мышца, отводящая большой палец кисти"
+    ]
+  },
+  {
+    "latin": "musculus flexor pollicis brevis",
+    "ru": "Короткий сгибатель большого пальца кисти",
+    "providedMeanings": [
+      "Короткий сгибатель большого пальца кисти"
+    ]
+  },
+  {
+    "latin": "musculus opponens pollicis",
+    "ru": "Мышца, противопоставляющая большой палец кисти",
+    "providedMeanings": [
+      "Мышца, противопоставляющая большой палец кисти"
+    ]
+  },
+  {
+    "latin": "musculus adductor pollicis",
+    "ru": "Мышца, приводящая большой палец кисти",
+    "providedMeanings": [
+      "Мышца, приводящая большой палец кисти"
+    ]
+  },
+  {
+    "latin": "caput obliquum musculi adductoris pollicis",
+    "ru": "Косая головка мышцы, приводящей большой палец кисти",
+    "providedMeanings": [
+      "Косая головка мышцы, приводящей большой палец кисти"
+    ]
+  },
+  {
+    "latin": "caput transversum musculi adductoris pollicis",
+    "ru": "Поперечная головка мышцы, приводящей большой палец кисти",
+    "providedMeanings": [
+      "Поперечная головка мышцы, приводящей большой палец кисти"
+    ]
+  },
+  {
+    "latin": "musculus palmaris brevis",
+    "ru": "Короткая ладонная мышца",
+    "providedMeanings": [
+      "Короткая ладонная мышца"
+    ]
+  },
+  {
+    "latin": "musculus abductor digiti minimi manus",
+    "ru": "Мышца, отводящая мизинец кисти",
+    "providedMeanings": [
+      "Мышца, отводящая мизинец кисти"
+    ]
+  },
+  {
+    "latin": "musculus flexor digiti minimi brevis manus",
+    "ru": "Короткий сгибатель мизинца кисти",
+    "providedMeanings": [
+      "Короткий сгибатель мизинца кисти"
+    ]
+  },
+  {
+    "latin": "musculus opponens digiti minimi",
+    "ru": "Мышца, противопоставляющая мизинец",
+    "providedMeanings": [
+      "Мышца, противопоставляющая мизинец"
+    ]
+  },
+  {
+    "latin": "musculi lumbricales manus",
+    "ru": "Червеобразные мышцы кисти",
+    "providedMeanings": [
+      "Червеобразные мышцы кисти"
+    ]
+  },
+  {
+    "latin": "musculi interossei palmares",
+    "ru": "Ладонные межкостные мышцы",
+    "providedMeanings": [
+      "Ладонные межкостные мышцы"
+    ]
+  },
+  {
+    "latin": "musculi interossei dorsales",
+    "ru": "Тыльные межкостные мышцы",
+    "providedMeanings": [
+      "Тыльные межкостные мышцы"
+    ]
+  },
+  {
+    "latin": "musculus flexor digitorum superficialis, caput humeroulnare",
+    "ru": "Плечелоктевая головка поверхностного сгибателя пальцев",
+    "providedMeanings": [
+      "Плечелоктевая головка поверхностного сгибателя пальцев"
+    ]
+  },
+  {
+    "latin": "musculus flexor digitorum superficialis, caput radiale",
+    "ru": "Лучевая головка поверхностного сгибателя пальцев",
+    "providedMeanings": [
+      "Лучевая головка поверхностного сгибателя пальцев"
+    ]
+  },
+  {
+    "latin": "musculus flexor digitorum profundus, pars ulnaris",
+    "ru": "Локтевая часть глубокого сгибателя пальцев",
+    "providedMeanings": [
+      "Локтевая часть глубокого сгибателя пальцев"
+    ]
+  },
+  {
+    "latin": "musculus flexor digitorum profundus, pars radialis",
+    "ru": "Лучевая часть глубокого сгибателя пальцев",
+    "providedMeanings": [
+      "Лучевая часть глубокого сгибателя пальцев"
+    ]
+  },
+  {
+    "latin": "tendo musculi bicipitis brachii",
+    "ru": "Сухожилие двуглавой мышцы плеча",
+    "providedMeanings": [
+      "Сухожилие двуглавой мышцы плеча"
+    ]
+  },
+  {
+    "latin": "tendo musculi tricipitis brachii",
+    "ru": "Сухожилие трёхглавой мышцы плеча",
+    "providedMeanings": [
+      "Сухожилие трёхглавой мышцы плеча"
+    ]
+  },
+  {
+    "latin": "aponeurosis musculi bicipitis brachii",
+    "ru": "Апоневроз двуглавой мышцы плеча",
+    "providedMeanings": [
+      "Апоневроз двуглавой мышцы плеча"
+    ]
+  },
+  {
+    "latin": "venter musculi",
+    "ru": "Брюшко мышцы",
+    "providedMeanings": [
+      "Брюшко мышцы"
+    ]
+  },
+  {
+    "latin": "origo musculi",
+    "ru": "Начало мышцы",
+    "providedMeanings": [
+      "Начало мышцы"
+    ]
+  },
+  {
+    "latin": "insertio musculi",
+    "ru": "Прикрепление мышцы",
+    "providedMeanings": [
+      "Прикрепление мышцы"
+    ]
+  },
+  {
+    "latin": "fascia brachii",
+    "ru": "Фасция плеча",
+    "providedMeanings": [
+      "Фасция плеча"
+    ]
+  },
+  {
+    "latin": "fascia antebrachii",
+    "ru": "Фасция предплечья",
+    "providedMeanings": [
+      "Фасция предплечья"
+    ]
+  },
+  {
+    "latin": "septum intermusculare brachii mediale",
+    "ru": "Медиальная межмышечная перегородка плеча",
+    "providedMeanings": [
+      "Медиальная межмышечная перегородка плеча"
+    ]
+  },
+  {
+    "latin": "septum intermusculare brachii laterale",
+    "ru": "Латеральная межмышечная перегородка плеча",
+    "providedMeanings": [
+      "Латеральная межмышечная перегородка плеча"
+    ]
+  },
+  {
+    "latin": "septum intermusculare antebrachii",
+    "ru": "Межмышечная перегородка предплечья",
+    "providedMeanings": [
+      "Межмышечная перегородка предплечья"
+    ]
+  },
+  {
+    "latin": "lacertus fibrosus",
+    "ru": "Фиброзный апоневроз двуглавой мышцы плеча",
+    "providedMeanings": [
+      "Фиброзный апоневроз двуглавой мышцы плеча"
+    ]
+  },
+  {
+    "latin": "retinaculum flexorum",
+    "ru": "Удерживатель сгибателей",
+    "providedMeanings": [
+      "Удерживатель сгибателей"
+    ]
+  },
+  {
+    "latin": "retinaculum extensorum",
+    "ru": "Удерживатель разгибателей",
+    "providedMeanings": [
+      "Удерживатель разгибателей"
+    ]
+  },
+  {
+    "latin": "canalis carpi",
+    "ru": "Канал запястья",
+    "providedMeanings": [
+      "Канал запястья"
+    ]
+  },
+  {
+    "latin": "canalis ulnaris",
+    "ru": "Локтевой канал запястья",
+    "providedMeanings": [
+      "Локтевой канал запястья"
+    ]
+  },
+  {
+    "latin": "fossa cubitalis",
+    "ru": "Локтевая ямка",
+    "providedMeanings": [
+      "Локтевая ямка"
+    ]
+  },
+  {
+    "latin": "sulcus bicipitalis medialis",
+    "ru": "Медиальная двуглавая борозда",
+    "providedMeanings": [
+      "Медиальная двуглавая борозда"
+    ]
+  },
+  {
+    "latin": "sulcus bicipitalis lateralis",
+    "ru": "Латеральная двуглавая борозда",
+    "providedMeanings": [
+      "Латеральная двуглавая борозда"
+    ]
+  },
+  {
+    "latin": "musculus articularis cubiti",
+    "ru": "Суставная мышца локтя",
+    "providedMeanings": [
+      "Суставная мышца локтя"
+    ]
+  },
+  {
+    "latin": "musculus tensor fasciae antebrachii",
+    "ru": "Мышца, напрягающая фасцию предплечья",
+    "providedMeanings": [
+      "Мышца, напрягающая фасцию предплечья"
+    ]
+  },
+  {
+    "latin": "musculus abductor pollicis longus, tendo",
+    "ru": "Сухожилие длинной мышцы, отводящей большой палец кисти",
+    "providedMeanings": [
+      "Сухожилие длинной мышцы, отводящей большой палец кисти"
+    ]
+  },
+  {
+    "latin": "musculus extensor pollicis longus, tendo",
+    "ru": "Сухожилие длинного разгибателя большого пальца кисти",
+    "providedMeanings": [
+      "Сухожилие длинного разгибателя большого пальца кисти"
+    ]
+  },
+  {
+    "latin": "musculus extensor pollicis brevis, tendo",
+    "ru": "Сухожилие короткого разгибателя большого пальца кисти",
+    "providedMeanings": [
+      "Сухожилие короткого разгибателя большого пальца кисти"
+    ]
+  },
+  {
+    "latin": "vagina tendinis musculi flexoris carpi radialis",
+    "ru": "Влагалище сухожилия лучевого сгибателя запястья",
+    "providedMeanings": [
+      "Влагалище сухожилия лучевого сгибателя запястья"
+    ]
+  },
+  {
+    "latin": "vagina tendinum musculorum extensorum",
+    "ru": "Влагалище сухожилий мышц-разгибателей",
+    "providedMeanings": [
+      "Влагалище сухожилий мышц-разгибателей"
+    ]
+  },
+  {
+    "latin": "vagina tendinum musculorum flexorum",
+    "ru": "Влагалище сухожилий мышц-сгибателей",
+    "providedMeanings": [
+      "Влагалище сухожилий мышц-сгибателей"
+    ]
+  },
+  {
+    "latin": "bursa subtendinea musculi subscapularis",
+    "ru": "Подсухожильная сумка подлопаточной мышцы",
+    "providedMeanings": [
+      "Подсухожильная сумка подлопаточной мышцы"
+    ]
+  },
+  {
+    "latin": "bursa subdeltoidea",
+    "ru": "Поддельтовидная сумка",
+    "providedMeanings": [
+      "Поддельтовидная сумка"
+    ]
+  },
+  {
+    "latin": "bursa subacromialis",
+    "ru": "Подакромиальная сумка",
+    "providedMeanings": [
+      "Подакромиальная сумка"
+    ]
+  },
+  {
+    "latin": "bursa olecrani subcutanea",
+    "ru": "Подкожная сумка локтевого отростка",
+    "providedMeanings": [
+      "Подкожная сумка локтевого отростка"
+    ]
+  },
+  {
+    "latin": "bursa intratendinea olecrani",
+    "ru": "Внутрисухожильная сумка локтевого отростка",
+    "providedMeanings": [
+      "Внутрисухожильная сумка локтевого отростка"
+    ]
+  },
+  {
+    "latin": "bursa cubitalis interossea",
+    "ru": "Межкостная локтевая сумка",
+    "providedMeanings": [
+      "Межкостная локтевая сумка"
+    ]
+  },
+  {
+    "latin": "musculi thenaris",
+    "ru": "Мышцы возвышения большого пальца кисти",
+    "providedMeanings": [
+      "Мышцы возвышения большого пальца кисти"
+    ]
+  },
+  {
+    "latin": "musculi hypothenaris",
+    "ru": "Мышцы возвышения мизинца",
+    "providedMeanings": [
+      "Мышцы возвышения мизинца"
+    ]
+  },
+  {
+    "latin": "musculi interossei manus",
+    "ru": "Межкостные мышцы кисти",
+    "providedMeanings": [
+      "Межкостные мышцы кисти"
+    ]
+  },
+  {
+    "latin": "musculi breves manus",
+    "ru": "Короткие мышцы кисти",
+    "providedMeanings": [
+      "Короткие мышцы кисти"
+    ]
+  },
+  {
+    "latin": "musculi longi manus",
+    "ru": "Длинные мышцы кисти",
+    "providedMeanings": [
+      "Длинные мышцы кисти"
+    ]
+  },
+  {
+    "latin": "musculi membri superioris",
+    "ru": "Мышцы верхней конечности",
+    "providedMeanings": [
+      "Мышцы верхней конечности"
+    ]
+  },
+  {
+    "latin": "musculus gluteus maximus",
+    "ru": "Большая ягодичная мышца",
+    "providedMeanings": [
+      "Большая ягодичная мышца"
+    ]
+  },
+  {
+    "latin": "musculus gluteus medius",
+    "ru": "Средняя ягодичная мышца",
+    "providedMeanings": [
+      "Средняя ягодичная мышца"
+    ]
+  },
+  {
+    "latin": "musculus gluteus minimus",
+    "ru": "Малая ягодичная мышца",
+    "providedMeanings": [
+      "Малая ягодичная мышца"
+    ]
+  },
+  {
+    "latin": "musculus tensor fasciae latae",
+    "ru": "Напрягатель широкой фасции бедра",
+    "providedMeanings": [
+      "Напрягатель широкой фасции бедра"
+    ]
+  },
+  {
+    "latin": "musculus piriformis",
+    "ru": "Грушевидная мышца",
+    "providedMeanings": [
+      "Грушевидная мышца"
+    ]
+  },
+  {
+    "latin": "musculus obturatorius internus",
+    "ru": "Внутренняя запирательная мышца",
+    "providedMeanings": [
+      "Внутренняя запирательная мышца"
+    ]
+  },
+  {
+    "latin": "musculus obturatorius externus",
+    "ru": "Наружная запирательная мышца",
+    "providedMeanings": [
+      "Наружная запирательная мышца"
+    ]
+  },
+  {
+    "latin": "musculus gemellus superior",
+    "ru": "Верхняя близнецовая мышца",
+    "providedMeanings": [
+      "Верхняя близнецовая мышца"
+    ]
+  },
+  {
+    "latin": "musculus gemellus inferior",
+    "ru": "Нижняя близнецовая мышца",
+    "providedMeanings": [
+      "Нижняя близнецовая мышца"
+    ]
+  },
+  {
+    "latin": "musculus quadratus femoris",
+    "ru": "Квадратная мышца бедра",
+    "providedMeanings": [
+      "Квадратная мышца бедра"
+    ]
+  },
+  {
+    "latin": "musculus iliopsoas",
+    "ru": "Подвздошно-поясничная мышца",
+    "providedMeanings": [
+      "Подвздошно-поясничная мышца"
+    ]
+  },
+  {
+    "latin": "musculus psoas major",
+    "ru": "Большая поясничная мышца",
+    "providedMeanings": [
+      "Большая поясничная мышца"
+    ]
+  },
+  {
+    "latin": "musculus psoas minor",
+    "ru": "Малая поясничная мышца",
+    "providedMeanings": [
+      "Малая поясничная мышца"
+    ]
+  },
+  {
+    "latin": "musculus iliacus",
+    "ru": "Подвздошная мышца",
+    "providedMeanings": [
+      "Подвздошная мышца"
+    ]
+  },
+  {
+    "latin": "musculus sartorius",
+    "ru": "Портняжная мышца",
+    "providedMeanings": [
+      "Портняжная мышца"
+    ]
+  },
+  {
+    "latin": "musculus quadriceps femoris",
+    "ru": "Четырёхглавая мышца бедра",
+    "providedMeanings": [
+      "Четырёхглавая мышца бедра"
+    ]
+  },
+  {
+    "latin": "musculus rectus femoris",
+    "ru": "Прямая мышца бедра",
+    "providedMeanings": [
+      "Прямая мышца бедра"
+    ]
+  },
+  {
+    "latin": "musculus vastus lateralis",
+    "ru": "Латеральная широкая мышца бедра",
+    "providedMeanings": [
+      "Латеральная широкая мышца бедра"
+    ]
+  },
+  {
+    "latin": "musculus vastus medialis",
+    "ru": "Медиальная широкая мышца бедра",
+    "providedMeanings": [
+      "Медиальная широкая мышца бедра"
+    ]
+  },
+  {
+    "latin": "musculus vastus intermedius",
+    "ru": "Промежуточная широкая мышца бедра",
+    "providedMeanings": [
+      "Промежуточная широкая мышца бедра"
+    ]
+  },
+  {
+    "latin": "musculus articularis genus",
+    "ru": "Суставная мышца колена",
+    "providedMeanings": [
+      "Суставная мышца колена"
+    ]
+  },
+  {
+    "latin": "musculus pectineus",
+    "ru": "Гребенчатая мышца",
+    "providedMeanings": [
+      "Гребенчатая мышца"
+    ]
+  },
+  {
+    "latin": "musculus adductor longus",
+    "ru": "Длинная приводящая мышца",
+    "providedMeanings": [
+      "Длинная приводящая мышца"
+    ]
+  },
+  {
+    "latin": "musculus adductor brevis",
+    "ru": "Короткая приводящая мышца",
+    "providedMeanings": [
+      "Короткая приводящая мышца"
+    ]
+  },
+  {
+    "latin": "musculus adductor magnus",
+    "ru": "Большая приводящая мышца",
+    "providedMeanings": [
+      "Большая приводящая мышца"
+    ]
+  },
+  {
+    "latin": "musculus gracilis",
+    "ru": "Тонкая мышца",
+    "providedMeanings": [
+      "Тонкая мышца"
+    ]
+  },
+  {
+    "latin": "musculus biceps femoris",
+    "ru": "Двуглавая мышца бедра",
+    "providedMeanings": [
+      "Двуглавая мышца бедра"
+    ]
+  },
+  {
+    "latin": "caput longum musculi bicipitis femoris",
+    "ru": "Длинная головка двуглавой мышцы бедра",
+    "providedMeanings": [
+      "Длинная головка двуглавой мышцы бедра"
+    ]
+  },
+  {
+    "latin": "caput breve musculi bicipitis femoris",
+    "ru": "Короткая головка двуглавой мышцы бедра",
+    "providedMeanings": [
+      "Короткая головка двуглавой мышцы бедра"
+    ]
+  },
+  {
+    "latin": "musculus semitendinosus",
+    "ru": "Полусухожильная мышца",
+    "providedMeanings": [
+      "Полусухожильная мышца"
+    ]
+  },
+  {
+    "latin": "musculus semimembranosus",
+    "ru": "Полуперепончатая мышца",
+    "providedMeanings": [
+      "Полуперепончатая мышца"
+    ]
+  },
+  {
+    "latin": "musculus tibialis anterior",
+    "ru": "Передняя большеберцовая мышца",
+    "providedMeanings": [
+      "Передняя большеберцовая мышца"
+    ]
+  },
+  {
+    "latin": "musculus extensor hallucis longus",
+    "ru": "Длинный разгибатель большого пальца стопы",
+    "providedMeanings": [
+      "Длинный разгибатель большого пальца стопы"
+    ]
+  },
+  {
+    "latin": "musculus extensor digitorum longus",
+    "ru": "Длинный разгибатель пальцев стопы",
+    "providedMeanings": [
+      "Длинный разгибатель пальцев стопы"
+    ]
+  },
+  {
+    "latin": "musculus fibularis tertius",
+    "ru": "Третья малоберцовая мышца",
+    "providedMeanings": [
+      "Третья малоберцовая мышца"
+    ]
+  },
+  {
+    "latin": "musculus fibularis longus",
+    "ru": "Длинная малоберцовая мышца",
+    "providedMeanings": [
+      "Длинная малоберцовая мышца"
+    ]
+  },
+  {
+    "latin": "musculus fibularis brevis",
+    "ru": "Короткая малоберцовая мышца",
+    "providedMeanings": [
+      "Короткая малоберцовая мышца"
+    ]
+  },
+  {
+    "latin": "musculus gastrocnemius",
+    "ru": "Икроножная мышца",
+    "providedMeanings": [
+      "Икроножная мышца"
+    ]
+  },
+  {
+    "latin": "caput mediale musculi gastrocnemii",
+    "ru": "Медиальная головка икроножной мышцы",
+    "providedMeanings": [
+      "Медиальная головка икроножной мышцы"
+    ]
+  },
+  {
+    "latin": "caput laterale musculi gastrocnemii",
+    "ru": "Латеральная головка икроножной мышцы",
+    "providedMeanings": [
+      "Латеральная головка икроножной мышцы"
+    ]
+  },
+  {
+    "latin": "musculus soleus",
+    "ru": "Камбаловидная мышца",
+    "providedMeanings": [
+      "Камбаловидная мышца"
+    ]
+  },
+  {
+    "latin": "musculus plantaris",
+    "ru": "Подошвенная мышца",
+    "providedMeanings": [
+      "Подошвенная мышца"
+    ]
+  },
+  {
+    "latin": "musculus popliteus",
+    "ru": "Подколенная мышца",
+    "providedMeanings": [
+      "Подколенная мышца"
+    ]
+  },
+  {
+    "latin": "musculus tibialis posterior",
+    "ru": "Задняя большеберцовая мышца",
+    "providedMeanings": [
+      "Задняя большеберцовая мышца"
+    ]
+  },
+  {
+    "latin": "musculus flexor hallucis longus",
+    "ru": "Длинный сгибатель большого пальца стопы",
+    "providedMeanings": [
+      "Длинный сгибатель большого пальца стопы"
+    ]
+  },
+  {
+    "latin": "musculus flexor digitorum longus",
+    "ru": "Длинный сгибатель пальцев стопы",
+    "providedMeanings": [
+      "Длинный сгибатель пальцев стопы"
+    ]
+  },
+  {
+    "latin": "musculus extensor hallucis brevis",
+    "ru": "Короткий разгибатель большого пальца стопы",
+    "providedMeanings": [
+      "Короткий разгибатель большого пальца стопы"
+    ]
+  },
+  {
+    "latin": "musculus extensor digitorum brevis",
+    "ru": "Короткий разгибатель пальцев стопы",
+    "providedMeanings": [
+      "Короткий разгибатель пальцев стопы"
+    ]
+  },
+  {
+    "latin": "musculus abductor hallucis",
+    "ru": "Мышца, отводящая большой палец стопы",
+    "providedMeanings": [
+      "Мышца, отводящая большой палец стопы"
+    ]
+  },
+  {
+    "latin": "musculus flexor hallucis brevis",
+    "ru": "Короткий сгибатель большого пальца стопы",
+    "providedMeanings": [
+      "Короткий сгибатель большого пальца стопы"
+    ]
+  },
+  {
+    "latin": "musculus adductor hallucis",
+    "ru": "Мышца, приводящая большой палец стопы",
+    "providedMeanings": [
+      "Мышца, приводящая большой палец стопы"
+    ]
+  },
+  {
+    "latin": "caput obliquum musculi adductoris hallucis",
+    "ru": "Косая головка мышцы, приводящей большой палец стопы",
+    "providedMeanings": [
+      "Косая головка мышцы, приводящей большой палец стопы"
+    ]
+  },
+  {
+    "latin": "caput transversum musculi adductoris hallucis",
+    "ru": "Поперечная головка мышцы, приводящей большой палец стопы",
+    "providedMeanings": [
+      "Поперечная головка мышцы, приводящей большой палец стопы"
+    ]
+  },
+  {
+    "latin": "musculus abductor digiti minimi pedis",
+    "ru": "Мышца, отводящая мизинец стопы",
+    "providedMeanings": [
+      "Мышца, отводящая мизинец стопы"
+    ]
+  },
+  {
+    "latin": "musculus flexor digiti minimi brevis pedis",
+    "ru": "Короткий сгибатель мизинца стопы",
+    "providedMeanings": [
+      "Короткий сгибатель мизинца стопы"
+    ]
+  },
+  {
+    "latin": "musculus opponens digiti minimi pedis",
+    "ru": "Мышца, противопоставляющая мизинец стопы",
+    "providedMeanings": [
+      "Мышца, противопоставляющая мизинец стопы"
+    ]
+  },
+  {
+    "latin": "musculus flexor digitorum brevis",
+    "ru": "Короткий сгибатель пальцев стопы",
+    "providedMeanings": [
+      "Короткий сгибатель пальцев стопы"
+    ]
+  },
+  {
+    "latin": "musculus quadratus plantae",
+    "ru": "Квадратная мышца подошвы",
+    "providedMeanings": [
+      "Квадратная мышца подошвы"
+    ]
+  },
+  {
+    "latin": "musculi lumbricales pedis",
+    "ru": "Червеобразные мышцы стопы",
+    "providedMeanings": [
+      "Червеобразные мышцы стопы"
+    ]
+  },
+  {
+    "latin": "musculi interossei plantares",
+    "ru": "Подошвенные межкостные мышцы",
+    "providedMeanings": [
+      "Подошвенные межкостные мышцы"
+    ]
+  },
+  {
+    "latin": "musculi interossei dorsales pedis",
+    "ru": "Тыльные межкостные мышцы стопы",
+    "providedMeanings": [
+      "Тыльные межкостные мышцы стопы"
+    ]
+  },
+  {
+    "latin": "musculus abductor digiti minimi",
+    "ru": "Мышца, отводящая мизинец",
+    "providedMeanings": [
+      "Мышца, отводящая мизинец"
+    ]
+  },
+  {
+    "latin": "musculus flexor digitorum brevis, tendo",
+    "ru": "Сухожилие короткого сгибателя пальцев стопы",
+    "providedMeanings": [
+      "Сухожилие короткого сгибателя пальцев стопы"
+    ]
+  },
+  {
+    "latin": "tendo calcaneus",
+    "ru": "Пяточное сухожилие",
+    "providedMeanings": [
+      "Пяточное сухожилие"
+    ]
+  },
+  {
+    "latin": "tendo musculi tibialis anterioris",
+    "ru": "Сухожилие передней большеберцовой мышцы",
+    "providedMeanings": [
+      "Сухожилие передней большеберцовой мышцы"
+    ]
+  },
+  {
+    "latin": "tendo musculi tibialis posterioris",
+    "ru": "Сухожилие задней большеберцовой мышцы",
+    "providedMeanings": [
+      "Сухожилие задней большеберцовой мышцы"
+    ]
+  },
+  {
+    "latin": "tendo musculi flexoris hallucis longi",
+    "ru": "Сухожилие длинного сгибателя большого пальца стопы",
+    "providedMeanings": [
+      "Сухожилие длинного сгибателя большого пальца стопы"
+    ]
+  },
+  {
+    "latin": "tendo musculi flexoris digitorum longi",
+    "ru": "Сухожилие длинного сгибателя пальцев стопы",
+    "providedMeanings": [
+      "Сухожилие длинного сгибателя пальцев стопы"
+    ]
+  },
+  {
+    "latin": "tendo musculi extensoris hallucis longi",
+    "ru": "Сухожилие длинного разгибателя большого пальца стопы",
+    "providedMeanings": [
+      "Сухожилие длинного разгибателя большого пальца стопы"
+    ]
+  },
+  {
+    "latin": "tendo musculi extensoris digitorum longi",
+    "ru": "Сухожилие длинного разгибателя пальцев стопы",
+    "providedMeanings": [
+      "Сухожилие длинного разгибателя пальцев стопы"
+    ]
+  },
+  {
+    "latin": "tendo musculi fibularis longi",
+    "ru": "Сухожилие длинной малоберцовой мышцы",
+    "providedMeanings": [
+      "Сухожилие длинной малоберцовой мышцы"
+    ]
+  },
+  {
+    "latin": "tendo musculi fibularis brevis",
+    "ru": "Сухожилие короткой малоберцовой мышцы",
+    "providedMeanings": [
+      "Сухожилие короткой малоберцовой мышцы"
+    ]
+  },
+  {
+    "latin": "tractus iliotibialis",
+    "ru": "Подвздошно-большеберцовый тракт",
+    "providedMeanings": [
+      "Подвздошно-большеберцовый тракт"
+    ]
+  },
+  {
+    "latin": "fascia lata",
+    "ru": "Широкая фасция бедра",
+    "providedMeanings": [
+      "Широкая фасция бедра"
+    ]
+  },
+  {
+    "latin": "trigonum femorale",
+    "ru": "Бедренный треугольник",
+    "providedMeanings": [
+      "Бедренный треугольник"
+    ]
+  },
+  {
+    "latin": "hiatus saphenus",
+    "ru": "Подкожная щель",
+    "providedMeanings": [
+      "Подкожная щель"
+    ]
+  },
+  {
+    "latin": "canalis adductorius",
+    "ru": "Приводящий канал",
+    "providedMeanings": [
+      "Приводящий канал"
+    ]
+  },
+  {
+    "latin": "fossa poplitea",
+    "ru": "Подколенная ямка",
+    "providedMeanings": [
+      "Подколенная ямка"
+    ]
+  },
+  {
+    "latin": "fascia cruris",
+    "ru": "Фасция голени",
+    "providedMeanings": [
+      "Фасция голени"
+    ]
+  },
+  {
+    "latin": "septum intermusculare femoris laterale",
+    "ru": "Латеральная межмышечная перегородка бедра",
+    "providedMeanings": [
+      "Латеральная межмышечная перегородка бедра"
+    ]
+  },
+  {
+    "latin": "septum intermusculare femoris mediale",
+    "ru": "Медиальная межмышечная перегородка бедра",
+    "providedMeanings": [
+      "Медиальная межмышечная перегородка бедра"
+    ]
+  },
+  {
+    "latin": "septum intermusculare cruris anterius",
+    "ru": "Передняя межмышечная перегородка голени",
+    "providedMeanings": [
+      "Передняя межмышечная перегородка голени"
+    ]
+  },
+  {
+    "latin": "septum intermusculare cruris posterius",
+    "ru": "Задняя межмышечная перегородка голени",
+    "providedMeanings": [
+      "Задняя межмышечная перегородка голени"
+    ]
+  },
+  {
+    "latin": "retinaculum musculorum extensorum superius",
+    "ru": "Верхний удерживатель мышц-разгибателей",
+    "providedMeanings": [
+      "Верхний удерживатель мышц-разгибателей"
+    ]
+  },
+  {
+    "latin": "retinaculum musculorum extensorum inferius",
+    "ru": "Нижний удерживатель мышц-разгибателей",
+    "providedMeanings": [
+      "Нижний удерживатель мышц-разгибателей"
+    ]
+  },
+  {
+    "latin": "retinaculum musculorum flexorum",
+    "ru": "Удерживатель мышц-сгибателей",
+    "providedMeanings": [
+      "Удерживатель мышц-сгибателей"
+    ]
+  },
+  {
+    "latin": "retinaculum musculorum fibularium superius",
+    "ru": "Верхний удерживатель малоберцовых мышц",
+    "providedMeanings": [
+      "Верхний удерживатель малоберцовых мышц"
+    ]
+  },
+  {
+    "latin": "retinaculum musculorum fibularium inferius",
+    "ru": "Нижний удерживатель малоберцовых мышц",
+    "providedMeanings": [
+      "Нижний удерживатель малоберцовых мышц"
+    ]
+  },
+  {
+    "latin": "vagina tendinis musculi tibialis anterioris",
+    "ru": "Влагалище сухожилия передней большеберцовой мышцы",
+    "providedMeanings": [
+      "Влагалище сухожилия передней большеберцовой мышцы"
+    ]
+  },
+  {
+    "latin": "vagina tendinis musculi extensoris hallucis longi",
+    "ru": "Влагалище сухожилия длинного разгибателя большого пальца стопы",
+    "providedMeanings": [
+      "Влагалище сухожилия длинного разгибателя большого пальца стопы"
+    ]
+  },
+  {
+    "latin": "vagina tendinum musculi extensoris digitorum longi",
+    "ru": "Влагалище сухожилий длинного разгибателя пальцев стопы",
+    "providedMeanings": [
+      "Влагалище сухожилий длинного разгибателя пальцев стопы"
+    ]
+  },
+  {
+    "latin": "vagina tendinis musculi fibularis longi",
+    "ru": "Влагалище сухожилия длинной малоберцовой мышцы",
+    "providedMeanings": [
+      "Влагалище сухожилия длинной малоберцовой мышцы"
+    ]
+  },
+  {
+    "latin": "vagina tendinis musculi fibularis brevis",
+    "ru": "Влагалище сухожилия короткой малоберцовой мышцы",
+    "providedMeanings": [
+      "Влагалище сухожилия короткой малоберцовой мышцы"
+    ]
+  },
+  {
+    "latin": "vagina tendinis musculi tibialis posterioris",
+    "ru": "Влагалище сухожилия задней большеберцовой мышцы",
+    "providedMeanings": [
+      "Влагалище сухожилия задней большеберцовой мышцы"
+    ]
+  },
+  {
+    "latin": "vagina tendinis musculi flexoris hallucis longi",
+    "ru": "Влагалище сухожилия длинного сгибателя большого пальца стопы",
+    "providedMeanings": [
+      "Влагалище сухожилия длинного сгибателя большого пальца стопы"
+    ]
+  },
+  {
+    "latin": "vagina tendinum musculi flexoris digitorum longi",
+    "ru": "Влагалище сухожилий длинного сгибателя пальцев стопы",
+    "providedMeanings": [
+      "Влагалище сухожилий длинного сгибателя пальцев стопы"
+    ]
+  },
+  {
+    "latin": "bursa trochanterica",
+    "ru": "Вертельная сумка",
+    "providedMeanings": [
+      "Вертельная сумка"
+    ]
+  },
+  {
+    "latin": "bursa ischiadica musculi glutei maximi",
+    "ru": "Седалищная сумка большой ягодичной мышцы",
+    "providedMeanings": [
+      "Седалищная сумка большой ягодичной мышцы"
+    ]
+  },
+  {
+    "latin": "musculi membri inferioris",
+    "ru": "Мышцы нижней конечности",
+    "providedMeanings": [
+      "Мышцы нижней конечности"
+    ]
+  },
+  {
+    "latin": "systema cardiovasculare",
+    "ru": "Сердечно-сосудистая система",
+    "providedMeanings": [
+      "Сердечно-сосудистая система"
+    ]
+  },
+  {
+    "latin": "cor",
+    "ru": "Сердце",
+    "providedMeanings": [
+      "Сердце"
+    ]
+  },
+  {
+    "latin": "apex cordis",
+    "ru": "Верхушка сердца",
+    "providedMeanings": [
+      "Верхушка сердца"
+    ]
+  },
+  {
+    "latin": "basis cordis",
+    "ru": "Основание сердца",
+    "providedMeanings": [
+      "Основание сердца"
+    ]
+  },
+  {
+    "latin": "facies sternocostalis cordis",
+    "ru": "Грудино-рёберная поверхность сердца",
+    "providedMeanings": [
+      "Грудино-рёберная поверхность сердца"
+    ]
+  },
+  {
+    "latin": "facies diaphragmatica cordis",
+    "ru": "Диафрагмальная поверхность сердца",
+    "providedMeanings": [
+      "Диафрагмальная поверхность сердца"
+    ]
+  },
+  {
+    "latin": "facies pulmonalis dextra",
+    "ru": "Правая лёгочная поверхность сердца",
+    "providedMeanings": [
+      "Правая лёгочная поверхность сердца"
+    ]
+  },
+  {
+    "latin": "facies pulmonalis sinistra",
+    "ru": "Левая лёгочная поверхность сердца",
+    "providedMeanings": [
+      "Левая лёгочная поверхность сердца"
+    ]
+  },
+  {
+    "latin": "margo dexter cordis",
+    "ru": "Правый край сердца",
+    "providedMeanings": [
+      "Правый край сердца"
+    ]
+  },
+  {
+    "latin": "margo sinister cordis",
+    "ru": "Левый край сердца",
+    "providedMeanings": [
+      "Левый край сердца"
+    ]
+  },
+  {
+    "latin": "atrium dextrum",
+    "ru": "Правое предсердие",
+    "providedMeanings": [
+      "Правое предсердие"
+    ]
+  },
+  {
+    "latin": "atrium sinistrum",
+    "ru": "Левое предсердие",
+    "providedMeanings": [
+      "Левое предсердие"
+    ]
+  },
+  {
+    "latin": "auricula dextra",
+    "ru": "Правое ушко сердца",
+    "providedMeanings": [
+      "Правое ушко сердца"
+    ]
+  },
+  {
+    "latin": "auricula sinistra",
+    "ru": "Левое ушко сердца",
+    "providedMeanings": [
+      "Левое ушко сердца"
+    ]
+  },
+  {
+    "latin": "ventriculus dexter",
+    "ru": "Правый желудочек",
+    "providedMeanings": [
+      "Правый желудочек"
+    ]
+  },
+  {
+    "latin": "ventriculus sinister",
+    "ru": "Левый желудочек",
+    "providedMeanings": [
+      "Левый желудочек"
+    ]
+  },
+  {
+    "latin": "septum interatriale",
+    "ru": "Межпредсердная перегородка",
+    "providedMeanings": [
+      "Межпредсердная перегородка"
+    ]
+  },
+  {
+    "latin": "septum interventriculare",
+    "ru": "Межжелудочковая перегородка",
+    "providedMeanings": [
+      "Межжелудочковая перегородка"
+    ]
+  },
+  {
+    "latin": "sulcus coronarius",
+    "ru": "Венечная борозда",
+    "providedMeanings": [
+      "Венечная борозда"
+    ]
+  },
+  {
+    "latin": "sulcus interventricularis anterior",
+    "ru": "Передняя межжелудочковая борозда",
+    "providedMeanings": [
+      "Передняя межжелудочковая борозда"
+    ]
+  },
+  {
+    "latin": "sulcus interventricularis posterior",
+    "ru": "Задняя межжелудочковая борозда",
+    "providedMeanings": [
+      "Задняя межжелудочковая борозда"
+    ]
+  },
+  {
+    "latin": "endocardium",
+    "ru": "Эндокард",
+    "providedMeanings": [
+      "Эндокард"
+    ]
+  },
+  {
+    "latin": "myocardium",
+    "ru": "Миокард",
+    "providedMeanings": [
+      "Миокард"
+    ]
+  },
+  {
+    "latin": "epicardium",
+    "ru": "Эпикард",
+    "providedMeanings": [
+      "Эпикард"
+    ]
+  },
+  {
+    "latin": "pericardium",
+    "ru": "Перикард",
+    "providedMeanings": [
+      "Перикард"
+    ]
+  },
+  {
+    "latin": "pericardium fibrosum",
+    "ru": "Фиброзный перикард",
+    "providedMeanings": [
+      "Фиброзный перикард"
+    ]
+  },
+  {
+    "latin": "pericardium serosum",
+    "ru": "Серозный перикард",
+    "providedMeanings": [
+      "Серозный перикард"
+    ]
+  },
+  {
+    "latin": "cavitas pericardiaca",
+    "ru": "Полость перикарда",
+    "providedMeanings": [
+      "Полость перикарда"
+    ]
+  },
+  {
+    "latin": "valva tricuspidalis",
+    "ru": "Трёхстворчатый клапан",
+    "providedMeanings": [
+      "Трёхстворчатый клапан"
+    ]
+  },
+  {
+    "latin": "valva mitralis",
+    "ru": "Митральный клапан",
+    "providedMeanings": [
+      "Митральный клапан"
+    ]
+  },
+  {
+    "latin": "valva aortae",
+    "ru": "Клапан аорты",
+    "providedMeanings": [
+      "Клапан аорты"
+    ]
+  },
+  {
+    "latin": "valva trunci pulmonalis",
+    "ru": "Клапан лёгочного ствола",
+    "providedMeanings": [
+      "Клапан лёгочного ствола"
+    ]
+  },
+  {
+    "latin": "cuspis anterior valvae tricuspidalis",
+    "ru": "Передняя створка трёхстворчатого клапана",
+    "providedMeanings": [
+      "Передняя створка трёхстворчатого клапана"
+    ]
+  },
+  {
+    "latin": "cuspis posterior valvae tricuspidalis",
+    "ru": "Задняя створка трёхстворчатого клапана",
+    "providedMeanings": [
+      "Задняя створка трёхстворчатого клапана"
+    ]
+  },
+  {
+    "latin": "cuspis septalis valvae tricuspidalis",
+    "ru": "Перегородочная створка трёхстворчатого клапана",
+    "providedMeanings": [
+      "Перегородочная створка трёхстворчатого клапана"
+    ]
+  },
+  {
+    "latin": "cuspis anterior valvae mitralis",
+    "ru": "Передняя створка митрального клапана",
+    "providedMeanings": [
+      "Передняя створка митрального клапана"
+    ]
+  },
+  {
+    "latin": "cuspis posterior valvae mitralis",
+    "ru": "Задняя створка митрального клапана",
+    "providedMeanings": [
+      "Задняя створка митрального клапана"
+    ]
+  },
+  {
+    "latin": "chordae tendineae",
+    "ru": "Сухожильные хорды",
+    "providedMeanings": [
+      "Сухожильные хорды"
+    ]
+  },
+  {
+    "latin": "musculi papillares",
+    "ru": "Сосочковые мышцы",
+    "providedMeanings": [
+      "Сосочковые мышцы"
+    ]
+  },
+  {
+    "latin": "trabeculae carneae",
+    "ru": "Мясистые трабекулы",
+    "providedMeanings": [
+      "Мясистые трабекулы"
+    ]
+  },
+  {
+    "latin": "trabecula septomarginalis",
+    "ru": "Перегородочно-краевая трабекула",
+    "providedMeanings": [
+      "Перегородочно-краевая трабекула"
+    ]
+  },
+  {
+    "latin": "fossa ovalis",
+    "ru": "Овальная ямка",
+    "providedMeanings": [
+      "Овальная ямка"
+    ]
+  },
+  {
+    "latin": "limbus fossae ovalis",
+    "ru": "Край овальной ямки",
+    "providedMeanings": [
+      "Край овальной ямки"
+    ]
+  },
+  {
+    "latin": "musculi pectinati",
+    "ru": "Гребенчатые мышцы",
+    "providedMeanings": [
+      "Гребенчатые мышцы"
+    ]
+  },
+  {
+    "latin": "crista terminalis",
+    "ru": "Терминальный гребень",
+    "providedMeanings": [
+      "Терминальный гребень"
+    ]
+  },
+  {
+    "latin": "sinus coronarius",
+    "ru": "Венечный синус",
+    "providedMeanings": [
+      "Венечный синус"
+    ]
+  },
+  {
+    "latin": "ostium sinus coronarii",
+    "ru": "Отверстие венечного синуса",
+    "providedMeanings": [
+      "Отверстие венечного синуса"
+    ]
+  },
+  {
+    "latin": "vena cava superior",
+    "ru": "Верхняя полая вена",
+    "providedMeanings": [
+      "Верхняя полая вена"
+    ]
+  },
+  {
+    "latin": "vena cava inferior",
+    "ru": "Нижняя полая вена",
+    "providedMeanings": [
+      "Нижняя полая вена"
+    ]
+  },
+  {
+    "latin": "truncus pulmonalis",
+    "ru": "Лёгочный ствол",
+    "providedMeanings": [
+      "Лёгочный ствол"
+    ]
+  },
+  {
+    "latin": "arteria pulmonalis dextra",
+    "ru": "Правая лёгочная артерия",
+    "providedMeanings": [
+      "Правая лёгочная артерия"
+    ]
+  },
+  {
+    "latin": "arteria pulmonalis sinistra",
+    "ru": "Левая лёгочная артерия",
+    "providedMeanings": [
+      "Левая лёгочная артерия"
+    ]
+  },
+  {
+    "latin": "venae pulmonales",
+    "ru": "Лёгочные вены",
+    "providedMeanings": [
+      "Лёгочные вены"
+    ]
+  },
+  {
+    "latin": "aorta",
+    "ru": "Аорта",
+    "providedMeanings": [
+      "Аорта"
+    ]
+  },
+  {
+    "latin": "aorta ascendens",
+    "ru": "Восходящая аорта",
+    "providedMeanings": [
+      "Восходящая аорта"
+    ]
+  },
+  {
+    "latin": "arcus aortae",
+    "ru": "Дуга аорты",
+    "providedMeanings": [
+      "Дуга аорты"
+    ]
+  },
+  {
+    "latin": "aorta descendens",
+    "ru": "Нисходящая аорта",
+    "providedMeanings": [
+      "Нисходящая аорта"
+    ]
+  },
+  {
+    "latin": "aorta thoracica",
+    "ru": "Грудная аорта",
+    "providedMeanings": [
+      "Грудная аорта"
+    ]
+  },
+  {
+    "latin": "aorta abdominalis",
+    "ru": "Брюшная аорта",
+    "providedMeanings": [
+      "Брюшная аорта"
+    ]
+  },
+  {
+    "latin": "truncus brachiocephalicus",
+    "ru": "Плечеголовной ствол",
+    "providedMeanings": [
+      "Плечеголовной ствол"
+    ]
+  },
+  {
+    "latin": "arteria carotis communis dextra",
+    "ru": "Правая общая сонная артерия",
+    "providedMeanings": [
+      "Правая общая сонная артерия"
+    ]
+  },
+  {
+    "latin": "arteria carotis communis sinistra",
+    "ru": "Левая общая сонная артерия",
+    "providedMeanings": [
+      "Левая общая сонная артерия"
+    ]
+  },
+  {
+    "latin": "arteria subclavia dextra",
+    "ru": "Правая подключичная артерия",
+    "providedMeanings": [
+      "Правая подключичная артерия"
+    ]
+  },
+  {
+    "latin": "arteria subclavia sinistra",
+    "ru": "Левая подключичная артерия",
+    "providedMeanings": [
+      "Левая подключичная артерия"
+    ]
+  },
+  {
+    "latin": "arteria axillaris",
+    "ru": "Подмышечная артерия",
+    "providedMeanings": [
+      "Подмышечная артерия"
+    ]
+  },
+  {
+    "latin": "arteria brachialis",
+    "ru": "Плечевая артерия",
+    "providedMeanings": [
+      "Плечевая артерия"
+    ]
+  },
+  {
+    "latin": "arteria radialis",
+    "ru": "Лучевая артерия",
+    "providedMeanings": [
+      "Лучевая артерия"
+    ]
+  },
+  {
+    "latin": "arteria ulnaris",
+    "ru": "Локтевая артерия",
+    "providedMeanings": [
+      "Локтевая артерия"
+    ]
+  },
+  {
+    "latin": "arcus palmaris superficialis",
+    "ru": "Поверхностная ладонная дуга",
+    "providedMeanings": [
+      "Поверхностная ладонная дуга"
+    ]
+  },
+  {
+    "latin": "arcus palmaris profundus",
+    "ru": "Глубокая ладонная дуга",
+    "providedMeanings": [
+      "Глубокая ладонная дуга"
+    ]
+  },
+  {
+    "latin": "arteria thoracica interna",
+    "ru": "Внутренняя грудная артерия",
+    "providedMeanings": [
+      "Внутренняя грудная артерия"
+    ]
+  },
+  {
+    "latin": "arteria vertebralis",
+    "ru": "Позвоночная артерия",
+    "providedMeanings": [
+      "Позвоночная артерия"
+    ]
+  },
+  {
+    "latin": "arteria basilaris",
+    "ru": "Основная артерия",
+    "providedMeanings": [
+      "Основная артерия"
+    ]
+  },
+  {
+    "latin": "arteria cerebri anterior",
+    "ru": "Передняя мозговая артерия",
+    "providedMeanings": [
+      "Передняя мозговая артерия"
+    ]
+  },
+  {
+    "latin": "arteria cerebri media",
+    "ru": "Средняя мозговая артерия",
+    "providedMeanings": [
+      "Средняя мозговая артерия"
+    ]
+  },
+  {
+    "latin": "arteria cerebri posterior",
+    "ru": "Задняя мозговая артерия",
+    "providedMeanings": [
+      "Задняя мозговая артерия"
+    ]
+  },
+  {
+    "latin": "circulus arteriosus cerebri",
+    "ru": "Артериальный круг большого мозга",
+    "providedMeanings": [
+      "Артериальный круг большого мозга"
+    ]
+  },
+  {
+    "latin": "arteria coronaria dextra",
+    "ru": "Правая венечная артерия",
+    "providedMeanings": [
+      "Правая венечная артерия"
+    ]
+  },
+  {
+    "latin": "arteria coronaria sinistra",
+    "ru": "Левая венечная артерия",
+    "providedMeanings": [
+      "Левая венечная артерия"
+    ]
+  },
+  {
+    "latin": "ramus interventricularis anterior",
+    "ru": "Передняя межжелудочковая ветвь",
+    "providedMeanings": [
+      "Передняя межжелудочковая ветвь"
+    ]
+  },
+  {
+    "latin": "ramus circumflexus",
+    "ru": "Огибающая ветвь",
+    "providedMeanings": [
+      "Огибающая ветвь"
+    ]
+  },
+  {
+    "latin": "vena cardiaca magna",
+    "ru": "Большая вена сердца",
+    "providedMeanings": [
+      "Большая вена сердца"
+    ]
+  },
+  {
+    "latin": "vena cardiaca media",
+    "ru": "Средняя вена сердца",
+    "providedMeanings": [
+      "Средняя вена сердца"
+    ]
+  },
+  {
+    "latin": "vena cardiaca parva",
+    "ru": "Малая вена сердца",
+    "providedMeanings": [
+      "Малая вена сердца"
+    ]
+  },
+  {
+    "latin": "venae cordis anteriores",
+    "ru": "Передние вены сердца",
+    "providedMeanings": [
+      "Передние вены сердца"
+    ]
+  },
+  {
+    "latin": "venae cordis minimae",
+    "ru": "Наименьшие вены сердца",
+    "providedMeanings": [
+      "Наименьшие вены сердца"
+    ]
+  },
+  {
+    "latin": "arteria femoralis",
+    "ru": "Бедренная артерия",
+    "providedMeanings": [
+      "Бедренная артерия"
+    ]
+  },
+  {
+    "latin": "arteria profunda femoris",
+    "ru": "Глубокая артерия бедра",
+    "providedMeanings": [
+      "Глубокая артерия бедра"
+    ]
+  },
+  {
+    "latin": "arteria poplitea",
+    "ru": "Подколенная артерия",
+    "providedMeanings": [
+      "Подколенная артерия"
+    ]
+  },
+  {
+    "latin": "arteria tibialis anterior",
+    "ru": "Передняя большеберцовая артерия",
+    "providedMeanings": [
+      "Передняя большеберцовая артерия"
+    ]
+  },
+  {
+    "latin": "arteria tibialis posterior",
+    "ru": "Задняя большеберцовая артерия",
+    "providedMeanings": [
+      "Задняя большеберцовая артерия"
+    ]
+  },
+  {
+    "latin": "arteria fibularis",
+    "ru": "Малоберцовая артерия",
+    "providedMeanings": [
+      "Малоберцовая артерия"
+    ]
+  },
+  {
+    "latin": "arteria dorsalis pedis",
+    "ru": "Тыльная артерия стопы",
+    "providedMeanings": [
+      "Тыльная артерия стопы"
+    ]
+  },
+  {
+    "latin": "arteria plantaris medialis",
+    "ru": "Медиальная подошвенная артерия",
+    "providedMeanings": [
+      "Медиальная подошвенная артерия"
+    ]
+  },
+  {
+    "latin": "arteria plantaris lateralis",
+    "ru": "Латеральная подошвенная артерия",
+    "providedMeanings": [
+      "Латеральная подошвенная артерия"
+    ]
+  },
+  {
+    "latin": "arcus plantaris",
+    "ru": "Подошвенная дуга",
+    "providedMeanings": [
+      "Подошвенная дуга"
+    ]
+  },
+  {
+    "latin": "vena femoralis",
+    "ru": "Бедренная вена",
+    "providedMeanings": [
+      "Бедренная вена"
+    ]
+  },
+  {
+    "latin": "vena poplitea",
+    "ru": "Подколенная вена",
+    "providedMeanings": [
+      "Подколенная вена"
+    ]
+  },
+  {
+    "latin": "vena saphena magna",
+    "ru": "Большая подкожная вена ноги",
+    "providedMeanings": [
+      "Большая подкожная вена ноги"
+    ]
+  },
+  {
+    "latin": "vena saphena parva",
+    "ru": "Малая подкожная вена ноги",
+    "providedMeanings": [
+      "Малая подкожная вена ноги"
+    ]
+  },
+  {
+    "latin": "systema lymphaticum",
+    "ru": "Лимфатическая система",
+    "providedMeanings": [
+      "Лимфатическая система"
+    ]
+  },
+  {
+    "latin": "lympha",
+    "ru": "Лимфа",
+    "providedMeanings": [
+      "Лимфа"
+    ]
+  },
+  {
+    "latin": "vas lymphaticum",
+    "ru": "Лимфатический сосуд",
+    "providedMeanings": [
+      "Лимфатический сосуд"
+    ]
+  },
+  {
+    "latin": "vasa lymphatica superficialia",
+    "ru": "Поверхностные лимфатические сосуды",
+    "providedMeanings": [
+      "Поверхностные лимфатические сосуды"
+    ]
+  },
+  {
+    "latin": "vasa lymphatica profunda",
+    "ru": "Глубокие лимфатические сосуды",
+    "providedMeanings": [
+      "Глубокие лимфатические сосуды"
+    ]
+  },
+  {
+    "latin": "capillaria lymphatica",
+    "ru": "Лимфатические капилляры",
+    "providedMeanings": [
+      "Лимфатические капилляры"
+    ]
+  },
+  {
+    "latin": "vas lymphaticum afferens",
+    "ru": "Приносящий лимфатический сосуд",
+    "providedMeanings": [
+      "Приносящий лимфатический сосуд"
+    ]
+  },
+  {
+    "latin": "vas lymphaticum efferens",
+    "ru": "Выносящий лимфатический сосуд",
+    "providedMeanings": [
+      "Выносящий лимфатический сосуд"
+    ]
+  },
+  {
+    "latin": "nodus lymphoideus",
+    "ru": "Лимфоидный узел",
+    "providedMeanings": [
+      "Лимфоидный узел"
+    ]
+  },
+  {
+    "latin": "nodus lymphaticus",
+    "ru": "Лимфатический узел",
+    "providedMeanings": [
+      "Лимфатический узел"
+    ]
+  },
+  {
+    "latin": "capsula nodi lymphatici",
+    "ru": "Капсула лимфатического узла",
+    "providedMeanings": [
+      "Капсула лимфатического узла"
+    ]
+  },
+  {
+    "latin": "trabeculae nodi lymphatici",
+    "ru": "Трабекулы лимфатического узла",
+    "providedMeanings": [
+      "Трабекулы лимфатического узла"
+    ]
+  },
+  {
+    "latin": "cortex nodi lymphatici",
+    "ru": "Корковое вещество лимфатического узла",
+    "providedMeanings": [
+      "Корковое вещество лимфатического узла"
+    ]
+  },
+  {
+    "latin": "medulla nodi lymphatici",
+    "ru": "Мозговое вещество лимфатического узла",
+    "providedMeanings": [
+      "Мозговое вещество лимфатического узла"
+    ]
+  },
+  {
+    "latin": "hilum nodi lymphatici",
+    "ru": "Ворота лимфатического узла",
+    "providedMeanings": [
+      "Ворота лимфатического узла"
+    ]
+  },
+  {
+    "latin": "sinus subcapsularis",
+    "ru": "Подкапсульный синус",
+    "providedMeanings": [
+      "Подкапсульный синус"
+    ]
+  },
+  {
+    "latin": "sinus corticales",
+    "ru": "Корковые синусы",
+    "providedMeanings": [
+      "Корковые синусы"
+    ]
+  },
+  {
+    "latin": "sinus medullares",
+    "ru": "Мозговые синусы",
+    "providedMeanings": [
+      "Мозговые синусы"
+    ]
+  },
+  {
+    "latin": "folliculus lymphaticus",
+    "ru": "Лимфатический фолликул",
+    "providedMeanings": [
+      "Лимфатический фолликул"
+    ]
+  },
+  {
+    "latin": "folliculus lymphaticus primarius",
+    "ru": "Первичный лимфатический фолликул",
+    "providedMeanings": [
+      "Первичный лимфатический фолликул"
+    ]
+  },
+  {
+    "latin": "folliculus lymphaticus secundarius",
+    "ru": "Вторичный лимфатический фолликул",
+    "providedMeanings": [
+      "Вторичный лимфатический фолликул"
+    ]
+  },
+  {
+    "latin": "centrum germinativum",
+    "ru": "Герминативный центр",
+    "providedMeanings": [
+      "Герминативный центр"
+    ]
+  },
+  {
+    "latin": "lymphocyti",
+    "ru": "Лимфоциты",
+    "providedMeanings": [
+      "Лимфоциты"
+    ]
+  },
+  {
+    "latin": "lymphoblastus",
+    "ru": "Лимфобласт",
+    "providedMeanings": [
+      "Лимфобласт"
+    ]
+  },
+  {
+    "latin": "plasmocyti",
+    "ru": "Плазматические клетки",
+    "providedMeanings": [
+      "Плазматические клетки"
+    ]
+  },
+  {
+    "latin": "macrophagi",
+    "ru": "Макрофаги",
+    "providedMeanings": [
+      "Макрофаги"
+    ]
+  },
+  {
+    "latin": "reticulum lymphaticum",
+    "ru": "Лимфатическая ретикулярная сеть",
+    "providedMeanings": [
+      "Лимфатическая ретикулярная сеть"
+    ]
+  },
+  {
+    "latin": "truncus lymphaticus",
+    "ru": "Лимфатический ствол",
+    "providedMeanings": [
+      "Лимфатический ствол"
+    ]
+  },
+  {
+    "latin": "truncus jugularis",
+    "ru": "Яремный лимфатический ствол",
+    "providedMeanings": [
+      "Яремный лимфатический ствол"
+    ]
+  },
+  {
+    "latin": "truncus subclavius",
+    "ru": "Подключичный лимфатический ствол",
+    "providedMeanings": [
+      "Подключичный лимфатический ствол"
+    ]
+  },
+  {
+    "latin": "truncus bronchomediastinalis",
+    "ru": "Бронхосредостенный лимфатический ствол",
+    "providedMeanings": [
+      "Бронхосредостенный лимфатический ствол"
+    ]
+  },
+  {
+    "latin": "truncus intestinalis",
+    "ru": "Кишечный лимфатический ствол",
+    "providedMeanings": [
+      "Кишечный лимфатический ствол"
+    ]
+  },
+  {
+    "latin": "truncus lumbalis",
+    "ru": "Поясничный лимфатический ствол",
+    "providedMeanings": [
+      "Поясничный лимфатический ствол"
+    ]
+  },
+  {
+    "latin": "ductus thoracicus",
+    "ru": "Грудной проток",
+    "providedMeanings": [
+      "Грудной проток"
+    ]
+  },
+  {
+    "latin": "cisterna chyli",
+    "ru": "Цистерна грудного протока",
+    "providedMeanings": [
+      "Цистерна грудного протока"
+    ]
+  },
+  {
+    "latin": "ductus lymphaticus dexter",
+    "ru": "Правый лимфатический проток",
+    "providedMeanings": [
+      "Правый лимфатический проток"
+    ]
+  },
+  {
+    "latin": "angulus venosus dexter",
+    "ru": "Правый венозный угол",
+    "providedMeanings": [
+      "Правый венозный угол"
+    ]
+  },
+  {
+    "latin": "angulus venosus sinister",
+    "ru": "Левый венозный угол",
+    "providedMeanings": [
+      "Левый венозный угол"
+    ]
+  },
+  {
+    "latin": "nodi lymphatici cervicales",
+    "ru": "Шейные лимфатические узлы",
+    "providedMeanings": [
+      "Шейные лимфатические узлы"
+    ]
+  },
+  {
+    "latin": "nodi lymphatici submandibulares",
+    "ru": "Поднижнечелюстные лимфатические узлы",
+    "providedMeanings": [
+      "Поднижнечелюстные лимфатические узлы"
+    ]
+  },
+  {
+    "latin": "nodi lymphatici submentales",
+    "ru": "Подподбородочные лимфатические узлы",
+    "providedMeanings": [
+      "Подподбородочные лимфатические узлы"
+    ]
+  },
+  {
+    "latin": "nodi lymphatici parotidei",
+    "ru": "Околоушные лимфатические узлы",
+    "providedMeanings": [
+      "Околоушные лимфатические узлы"
+    ]
+  },
+  {
+    "latin": "nodi lymphatici occipitales",
+    "ru": "Затылочные лимфатические узлы",
+    "providedMeanings": [
+      "Затылочные лимфатические узлы"
+    ]
+  },
+  {
+    "latin": "nodi lymphatici axillares",
+    "ru": "Подмышечные лимфатические узлы",
+    "providedMeanings": [
+      "Подмышечные лимфатические узлы"
+    ]
+  },
+  {
+    "latin": "nodi lymphatici pectorales",
+    "ru": "Грудные лимфатические узлы",
+    "providedMeanings": [
+      "Грудные лимфатические узлы"
+    ]
+  },
+  {
+    "latin": "nodi lymphatici subscapulares",
+    "ru": "Подлопаточные лимфатические узлы",
+    "providedMeanings": [
+      "Подлопаточные лимфатические узлы"
+    ]
+  },
+  {
+    "latin": "nodi lymphatici humerales",
+    "ru": "Плечевые лимфатические узлы",
+    "providedMeanings": [
+      "Плечевые лимфатические узлы"
+    ]
+  },
+  {
+    "latin": "nodi lymphatici tracheobronchiales",
+    "ru": "Трахеобронхиальные лимфатические узлы",
+    "providedMeanings": [
+      "Трахеобронхиальные лимфатические узлы"
+    ]
+  },
+  {
+    "latin": "nodi lymphatici bronchopulmonales",
+    "ru": "Бронхолёгочные лимфатические узлы",
+    "providedMeanings": [
+      "Бронхолёгочные лимфатические узлы"
+    ]
+  },
+  {
+    "latin": "nodi lymphatici mediastinales",
+    "ru": "Средостенные лимфатические узлы",
+    "providedMeanings": [
+      "Средостенные лимфатические узлы"
+    ]
+  },
+  {
+    "latin": "nodi lymphatici intercostales",
+    "ru": "Межрёберные лимфатические узлы",
+    "providedMeanings": [
+      "Межрёберные лимфатические узлы"
+    ]
+  },
+  {
+    "latin": "nodi lymphatici coeliaci",
+    "ru": "Чревные лимфатические узлы",
+    "providedMeanings": [
+      "Чревные лимфатические узлы"
+    ]
+  },
+  {
+    "latin": "nodi lymphatici mesenterici superiores",
+    "ru": "Верхние брыжеечные лимфатические узлы",
+    "providedMeanings": [
+      "Верхние брыжеечные лимфатические узлы"
+    ]
+  },
+  {
+    "latin": "nodi lymphatici mesenterici inferiores",
+    "ru": "Нижние брыжеечные лимфатические узлы",
+    "providedMeanings": [
+      "Нижние брыжеечные лимфатические узлы"
+    ]
+  },
+  {
+    "latin": "nodi lymphatici lumbales",
+    "ru": "Поясничные лимфатические узлы",
+    "providedMeanings": [
+      "Поясничные лимфатические узлы"
+    ]
+  },
+  {
+    "latin": "nodi lymphatici iliaci communes",
+    "ru": "Общие подвздошные лимфатические узлы",
+    "providedMeanings": [
+      "Общие подвздошные лимфатические узлы"
+    ]
+  },
+  {
+    "latin": "nodi lymphatici iliaci interni",
+    "ru": "Внутренние подвздошные лимфатические узлы",
+    "providedMeanings": [
+      "Внутренние подвздошные лимфатические узлы"
+    ]
+  },
+  {
+    "latin": "nodi lymphatici iliaci externi",
+    "ru": "Наружные подвздошные лимфатические узлы",
+    "providedMeanings": [
+      "Наружные подвздошные лимфатические узлы"
+    ]
+  },
+  {
+    "latin": "nodi lymphatici inguinales superficiales",
+    "ru": "Поверхностные паховые лимфатические узлы",
+    "providedMeanings": [
+      "Поверхностные паховые лимфатические узлы"
+    ]
+  },
+  {
+    "latin": "nodi lymphatici inguinales profundi",
+    "ru": "Глубокие паховые лимфатические узлы",
+    "providedMeanings": [
+      "Глубокие паховые лимфатические узлы"
+    ]
+  },
+  {
+    "latin": "nodi lymphatici poplitei",
+    "ru": "Подколенные лимфатические узлы",
+    "providedMeanings": [
+      "Подколенные лимфатические узлы"
+    ]
+  },
+  {
+    "latin": "tonsilla palatina",
+    "ru": "Нёбная миндалина",
+    "providedMeanings": [
+      "Нёбная миндалина"
+    ]
+  },
+  {
+    "latin": "tonsilla pharyngealis",
+    "ru": "Глоточная миндалина",
+    "providedMeanings": [
+      "Глоточная миндалина"
+    ]
+  },
+  {
+    "latin": "tonsilla lingualis",
+    "ru": "Язычная миндалина",
+    "providedMeanings": [
+      "Язычная миндалина"
+    ]
+  },
+  {
+    "latin": "tonsilla tubaria",
+    "ru": "Трубная миндалина",
+    "providedMeanings": [
+      "Трубная миндалина"
+    ]
+  },
+  {
+    "latin": "annulus lymphoideus pharyngis",
+    "ru": "Глоточное лимфоидное кольцо",
+    "providedMeanings": [
+      "Глоточное лимфоидное кольцо"
+    ]
+  },
+  {
+    "latin": "pharynx",
+    "ru": "Глотка",
+    "providedMeanings": [
+      "Глотка"
+    ]
+  },
+  {
+    "latin": "thymus",
+    "ru": "Вилочковая железа",
+    "providedMeanings": [
+      "Вилочковая железа"
+    ]
+  },
+  {
+    "latin": "cortex thymi",
+    "ru": "Корковое вещество тимуса",
+    "providedMeanings": [
+      "Корковое вещество тимуса"
+    ]
+  },
+  {
+    "latin": "medulla thymi",
+    "ru": "Мозговое вещество тимуса",
+    "providedMeanings": [
+      "Мозговое вещество тимуса"
+    ]
+  },
+  {
+    "latin": "lobulus thymi",
+    "ru": "Долька тимуса",
+    "providedMeanings": [
+      "Долька тимуса"
+    ]
+  },
+  {
+    "latin": "corpusculum thymicum",
+    "ru": "Тимическое тельце",
+    "providedMeanings": [
+      "Тимическое тельце"
+    ]
+  },
+  {
+    "latin": "splen",
+    "ru": "Селезёнка",
+    "providedMeanings": [
+      "Селезёнка"
+    ]
+  },
+  {
+    "latin": "facies diaphragmatica lienis",
+    "ru": "Диафрагмальная поверхность селезёнки",
+    "providedMeanings": [
+      "Диафрагмальная поверхность селезёнки"
+    ]
+  },
+  {
+    "latin": "facies visceralis lienis",
+    "ru": "Висцеральная поверхность селезёнки",
+    "providedMeanings": [
+      "Висцеральная поверхность селезёнки"
+    ]
+  },
+  {
+    "latin": "hilum lienis",
+    "ru": "Ворота селезёнки",
+    "providedMeanings": [
+      "Ворота селезёнки"
+    ]
+  },
+  {
+    "latin": "capsula lienis",
+    "ru": "Капсула селезёнки",
+    "providedMeanings": [
+      "Капсула селезёнки"
+    ]
+  },
+  {
+    "latin": "trabeculae lienis",
+    "ru": "Трабекулы селезёнки",
+    "providedMeanings": [
+      "Трабекулы селезёнки"
+    ]
+  },
+  {
+    "latin": "pulpa alba lienis",
+    "ru": "Белая пульпа селезёнки",
+    "providedMeanings": [
+      "Белая пульпа селезёнки"
+    ]
+  },
+  {
+    "latin": "pulpa rubra lienis",
+    "ru": "Красная пульпа селезёнки",
+    "providedMeanings": [
+      "Красная пульпа селезёнки"
+    ]
+  },
+  {
+    "latin": "arteria splenica",
+    "ru": "Селезёночная артерия",
+    "providedMeanings": [
+      "Селезёночная артерия"
+    ]
+  },
+  {
+    "latin": "vena splenica",
+    "ru": "Селезёночная вена",
+    "providedMeanings": [
+      "Селезёночная вена"
+    ]
+  },
+  {
+    "latin": "noduli lymphoidei lienis",
+    "ru": "Лимфоидные узелки селезёнки",
+    "providedMeanings": [
+      "Лимфоидные узелки селезёнки"
+    ]
+  },
+  {
+    "latin": "pals (vagina periarterialis lymphatica)",
+    "ru": "Периартериальная лимфоидная оболочка",
+    "providedMeanings": [
+      "Периартериальная лимфоидная оболочка"
+    ]
+  },
+  {
+    "latin": "medulla ossium rubra",
+    "ru": "Красный костный мозг",
+    "providedMeanings": [
+      "Красный костный мозг"
+    ]
+  },
+  {
+    "latin": "medulla ossium flava",
+    "ru": "Жёлтый костный мозг",
+    "providedMeanings": [
+      "Жёлтый костный мозг"
+    ]
+  },
+  {
+    "latin": "organum lymphoideum",
+    "ru": "Лимфоидный орган",
+    "providedMeanings": [
+      "Лимфоидный орган"
+    ]
+  },
+  {
+    "latin": "immunitas",
+    "ru": "Иммунитет",
+    "providedMeanings": [
+      "Иммунитет"
+    ]
+  },
+  {
+    "latin": "immunitas innata",
+    "ru": "Врождённый иммунитет",
+    "providedMeanings": [
+      "Врождённый иммунитет"
+    ]
+  },
+  {
+    "latin": "immunitas adaptiva",
+    "ru": "Адаптивный иммунитет",
+    "providedMeanings": [
+      "Адаптивный иммунитет"
+    ]
+  },
+  {
+    "latin": "antigenum",
+    "ru": "Антиген",
+    "providedMeanings": [
+      "Антиген"
+    ]
+  },
+  {
+    "latin": "anticorpus",
+    "ru": "Антитело",
+    "providedMeanings": [
+      "Антитело"
+    ]
+  },
+  {
+    "latin": "immunoglobulinum",
+    "ru": "Иммуноглобулин",
+    "providedMeanings": [
+      "Иммуноглобулин"
+    ]
+  },
+  {
+    "latin": "complexus antigeno-anticorporalis",
+    "ru": "Комплекс антиген–антитело",
+    "providedMeanings": [
+      "Комплекс антиген–антитело"
+    ]
+  },
+  {
+    "latin": "phagocytosis",
+    "ru": "Фагоцитоз",
+    "providedMeanings": [
+      "Фагоцитоз"
+    ]
+  },
+  {
+    "latin": "cytokinum",
+    "ru": "Цитокин",
+    "providedMeanings": [
+      "Цитокин"
+    ]
+  },
+  {
+    "latin": "interleukinum",
+    "ru": "Интерлейкин",
+    "providedMeanings": [
+      "Интерлейкин"
+    ]
+  },
+  {
+    "latin": "interferonum",
+    "ru": "Интерферон",
+    "providedMeanings": [
+      "Интерферон"
+    ]
+  },
+  {
+    "latin": "complementum",
+    "ru": "Система комплемента",
+    "providedMeanings": [
+      "Система комплемента"
+    ]
+  },
+  {
+    "latin": "cellula immunocompetens",
+    "ru": "Иммунокомпетентная клетка",
+    "providedMeanings": [
+      "Иммунокомпетентная клетка"
+    ]
+  },
+  {
+    "latin": "systema respiratorium",
+    "ru": "Дыхательная система",
+    "providedMeanings": [
+      "Дыхательная система"
+    ]
+  },
+  {
+    "latin": "nasus externus",
+    "ru": "Наружный нос",
+    "providedMeanings": [
+      "Наружный нос"
+    ]
+  },
+  {
+    "latin": "radix nasi",
+    "ru": "Корень носа",
+    "providedMeanings": [
+      "Корень носа"
+    ]
+  },
+  {
+    "latin": "dorsum nasi",
+    "ru": "Спинка носа",
+    "providedMeanings": [
+      "Спинка носа"
+    ]
+  },
+  {
+    "latin": "apex nasi",
+    "ru": "Верхушка носа",
+    "providedMeanings": [
+      "Верхушка носа"
+    ]
+  },
+  {
+    "latin": "ala nasi",
+    "ru": "Крыло носа",
+    "providedMeanings": [
+      "Крыло носа"
+    ]
+  },
+  {
+    "latin": "nares",
+    "ru": "Ноздри",
+    "providedMeanings": [
+      "Ноздри"
+    ]
+  },
+  {
+    "latin": "cavitas nasi",
+    "ru": "Полость носа",
+    "providedMeanings": [
+      "Полость носа"
+    ]
+  },
+  {
+    "latin": "septum nasi",
+    "ru": "Перегородка носа",
+    "providedMeanings": [
+      "Перегородка носа"
+    ]
+  },
+  {
+    "latin": "cartilago septi nasi",
+    "ru": "Хрящ перегородки носа",
+    "providedMeanings": [
+      "Хрящ перегородки носа"
+    ]
+  },
+  {
+    "latin": "cartilago nasi lateralis",
+    "ru": "Латеральный хрящ носа",
+    "providedMeanings": [
+      "Латеральный хрящ носа"
+    ]
+  },
+  {
+    "latin": "cartilagines alares majores",
+    "ru": "Большие крыльные хрящи",
+    "providedMeanings": [
+      "Большие крыльные хрящи"
+    ]
+  },
+  {
+    "latin": "cartilagines alares minores",
+    "ru": "Малые крыльные хрящи",
+    "providedMeanings": [
+      "Малые крыльные хрящи"
+    ]
+  },
+  {
+    "latin": "vestibulum nasi",
+    "ru": "Преддверие носа",
+    "providedMeanings": [
+      "Преддверие носа"
+    ]
+  },
+  {
+    "latin": "concha nasalis superior",
+    "ru": "Верхняя носовая раковина",
+    "providedMeanings": [
+      "Верхняя носовая раковина"
+    ]
+  },
+  {
+    "latin": "concha nasalis media",
+    "ru": "Средняя носовая раковина",
+    "providedMeanings": [
+      "Средняя носовая раковина"
+    ]
+  },
+  {
+    "latin": "concha nasalis inferior",
+    "ru": "Нижняя носовая раковина",
+    "providedMeanings": [
+      "Нижняя носовая раковина"
+    ]
+  },
+  {
+    "latin": "meatus nasi superior",
+    "ru": "Верхний носовой ход",
+    "providedMeanings": [
+      "Верхний носовой ход"
+    ]
+  },
+  {
+    "latin": "meatus nasi medius",
+    "ru": "Средний носовой ход",
+    "providedMeanings": [
+      "Средний носовой ход"
+    ]
+  },
+  {
+    "latin": "meatus nasi inferior",
+    "ru": "Нижний носовой ход",
+    "providedMeanings": [
+      "Нижний носовой ход"
+    ]
+  },
+  {
+    "latin": "meatus nasi communis",
+    "ru": "Общий носовой ход",
+    "providedMeanings": [
+      "Общий носовой ход"
+    ]
+  },
+  {
+    "latin": "choanae",
+    "ru": "Хоаны",
+    "providedMeanings": [
+      "Хоаны"
+    ]
+  },
+  {
+    "latin": "sinus frontalis",
+    "ru": "Лобная пазуха",
+    "providedMeanings": [
+      "Лобная пазуха"
+    ]
+  },
+  {
+    "latin": "sinus maxillaris",
+    "ru": "Верхнечелюстная пазуха",
+    "providedMeanings": [
+      "Верхнечелюстная пазуха"
+    ]
+  },
+  {
+    "latin": "sinus sphenoidalis",
+    "ru": "Клиновидная пазуха",
+    "providedMeanings": [
+      "Клиновидная пазуха"
+    ]
+  },
+  {
+    "latin": "cellulae ethmoidales",
+    "ru": "Решётчатые ячейки",
+    "providedMeanings": [
+      "Решётчатые ячейки"
+    ]
+  },
+  {
+    "latin": "mucosa nasi",
+    "ru": "Слизистая оболочка носа",
+    "providedMeanings": [
+      "Слизистая оболочка носа"
+    ]
+  },
+  {
+    "latin": "regio olfactoria",
+    "ru": "Обонятельная область",
+    "providedMeanings": [
+      "Обонятельная область"
+    ]
+  },
+  {
+    "latin": "regio respiratoria",
+    "ru": "Дыхательная область полости носа",
+    "providedMeanings": [
+      "Дыхательная область полости носа"
+    ]
+  },
+  {
+    "latin": "nasopharynx",
+    "ru": "Носовая часть глотки",
+    "providedMeanings": [
+      "Носовая часть глотки"
+    ]
+  },
+  {
+    "latin": "oropharynx",
+    "ru": "Ротовая часть глотки",
+    "providedMeanings": [
+      "Ротовая часть глотки"
+    ]
+  },
+  {
+    "latin": "laryngopharynx",
+    "ru": "Гортанная часть глотки",
+    "providedMeanings": [
+      "Гортанная часть глотки"
+    ]
+  },
+  {
+    "latin": "fornix pharyngis",
+    "ru": "Свод глотки",
+    "providedMeanings": [
+      "Свод глотки"
+    ]
+  },
+  {
+    "latin": "ostium pharyngeum tubae auditivae",
+    "ru": "Глоточное отверстие слуховой трубы",
+    "providedMeanings": [
+      "Глоточное отверстие слуховой трубы"
+    ]
+  },
+  {
+    "latin": "larynx",
+    "ru": "Гортань",
+    "providedMeanings": [
+      "Гортань"
+    ]
+  },
+  {
+    "latin": "cartilago thyroidea",
+    "ru": "Щитовидный хрящ",
+    "providedMeanings": [
+      "Щитовидный хрящ"
+    ]
+  },
+  {
+    "latin": "cartilago cricoidea",
+    "ru": "Перстневидный хрящ",
+    "providedMeanings": [
+      "Перстневидный хрящ"
+    ]
+  },
+  {
+    "latin": "cartilago epiglottica",
+    "ru": "Надгортанный хрящ",
+    "providedMeanings": [
+      "Надгортанный хрящ"
+    ]
+  },
+  {
+    "latin": "cartilago arytenoidea",
+    "ru": "Черпаловидный хрящ",
+    "providedMeanings": [
+      "Черпаловидный хрящ"
+    ]
+  },
+  {
+    "latin": "cartilago corniculata",
+    "ru": "Рожковидный хрящ",
+    "providedMeanings": [
+      "Рожковидный хрящ"
+    ]
+  },
+  {
+    "latin": "cartilago cuneiformis",
+    "ru": "Клиновидный хрящ",
+    "providedMeanings": [
+      "Клиновидный хрящ"
+    ]
+  },
+  {
+    "latin": "epiglottis",
+    "ru": "Надгортанник",
+    "providedMeanings": [
+      "Надгортанник"
+    ]
+  },
+  {
+    "latin": "plica vestibularis",
+    "ru": "Преддверная складка",
+    "providedMeanings": [
+      "Преддверная складка"
+    ]
+  },
+  {
+    "latin": "plica vocalis",
+    "ru": "Голосовая складка",
+    "providedMeanings": [
+      "Голосовая складка"
+    ]
+  },
+  {
+    "latin": "glottis",
+    "ru": "Голосовой аппарат",
+    "providedMeanings": [
+      "Голосовой аппарат"
+    ]
+  },
+  {
+    "latin": "rima glottidis",
+    "ru": "Голосовая щель",
+    "providedMeanings": [
+      "Голосовая щель"
+    ]
+  },
+  {
+    "latin": "ventriculus laryngis",
+    "ru": "Желудочек гортани",
+    "providedMeanings": [
+      "Желудочек гортани"
+    ]
+  },
+  {
+    "latin": "cavitas laryngis",
+    "ru": "Полость гортани",
+    "providedMeanings": [
+      "Полость гортани"
+    ]
+  },
+  {
+    "latin": "aditus laryngis",
+    "ru": "Вход в гортань",
+    "providedMeanings": [
+      "Вход в гортань"
+    ]
+  },
+  {
+    "latin": "ligamentum vocale",
+    "ru": "Голосовая связка",
+    "providedMeanings": [
+      "Голосовая связка"
+    ]
+  },
+  {
+    "latin": "ligamentum vestibulare",
+    "ru": "Преддверная связка",
+    "providedMeanings": [
+      "Преддверная связка"
+    ]
+  },
+  {
+    "latin": "musculus cricothyroideus",
+    "ru": "Перстнещитовидная мышца",
+    "providedMeanings": [
+      "Перстнещитовидная мышца"
+    ]
+  },
+  {
+    "latin": "musculus cricoarytenoideus posterior",
+    "ru": "Задняя перстнечерпаловидная мышца",
+    "providedMeanings": [
+      "Задняя перстнечерпаловидная мышца"
+    ]
+  },
+  {
+    "latin": "musculus cricoarytenoideus lateralis",
+    "ru": "Латеральная перстнечерпаловидная мышца",
+    "providedMeanings": [
+      "Латеральная перстнечерпаловидная мышца"
+    ]
+  },
+  {
+    "latin": "musculus thyroarytenoideus",
+    "ru": "Щиточерпаловидная мышца",
+    "providedMeanings": [
+      "Щиточерпаловидная мышца"
+    ]
+  },
+  {
+    "latin": "musculus vocalis",
+    "ru": "Голосовая мышца",
+    "providedMeanings": [
+      "Голосовая мышца"
+    ]
+  },
+  {
+    "latin": "musculus arytenoideus transversus",
+    "ru": "Поперечная черпаловидная мышца",
+    "providedMeanings": [
+      "Поперечная черпаловидная мышца"
+    ]
+  },
+  {
+    "latin": "musculus arytenoideus obliquus",
+    "ru": "Косая черпаловидная мышца",
+    "providedMeanings": [
+      "Косая черпаловидная мышца"
+    ]
+  },
+  {
+    "latin": "trachea",
+    "ru": "Трахея",
+    "providedMeanings": [
+      "Трахея"
+    ]
+  },
+  {
+    "latin": "pars cervicalis tracheae",
+    "ru": "Шейная часть трахеи",
+    "providedMeanings": [
+      "Шейная часть трахеи"
+    ]
+  },
+  {
+    "latin": "pars thoracica tracheae",
+    "ru": "Грудная часть трахеи",
+    "providedMeanings": [
+      "Грудная часть трахеи"
+    ]
+  },
+  {
+    "latin": "cartilagines tracheales",
+    "ru": "Трахеальные хрящи",
+    "providedMeanings": [
+      "Трахеальные хрящи"
+    ]
+  },
+  {
+    "latin": "ligamenta anularia tracheae",
+    "ru": "Кольцевые связки трахеи",
+    "providedMeanings": [
+      "Кольцевые связки трахеи"
+    ]
+  },
+  {
+    "latin": "paries membranaceus tracheae",
+    "ru": "Перепончатая стенка трахеи",
+    "providedMeanings": [
+      "Перепончатая стенка трахеи"
+    ]
+  },
+  {
+    "latin": "bifurcatio tracheae",
+    "ru": "Бифуркация трахеи",
+    "providedMeanings": [
+      "Бифуркация трахеи"
+    ]
+  },
+  {
+    "latin": "carina tracheae",
+    "ru": "Киль трахеи",
+    "providedMeanings": [
+      "Киль трахеи"
+    ]
+  },
+  {
+    "latin": "bronchus principalis dexter",
+    "ru": "Правый главный бронх",
+    "providedMeanings": [
+      "Правый главный бронх"
+    ]
+  },
+  {
+    "latin": "bronchus principalis sinister",
+    "ru": "Левый главный бронх",
+    "providedMeanings": [
+      "Левый главный бронх"
+    ]
+  },
+  {
+    "latin": "bronchi lobares",
+    "ru": "Долевые бронхи",
+    "providedMeanings": [
+      "Долевые бронхи"
+    ]
+  },
+  {
+    "latin": "bronchi segmentales",
+    "ru": "Сегментарные бронхи",
+    "providedMeanings": [
+      "Сегментарные бронхи"
+    ]
+  },
+  {
+    "latin": "bronchioli",
+    "ru": "Бронхиолы",
+    "providedMeanings": [
+      "Бронхиолы"
+    ]
+  },
+  {
+    "latin": "bronchioli terminales",
+    "ru": "Терминальные бронхиолы",
+    "providedMeanings": [
+      "Терминальные бронхиолы"
+    ]
+  },
+  {
+    "latin": "bronchioli respiratorii",
+    "ru": "Дыхательные бронхиолы",
+    "providedMeanings": [
+      "Дыхательные бронхиолы"
+    ]
+  },
+  {
+    "latin": "ductus alveolares",
+    "ru": "Альвеолярные ходы",
+    "providedMeanings": [
+      "Альвеолярные ходы"
+    ]
+  },
+  {
+    "latin": "sacculi alveolares",
+    "ru": "Альвеолярные мешочки",
+    "providedMeanings": [
+      "Альвеолярные мешочки"
+    ]
+  },
+  {
+    "latin": "alveoli pulmonis",
+    "ru": "Лёгочные альвеолы",
+    "providedMeanings": [
+      "Лёгочные альвеолы"
+    ]
+  },
+  {
+    "latin": "pulmo dexter",
+    "ru": "Правое лёгкое",
+    "providedMeanings": [
+      "Правое лёгкое"
+    ]
+  },
+  {
+    "latin": "pulmo sinister",
+    "ru": "Левое лёгкое",
+    "providedMeanings": [
+      "Левое лёгкое"
+    ]
+  },
+  {
+    "latin": "apex pulmonis",
+    "ru": "Верхушка лёгкого",
+    "providedMeanings": [
+      "Верхушка лёгкого"
+    ]
+  },
+  {
+    "latin": "basis pulmonis",
+    "ru": "Основание лёгкого",
+    "providedMeanings": [
+      "Основание лёгкого"
+    ]
+  },
+  {
+    "latin": "facies costalis pulmonis",
+    "ru": "Рёберная поверхность лёгкого",
+    "providedMeanings": [
+      "Рёберная поверхность лёгкого"
+    ]
+  },
+  {
+    "latin": "facies mediastinalis pulmonis",
+    "ru": "Средостенная поверхность лёгкого",
+    "providedMeanings": [
+      "Средостенная поверхность лёгкого"
+    ]
+  },
+  {
+    "latin": "facies diaphragmatica pulmonis",
+    "ru": "Диафрагмальная поверхность лёгкого",
+    "providedMeanings": [
+      "Диафрагмальная поверхность лёгкого"
+    ]
+  },
+  {
+    "latin": "margo anterior pulmonis",
+    "ru": "Передний край лёгкого",
+    "providedMeanings": [
+      "Передний край лёгкого"
+    ]
+  },
+  {
+    "latin": "margo inferior pulmonis",
+    "ru": "Нижний край лёгкого",
+    "providedMeanings": [
+      "Нижний край лёгкого"
+    ]
+  },
+  {
+    "latin": "margo posterior pulmonis",
+    "ru": "Задний край лёгкого",
+    "providedMeanings": [
+      "Задний край лёгкого"
+    ]
+  },
+  {
+    "latin": "lobus superior pulmonis dextri",
+    "ru": "Верхняя доля правого лёгкого",
+    "providedMeanings": [
+      "Верхняя доля правого лёгкого"
+    ]
+  },
+  {
+    "latin": "lobus medius pulmonis dextri",
+    "ru": "Средняя доля правого лёгкого",
+    "providedMeanings": [
+      "Средняя доля правого лёгкого"
+    ]
+  },
+  {
+    "latin": "lobus inferior pulmonis dextri",
+    "ru": "Нижняя доля правого лёгкого",
+    "providedMeanings": [
+      "Нижняя доля правого лёгкого"
+    ]
+  },
+  {
+    "latin": "lobus superior pulmonis sinistri",
+    "ru": "Верхняя доля левого лёгкого",
+    "providedMeanings": [
+      "Верхняя доля левого лёгкого"
+    ]
+  },
+  {
+    "latin": "lobus inferior pulmonis sinistri",
+    "ru": "Нижняя доля левого лёгкого",
+    "providedMeanings": [
+      "Нижняя доля левого лёгкого"
+    ]
+  },
+  {
+    "latin": "fissura obliqua pulmonis",
+    "ru": "Косая щель лёгкого",
+    "providedMeanings": [
+      "Косая щель лёгкого"
+    ]
+  },
+  {
+    "latin": "fissura horizontalis pulmonis dextri",
+    "ru": "Горизонтальная щель правого лёгкого",
+    "providedMeanings": [
+      "Горизонтальная щель правого лёгкого"
+    ]
+  },
+  {
+    "latin": "hilum pulmonis",
+    "ru": "Ворота лёгкого",
+    "providedMeanings": [
+      "Ворота лёгкого"
+    ]
+  },
+  {
+    "latin": "radix pulmonis",
+    "ru": "Корень лёгкого",
+    "providedMeanings": [
+      "Корень лёгкого"
+    ]
+  },
+  {
+    "latin": "pleura visceralis",
+    "ru": "Висцеральная плевра",
+    "providedMeanings": [
+      "Висцеральная плевра"
+    ]
+  },
+  {
+    "latin": "pleura parietalis",
+    "ru": "Париетальная плевра",
+    "providedMeanings": [
+      "Париетальная плевра"
+    ]
+  },
+  {
+    "latin": "systema digestorium",
+    "ru": "Пищеварительная система",
+    "providedMeanings": [
+      "Пищеварительная система"
+    ]
+  },
+  {
+    "latin": "cavitas oris",
+    "ru": "Полость рта",
+    "providedMeanings": [
+      "Полость рта"
+    ]
+  },
+  {
+    "latin": "rima oris",
+    "ru": "Ротовая щель",
+    "providedMeanings": [
+      "Ротовая щель"
+    ]
+  },
+  {
+    "latin": "labium superius",
+    "ru": "Верхняя губа",
+    "providedMeanings": [
+      "Верхняя губа"
+    ]
+  },
+  {
+    "latin": "labium inferius",
+    "ru": "Нижняя губа",
+    "providedMeanings": [
+      "Нижняя губа"
+    ]
+  },
+  {
+    "latin": "commissura labiorum",
+    "ru": "Спайка губ",
+    "providedMeanings": [
+      "Спайка губ"
+    ]
+  },
+  {
+    "latin": "bucca",
+    "ru": "Щека",
+    "providedMeanings": [
+      "Щека"
+    ]
+  },
+  {
+    "latin": "vestibulum oris",
+    "ru": "Преддверие рта",
+    "providedMeanings": [
+      "Преддверие рта"
+    ]
+  },
+  {
+    "latin": "cavitas oris propria",
+    "ru": "Собственно полость рта",
+    "providedMeanings": [
+      "Собственно полость рта"
+    ]
+  },
+  {
+    "latin": "palatum durum",
+    "ru": "Твёрдое нёбо",
+    "providedMeanings": [
+      "Твёрдое нёбо"
+    ]
+  },
+  {
+    "latin": "palatum molle",
+    "ru": "Мягкое нёбо",
+    "providedMeanings": [
+      "Мягкое нёбо"
+    ]
+  },
+  {
+    "latin": "uvula palatina",
+    "ru": "Нёбный язычок",
+    "providedMeanings": [
+      "Нёбный язычок"
+    ]
+  },
+  {
+    "latin": "arcus palatoglossus",
+    "ru": "Нёбно-язычная дужка",
+    "providedMeanings": [
+      "Нёбно-язычная дужка"
+    ]
+  },
+  {
+    "latin": "arcus palatopharyngeus",
+    "ru": "Нёбно-глоточная дужка",
+    "providedMeanings": [
+      "Нёбно-глоточная дужка"
+    ]
+  },
+  {
+    "latin": "isthmus faucium",
+    "ru": "Перешеек зева",
+    "providedMeanings": [
+      "Перешеек зева"
+    ]
+  },
+  {
+    "latin": "lingua",
+    "ru": "Язык",
+    "providedMeanings": [
+      "Язык"
+    ]
+  },
+  {
+    "latin": "apex linguae",
+    "ru": "Верхушка языка",
+    "providedMeanings": [
+      "Верхушка языка"
+    ]
+  },
+  {
+    "latin": "corpus linguae",
+    "ru": "Тело языка",
+    "providedMeanings": [
+      "Тело языка"
+    ]
+  },
+  {
+    "latin": "radix linguae",
+    "ru": "Корень языка",
+    "providedMeanings": [
+      "Корень языка"
+    ]
+  },
+  {
+    "latin": "dorsum linguae",
+    "ru": "Спинка языка",
+    "providedMeanings": [
+      "Спинка языка"
+    ]
+  },
+  {
+    "latin": "sulcus medianus linguae",
+    "ru": "Срединная борозда языка",
+    "providedMeanings": [
+      "Срединная борозда языка"
+    ]
+  },
+  {
+    "latin": "sulcus terminalis linguae",
+    "ru": "Пограничная борозда языка",
+    "providedMeanings": [
+      "Пограничная борозда языка"
+    ]
+  },
+  {
+    "latin": "foramen caecum linguae",
+    "ru": "Слепое отверстие языка",
+    "providedMeanings": [
+      "Слепое отверстие языка"
+    ]
+  },
+  {
+    "latin": "papillae filiformes",
+    "ru": "Нитевидные сосочки",
+    "providedMeanings": [
+      "Нитевидные сосочки"
+    ]
+  },
+  {
+    "latin": "papillae fungiformes",
+    "ru": "Грибовидные сосочки",
+    "providedMeanings": [
+      "Грибовидные сосочки"
+    ]
+  },
+  {
+    "latin": "papillae vallatae",
+    "ru": "Желобовидные сосочки",
+    "providedMeanings": [
+      "Желобовидные сосочки"
+    ]
+  },
+  {
+    "latin": "papillae foliatae",
+    "ru": "Листовидные сосочки",
+    "providedMeanings": [
+      "Листовидные сосочки"
+    ]
+  },
+  {
+    "latin": "frenulum linguae",
+    "ru": "Уздечка языка",
+    "providedMeanings": [
+      "Уздечка языка"
+    ]
+  },
+  {
+    "latin": "glandulae salivariae",
+    "ru": "Слюнные железы",
+    "providedMeanings": [
+      "Слюнные железы"
+    ]
+  },
+  {
+    "latin": "glandula parotidea",
+    "ru": "Околоушная железа",
+    "providedMeanings": [
+      "Околоушная железа"
+    ]
+  },
+  {
+    "latin": "ductus parotideus",
+    "ru": "Проток околоушной железы",
+    "providedMeanings": [
+      "Проток околоушной железы"
+    ]
+  },
+  {
+    "latin": "glandula submandibularis",
+    "ru": "Поднижнечелюстная железа",
+    "providedMeanings": [
+      "Поднижнечелюстная железа"
+    ]
+  },
+  {
+    "latin": "ductus submandibularis",
+    "ru": "Проток поднижнечелюстной железы",
+    "providedMeanings": [
+      "Проток поднижнечелюстной железы"
+    ]
+  },
+  {
+    "latin": "glandula sublingualis",
+    "ru": "Подъязычная железа",
+    "providedMeanings": [
+      "Подъязычная железа"
+    ]
+  },
+  {
+    "latin": "ductus sublingualis major",
+    "ru": "Большой подъязычный проток",
+    "providedMeanings": [
+      "Большой подъязычный проток"
+    ]
+  },
+  {
+    "latin": "ductus sublinguales minores",
+    "ru": "Малые подъязычные протоки",
+    "providedMeanings": [
+      "Малые подъязычные протоки"
+    ]
+  },
+  {
+    "latin": "dentes",
+    "ru": "Зубы",
+    "providedMeanings": [
+      "Зубы"
+    ]
+  },
+  {
+    "latin": "dens incisivus",
+    "ru": "Резец",
+    "providedMeanings": [
+      "Резец"
+    ]
+  },
+  {
+    "latin": "dens caninus",
+    "ru": "Клык",
+    "providedMeanings": [
+      "Клык"
+    ]
+  },
+  {
+    "latin": "dens premolaris",
+    "ru": "Малый коренной зуб",
+    "providedMeanings": [
+      "Малый коренной зуб"
+    ]
+  },
+  {
+    "latin": "dens molaris",
+    "ru": "Большой коренной зуб",
+    "providedMeanings": [
+      "Большой коренной зуб"
+    ]
+  },
+  {
+    "latin": "corona dentis",
+    "ru": "Коронка зуба",
+    "providedMeanings": [
+      "Коронка зуба"
+    ]
+  },
+  {
+    "latin": "collum dentis",
+    "ru": "Шейка зуба",
+    "providedMeanings": [
+      "Шейка зуба"
+    ]
+  },
+  {
+    "latin": "radix dentis",
+    "ru": "Корень зуба",
+    "providedMeanings": [
+      "Корень зуба"
+    ]
+  },
+  {
+    "latin": "cavitas dentis",
+    "ru": "Полость зуба",
+    "providedMeanings": [
+      "Полость зуба"
+    ]
+  },
+  {
+    "latin": "pulpa dentis",
+    "ru": "Пульпа зуба",
+    "providedMeanings": [
+      "Пульпа зуба"
+    ]
+  },
+  {
+    "latin": "dentinum",
+    "ru": "Дентин",
+    "providedMeanings": [
+      "Дентин"
+    ]
+  },
+  {
+    "latin": "enamelum",
+    "ru": "Эмаль",
+    "providedMeanings": [
+      "Эмаль"
+    ]
+  },
+  {
+    "latin": "cementum",
+    "ru": "Цемент зуба",
+    "providedMeanings": [
+      "Цемент зуба"
+    ]
+  },
+  {
+    "latin": "gingiva",
+    "ru": "Десна",
+    "providedMeanings": [
+      "Десна"
+    ]
+  },
+  {
+    "latin": "oesophagus",
+    "ru": "Пищевод",
+    "providedMeanings": [
+      "Пищевод"
+    ]
+  },
+  {
+    "latin": "pars cervicalis oesophagi",
+    "ru": "Шейная часть пищевода",
+    "providedMeanings": [
+      "Шейная часть пищевода"
+    ]
+  },
+  {
+    "latin": "pars thoracica oesophagi",
+    "ru": "Грудная часть пищевода",
+    "providedMeanings": [
+      "Грудная часть пищевода"
+    ]
+  },
+  {
+    "latin": "pars abdominalis oesophagi",
+    "ru": "Брюшная часть пищевода",
+    "providedMeanings": [
+      "Брюшная часть пищевода"
+    ]
+  },
+  {
+    "latin": "tunica mucosa oesophagi",
+    "ru": "Слизистая оболочка пищевода",
+    "providedMeanings": [
+      "Слизистая оболочка пищевода"
+    ]
+  },
+  {
+    "latin": "tunica muscularis oesophagi",
+    "ru": "Мышечная оболочка пищевода",
+    "providedMeanings": [
+      "Мышечная оболочка пищевода"
+    ]
+  },
+  {
+    "latin": "gaster",
+    "ru": "Желудок",
+    "providedMeanings": [
+      "Желудок"
+    ]
+  },
+  {
+    "latin": "cardia",
+    "ru": "Кардиальная часть желудка",
+    "providedMeanings": [
+      "Кардиальная часть желудка"
+    ]
+  },
+  {
+    "latin": "fundus gastricus",
+    "ru": "Дно желудка",
+    "providedMeanings": [
+      "Дно желудка"
+    ]
+  },
+  {
+    "latin": "corpus gastricum",
+    "ru": "Тело желудка",
+    "providedMeanings": [
+      "Тело желудка"
+    ]
+  },
+  {
+    "latin": "pars pylorica",
+    "ru": "Привратниковая часть",
+    "providedMeanings": [
+      "Привратниковая часть"
+    ]
+  },
+  {
+    "latin": "pylorus",
+    "ru": "Привратник",
+    "providedMeanings": [
+      "Привратник"
+    ]
+  },
+  {
+    "latin": "curvatura major ventriculi",
+    "ru": "Большая кривизна желудка",
+    "providedMeanings": [
+      "Большая кривизна желудка"
+    ]
+  },
+  {
+    "latin": "curvatura minor ventriculi",
+    "ru": "Малая кривизна желудка",
+    "providedMeanings": [
+      "Малая кривизна желудка"
+    ]
+  },
+  {
+    "latin": "incisura cardiaca",
+    "ru": "Кардиальная вырезка",
+    "providedMeanings": [
+      "Кардиальная вырезка"
+    ]
+  },
+  {
+    "latin": "incisura angularis",
+    "ru": "Угловая вырезка",
+    "providedMeanings": [
+      "Угловая вырезка"
+    ]
+  },
+  {
+    "latin": "plicae gastricae",
+    "ru": "Желудочные складки",
+    "providedMeanings": [
+      "Желудочные складки"
+    ]
+  },
+  {
+    "latin": "canalis pyloricus",
+    "ru": "Канал привратника",
+    "providedMeanings": [
+      "Канал привратника"
+    ]
+  },
+  {
+    "latin": "intestinum tenue",
+    "ru": "Тонкая кишка",
+    "providedMeanings": [
+      "Тонкая кишка"
+    ]
+  },
+  {
+    "latin": "duodenum",
+    "ru": "Двенадцатиперстная кишка",
+    "providedMeanings": [
+      "Двенадцатиперстная кишка"
+    ]
+  },
+  {
+    "latin": "pars superior duodeni",
+    "ru": "Верхняя часть двенадцатиперстной кишки",
+    "providedMeanings": [
+      "Верхняя часть двенадцатиперстной кишки"
+    ]
+  },
+  {
+    "latin": "pars descendens duodeni",
+    "ru": "Нисходящая часть двенадцатиперстной кишки",
+    "providedMeanings": [
+      "Нисходящая часть двенадцатиперстной кишки"
+    ]
+  },
+  {
+    "latin": "pars horizontalis duodeni",
+    "ru": "Горизонтальная часть двенадцатиперстной кишки",
+    "providedMeanings": [
+      "Горизонтальная часть двенадцатиперстной кишки"
+    ]
+  },
+  {
+    "latin": "pars ascendens duodeni",
+    "ru": "Восходящая часть двенадцатиперстной кишки",
+    "providedMeanings": [
+      "Восходящая часть двенадцатиперстной кишки"
+    ]
+  },
+  {
+    "latin": "flexura duodeni superior",
+    "ru": "Верхний изгиб двенадцатиперстной кишки",
+    "providedMeanings": [
+      "Верхний изгиб двенадцатиперстной кишки"
+    ]
+  },
+  {
+    "latin": "flexura duodeni inferior",
+    "ru": "Нижний изгиб двенадцатиперстной кишки",
+    "providedMeanings": [
+      "Нижний изгиб двенадцатиперстной кишки"
+    ]
+  },
+  {
+    "latin": "flexura duodenojejunalis",
+    "ru": "Дуоденоеюнальный изгиб",
+    "providedMeanings": [
+      "Дуоденоеюнальный изгиб"
+    ]
+  },
+  {
+    "latin": "jejunum",
+    "ru": "Тощая кишка",
+    "providedMeanings": [
+      "Тощая кишка"
+    ]
+  },
+  {
+    "latin": "ileum",
+    "ru": "Подвздошная кишка",
+    "providedMeanings": [
+      "Подвздошная кишка"
+    ]
+  },
+  {
+    "latin": "plicae circulares",
+    "ru": "Круговые складки",
+    "providedMeanings": [
+      "Круговые складки"
+    ]
+  },
+  {
+    "latin": "villi intestinales",
+    "ru": "Кишечные ворсинки",
+    "providedMeanings": [
+      "Кишечные ворсинки"
+    ]
+  },
+  {
+    "latin": "cryptae intestinales",
+    "ru": "Кишечные крипты",
+    "providedMeanings": [
+      "Кишечные крипты"
+    ]
+  },
+  {
+    "latin": "mesenterium",
+    "ru": "Брыжейка",
+    "providedMeanings": [
+      "Брыжейка"
+    ]
+  },
+  {
+    "latin": "intestinum crassum",
+    "ru": "Толстая кишка",
+    "providedMeanings": [
+      "Толстая кишка"
+    ]
+  },
+  {
+    "latin": "caecum",
+    "ru": "Слепая кишка",
+    "providedMeanings": [
+      "Слепая кишка"
+    ]
+  },
+  {
+    "latin": "appendix vermiformis",
+    "ru": "Червеобразный отросток",
+    "providedMeanings": [
+      "Червеобразный отросток"
+    ]
+  },
+  {
+    "latin": "colon ascendens",
+    "ru": "Восходящая ободочная кишка",
+    "providedMeanings": [
+      "Восходящая ободочная кишка"
+    ]
+  },
+  {
+    "latin": "colon transversum",
+    "ru": "Поперечная ободочная кишка",
+    "providedMeanings": [
+      "Поперечная ободочная кишка"
+    ]
+  },
+  {
+    "latin": "colon descendens",
+    "ru": "Нисходящая ободочная кишка",
+    "providedMeanings": [
+      "Нисходящая ободочная кишка"
+    ]
+  },
+  {
+    "latin": "colon sigmoideum",
+    "ru": "Сигмовидная ободочная кишка",
+    "providedMeanings": [
+      "Сигмовидная ободочная кишка"
+    ]
+  },
+  {
+    "latin": "rectum",
+    "ru": "Прямая кишка",
+    "providedMeanings": [
+      "Прямая кишка"
+    ]
+  },
+  {
+    "latin": "canalis analis",
+    "ru": "Анальный канал",
+    "providedMeanings": [
+      "Анальный канал"
+    ]
+  },
+  {
+    "latin": "flexura coli dextra",
+    "ru": "Правый изгиб ободочной кишки",
+    "providedMeanings": [
+      "Правый изгиб ободочной кишки"
+    ]
+  },
+  {
+    "latin": "flexura coli sinistra",
+    "ru": "Левый изгиб ободочной кишки",
+    "providedMeanings": [
+      "Левый изгиб ободочной кишки"
+    ]
+  },
+  {
+    "latin": "taeniae coli",
+    "ru": "Ленты ободочной кишки",
+    "providedMeanings": [
+      "Ленты ободочной кишки"
+    ]
+  },
+  {
+    "latin": "haustra coli",
+    "ru": "Гаустры ободочной кишки",
+    "providedMeanings": [
+      "Гаустры ободочной кишки"
+    ]
+  },
+  {
+    "latin": "appendices epiploicae",
+    "ru": "Сальниковые отростки",
+    "providedMeanings": [
+      "Сальниковые отростки"
+    ]
+  },
+  {
+    "latin": "valva ileocaecalis",
+    "ru": "Подвздошно-слепокишечный клапан",
+    "providedMeanings": [
+      "Подвздошно-слепокишечный клапан"
+    ]
+  },
+  {
+    "latin": "glandulae digestoriae",
+    "ru": "Пищеварительные железы",
+    "providedMeanings": [
+      "Пищеварительные железы"
+    ]
+  },
+  {
+    "latin": "hepar",
+    "ru": "Печень",
+    "providedMeanings": [
+      "Печень"
+    ]
+  },
+  {
+    "latin": "facies diaphragmatica hepatis",
+    "ru": "Диафрагмальная поверхность печени",
+    "providedMeanings": [
+      "Диафрагмальная поверхность печени"
+    ]
+  },
+  {
+    "latin": "facies visceralis hepatis",
+    "ru": "Висцеральная поверхность печени",
+    "providedMeanings": [
+      "Висцеральная поверхность печени"
+    ]
+  },
+  {
+    "latin": "margo inferior hepatis",
+    "ru": "Нижний край печени",
+    "providedMeanings": [
+      "Нижний край печени"
+    ]
+  },
+  {
+    "latin": "lobus dexter hepatis",
+    "ru": "Правая доля печени",
+    "providedMeanings": [
+      "Правая доля печени"
+    ]
+  },
+  {
+    "latin": "lobus sinister hepatis",
+    "ru": "Левая доля печени",
+    "providedMeanings": [
+      "Левая доля печени"
+    ]
+  },
+  {
+    "latin": "lobus quadratus hepatis",
+    "ru": "Квадратная доля печени",
+    "providedMeanings": [
+      "Квадратная доля печени"
+    ]
+  },
+  {
+    "latin": "lobus caudatus hepatis",
+    "ru": "Хвостатая доля печени",
+    "providedMeanings": [
+      "Хвостатая доля печени"
+    ]
+  },
+  {
+    "latin": "porta hepatis",
+    "ru": "Ворота печени",
+    "providedMeanings": [
+      "Ворота печени"
+    ]
+  },
+  {
+    "latin": "ligamentum falciforme hepatis",
+    "ru": "Серповидная связка печени",
+    "providedMeanings": [
+      "Серповидная связка печени"
+    ]
+  },
+  {
+    "latin": "ligamentum coronarium hepatis",
+    "ru": "Венечная связка печени",
+    "providedMeanings": [
+      "Венечная связка печени"
+    ]
+  },
+  {
+    "latin": "ligamentum triangulare dextrum",
+    "ru": "Правая треугольная связка",
+    "providedMeanings": [
+      "Правая треугольная связка"
+    ]
+  },
+  {
+    "latin": "ligamentum triangulare sinistrum",
+    "ru": "Левая треугольная связка",
+    "providedMeanings": [
+      "Левая треугольная связка"
+    ]
+  },
+  {
+    "latin": "ligamentum teres hepatis",
+    "ru": "Круглая связка печени",
+    "providedMeanings": [
+      "Круглая связка печени"
+    ]
+  },
+  {
+    "latin": "ligamentum venosum",
+    "ru": "Венозная связка",
+    "providedMeanings": [
+      "Венозная связка"
+    ]
+  },
+  {
+    "latin": "sulcus venae cavae",
+    "ru": "Борозда нижней полой вены",
+    "providedMeanings": [
+      "Борозда нижней полой вены"
+    ]
+  },
+  {
+    "latin": "fossa vesicae biliaris",
+    "ru": "Ямка желчного пузыря",
+    "providedMeanings": [
+      "Ямка желчного пузыря"
+    ]
+  },
+  {
+    "latin": "impressio gastrica",
+    "ru": "Желудочное вдавление",
+    "providedMeanings": [
+      "Желудочное вдавление"
+    ]
+  },
+  {
+    "latin": "impressio duodenalis",
+    "ru": "Дуоденальное вдавление",
+    "providedMeanings": [
+      "Дуоденальное вдавление"
+    ]
+  },
+  {
+    "latin": "impressio colica",
+    "ru": "Ободочно-кишечное вдавление",
+    "providedMeanings": [
+      "Ободочно-кишечное вдавление"
+    ]
+  },
+  {
+    "latin": "impressio renalis",
+    "ru": "Почечное вдавление",
+    "providedMeanings": [
+      "Почечное вдавление"
+    ]
+  },
+  {
+    "latin": "impressio suprarenalis",
+    "ru": "Надпочечниковое вдавление",
+    "providedMeanings": [
+      "Надпочечниковое вдавление"
+    ]
+  },
+  {
+    "latin": "impressio oesophagea",
+    "ru": "Пищеводное вдавление",
+    "providedMeanings": [
+      "Пищеводное вдавление"
+    ]
+  },
+  {
+    "latin": "impressio cardiaca",
+    "ru": "Сердечное вдавление",
+    "providedMeanings": [
+      "Сердечное вдавление"
+    ]
+  },
+  {
+    "latin": "vesica biliaris",
+    "ru": "Желчный пузырь",
+    "providedMeanings": [
+      "Желчный пузырь"
+    ]
+  },
+  {
+    "latin": "fundus vesicae biliaris",
+    "ru": "Дно желчного пузыря",
+    "providedMeanings": [
+      "Дно желчного пузыря"
+    ]
+  },
+  {
+    "latin": "corpus vesicae biliaris",
+    "ru": "Тело желчного пузыря",
+    "providedMeanings": [
+      "Тело желчного пузыря"
+    ]
+  },
+  {
+    "latin": "collum vesicae biliaris",
+    "ru": "Шейка желчного пузыря",
+    "providedMeanings": [
+      "Шейка желчного пузыря"
+    ]
+  },
+  {
+    "latin": "ductus cysticus",
+    "ru": "Пузырный проток",
+    "providedMeanings": [
+      "Пузырный проток"
+    ]
+  },
+  {
+    "latin": "ductus hepaticus dexter",
+    "ru": "Правый печёночный проток",
+    "providedMeanings": [
+      "Правый печёночный проток"
+    ]
+  },
+  {
+    "latin": "ductus hepaticus sinister",
+    "ru": "Левый печёночный проток",
+    "providedMeanings": [
+      "Левый печёночный проток"
+    ]
+  },
+  {
+    "latin": "ductus hepaticus communis",
+    "ru": "Общий печёночный проток",
+    "providedMeanings": [
+      "Общий печёночный проток"
+    ]
+  },
+  {
+    "latin": "ductus choledochus",
+    "ru": "Общий желчный проток",
+    "providedMeanings": [
+      "Общий желчный проток"
+    ]
+  },
+  {
+    "latin": "ampulla hepatopancreatica",
+    "ru": "Печёночно-поджелудочная ампула",
+    "providedMeanings": [
+      "Печёночно-поджелудочная ампула"
+    ]
+  },
+  {
+    "latin": "papilla duodeni major",
+    "ru": "Большой сосочек двенадцатиперстной кишки",
+    "providedMeanings": [
+      "Большой сосочек двенадцатиперстной кишки"
+    ]
+  },
+  {
+    "latin": "sphincter ampullae hepatopancreaticae",
+    "ru": "Сфинктер печёночно-поджелудочной ампулы",
+    "providedMeanings": [
+      "Сфинктер печёночно-поджелудочной ампулы"
+    ]
+  },
+  {
+    "latin": "pancreas",
+    "ru": "Поджелудочная железа",
+    "providedMeanings": [
+      "Поджелудочная железа"
+    ]
+  },
+  {
+    "latin": "caput pancreatis",
+    "ru": "Головка поджелудочной железы",
+    "providedMeanings": [
+      "Головка поджелудочной железы"
+    ]
+  },
+  {
+    "latin": "processus uncinatus pancreatis",
+    "ru": "Крючковидный отросток поджелудочной железы",
+    "providedMeanings": [
+      "Крючковидный отросток поджелудочной железы"
+    ]
+  },
+  {
+    "latin": "collum pancreatis",
+    "ru": "Шейка поджелудочной железы",
+    "providedMeanings": [
+      "Шейка поджелудочной железы"
+    ]
+  },
+  {
+    "latin": "corpus pancreatis",
+    "ru": "Тело поджелудочной железы",
+    "providedMeanings": [
+      "Тело поджелудочной железы"
+    ]
+  },
+  {
+    "latin": "cauda pancreatis",
+    "ru": "Хвост поджелудочной железы",
+    "providedMeanings": [
+      "Хвост поджелудочной железы"
+    ]
+  },
+  {
+    "latin": "ductus pancreaticus",
+    "ru": "Проток поджелудочной железы",
+    "providedMeanings": [
+      "Проток поджелудочной железы"
+    ]
+  },
+  {
+    "latin": "ductus pancreaticus accessorius",
+    "ru": "Добавочный проток поджелудочной железы",
+    "providedMeanings": [
+      "Добавочный проток поджелудочной железы"
+    ]
+  },
+  {
+    "latin": "acini pancreatici",
+    "ru": "Ацинусы поджелудочной железы",
+    "providedMeanings": [
+      "Ацинусы поджелудочной железы"
+    ]
+  },
+  {
+    "latin": "pancreas exocrinum",
+    "ru": "Экзокринная часть поджелудочной железы",
+    "providedMeanings": [
+      "Экзокринная часть поджелудочной железы"
+    ]
+  },
+  {
+    "latin": "pancreas endocrinum",
+    "ru": "Эндокринная часть поджелудочной железы",
+    "providedMeanings": [
+      "Эндокринная часть поджелудочной железы"
+    ]
+  },
+  {
+    "latin": "insulae pancreaticae",
+    "ru": "Островки поджелудочной железы",
+    "providedMeanings": [
+      "Островки поджелудочной железы"
+    ]
+  },
+  {
+    "latin": "cellulae alphae",
+    "ru": "Альфа-клетки",
+    "providedMeanings": [
+      "Альфа-клетки"
+    ]
+  },
+  {
+    "latin": "cellulae beta",
+    "ru": "Бета-клетки",
+    "providedMeanings": [
+      "Бета-клетки"
+    ]
+  },
+  {
+    "latin": "cellulae delta",
+    "ru": "Дельта-клетки",
+    "providedMeanings": [
+      "Дельта-клетки"
+    ]
+  },
+  {
+    "latin": "cellulae pp",
+    "ru": "PP-клетки поджелудочной железы",
+    "providedMeanings": [
+      "PP-клетки поджелудочной железы"
+    ]
+  },
+  {
+    "latin": "glandulae salivariae minores",
+    "ru": "Малые слюнные железы",
+    "providedMeanings": [
+      "Малые слюнные железы"
+    ]
+  },
+  {
+    "latin": "glandulae labiales",
+    "ru": "Губные железы",
+    "providedMeanings": [
+      "Губные железы"
+    ]
+  },
+  {
+    "latin": "glandulae buccales",
+    "ru": "Щёчные железы",
+    "providedMeanings": [
+      "Щёчные железы"
+    ]
+  },
+  {
+    "latin": "glandulae palatinae",
+    "ru": "Нёбные железы",
+    "providedMeanings": [
+      "Нёбные железы"
+    ]
+  },
+  {
+    "latin": "glandulae linguales",
+    "ru": "Язычные железы",
+    "providedMeanings": [
+      "Язычные железы"
+    ]
+  },
+  {
+    "latin": "glandulae gastricae",
+    "ru": "Желудочные железы",
+    "providedMeanings": [
+      "Желудочные железы"
+    ]
+  },
+  {
+    "latin": "glandulae cardiacae",
+    "ru": "Кардиальные железы желудка",
+    "providedMeanings": [
+      "Кардиальные железы желудка"
+    ]
+  },
+  {
+    "latin": "glandulae fundicae",
+    "ru": "Железы дна желудка",
+    "providedMeanings": [
+      "Железы дна желудка"
+    ]
+  },
+  {
+    "latin": "glandulae pyloricae",
+    "ru": "Привратниковые железы",
+    "providedMeanings": [
+      "Привратниковые железы"
+    ]
+  },
+  {
+    "latin": "cellulae parietales",
+    "ru": "Париетальные клетки",
+    "providedMeanings": [
+      "Париетальные клетки"
+    ]
+  },
+  {
+    "latin": "cellulae principales",
+    "ru": "Главные клетки желудочных желез",
+    "providedMeanings": [
+      "Главные клетки желудочных желез"
+    ]
+  },
+  {
+    "latin": "cellulae mucosae",
+    "ru": "Слизистые клетки",
+    "providedMeanings": [
+      "Слизистые клетки"
+    ]
+  },
+  {
+    "latin": "glandulae intestinales",
+    "ru": "Кишечные железы",
+    "providedMeanings": [
+      "Кишечные железы"
+    ]
+  },
+  {
+    "latin": "glandulae duodenales",
+    "ru": "Дуоденальные железы",
+    "providedMeanings": [
+      "Дуоденальные железы"
+    ]
+  },
+  {
+    "latin": "glandulae intestinales propriae",
+    "ru": "Собственные кишечные железы",
+    "providedMeanings": [
+      "Собственные кишечные железы"
+    ]
+  },
+  {
+    "latin": "glandulae mucosae",
+    "ru": "Слизистые железы",
+    "providedMeanings": [
+      "Слизистые железы"
+    ]
+  },
+  {
+    "latin": "cellulae caliciformes",
+    "ru": "Бокаловидные клетки",
+    "providedMeanings": [
+      "Бокаловидные клетки"
+    ]
+  },
+  {
+    "latin": "cellulae enteroendocrinae",
+    "ru": "Энтероэндокринные клетки",
+    "providedMeanings": [
+      "Энтероэндокринные клетки"
+    ]
+  },
+  {
+    "latin": "hepatocyti",
+    "ru": "Гепатоциты",
+    "providedMeanings": [
+      "Гепатоциты"
+    ]
+  },
+  {
+    "latin": "lobulus hepaticus",
+    "ru": "Печёночная долька",
+    "providedMeanings": [
+      "Печёночная долька"
+    ]
+  },
+  {
+    "latin": "lobulus hepaticus classicus",
+    "ru": "Классическая печёночная долька",
+    "providedMeanings": [
+      "Классическая печёночная долька"
+    ]
+  },
+  {
+    "latin": "lobulus portalis",
+    "ru": "Портальная долька",
+    "providedMeanings": [
+      "Портальная долька"
+    ]
+  },
+  {
+    "latin": "acinus hepaticus",
+    "ru": "Печёночный ацинус",
+    "providedMeanings": [
+      "Печёночный ацинус"
+    ]
+  },
+  {
+    "latin": "vena centralis",
+    "ru": "Центральная вена",
+    "providedMeanings": [
+      "Центральная вена"
+    ]
+  },
+  {
+    "latin": "sinusoidea hepatica",
+    "ru": "Печёночные синусоиды",
+    "providedMeanings": [
+      "Печёночные синусоиды"
+    ]
+  },
+  {
+    "latin": "canaliculi biliferi",
+    "ru": "Желчные канальцы",
+    "providedMeanings": [
+      "Желчные канальцы"
+    ]
+  },
+  {
+    "latin": "ductuli biliferi",
+    "ru": "Желчные проточки",
+    "providedMeanings": [
+      "Желчные проточки"
+    ]
+  },
+  {
+    "latin": "trias portalis",
+    "ru": "Портальная триада",
+    "providedMeanings": [
+      "Портальная триада"
+    ]
+  },
+  {
+    "latin": "arteria hepatica propria",
+    "ru": "Собственная печёночная артерия",
+    "providedMeanings": [
+      "Собственная печёночная артерия"
+    ]
+  },
+  {
+    "latin": "vena portae hepatis",
+    "ru": "Воротная вена печени",
+    "providedMeanings": [
+      "Воротная вена печени"
+    ]
+  },
+  {
+    "latin": "venae centrales hepatis",
+    "ru": "Центральные вены печени",
+    "providedMeanings": [
+      "Центральные вены печени"
+    ]
+  },
+  {
+    "latin": "venae hepaticae",
+    "ru": "Печёночные вены",
+    "providedMeanings": [
+      "Печёночные вены"
+    ]
+  },
+  {
+    "latin": "reticulum endoplasmaticum hepatocytorum",
+    "ru": "Эндоплазматическая сеть гепатоцитов",
+    "providedMeanings": [
+      "Эндоплазматическая сеть гепатоцитов"
+    ]
+  },
+  {
+    "latin": "cellulae kupfferi",
+    "ru": "Клетки Купфера",
+    "providedMeanings": [
+      "Клетки Купфера"
+    ]
+  },
+  {
+    "latin": "spatium perisinusoidale",
+    "ru": "Перисинусоидальное пространство",
+    "providedMeanings": [
+      "Перисинусоидальное пространство"
+    ]
+  },
+  {
+    "latin": "canaliculus biliferus",
+    "ru": "Желчный каналец",
+    "providedMeanings": [
+      "Желчный каналец"
+    ]
+  },
+  {
+    "latin": "vesiculae secretionis",
+    "ru": "Секреторные пузырьки",
+    "providedMeanings": [
+      "Секреторные пузырьки"
+    ]
+  },
+  {
+    "latin": "secretio pancreatica",
+    "ru": "Секреция поджелудочной железы",
+    "providedMeanings": [
+      "Секреция поджелудочной железы"
+    ]
+  },
+  {
+    "latin": "succus pancreaticus",
+    "ru": "Поджелудочный сок",
+    "providedMeanings": [
+      "Поджелудочный сок"
+    ]
+  },
+  {
+    "latin": "bilis",
+    "ru": "Желчь",
+    "providedMeanings": [
+      "Желчь"
+    ]
+  },
+  {
+    "latin": "saliva",
+    "ru": "Слюна",
+    "providedMeanings": [
+      "Слюна"
+    ]
+  },
+  {
+    "latin": "amylasa salivaria",
+    "ru": "Слюнная амилаза",
+    "providedMeanings": [
+      "Слюнная амилаза"
+    ]
+  },
+  {
+    "latin": "lipasa pancreatica",
+    "ru": "Поджелудочная липаза",
+    "providedMeanings": [
+      "Поджелудочная липаза"
+    ]
+  },
+  {
+    "latin": "trypsinum",
+    "ru": "Трипсин",
+    "providedMeanings": [
+      "Трипсин"
+    ]
+  },
+  {
+    "latin": "systema urinarium",
+    "ru": "Мочевая система",
+    "providedMeanings": [
+      "Мочевая система"
+    ]
+  },
+  {
+    "latin": "ren",
+    "ru": "Почка",
+    "providedMeanings": [
+      "Почка"
+    ]
+  },
+  {
+    "latin": "ren dexter",
+    "ru": "Правая почка",
+    "providedMeanings": [
+      "Правая почка"
+    ]
+  },
+  {
+    "latin": "ren sinister",
+    "ru": "Левая почка",
+    "providedMeanings": [
+      "Левая почка"
+    ]
+  },
+  {
+    "latin": "extremitas superior renis",
+    "ru": "Верхний конец почки",
+    "providedMeanings": [
+      "Верхний конец почки"
+    ]
+  },
+  {
+    "latin": "extremitas inferior renis",
+    "ru": "Нижний конец почки",
+    "providedMeanings": [
+      "Нижний конец почки"
+    ]
+  },
+  {
+    "latin": "facies anterior renis",
+    "ru": "Передняя поверхность почки",
+    "providedMeanings": [
+      "Передняя поверхность почки"
+    ]
+  },
+  {
+    "latin": "facies posterior renis",
+    "ru": "Задняя поверхность почки",
+    "providedMeanings": [
+      "Задняя поверхность почки"
+    ]
+  },
+  {
+    "latin": "margo lateralis renis",
+    "ru": "Латеральный край почки",
+    "providedMeanings": [
+      "Латеральный край почки"
+    ]
+  },
+  {
+    "latin": "margo medialis renis",
+    "ru": "Медиальный край почки",
+    "providedMeanings": [
+      "Медиальный край почки"
+    ]
+  },
+  {
+    "latin": "hilum renale",
+    "ru": "Ворота почки",
+    "providedMeanings": [
+      "Ворота почки"
+    ]
+  },
+  {
+    "latin": "sinus renalis",
+    "ru": "Почечная пазуха",
+    "providedMeanings": [
+      "Почечная пазуха"
+    ]
+  },
+  {
+    "latin": "capsula fibrosa renis",
+    "ru": "Фиброзная капсула почки",
+    "providedMeanings": [
+      "Фиброзная капсула почки"
+    ]
+  },
+  {
+    "latin": "capsula adiposa renis",
+    "ru": "Жировая капсула почки",
+    "providedMeanings": [
+      "Жировая капсула почки"
+    ]
+  },
+  {
+    "latin": "fascia renalis",
+    "ru": "Почечная фасция",
+    "providedMeanings": [
+      "Почечная фасция"
+    ]
+  },
+  {
+    "latin": "cortex renis",
+    "ru": "Корковое вещество почки",
+    "providedMeanings": [
+      "Корковое вещество почки"
+    ]
+  },
+  {
+    "latin": "medulla renis",
+    "ru": "Мозговое вещество почки",
+    "providedMeanings": [
+      "Мозговое вещество почки"
+    ]
+  },
+  {
+    "latin": "pyramides renales",
+    "ru": "Почечные пирамиды",
+    "providedMeanings": [
+      "Почечные пирамиды"
+    ]
+  },
+  {
+    "latin": "columnae renales",
+    "ru": "Почечные столбы",
+    "providedMeanings": [
+      "Почечные столбы"
+    ]
+  },
+  {
+    "latin": "papilla renalis",
+    "ru": "Почечный сосочек",
+    "providedMeanings": [
+      "Почечный сосочек"
+    ]
+  },
+  {
+    "latin": "area cribrosa",
+    "ru": "Решётчатое поле",
+    "providedMeanings": [
+      "Решётчатое поле"
+    ]
+  },
+  {
+    "latin": "calyx renalis minor",
+    "ru": "Малая почечная чашечка",
+    "providedMeanings": [
+      "Малая почечная чашечка"
+    ]
+  },
+  {
+    "latin": "calyx renalis major",
+    "ru": "Большая почечная чашечка",
+    "providedMeanings": [
+      "Большая почечная чашечка"
+    ]
+  },
+  {
+    "latin": "pelvis renalis",
+    "ru": "Почечная лоханка",
+    "providedMeanings": [
+      "Почечная лоханка"
+    ]
+  },
+  {
+    "latin": "ureter",
+    "ru": "Мочеточник",
+    "providedMeanings": [
+      "Мочеточник"
+    ]
+  },
+  {
+    "latin": "pars abdominalis ureteris",
+    "ru": "Брюшная часть мочеточника",
+    "providedMeanings": [
+      "Брюшная часть мочеточника"
+    ]
+  },
+  {
+    "latin": "pars pelvica ureteris",
+    "ru": "Тазовая часть мочеточника",
+    "providedMeanings": [
+      "Тазовая часть мочеточника"
+    ]
+  },
+  {
+    "latin": "pars intramuralis ureteris",
+    "ru": "Внутристеночная часть мочеточника",
+    "providedMeanings": [
+      "Внутристеночная часть мочеточника"
+    ]
+  },
+  {
+    "latin": "tunica mucosa ureteris",
+    "ru": "Слизистая оболочка мочеточника",
+    "providedMeanings": [
+      "Слизистая оболочка мочеточника"
+    ]
+  },
+  {
+    "latin": "tunica muscularis ureteris",
+    "ru": "Мышечная оболочка мочеточника",
+    "providedMeanings": [
+      "Мышечная оболочка мочеточника"
+    ]
+  },
+  {
+    "latin": "tunica adventitia ureteris",
+    "ru": "Адвентициальная оболочка мочеточника",
+    "providedMeanings": [
+      "Адвентициальная оболочка мочеточника"
+    ]
+  },
+  {
+    "latin": "vesica urinaria",
+    "ru": "Мочевой пузырь",
+    "providedMeanings": [
+      "Мочевой пузырь"
+    ]
+  },
+  {
+    "latin": "apex vesicae urinariae",
+    "ru": "Верхушка мочевого пузыря",
+    "providedMeanings": [
+      "Верхушка мочевого пузыря"
+    ]
+  },
+  {
+    "latin": "corpus vesicae urinariae",
+    "ru": "Тело мочевого пузыря",
+    "providedMeanings": [
+      "Тело мочевого пузыря"
+    ]
+  },
+  {
+    "latin": "fundus vesicae urinariae",
+    "ru": "Дно мочевого пузыря",
+    "providedMeanings": [
+      "Дно мочевого пузыря"
+    ]
+  },
+  {
+    "latin": "collum vesicae urinariae",
+    "ru": "Шейка мочевого пузыря",
+    "providedMeanings": [
+      "Шейка мочевого пузыря"
+    ]
+  },
+  {
+    "latin": "facies superior vesicae urinariae",
+    "ru": "Верхняя поверхность мочевого пузыря",
+    "providedMeanings": [
+      "Верхняя поверхность мочевого пузыря"
+    ]
+  },
+  {
+    "latin": "facies inferolaterales vesicae urinariae",
+    "ru": "Нижнелатеральные поверхности мочевого пузыря",
+    "providedMeanings": [
+      "Нижнелатеральные поверхности мочевого пузыря"
+    ]
+  },
+  {
+    "latin": "trigonum vesicae",
+    "ru": "Мочепузырный треугольник",
+    "providedMeanings": [
+      "Мочепузырный треугольник"
+    ]
+  },
+  {
+    "latin": "ostium ureteris",
+    "ru": "Отверстие мочеточника",
+    "providedMeanings": [
+      "Отверстие мочеточника"
+    ]
+  },
+  {
+    "latin": "ostium urethrae internum",
+    "ru": "Внутреннее отверстие мочеиспускательного канала",
+    "providedMeanings": [
+      "Внутреннее отверстие мочеиспускательного канала"
+    ]
+  },
+  {
+    "latin": "plica interureterica",
+    "ru": "Межмочеточниковая складка",
+    "providedMeanings": [
+      "Межмочеточниковая складка"
+    ]
+  },
+  {
+    "latin": "musculus detrusor vesicae",
+    "ru": "Мышца, опорожняющая мочевой пузырь",
+    "providedMeanings": [
+      "Мышца, опорожняющая мочевой пузырь"
+    ]
+  },
+  {
+    "latin": "tunica mucosa vesicae urinariae",
+    "ru": "Слизистая оболочка мочевого пузыря",
+    "providedMeanings": [
+      "Слизистая оболочка мочевого пузыря"
+    ]
+  },
+  {
+    "latin": "tunica muscularis vesicae urinariae",
+    "ru": "Мышечная оболочка мочевого пузыря",
+    "providedMeanings": [
+      "Мышечная оболочка мочевого пузыря"
+    ]
+  },
+  {
+    "latin": "tunica adventitia vesicae urinariae",
+    "ru": "Адвентициальная оболочка мочевого пузыря",
+    "providedMeanings": [
+      "Адвентициальная оболочка мочевого пузыря"
+    ]
+  },
+  {
+    "latin": "urethra",
+    "ru": "Мочеиспускательный канал",
+    "providedMeanings": [
+      "Мочеиспускательный канал"
+    ]
+  },
+  {
+    "latin": "urethra feminina",
+    "ru": "Женский мочеиспускательный канал",
+    "providedMeanings": [
+      "Женский мочеиспускательный канал"
+    ]
+  },
+  {
+    "latin": "urethra masculina",
+    "ru": "Мужской мочеиспускательный канал",
+    "providedMeanings": [
+      "Мужской мочеиспускательный канал"
+    ]
+  },
+  {
+    "latin": "ostium urethrae externum",
+    "ru": "Наружное отверстие мочеиспускательного канала",
+    "providedMeanings": [
+      "Наружное отверстие мочеиспускательного канала"
+    ]
+  },
+  {
+    "latin": "pars intramuralis urethrae",
+    "ru": "Внутристеночная часть мочеиспускательного канала",
+    "providedMeanings": [
+      "Внутристеночная часть мочеиспускательного канала"
+    ]
+  },
+  {
+    "latin": "pars prostatica urethrae",
+    "ru": "Предстательная часть мочеиспускательного канала",
+    "providedMeanings": [
+      "Предстательная часть мочеиспускательного канала"
+    ]
+  },
+  {
+    "latin": "pars membranacea urethrae",
+    "ru": "Перепончатая часть мочеиспускательного канала",
+    "providedMeanings": [
+      "Перепончатая часть мочеиспускательного канала"
+    ]
+  },
+  {
+    "latin": "pars spongiosa urethrae",
+    "ru": "Губчатая часть мочеиспускательного канала",
+    "providedMeanings": [
+      "Губчатая часть мочеиспускательного канала"
+    ]
+  },
+  {
+    "latin": "crista urethralis",
+    "ru": "Гребень мочеиспускательного канала",
+    "providedMeanings": [
+      "Гребень мочеиспускательного канала"
+    ]
+  },
+  {
+    "latin": "colliculus seminalis",
+    "ru": "Семенной бугорок",
+    "providedMeanings": [
+      "Семенной бугорок"
+    ]
+  },
+  {
+    "latin": "sinus prostaticus",
+    "ru": "Предстательная пазуха",
+    "providedMeanings": [
+      "Предстательная пазуха"
+    ]
+  },
+  {
+    "latin": "ductus ejaculatorius",
+    "ru": "Семявыбрасывающий проток",
+    "providedMeanings": [
+      "Семявыбрасывающий проток"
+    ]
+  },
+  {
+    "latin": "glandula suprarenalis",
+    "ru": "Надпочечник",
+    "providedMeanings": [
+      "Надпочечник"
+    ]
+  },
+  {
+    "latin": "glandula suprarenalis dextra",
+    "ru": "Правый надпочечник",
+    "providedMeanings": [
+      "Правый надпочечник"
+    ]
+  },
+  {
+    "latin": "glandula suprarenalis sinistra",
+    "ru": "Левый надпочечник",
+    "providedMeanings": [
+      "Левый надпочечник"
+    ]
+  },
+  {
+    "latin": "cortex glandulae suprarenalis",
+    "ru": "Кора надпочечника",
+    "providedMeanings": [
+      "Кора надпочечника"
+    ]
+  },
+  {
+    "latin": "medulla glandulae suprarenalis",
+    "ru": "Мозговое вещество надпочечника",
+    "providedMeanings": [
+      "Мозговое вещество надпочечника"
+    ]
+  },
+  {
+    "latin": "zona glomerulosa",
+    "ru": "Клубочковая зона",
+    "providedMeanings": [
+      "Клубочковая зона"
+    ]
+  },
+  {
+    "latin": "zona fasciculata",
+    "ru": "Пучковая зона",
+    "providedMeanings": [
+      "Пучковая зона"
+    ]
+  },
+  {
+    "latin": "zona reticularis",
+    "ru": "Сетчатая зона",
+    "providedMeanings": [
+      "Сетчатая зона"
+    ]
+  },
+  {
+    "latin": "arteriae renales",
+    "ru": "Почечные артерии",
+    "providedMeanings": [
+      "Почечные артерии"
+    ]
+  },
+  {
+    "latin": "venae renales",
+    "ru": "Почечные вены",
+    "providedMeanings": [
+      "Почечные вены"
+    ]
+  },
+  {
+    "latin": "arteria segmentalis renis",
+    "ru": "Сегментарная артерия почки",
+    "providedMeanings": [
+      "Сегментарная артерия почки"
+    ]
+  },
+  {
+    "latin": "arteria interlobaris renis",
+    "ru": "Междолевая артерия почки",
+    "providedMeanings": [
+      "Междолевая артерия почки"
+    ]
+  },
+  {
+    "latin": "arteria arcuata renis",
+    "ru": "Дуговая артерия почки",
+    "providedMeanings": [
+      "Дуговая артерия почки"
+    ]
+  },
+  {
+    "latin": "arteria interlobularis renis",
+    "ru": "Междольковая артерия почки",
+    "providedMeanings": [
+      "Междольковая артерия почки"
+    ]
+  },
+  {
+    "latin": "arteriola afferens",
+    "ru": "Приносящая артериола",
+    "providedMeanings": [
+      "Приносящая артериола"
+    ]
+  },
+  {
+    "latin": "arteriola efferens",
+    "ru": "Выносящая артериола",
+    "providedMeanings": [
+      "Выносящая артериола"
+    ]
+  },
+  {
+    "latin": "glomerulus renalis",
+    "ru": "Почечный клубочек",
+    "providedMeanings": [
+      "Почечный клубочек"
+    ]
+  },
+  {
+    "latin": "capsula glomeruli",
+    "ru": "Капсула клубочка",
+    "providedMeanings": [
+      "Капсула клубочка"
+    ]
+  },
+  {
+    "latin": "corpusculum renale",
+    "ru": "Почечное тельце",
+    "providedMeanings": [
+      "Почечное тельце"
+    ]
+  },
+  {
+    "latin": "tubulus contortus proximalis",
+    "ru": "Проксимальный извитой каналец",
+    "providedMeanings": [
+      "Проксимальный извитой каналец"
+    ]
+  },
+  {
+    "latin": "ansa nephroni",
+    "ru": "Петля нефрона",
+    "providedMeanings": [
+      "Петля нефрона"
+    ]
+  },
+  {
+    "latin": "tubulus contortus distalis",
+    "ru": "Дистальный извитой каналец",
+    "providedMeanings": [
+      "Дистальный извитой каналец"
+    ]
+  },
+  {
+    "latin": "tubulus renalis",
+    "ru": "Почечный каналец",
+    "providedMeanings": [
+      "Почечный каналец"
+    ]
+  },
+  {
+    "latin": "ductus colligens",
+    "ru": "Собирательный каналец",
+    "providedMeanings": [
+      "Собирательный каналец"
+    ]
+  },
+  {
+    "latin": "ductus papillaris",
+    "ru": "Сосочковый проток",
+    "providedMeanings": [
+      "Сосочковый проток"
+    ]
+  },
+  {
+    "latin": "nephron",
+    "ru": "Нефрон",
+    "providedMeanings": [
+      "Нефрон"
+    ]
+  },
+  {
+    "latin": "apparatus juxtaglomerularis",
+    "ru": "Юкстагломерулярный аппарат",
+    "providedMeanings": [
+      "Юкстагломерулярный аппарат"
+    ]
+  },
+  {
+    "latin": "macula densa",
+    "ru": "Плотное пятно",
+    "providedMeanings": [
+      "Плотное пятно"
+    ]
+  },
+  {
+    "latin": "cellulae juxtaglomerulares",
+    "ru": "Юкстагломерулярные клетки",
+    "providedMeanings": [
+      "Юкстагломерулярные клетки"
+    ]
+  },
+  {
+    "latin": "interstitium renale",
+    "ru": "Почечный интерстиций",
+    "providedMeanings": [
+      "Почечный интерстиций"
+    ]
+  },
+  {
+    "latin": "filtratio glomerularis",
+    "ru": "Клубочковая фильтрация",
+    "providedMeanings": [
+      "Клубочковая фильтрация"
+    ]
+  },
+  {
+    "latin": "reabsorptio tubularis",
+    "ru": "Канальцевая реабсорбция",
+    "providedMeanings": [
+      "Канальцевая реабсорбция"
+    ]
+  },
+  {
+    "latin": "secretio tubularis",
+    "ru": "Канальцевая секреция",
+    "providedMeanings": [
+      "Канальцевая секреция"
+    ]
+  },
+  {
+    "latin": "urina primaria",
+    "ru": "Первичная моча",
+    "providedMeanings": [
+      "Первичная моча"
+    ]
+  },
+  {
+    "latin": "urina secundaria",
+    "ru": "Вторичная моча",
+    "providedMeanings": [
+      "Вторичная моча"
+    ]
+  },
+  {
+    "latin": "diuresis",
+    "ru": "Диурез",
+    "providedMeanings": [
+      "Диурез"
+    ]
+  },
+  {
+    "latin": "mictio",
+    "ru": "Мочеиспускание",
+    "providedMeanings": [
+      "Мочеиспускание"
+    ]
+  },
+  {
+    "latin": "sphincter urethrae internus",
+    "ru": "Внутренний сфинктер мочеиспускательного канала",
+    "providedMeanings": [
+      "Внутренний сфинктер мочеиспускательного канала"
+    ]
+  },
+  {
+    "latin": "sphincter urethrae externus",
+    "ru": "Наружный сфинктер мочеиспускательного канала",
+    "providedMeanings": [
+      "Наружный сфинктер мочеиспускательного канала"
+    ]
+  },
+  {
+    "latin": "trigonum vesicae urinariae",
+    "ru": "Треугольник мочевого пузыря",
+    "providedMeanings": [
+      "Треугольник мочевого пузыря"
+    ]
+  },
+  {
+    "latin": "ostium ureteris dextrum",
+    "ru": "Правое отверстие мочеточника",
+    "providedMeanings": [
+      "Правое отверстие мочеточника"
+    ]
+  },
+  {
+    "latin": "ostium ureteris sinistrum",
+    "ru": "Левое отверстие мочеточника",
+    "providedMeanings": [
+      "Левое отверстие мочеточника"
+    ]
+  },
+  {
+    "latin": "systema genitale masculinum",
+    "ru": "Мужская половая система",
+    "providedMeanings": [
+      "Мужская половая система"
+    ]
+  },
+  {
+    "latin": "testis",
+    "ru": "Яичко",
+    "providedMeanings": [
+      "Яичко"
+    ]
+  },
+  {
+    "latin": "testis dexter",
+    "ru": "Правое яичко",
+    "providedMeanings": [
+      "Правое яичко"
+    ]
+  },
+  {
+    "latin": "testis sinister",
+    "ru": "Левое яичко",
+    "providedMeanings": [
+      "Левое яичко"
+    ]
+  },
+  {
+    "latin": "extremitas superior testis",
+    "ru": "Верхний конец яичка",
+    "providedMeanings": [
+      "Верхний конец яичка"
+    ]
+  },
+  {
+    "latin": "extremitas inferior testis",
+    "ru": "Нижний конец яичка",
+    "providedMeanings": [
+      "Нижний конец яичка"
+    ]
+  },
+  {
+    "latin": "facies medialis testis",
+    "ru": "Медиальная поверхность яичка",
+    "providedMeanings": [
+      "Медиальная поверхность яичка"
+    ]
+  },
+  {
+    "latin": "facies lateralis testis",
+    "ru": "Латеральная поверхность яичка",
+    "providedMeanings": [
+      "Латеральная поверхность яичка"
+    ]
+  },
+  {
+    "latin": "margo anterior testis",
+    "ru": "Передний край яичка",
+    "providedMeanings": [
+      "Передний край яичка"
+    ]
+  },
+  {
+    "latin": "margo posterior testis",
+    "ru": "Задний край яичка",
+    "providedMeanings": [
+      "Задний край яичка"
+    ]
+  },
+  {
+    "latin": "tunica vaginalis testis",
+    "ru": "Влагалищная оболочка яичка",
+    "providedMeanings": [
+      "Влагалищная оболочка яичка"
+    ]
+  },
+  {
+    "latin": "lamina parietalis tunicae vaginalis",
+    "ru": "Париетальный листок влагалищной оболочки",
+    "providedMeanings": [
+      "Париетальный листок влагалищной оболочки"
+    ]
+  },
+  {
+    "latin": "lamina visceralis tunicae vaginalis",
+    "ru": "Висцеральный листок влагалищной оболочки",
+    "providedMeanings": [
+      "Висцеральный листок влагалищной оболочки"
+    ]
+  },
+  {
+    "latin": "tunica albuginea testis",
+    "ru": "Белочная оболочка яичка",
+    "providedMeanings": [
+      "Белочная оболочка яичка"
+    ]
+  },
+  {
+    "latin": "mediastinum testis",
+    "ru": "Средостение яичка",
+    "providedMeanings": [
+      "Средостение яичка"
+    ]
+  },
+  {
+    "latin": "septula testis",
+    "ru": "Перегородки яичка",
+    "providedMeanings": [
+      "Перегородки яичка"
+    ]
+  },
+  {
+    "latin": "lobuli testis",
+    "ru": "Дольки яичка",
+    "providedMeanings": [
+      "Дольки яичка"
+    ]
+  },
+  {
+    "latin": "tubuli seminiferi contorti",
+    "ru": "Извитые семенные канальцы",
+    "providedMeanings": [
+      "Извитые семенные канальцы"
+    ]
+  },
+  {
+    "latin": "tubuli seminiferi recti",
+    "ru": "Прямые семенные канальцы",
+    "providedMeanings": [
+      "Прямые семенные канальцы"
+    ]
+  },
+  {
+    "latin": "rete testis",
+    "ru": "Сеть яичка",
+    "providedMeanings": [
+      "Сеть яичка"
+    ]
+  },
+  {
+    "latin": "ductuli efferentes testis",
+    "ru": "Выносящие канальцы яичка",
+    "providedMeanings": [
+      "Выносящие канальцы яичка"
+    ]
+  },
+  {
+    "latin": "epididymis",
+    "ru": "Придаток яичка",
+    "providedMeanings": [
+      "Придаток яичка"
+    ]
+  },
+  {
+    "latin": "caput epididymidis",
+    "ru": "Головка придатка яичка",
+    "providedMeanings": [
+      "Головка придатка яичка"
+    ]
+  },
+  {
+    "latin": "corpus epididymidis",
+    "ru": "Тело придатка яичка",
+    "providedMeanings": [
+      "Тело придатка яичка"
+    ]
+  },
+  {
+    "latin": "cauda epididymidis",
+    "ru": "Хвост придатка яичка",
+    "providedMeanings": [
+      "Хвост придатка яичка"
+    ]
+  },
+  {
+    "latin": "ductus epididymidis",
+    "ru": "Проток придатка яичка",
+    "providedMeanings": [
+      "Проток придатка яичка"
+    ]
+  },
+  {
+    "latin": "ductus deferens",
+    "ru": "Семявыносящий проток",
+    "providedMeanings": [
+      "Семявыносящий проток"
+    ]
+  },
+  {
+    "latin": "ampulla ductus deferentis",
+    "ru": "Ампула семявыносящего протока",
+    "providedMeanings": [
+      "Ампула семявыносящего протока"
+    ]
+  },
+  {
+    "latin": "funiculus spermaticus",
+    "ru": "Семенной канатик",
+    "providedMeanings": [
+      "Семенной канатик"
+    ]
+  },
+  {
+    "latin": "fascia spermatica externa",
+    "ru": "Наружная семенная фасция",
+    "providedMeanings": [
+      "Наружная семенная фасция"
+    ]
+  },
+  {
+    "latin": "fascia cremasterica",
+    "ru": "Кремастерная фасция",
+    "providedMeanings": [
+      "Кремастерная фасция"
+    ]
+  },
+  {
+    "latin": "fascia spermatica interna",
+    "ru": "Внутренняя семенная фасция",
+    "providedMeanings": [
+      "Внутренняя семенная фасция"
+    ]
+  },
+  {
+    "latin": "musculus cremaster",
+    "ru": "Мышца, поднимающая яичко",
+    "providedMeanings": [
+      "Мышца, поднимающая яичко"
+    ]
+  },
+  {
+    "latin": "arteria testicularis",
+    "ru": "Яичковая артерия",
+    "providedMeanings": [
+      "Яичковая артерия"
+    ]
+  },
+  {
+    "latin": "venae testiculares",
+    "ru": "Яичковые вены",
+    "providedMeanings": [
+      "Яичковые вены"
+    ]
+  },
+  {
+    "latin": "plexus pampiniformis",
+    "ru": "Лозовидное венозное сплетение",
+    "providedMeanings": [
+      "Лозовидное венозное сплетение"
+    ]
+  },
+  {
+    "latin": "scrotum",
+    "ru": "Мошонка",
+    "providedMeanings": [
+      "Мошонка"
+    ]
+  },
+  {
+    "latin": "septum scroti",
+    "ru": "Перегородка мошонки",
+    "providedMeanings": [
+      "Перегородка мошонки"
+    ]
+  },
+  {
+    "latin": "raphe scroti",
+    "ru": "Шов мошонки",
+    "providedMeanings": [
+      "Шов мошонки"
+    ]
+  },
+  {
+    "latin": "tunica dartos",
+    "ru": "Мясистая оболочка мошонки",
+    "providedMeanings": [
+      "Мясистая оболочка мошонки"
+    ]
+  },
+  {
+    "latin": "glandula vesiculosa",
+    "ru": "Семенной пузырёк",
+    "providedMeanings": [
+      "Семенной пузырёк"
+    ]
+  },
+  {
+    "latin": "vesicula seminalis",
+    "ru": "Семенной пузырёк",
+    "providedMeanings": [
+      "Семенной пузырёк"
+    ]
+  },
+  {
+    "latin": "ductus excretorius glandulae vesiculosae",
+    "ru": "Выводной проток семенного пузырька",
+    "providedMeanings": [
+      "Выводной проток семенного пузырька"
+    ]
+  },
+  {
+    "latin": "prostata",
+    "ru": "Предстательная железа",
+    "providedMeanings": [
+      "Предстательная железа"
+    ]
+  },
+  {
+    "latin": "basis prostatae",
+    "ru": "Основание предстательной железы",
+    "providedMeanings": [
+      "Основание предстательной железы"
+    ]
+  },
+  {
+    "latin": "apex prostatae",
+    "ru": "Верхушка предстательной железы",
+    "providedMeanings": [
+      "Верхушка предстательной железы"
+    ]
+  },
+  {
+    "latin": "facies anterior prostatae",
+    "ru": "Передняя поверхность предстательной железы",
+    "providedMeanings": [
+      "Передняя поверхность предстательной железы"
+    ]
+  },
+  {
+    "latin": "facies posterior prostatae",
+    "ru": "Задняя поверхность предстательной железы",
+    "providedMeanings": [
+      "Задняя поверхность предстательной железы"
+    ]
+  },
+  {
+    "latin": "facies inferolateralis prostatae",
+    "ru": "Нижнелатеральная поверхность предстательной железы",
+    "providedMeanings": [
+      "Нижнелатеральная поверхность предстательной железы"
+    ]
+  },
+  {
+    "latin": "lobus dexter prostatae",
+    "ru": "Правая доля предстательной железы",
+    "providedMeanings": [
+      "Правая доля предстательной железы"
+    ]
+  },
+  {
+    "latin": "lobus sinister prostatae",
+    "ru": "Левая доля предстательной железы",
+    "providedMeanings": [
+      "Левая доля предстательной железы"
+    ]
+  },
+  {
+    "latin": "isthmus prostatae",
+    "ru": "Перешеек предстательной железы",
+    "providedMeanings": [
+      "Перешеек предстательной железы"
+    ]
+  },
+  {
+    "latin": "capsula prostatae",
+    "ru": "Капсула предстательной железы",
+    "providedMeanings": [
+      "Капсула предстательной железы"
+    ]
+  },
+  {
+    "latin": "substantia glandularis prostatae",
+    "ru": "Железистое вещество предстательной железы",
+    "providedMeanings": [
+      "Железистое вещество предстательной железы"
+    ]
+  },
+  {
+    "latin": "glandulae prostaticae",
+    "ru": "Железы предстательной железы",
+    "providedMeanings": [
+      "Железы предстательной железы"
+    ]
+  },
+  {
+    "latin": "ductus prostatici",
+    "ru": "Простатические протоки",
+    "providedMeanings": [
+      "Простатические протоки"
+    ]
+  },
+  {
+    "latin": "utriculus prostaticus",
+    "ru": "Маточка предстательной железы",
+    "providedMeanings": [
+      "Маточка предстательной железы"
+    ]
+  },
+  {
+    "latin": "glandulae bulbourethrales",
+    "ru": "Бульбоуретральные железы",
+    "providedMeanings": [
+      "Бульбоуретральные железы"
+    ]
+  },
+  {
+    "latin": "ductus glandulae bulbourethralis",
+    "ru": "Проток бульбоуретральной железы",
+    "providedMeanings": [
+      "Проток бульбоуретральной железы"
+    ]
+  },
+  {
+    "latin": "penis",
+    "ru": "Половой член",
+    "providedMeanings": [
+      "Половой член"
+    ]
+  },
+  {
+    "latin": "radix penis",
+    "ru": "Корень полового члена",
+    "providedMeanings": [
+      "Корень полового члена"
+    ]
+  },
+  {
+    "latin": "corpus penis",
+    "ru": "Тело полового члена",
+    "providedMeanings": [
+      "Тело полового члена"
+    ]
+  },
+  {
+    "latin": "glans penis",
+    "ru": "Головка полового члена",
+    "providedMeanings": [
+      "Головка полового члена"
+    ]
+  },
+  {
+    "latin": "collum glandis",
+    "ru": "Шейка головки полового члена",
+    "providedMeanings": [
+      "Шейка головки полового члена"
+    ]
+  },
+  {
+    "latin": "corona glandis",
+    "ru": "Венец головки полового члена",
+    "providedMeanings": [
+      "Венец головки полового члена"
+    ]
+  },
+  {
+    "latin": "preputium penis",
+    "ru": "Крайняя плоть полового члена",
+    "providedMeanings": [
+      "Крайняя плоть полового члена"
+    ]
+  },
+  {
+    "latin": "frenulum preputii penis",
+    "ru": "Уздечка крайней плоти",
+    "providedMeanings": [
+      "Уздечка крайней плоти"
+    ]
+  },
+  {
+    "latin": "corpus cavernosum penis",
+    "ru": "Пещеристое тело полового члена",
+    "providedMeanings": [
+      "Пещеристое тело полового члена"
+    ]
+  },
+  {
+    "latin": "corpus spongiosum penis",
+    "ru": "Губчатое тело полового члена",
+    "providedMeanings": [
+      "Губчатое тело полового члена"
+    ]
+  },
+  {
+    "latin": "bulbus penis",
+    "ru": "Луковица полового члена",
+    "providedMeanings": [
+      "Луковица полового члена"
+    ]
+  },
+  {
+    "latin": "crus penis",
+    "ru": "Ножка полового члена",
+    "providedMeanings": [
+      "Ножка полового члена"
+    ]
+  },
+  {
+    "latin": "tunica albuginea corporum cavernosorum",
+    "ru": "Белочная оболочка пещеристых тел",
+    "providedMeanings": [
+      "Белочная оболочка пещеристых тел"
+    ]
+  },
+  {
+    "latin": "septum penis",
+    "ru": "Перегородка полового члена",
+    "providedMeanings": [
+      "Перегородка полового члена"
+    ]
+  },
+  {
+    "latin": "fascia penis profunda",
+    "ru": "Глубокая фасция полового члена",
+    "providedMeanings": [
+      "Глубокая фасция полового члена"
+    ]
+  },
+  {
+    "latin": "fascia penis superficialis",
+    "ru": "Поверхностная фасция полового члена",
+    "providedMeanings": [
+      "Поверхностная фасция полового члена"
+    ]
+  },
+  {
+    "latin": "ligamentum fundiforme penis",
+    "ru": "Пращевидная связка полового члена",
+    "providedMeanings": [
+      "Пращевидная связка полового члена"
+    ]
+  },
+  {
+    "latin": "ligamentum suspensorium penis",
+    "ru": "Подвешивающая связка полового члена",
+    "providedMeanings": [
+      "Подвешивающая связка полового члена"
+    ]
+  },
+  {
+    "latin": "fossa navicularis urethrae",
+    "ru": "Ладьевидная ямка мочеиспускательного канала",
+    "providedMeanings": [
+      "Ладьевидная ямка мочеиспускательного канала"
+    ]
+  },
+  {
+    "latin": "glandulae urethrales",
+    "ru": "Железы мочеиспускательного канала",
+    "providedMeanings": [
+      "Железы мочеиспускательного канала"
+    ]
+  },
+  {
+    "latin": "glandulae urethrales littrei",
+    "ru": "Железы Литтре мочеиспускательного канала",
+    "providedMeanings": [
+      "Железы Литтре мочеиспускательного канала"
+    ]
+  },
+  {
+    "latin": "semen",
+    "ru": "Семенная жидкость",
+    "providedMeanings": [
+      "Семенная жидкость"
+    ]
+  },
+  {
+    "latin": "spermatozoon",
+    "ru": "Сперматозоид",
+    "providedMeanings": [
+      "Сперматозоид"
+    ]
+  },
+  {
+    "latin": "spermatogenesis",
+    "ru": "Сперматогенез",
+    "providedMeanings": [
+      "Сперматогенез"
+    ]
+  },
+  {
+    "latin": "spermatogonium",
+    "ru": "Сперматогоний",
+    "providedMeanings": [
+      "Сперматогоний"
+    ]
+  },
+  {
+    "latin": "spermatocytus primarius",
+    "ru": "Сперматоцит первого порядка",
+    "providedMeanings": [
+      "Сперматоцит первого порядка"
+    ]
+  },
+  {
+    "latin": "spermatocytus secundarius",
+    "ru": "Сперматоцит второго порядка",
+    "providedMeanings": [
+      "Сперматоцит второго порядка"
+    ]
+  },
+  {
+    "latin": "spermatidium",
+    "ru": "Сперматид",
+    "providedMeanings": [
+      "Сперматид"
+    ]
+  },
+  {
+    "latin": "sertoliocytus",
+    "ru": "Клетка Сертоли",
+    "providedMeanings": [
+      "Клетка Сертоли"
+    ]
+  },
+  {
+    "latin": "leydigiocytus",
+    "ru": "Клетка Лейдига",
+    "providedMeanings": [
+      "Клетка Лейдига"
+    ]
+  },
+  {
+    "latin": "barriera haematotesticularis",
+    "ru": "Гематотестикулярный барьер",
+    "providedMeanings": [
+      "Гематотестикулярный барьер"
+    ]
+  },
+  {
+    "latin": "testosteronum",
+    "ru": "Тестостерон",
+    "providedMeanings": [
+      "Тестостерон"
+    ]
+  },
+  {
+    "latin": "androgenum",
+    "ru": "Андроген",
+    "providedMeanings": [
+      "Андроген"
+    ]
+  },
+  {
+    "latin": "systema genitale femininum",
+    "ru": "Женская половая система",
+    "providedMeanings": [
+      "Женская половая система"
+    ]
+  },
+  {
+    "latin": "ovarium",
+    "ru": "Яичник",
+    "providedMeanings": [
+      "Яичник"
+    ]
+  },
+  {
+    "latin": "ovarium dextrum",
+    "ru": "Правый яичник",
+    "providedMeanings": [
+      "Правый яичник"
+    ]
+  },
+  {
+    "latin": "ovarium sinistrum",
+    "ru": "Левый яичник",
+    "providedMeanings": [
+      "Левый яичник"
+    ]
+  },
+  {
+    "latin": "extremitas tubaria ovarii",
+    "ru": "Трубный конец яичника",
+    "providedMeanings": [
+      "Трубный конец яичника"
+    ]
+  },
+  {
+    "latin": "extremitas uterina ovarii",
+    "ru": "Маточный конец яичника",
+    "providedMeanings": [
+      "Маточный конец яичника"
+    ]
+  },
+  {
+    "latin": "facies medialis ovarii",
+    "ru": "Медиальная поверхность яичника",
+    "providedMeanings": [
+      "Медиальная поверхность яичника"
+    ]
+  },
+  {
+    "latin": "facies lateralis ovarii",
+    "ru": "Латеральная поверхность яичника",
+    "providedMeanings": [
+      "Латеральная поверхность яичника"
+    ]
+  },
+  {
+    "latin": "margo mesovaricus",
+    "ru": "Брыжеечный край яичника",
+    "providedMeanings": [
+      "Брыжеечный край яичника"
+    ]
+  },
+  {
+    "latin": "margo liber ovarii",
+    "ru": "Свободный край яичника",
+    "providedMeanings": [
+      "Свободный край яичника"
+    ]
+  },
+  {
+    "latin": "hilum ovarii",
+    "ru": "Ворота яичника",
+    "providedMeanings": [
+      "Ворота яичника"
+    ]
+  },
+  {
+    "latin": "cortex ovarii",
+    "ru": "Корковое вещество яичника",
+    "providedMeanings": [
+      "Корковое вещество яичника"
+    ]
+  },
+  {
+    "latin": "medulla ovarii",
+    "ru": "Мозговое вещество яичника",
+    "providedMeanings": [
+      "Мозговое вещество яичника"
+    ]
+  },
+  {
+    "latin": "tunica albuginea ovarii",
+    "ru": "Белочная оболочка яичника",
+    "providedMeanings": [
+      "Белочная оболочка яичника"
+    ]
+  },
+  {
+    "latin": "folliculus ovaricus",
+    "ru": "Яичниковый фолликул",
+    "providedMeanings": [
+      "Яичниковый фолликул"
+    ]
+  },
+  {
+    "latin": "folliculus primordialis",
+    "ru": "Примордиальный фолликул",
+    "providedMeanings": [
+      "Примордиальный фолликул"
+    ]
+  },
+  {
+    "latin": "folliculus primarius",
+    "ru": "Первичный фолликул",
+    "providedMeanings": [
+      "Первичный фолликул"
+    ]
+  },
+  {
+    "latin": "folliculus secundarius",
+    "ru": "Вторичный фолликул",
+    "providedMeanings": [
+      "Вторичный фолликул"
+    ]
+  },
+  {
+    "latin": "folliculus maturus",
+    "ru": "Зрелый фолликул",
+    "providedMeanings": [
+      "Зрелый фолликул"
+    ]
+  },
+  {
+    "latin": "corpus luteum",
+    "ru": "Жёлтое тело",
+    "providedMeanings": [
+      "Жёлтое тело"
+    ]
+  },
+  {
+    "latin": "corpus albicans",
+    "ru": "Белое тело",
+    "providedMeanings": [
+      "Белое тело"
+    ]
+  },
+  {
+    "latin": "ovum",
+    "ru": "Яйцеклетка",
+    "providedMeanings": [
+      "Яйцеклетка"
+    ]
+  },
+  {
+    "latin": "ovulatio",
+    "ru": "Овуляция",
+    "providedMeanings": [
+      "Овуляция"
+    ]
+  },
+  {
+    "latin": "tuba uterina",
+    "ru": "Маточная труба",
+    "providedMeanings": [
+      "Маточная труба"
+    ]
+  },
+  {
+    "latin": "infundibulum tubae uterinae",
+    "ru": "Воронка маточной трубы",
+    "providedMeanings": [
+      "Воронка маточной трубы"
+    ]
+  },
+  {
+    "latin": "fimbriae tubae uterinae",
+    "ru": "Бахромки маточной трубы",
+    "providedMeanings": [
+      "Бахромки маточной трубы"
+    ]
+  },
+  {
+    "latin": "ampulla tubae uterinae",
+    "ru": "Ампула маточной трубы",
+    "providedMeanings": [
+      "Ампула маточной трубы"
+    ]
+  },
+  {
+    "latin": "isthmus tubae uterinae",
+    "ru": "Перешеек маточной трубы",
+    "providedMeanings": [
+      "Перешеек маточной трубы"
+    ]
+  },
+  {
+    "latin": "pars uterina tubae uterinae",
+    "ru": "Маточная часть маточной трубы",
+    "providedMeanings": [
+      "Маточная часть маточной трубы"
+    ]
+  },
+  {
+    "latin": "ostium abdominale tubae uterinae",
+    "ru": "Брюшное отверстие маточной трубы",
+    "providedMeanings": [
+      "Брюшное отверстие маточной трубы"
+    ]
+  },
+  {
+    "latin": "ostium uterinum tubae uterinae",
+    "ru": "Маточное отверстие маточной трубы",
+    "providedMeanings": [
+      "Маточное отверстие маточной трубы"
+    ]
+  },
+  {
+    "latin": "plicae tubariae",
+    "ru": "Складки маточной трубы",
+    "providedMeanings": [
+      "Складки маточной трубы"
+    ]
+  },
+  {
+    "latin": "tunica mucosa tubae uterinae",
+    "ru": "Слизистая оболочка маточной трубы",
+    "providedMeanings": [
+      "Слизистая оболочка маточной трубы"
+    ]
+  },
+  {
+    "latin": "tunica muscularis tubae uterinae",
+    "ru": "Мышечная оболочка маточной трубы",
+    "providedMeanings": [
+      "Мышечная оболочка маточной трубы"
+    ]
+  },
+  {
+    "latin": "tunica serosa tubae uterinae",
+    "ru": "Серозная оболочка маточной трубы",
+    "providedMeanings": [
+      "Серозная оболочка маточной трубы"
+    ]
+  },
+  {
+    "latin": "uterus",
+    "ru": "Матка",
+    "providedMeanings": [
+      "Матка"
+    ]
+  },
+  {
+    "latin": "fundus uteri",
+    "ru": "Дно матки",
+    "providedMeanings": [
+      "Дно матки"
+    ]
+  },
+  {
+    "latin": "corpus uteri",
+    "ru": "Тело матки",
+    "providedMeanings": [
+      "Тело матки"
+    ]
+  },
+  {
+    "latin": "cervix uteri",
+    "ru": "Шейка матки",
+    "providedMeanings": [
+      "Шейка матки"
+    ]
+  },
+  {
+    "latin": "isthmus uteri",
+    "ru": "Перешеек матки",
+    "providedMeanings": [
+      "Перешеек матки"
+    ]
+  },
+  {
+    "latin": "cavitas uteri",
+    "ru": "Полость матки",
+    "providedMeanings": [
+      "Полость матки"
+    ]
+  },
+  {
+    "latin": "canalis cervicis uteri",
+    "ru": "Канал шейки матки",
+    "providedMeanings": [
+      "Канал шейки матки"
+    ]
+  },
+  {
+    "latin": "ostium uteri internum",
+    "ru": "Внутренний зев матки",
+    "providedMeanings": [
+      "Внутренний зев матки"
+    ]
+  },
+  {
+    "latin": "ostium uteri externum",
+    "ru": "Наружный зев матки",
+    "providedMeanings": [
+      "Наружный зев матки"
+    ]
+  },
+  {
+    "latin": "portio vaginalis cervicis uteri",
+    "ru": "Влагалищная часть шейки матки",
+    "providedMeanings": [
+      "Влагалищная часть шейки матки"
+    ]
+  },
+  {
+    "latin": "portio supravaginalis cervicis uteri",
+    "ru": "Надвлагалищная часть шейки матки",
+    "providedMeanings": [
+      "Надвлагалищная часть шейки матки"
+    ]
+  },
+  {
+    "latin": "facies vesicalis uteri",
+    "ru": "Пузырная поверхность матки",
+    "providedMeanings": [
+      "Пузырная поверхность матки"
+    ]
+  },
+  {
+    "latin": "facies intestinalis uteri",
+    "ru": "Кишечная поверхность матки",
+    "providedMeanings": [
+      "Кишечная поверхность матки"
+    ]
+  },
+  {
+    "latin": "margo uteri dexter",
+    "ru": "Правый край матки",
+    "providedMeanings": [
+      "Правый край матки"
+    ]
+  },
+  {
+    "latin": "margo uteri sinister",
+    "ru": "Левый край матки",
+    "providedMeanings": [
+      "Левый край матки"
+    ]
+  },
+  {
+    "latin": "endometrium",
+    "ru": "Эндометрий",
+    "providedMeanings": [
+      "Эндометрий"
+    ]
+  },
+  {
+    "latin": "myometrium",
+    "ru": "Миометрий",
+    "providedMeanings": [
+      "Миометрий"
+    ]
+  },
+  {
+    "latin": "perimetrium",
+    "ru": "Периметрий",
+    "providedMeanings": [
+      "Периметрий"
+    ]
+  },
+  {
+    "latin": "plica palmata",
+    "ru": "Пальмовидная складка",
+    "providedMeanings": [
+      "Пальмовидная складка"
+    ]
+  },
+  {
+    "latin": "ligamentum latum uteri",
+    "ru": "Широкая связка матки",
+    "providedMeanings": [
+      "Широкая связка матки"
+    ]
+  },
+  {
+    "latin": "mesometrium",
+    "ru": "Брыжейка матки",
+    "providedMeanings": [
+      "Брыжейка матки"
+    ]
+  },
+  {
+    "latin": "mesosalpinx",
+    "ru": "Брыжейка маточной трубы",
+    "providedMeanings": [
+      "Брыжейка маточной трубы"
+    ]
+  },
+  {
+    "latin": "mesovarium",
+    "ru": "Брыжейка яичника",
+    "providedMeanings": [
+      "Брыжейка яичника"
+    ]
+  },
+  {
+    "latin": "ligamentum teres uteri",
+    "ru": "Круглая связка матки",
+    "providedMeanings": [
+      "Круглая связка матки"
+    ]
+  },
+  {
+    "latin": "ligamentum ovarii proprium",
+    "ru": "Собственная связка яичника",
+    "providedMeanings": [
+      "Собственная связка яичника"
+    ]
+  },
+  {
+    "latin": "ligamentum suspensorium ovarii",
+    "ru": "Подвешивающая связка яичника",
+    "providedMeanings": [
+      "Подвешивающая связка яичника"
+    ]
+  },
+  {
+    "latin": "ligamentum cardinale uteri",
+    "ru": "Кардинальная связка матки",
+    "providedMeanings": [
+      "Кардинальная связка матки"
+    ]
+  },
+  {
+    "latin": "ligamentum sacrouterinum",
+    "ru": "Крестцово-маточная связка",
+    "providedMeanings": [
+      "Крестцово-маточная связка"
+    ]
+  },
+  {
+    "latin": "vagina",
+    "ru": "Влагалище",
+    "providedMeanings": [
+      "Влагалище"
+    ]
+  },
+  {
+    "latin": "fornix vaginae",
+    "ru": "Свод влагалища",
+    "providedMeanings": [
+      "Свод влагалища"
+    ]
+  },
+  {
+    "latin": "fornix vaginae anterior",
+    "ru": "Передний свод влагалища",
+    "providedMeanings": [
+      "Передний свод влагалища"
+    ]
+  },
+  {
+    "latin": "fornix vaginae posterior",
+    "ru": "Задний свод влагалища",
+    "providedMeanings": [
+      "Задний свод влагалища"
+    ]
+  },
+  {
+    "latin": "paries anterior vaginae",
+    "ru": "Передняя стенка влагалища",
+    "providedMeanings": [
+      "Передняя стенка влагалища"
+    ]
+  },
+  {
+    "latin": "paries posterior vaginae",
+    "ru": "Задняя стенка влагалища",
+    "providedMeanings": [
+      "Задняя стенка влагалища"
+    ]
+  },
+  {
+    "latin": "tunica mucosa vaginae",
+    "ru": "Слизистая оболочка влагалища",
+    "providedMeanings": [
+      "Слизистая оболочка влагалища"
+    ]
+  },
+  {
+    "latin": "rugae vaginales",
+    "ru": "Влагалищные складки",
+    "providedMeanings": [
+      "Влагалищные складки"
+    ]
+  },
+  {
+    "latin": "columna rugarum anterior",
+    "ru": "Передний столб складок",
+    "providedMeanings": [
+      "Передний столб складок"
+    ]
+  },
+  {
+    "latin": "columna rugarum posterior",
+    "ru": "Задний столб складок",
+    "providedMeanings": [
+      "Задний столб складок"
+    ]
+  },
+  {
+    "latin": "hymen",
+    "ru": "Девственная плева",
+    "providedMeanings": [
+      "Девственная плева"
+    ]
+  },
+  {
+    "latin": "vestibulum vaginae",
+    "ru": "Преддверие влагалища",
+    "providedMeanings": [
+      "Преддверие влагалища"
+    ]
+  },
+  {
+    "latin": "labium majus pudendi",
+    "ru": "Большая половая губа",
+    "providedMeanings": [
+      "Большая половая губа"
+    ]
+  },
+  {
+    "latin": "labium minus pudendi",
+    "ru": "Малая половая губа",
+    "providedMeanings": [
+      "Малая половая губа"
+    ]
+  },
+  {
+    "latin": "commissura labiorum anterior",
+    "ru": "Передняя спайка половых губ",
+    "providedMeanings": [
+      "Передняя спайка половых губ"
+    ]
+  },
+  {
+    "latin": "commissura labiorum posterior",
+    "ru": "Задняя спайка половых губ",
+    "providedMeanings": [
+      "Задняя спайка половых губ"
+    ]
+  },
+  {
+    "latin": "clitoris",
+    "ru": "Клитор",
+    "providedMeanings": [
+      "Клитор"
+    ]
+  },
+  {
+    "latin": "corpus clitoridis",
+    "ru": "Тело клитора",
+    "providedMeanings": [
+      "Тело клитора"
+    ]
+  },
+  {
+    "latin": "glans clitoridis",
+    "ru": "Головка клитора",
+    "providedMeanings": [
+      "Головка клитора"
+    ]
+  },
+  {
+    "latin": "crus clitoridis",
+    "ru": "Ножка клитора",
+    "providedMeanings": [
+      "Ножка клитора"
+    ]
+  },
+  {
+    "latin": "bulbus vestibuli",
+    "ru": "Луковица преддверия",
+    "providedMeanings": [
+      "Луковица преддверия"
+    ]
+  },
+  {
+    "latin": "glandula vestibularis major",
+    "ru": "Большая железа преддверия",
+    "providedMeanings": [
+      "Большая железа преддверия"
+    ]
+  },
+  {
+    "latin": "ductus glandulae vestibularis majoris",
+    "ru": "Проток большой железы преддверия",
+    "providedMeanings": [
+      "Проток большой железы преддверия"
+    ]
+  },
+  {
+    "latin": "glandulae vestibulares minores",
+    "ru": "Малые железы преддверия",
+    "providedMeanings": [
+      "Малые железы преддверия"
+    ]
+  },
+  {
+    "latin": "fossa vestibuli vaginae",
+    "ru": "Ямка преддверия влагалища",
+    "providedMeanings": [
+      "Ямка преддверия влагалища"
+    ]
+  },
+  {
+    "latin": "mons pubis",
+    "ru": "Лобковое возвышение",
+    "providedMeanings": [
+      "Лобковое возвышение"
+    ]
+  },
+  {
+    "latin": "perineum",
+    "ru": "Промежность",
+    "providedMeanings": [
+      "Промежность"
+    ]
+  },
+  {
+    "latin": "diaphragma pelvis",
+    "ru": "Тазовая диафрагма",
+    "providedMeanings": [
+      "Тазовая диафрагма"
+    ]
+  },
+  {
+    "latin": "diaphragma urogenitale",
+    "ru": "Мочеполовая диафрагма",
+    "providedMeanings": [
+      "Мочеполовая диафрагма"
+    ]
+  },
+  {
+    "latin": "musculus levator ani",
+    "ru": "Мышца, поднимающая задний проход",
+    "providedMeanings": [
+      "Мышца, поднимающая задний проход"
+    ]
+  },
+  {
+    "latin": "musculus pubococcygeus",
+    "ru": "Лобково-копчиковая мышца",
+    "providedMeanings": [
+      "Лобково-копчиковая мышца"
+    ]
+  },
+  {
+    "latin": "musculus iliococcygeus",
+    "ru": "Подвздошно-копчиковая мышца",
+    "providedMeanings": [
+      "Подвздошно-копчиковая мышца"
+    ]
+  },
+  {
+    "latin": "musculus coccygeus",
+    "ru": "Копчиковая мышца",
+    "providedMeanings": [
+      "Копчиковая мышца"
+    ]
+  },
+  {
+    "latin": "corpus perineale",
+    "ru": "Сухожильный центр промежности",
+    "providedMeanings": [
+      "Сухожильный центр промежности"
+    ]
+  },
+  {
+    "latin": "glandula mammaria",
+    "ru": "Молочная железа",
+    "providedMeanings": [
+      "Молочная железа"
+    ]
+  },
+  {
+    "latin": "papilla mammaria",
+    "ru": "Сосок молочной железы",
+    "providedMeanings": [
+      "Сосок молочной железы"
+    ]
+  },
+  {
+    "latin": "bursa tendinis calcanei",
+    "ru": "Сумка пяточного сухожилия",
+    "providedMeanings": [
+      "Сумка пяточного сухожилия"
+    ]
+  },
+  {
+    "latin": "bursa retrocalcanea",
+    "ru": "Сумка пяточного сухожилия; ретрокальканеальная сумка",
+    "providedMeanings": [
+      "Сумка пяточного сухожилия; ретрокальканеальная сумка"
+    ]
+  }
+]

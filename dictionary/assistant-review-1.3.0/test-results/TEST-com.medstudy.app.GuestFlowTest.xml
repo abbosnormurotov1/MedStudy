@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.medstudy.app.GuestFlowTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-10-29T17:39:02" hostname="59f879db6c79" time="3.799">
+  <properties/>
+  <testcase name="guestCanReadSaveAndCompleteAResource" classname="com.medstudy.app.GuestFlowTest" time="1.039"/>
+  <testcase name="savedLessonsCanBeReopenedFromProfileAndRemovedFromTheCollection" classname="com.medstudy.app.GuestFlowTest" time="0.524"/>
+  <testcase name="spineSectionsFollowTheSelectedLanguageAndBackNavigation" classname="com.medstudy.app.GuestFlowTest" time="0.926"/>
+  <testcase name="bookLibraryContainsSubjectsAndNoLessonOrSampleCards" classname="com.medstudy.app.GuestFlowTest" time="0.435"/>
+  <testcase name="homeIsInitiallySelectedInCenterAndSettingsIsSeparateFromProfile" classname="com.medstudy.app.GuestFlowTest" time="0.446"/>
+  <testcase name="loginLanguageSwitchesBeforeAuthenticationAndPersistsIntoGuestSession" classname="com.medstudy.app.GuestFlowTest" time="0.175"/>
+  <testcase name="firstLaunchIntroducesThreePagesBeforeLoginAndRemembersLanguage" classname="com.medstudy.app.GuestFlowTest" time="0.254"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

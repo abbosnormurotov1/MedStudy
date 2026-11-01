@@ -1,0 +1,111 @@
+2201|ru|Brain gyrus mistaken for circle
+2205|ru|Orbicularis oculi target incomplete
+2207|uz|Untranslated knee
+2208|uz,ru|Patent anatomical lumen not translated
+2209|ru|Pelvic mistaken for vine
+2213|uz|Untranslated precommunicating
+2215|ru|Collateral ligament mistaken for concomitant bundle
+2216|ru|Masseter mistaken for master
+2218|ru|Urethral term corrupted
+2219|ru|Urethral term corrupted
+2224|ru|Sacral mistaken for sacred
+2226|uz,ru|Scapular spine mistaken for spinal column
+2227|ru|Sternal specificity lost
+2229|uz|Untranslated extended
+2235|ru|Cardiac ventricle mistaken for stomach
+2241|ru|Entire muscle name left in Latin
+2246|ru|Pectoral adjective mistaken for cavity
+2251|ru|Administration by mouth mistranslated
+2269|uz,ru|Goose foot anatomical term untranslated or corrupt
+2270|uz,ru|Hippocampal foot mistranslated
+2276|uz|Untranslated misspelled eyebrow
+2282|ru|Pituitrin drug name corrupted
+2283|ru|Tar mistaken for pan
+2284|ru|Liquid tar term corrupted
+2285|uz|Untranslated planes
+2286|uz|Untranslated planes
+2287|ru|Sole word corrupted
+2289|uz|Untranslated interspinous
+2294|uz|Untranslated plateau
+2301|uz|Untranslated plexuses
+2305|uz|Untranslated plexuses
+2310|uz|Untranslated plexuses
+2323|ru|Splenic adjective corrupted
+2326|ru|Testicular mistaken for egg
+2328|ru|Vaginal component omitted
+2338|uz,ru|Unpaired untranslated and Russian adjective malformed
+2341|ru|Axillary adjective corrupted
+2344|uz|Untranslated fimbriated
+2348|ru|Duodenum mistaken for twelfth spot
+2349|ru|Malleus noun corrupted
+2360|ru|Ciliary folds rendered as arrangements
+2364|uz,ru|Villous untranslated and mistaken for fractional
+2371|ru|Testis mistaken for ovary
+2374|ru|Ocular lens mistaken for camera lens
+2376|ru|Testis mistaken for ovary
+2381|uz|Untranslated knee
+2386|uz|Untranslated anatomical position
+2387|uz|Untranslated supine position
+2394|ru|Precipitated mistaken for insulted
+2408|ru|Anterior malleus process phrase mistranslated
+2411|ru|Axillary mistaken for support
+2416|uz|Entire phrase merely transliterated
+2420|ru|Temporal bone mistaken for time
+2424|ru|Maxillary mistaken for muscular
+2431|ru|Temporal bone mistaken for time
+2433|ru|Temporal mistaken for time
+2434|uz,ru|Uncinate mistaken for untreated
+2435|uz,ru|Uncinate mistaken for untreated
+2436|uz,ru|Uncinate mistaken for untreated
+2443|ru|Prominence mistaken for vision
+2448|ru|Pruritus mistranslated
+2455|uz|Untranslated crown
+2456|ru|Splenic pulp mistaken for mold cellulose
+2459|uz|Fixed point mistranslated
+2462|ru|Cerebellar vermis mistaken for worms
+2482|uz,ru|Dental accessory root mistranslated
+2494|ru|Sympathetic nerve mistaken for pleasant
+2495|ru|Sympathetic nerve mistaken for pleasant
+2504|ru|Neck mistaken for uterine cervix
+2507|ru|Neck mistaken for uterine cervix
+2508|ru|Neck mistaken for uterine cervix
+2515|ru|Digital mistaken for numerical
+2516|ru|Digital mistaken for numerical
+2517|ru|Digital mistaken for numerical
+2518|ru|Proper palmar digital branches mistranslated
+2519|ru|Proper palmar digital branches mistranslated
+2520|ru|Digital and medial mistranslated
+2521|ru|Digital mistaken for numerical
+2523|ru|Duodenal and parent artery names corrupted
+2524|ru|Testicular mistaken for ovarian
+2529|ru|Mental nerve mistaken for psychological
+2530|ru|Gingival mistaken for genial
+2531|ru|Gingival mistaken for genocidal
+2532|ru|Glandular mistaken for iron
+2533|ru|Glandular mistaken for iron
+2534|uz,ru|Helicine adjective corrupted
+2535|ru|Neck mistaken for uterine cervix
+2538|ru|Intercostal mistaken for interosseous
+2539|ru|Interganglionic adjective corrupted
+2542|ru|Intercostal mistaken for interosseous
+2544|ru|Medial mistaken for middle
+2545|ru|Medial mistaken for middle
+2549|ru|Mental anatomical term mistaken for psychological
+2558|uz,ru|Musculocutaneous nerve term malformed
+2564|ru|Ethmoidal adjective corrupted
+2566|ru|Medial mistaken for middle
+2568|ru|Maxillary mistaken for muscular
+2569|ru|Maxillary and medial mistranslated
+2570|ru|Auriculotemporal mistaken for auditory nerve
+2571|uz,ru|Faucial isthmus phrase corrupted
+2572|ru|Medial occipital artery name mistranslated
+2573|ru|Maxillary mistaken for muscular
+2575|ru|Pancreaticoduodenal artery name incomplete
+2576|ru|Splenic mistaken for mucosal
+2583|ru|Peridental adjective corrupted
+2590|ru|Vesical specificity lost
+2591|ru|Temporal mistaken for time
+2595|ru|Medial mistaken for middle
+2596|ru|Sacral mistaken for sacred
+2598|ru|Splenic adjective corrupted
+2600|ru|Axillary adjective corrupted

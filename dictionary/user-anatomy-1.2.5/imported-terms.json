@@ -1,0 +1,802 @@
+[
+  {
+    "latin": "arthrologia",
+    "uz": "Bo‘g‘imlar haqidagi fan",
+    "previousUz": "Bo‘g‘imlar haqidagi fan",
+    "action": "unchanged",
+    "suppliedLatin": "Arthrologia",
+    "number": 2361
+  },
+  {
+    "latin": "articulatio fibrosa",
+    "uz": "Fibroz birikma",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Articulatio fibrosa",
+    "number": 2362
+  },
+  {
+    "latin": "articulatio cartilaginea",
+    "uz": "Tog‘ayli birikma",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Articulatio cartilaginea",
+    "number": 2363
+  },
+  {
+    "latin": "articulatio synovialis",
+    "uz": "Sinovial bo‘g‘im",
+    "previousUz": "Sinovial bo‘g‘im",
+    "action": "unchanged",
+    "suppliedLatin": "Articulatio synovialis",
+    "number": 2364
+  },
+  {
+    "latin": "synarthrosis",
+    "uz": "Harakatsiz birikma",
+    "previousUz": "Harakatsiz birikma",
+    "action": "unchanged",
+    "suppliedLatin": "Synarthrosis",
+    "number": 2365
+  },
+  {
+    "latin": "amphiarthrosis",
+    "uz": "Kam harakatlanuvchi birikma",
+    "previousUz": "Kam harakatli birikma",
+    "action": "updated",
+    "suppliedLatin": "Amphiarthrosis",
+    "number": 2366
+  },
+  {
+    "latin": "diarthrosis",
+    "uz": "Erkin harakatlanuvchi bo‘g‘im",
+    "previousUz": "Erkin harakatlanuvchi bo‘g‘im",
+    "action": "unchanged",
+    "suppliedLatin": "Diarthrosis",
+    "number": 2367
+  },
+  {
+    "latin": "sutura",
+    "uz": "Chokli birikma",
+    "previousUz": "chok",
+    "action": "updated",
+    "suppliedLatin": "Sutura",
+    "number": 2368
+  },
+  {
+    "latin": "syndesmosis",
+    "uz": "Fibroz boylam orqali birikish",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Syndesmosis",
+    "number": 2369
+  },
+  {
+    "latin": "synchondrosis",
+    "uz": "Tog‘ay orqali birikish",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Synchondrosis",
+    "number": 2370
+  },
+  {
+    "latin": "symphysis",
+    "uz": "Tolali tog‘ay orqali birikish",
+    "previousUz": "qo‘shilish",
+    "action": "updated",
+    "suppliedLatin": "Symphysis",
+    "number": 2371
+  },
+  {
+    "latin": "synostosis",
+    "uz": "Suyaklanib birikish",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Synostosis",
+    "number": 2372
+  },
+  {
+    "latin": "articulatio simplex",
+    "uz": "Oddiy bo‘g‘im",
+    "previousUz": "Oddiy bo‘g‘im",
+    "action": "unchanged",
+    "suppliedLatin": "Articulatio simplex",
+    "number": 2373
+  },
+  {
+    "latin": "articulatio composita",
+    "uz": "Murakkab bo‘g‘im",
+    "previousUz": "Murakkab bo‘g‘im",
+    "action": "unchanged",
+    "suppliedLatin": "Articulatio composita",
+    "number": 2374
+  },
+  {
+    "latin": "articulatio complexa",
+    "uz": "Bo‘shlig‘ida disk yoki menisk bo‘lgan bo‘g‘im",
+    "previousUz": "Kompleks bo‘g‘im",
+    "action": "updated",
+    "suppliedLatin": "Articulatio complexa",
+    "number": 2375
+  },
+  {
+    "latin": "facies articularis",
+    "uz": "Bo‘g‘im yuzasi",
+    "previousUz": "bo‘g‘imga oid yuza",
+    "action": "updated",
+    "suppliedLatin": "Facies articularis",
+    "number": 2376
+  },
+  {
+    "latin": "cartilago articularis",
+    "uz": "Bo‘g‘im tog‘ayi",
+    "previousUz": "Bo‘g‘im tog‘ayi",
+    "action": "unchanged",
+    "suppliedLatin": "Cartilago articularis",
+    "number": 2377
+  },
+  {
+    "latin": "capsula articularis",
+    "uz": "Bo‘g‘im kapsulasi",
+    "previousUz": "Bo‘g‘im kapsulasi",
+    "action": "unchanged",
+    "suppliedLatin": "Capsula articularis",
+    "number": 2378
+  },
+  {
+    "latin": "membrana fibrosa",
+    "uz": "Kapsulaning fibroz qavati",
+    "previousUz": "Fibroz parda",
+    "action": "updated",
+    "suppliedLatin": "Membrana fibrosa",
+    "number": 2379
+  },
+  {
+    "latin": "membrana synovialis",
+    "uz": "Sinovial qavat",
+    "previousUz": "Sinovial parda",
+    "action": "updated",
+    "suppliedLatin": "Membrana synovialis",
+    "number": 2380
+  },
+  {
+    "latin": "cavitas articularis",
+    "uz": "Bo‘g‘im bo‘shlig‘i",
+    "previousUz": "Bo‘g‘im bo‘shlig‘i",
+    "action": "unchanged",
+    "suppliedLatin": "Cavitas articularis",
+    "number": 2381
+  },
+  {
+    "latin": "synovia",
+    "uz": "Sinovial suyuqlik",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Synovia",
+    "number": 2382
+  },
+  {
+    "latin": "ligamentum articulare",
+    "uz": "Bo‘g‘im boylami",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Ligamentum articulare",
+    "number": 2383
+  },
+  {
+    "latin": "discus articularis",
+    "uz": "Bo‘g‘im diski",
+    "previousUz": "Bo‘g‘im diski",
+    "action": "unchanged",
+    "suppliedLatin": "Discus articularis",
+    "number": 2384
+  },
+  {
+    "latin": "meniscus articularis",
+    "uz": "Bo‘g‘im meniski",
+    "previousUz": "Bo‘g‘im meniski",
+    "action": "unchanged",
+    "suppliedLatin": "Meniscus articularis",
+    "number": 2385
+  },
+  {
+    "latin": "labrum articulare",
+    "uz": "Bo‘g‘im labi",
+    "previousUz": "Bo‘g‘im labi",
+    "action": "unchanged",
+    "suppliedLatin": "Labrum articulare",
+    "number": 2386
+  },
+  {
+    "latin": "bursa synovialis",
+    "uz": "Sinovial xaltacha",
+    "previousUz": "Sinovial xalta",
+    "action": "updated",
+    "suppliedLatin": "Bursa synovialis",
+    "number": 2387
+  },
+  {
+    "latin": "vagina synovialis tendinis",
+    "uz": "Payning sinovial qini",
+    "previousUz": "Payning sinovial qini",
+    "action": "unchanged",
+    "suppliedLatin": "Vagina synovialis tendinis",
+    "number": 2388
+  },
+  {
+    "latin": "plica synovialis",
+    "uz": "Sinovial parda burmasi",
+    "previousUz": "Sinovial burma",
+    "action": "updated",
+    "suppliedLatin": "Plica synovialis",
+    "number": 2389
+  },
+  {
+    "latin": "corpus adiposum intraarticulare",
+    "uz": "Bo‘g‘im ichidagi yog‘ tanachasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Corpus adiposum intraarticulare",
+    "number": 2390
+  },
+  {
+    "latin": "articulatio plana",
+    "uz": "Yassi bo‘g‘im",
+    "previousUz": "Yassi bo‘g‘im",
+    "action": "unchanged",
+    "suppliedLatin": "Articulatio plana",
+    "number": 2391
+  },
+  {
+    "latin": "articulatio spheroidea",
+    "uz": "Sharsimon bo‘g‘im",
+    "previousUz": "Sharsimon bo‘g‘im",
+    "action": "unchanged",
+    "suppliedLatin": "Articulatio spheroidea",
+    "number": 2392
+  },
+  {
+    "latin": "articulatio cotylica",
+    "uz": "Kosachasimon bo‘g‘im",
+    "previousUz": "Kosasimon bo‘g‘im",
+    "action": "updated",
+    "suppliedLatin": "Articulatio cotylica",
+    "number": 2393
+  },
+  {
+    "latin": "articulatio ellipsoidea",
+    "uz": "Ellipssimon bo‘g‘im",
+    "previousUz": "Ellipssimon bo‘g‘im",
+    "action": "unchanged",
+    "suppliedLatin": "Articulatio ellipsoidea",
+    "number": 2394
+  },
+  {
+    "latin": "articulatio condylaris",
+    "uz": "Do‘ngliksimon bo‘g‘im",
+    "previousUz": "Do‘mboqli bo‘g‘im",
+    "action": "updated",
+    "suppliedLatin": "Articulatio condylaris",
+    "number": 2395
+  },
+  {
+    "latin": "articulatio sellaris",
+    "uz": "Egarsimon bo‘g‘im",
+    "previousUz": "Egarsimon bo‘g‘im",
+    "action": "unchanged",
+    "suppliedLatin": "Articulatio sellaris",
+    "number": 2396
+  },
+  {
+    "latin": "ginglymus",
+    "uz": "Bloksimon bo‘g‘im",
+    "previousUz": "hinge bo‘g‘im",
+    "action": "updated",
+    "suppliedLatin": "Ginglymus",
+    "number": 2397
+  },
+  {
+    "latin": "articulatio trochoidea",
+    "uz": "Aylanuvchi, silindrsimon bo‘g‘im",
+    "previousUz": "Aylanuvchi bo‘g‘im",
+    "action": "updated",
+    "suppliedLatin": "Articulatio trochoidea",
+    "number": 2398
+  },
+  {
+    "latin": "articulatio bicondylaris",
+    "uz": "Ikki do‘nglikli bo‘g‘im",
+    "previousUz": "Ikki do‘mboqli bo‘g‘im",
+    "action": "updated",
+    "suppliedLatin": "Articulatio bicondylaris",
+    "number": 2399
+  },
+  {
+    "latin": "articulatio uniaxialis",
+    "uz": "Bir o‘qli bo‘g‘im",
+    "previousUz": "Bir o‘qli bo‘g‘im",
+    "action": "unchanged",
+    "suppliedLatin": "Articulatio uniaxialis",
+    "number": 2400
+  },
+  {
+    "latin": "articulatio biaxialis",
+    "uz": "Ikki o‘qli bo‘g‘im",
+    "previousUz": "Ikki o‘qli bo‘g‘im",
+    "action": "unchanged",
+    "suppliedLatin": "Articulatio biaxialis",
+    "number": 2401
+  },
+  {
+    "latin": "articulatio multiaxialis",
+    "uz": "Ko‘p o‘qli bo‘g‘im",
+    "previousUz": "Ko‘p o‘qli bo‘g‘im",
+    "action": "unchanged",
+    "suppliedLatin": "Articulatio multiaxialis",
+    "number": 2402
+  },
+  {
+    "latin": "articulatio ellipsoidea radiocarpalis",
+    "uz": "Bilakuzukning ellipssimon bo‘g‘imi",
+    "previousUz": "Ellipssimon bilak-kaft bo‘g‘imi",
+    "action": "updated",
+    "suppliedLatin": "Articulatio ellipsoidea radiocarpalis",
+    "number": 2403
+  },
+  {
+    "latin": "articulatio humeri",
+    "uz": "Yelka bo‘g‘imi",
+    "previousUz": "Yelka bo‘g‘imi",
+    "action": "unchanged",
+    "suppliedLatin": "Articulatio humeri",
+    "number": 2404
+  },
+  {
+    "latin": "articulatio coxae",
+    "uz": "Chanoq-son bo‘g‘imi",
+    "previousUz": "Chanoq-son bo‘g‘imi",
+    "action": "unchanged",
+    "suppliedLatin": "Articulatio coxae",
+    "number": 2405
+  },
+  {
+    "latin": "articulatio atlantooccipitalis",
+    "uz": "Atlas va ensa suyagi orasidagi bo‘g‘im",
+    "previousUz": "Atlant-ensa bo‘g‘imi",
+    "action": "updated",
+    "suppliedLatin": "Articulatio atlantooccipitalis",
+    "number": 2406
+  },
+  {
+    "latin": "articulatio atlantoaxialis",
+    "uz": "Atlas va o‘q umurtqasi orasidagi bo‘g‘im",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Articulatio atlantoaxialis",
+    "number": 2407
+  },
+  {
+    "latin": "articulatio zygapophysialis",
+    "uz": "Umurtqalarning bo‘g‘im o‘simtalari orasidagi bo‘g‘im",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Articulatio zygapophysialis",
+    "number": 2408
+  },
+  {
+    "latin": "articulatio uncovertebralis",
+    "uz": "Unkovertebral bo‘g‘im",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Articulatio uncovertebralis",
+    "number": 2409
+  },
+  {
+    "latin": "symphysis intervertebralis",
+    "uz": "Umurtqalararo tog‘ayli birikma",
+    "previousUz": "Umurtqalararo simfiz",
+    "action": "updated",
+    "suppliedLatin": "Symphysis intervertebralis",
+    "number": 2410
+  },
+  {
+    "latin": "articulatio costovertebralis",
+    "uz": "Qovurg‘a va umurtqa orasidagi bo‘g‘im",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Articulatio costovertebralis",
+    "number": 2411
+  },
+  {
+    "latin": "articulatio costotransversaria",
+    "uz": "Qovurg‘a-ko‘ndalang o‘simta bo‘g‘imi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Articulatio costotransversaria",
+    "number": 2412
+  },
+  {
+    "latin": "articulatio sternocostalis",
+    "uz": "To‘sh-qovurg‘a bo‘g‘imi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Articulatio sternocostalis",
+    "number": 2413
+  },
+  {
+    "latin": "articulatio costochondralis",
+    "uz": "Qovurg‘a-tog‘ay birikmasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Articulatio costochondralis",
+    "number": 2414
+  },
+  {
+    "latin": "articulatio manubriosternalis",
+    "uz": "To‘sh dastasi va tanasi orasidagi birikma",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Articulatio manubriosternalis",
+    "number": 2415
+  },
+  {
+    "latin": "articulatio xiphisternalis",
+    "uz": "To‘sh tanasi va xanjarsimon o‘simta birikmasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Articulatio xiphisternalis",
+    "number": 2416
+  },
+  {
+    "latin": "ligamentum longitudinale anterius",
+    "uz": "Oldingi uzunasiga boylam",
+    "previousUz": "Oldingi bo‘ylama boylam",
+    "action": "updated",
+    "suppliedLatin": "Ligamentum longitudinale anterius",
+    "number": 2417
+  },
+  {
+    "latin": "ligamentum longitudinale posterius",
+    "uz": "Orqa uzunasiga boylam",
+    "previousUz": "Orqa bo‘ylama boylam",
+    "action": "updated",
+    "suppliedLatin": "Ligamentum longitudinale posterius",
+    "number": 2418
+  },
+  {
+    "latin": "ligamenta flava",
+    "uz": "Sariq boylamlar",
+    "previousUz": "Sariq boylamlar",
+    "action": "unchanged",
+    "suppliedLatin": "Ligamenta flava",
+    "number": 2419
+  },
+  {
+    "latin": "ligamentum supraspinale",
+    "uz": "Tikanli o‘simtalar usti boylami",
+    "previousUz": "O‘tkir o‘simtalar usti boylami",
+    "action": "updated",
+    "suppliedLatin": "Ligamentum supraspinale",
+    "number": 2420
+  },
+  {
+    "latin": "articulatio acromioclavicularis",
+    "uz": "Akromion-o‘mrov bo‘g‘imi",
+    "previousUz": "Akromion-o‘mrov bo‘g‘imi",
+    "action": "unchanged",
+    "suppliedLatin": "Articulatio acromioclavicularis",
+    "number": 2421
+  },
+  {
+    "latin": "articulatio sternoclavicularis",
+    "uz": "To‘sh-o‘mrov bo‘g‘imi",
+    "previousUz": "To‘sh-o‘mrov bo‘g‘imi",
+    "action": "unchanged",
+    "suppliedLatin": "Articulatio sternoclavicularis",
+    "number": 2422
+  },
+  {
+    "latin": "articulatio cubiti",
+    "uz": "Tirsak bo‘g‘imi",
+    "previousUz": "Tirsak bo‘g‘imi",
+    "action": "unchanged",
+    "suppliedLatin": "Articulatio cubiti",
+    "number": 2423
+  },
+  {
+    "latin": "articulatio radioulnaris proximalis",
+    "uz": "Proksimal bilak-tirsak bo‘g‘imi",
+    "previousUz": "Proksimal bilak-suyaklararo bo‘g‘im",
+    "action": "updated",
+    "suppliedLatin": "Articulatio radioulnaris proximalis",
+    "number": 2424
+  },
+  {
+    "latin": "articulatio radioulnaris distalis",
+    "uz": "Distal bilak-tirsak bo‘g‘imi",
+    "previousUz": "Distal bilak-suyaklararo bo‘g‘im",
+    "action": "updated",
+    "suppliedLatin": "Articulatio radioulnaris distalis",
+    "number": 2425
+  },
+  {
+    "latin": "articulatio radiocarpalis",
+    "uz": "Bilakuzuk bo‘g‘imi",
+    "previousUz": "Bilak-kaft bo‘g‘imi",
+    "action": "updated",
+    "suppliedLatin": "Articulatio radiocarpalis",
+    "number": 2426
+  },
+  {
+    "latin": "articulationes intercarpales",
+    "uz": "Bilakuzuk suyaklariaro bo‘g‘imlar",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Articulationes intercarpales",
+    "number": 2427
+  },
+  {
+    "latin": "articulationes carpometacarpales",
+    "uz": "Bilakuzuk-kaft bo‘g‘imlari",
+    "previousUz": "Bilakuzuk-kaft bo‘g‘imlari",
+    "action": "unchanged",
+    "suppliedLatin": "Articulationes carpometacarpales",
+    "number": 2428
+  },
+  {
+    "latin": "articulationes metacarpophalangeae",
+    "uz": "Kaft-barmoq bo‘g‘imlari",
+    "previousUz": "Kaft-barmoq bo‘g‘imlari",
+    "action": "unchanged",
+    "suppliedLatin": "Articulationes metacarpophalangeae",
+    "number": 2429
+  },
+  {
+    "latin": "articulationes interphalangeae manus",
+    "uz": "Qo‘l barmoqlari falangalararo bo‘g‘imlari",
+    "previousUz": "Qo‘l barmoqlari falangalararo bo‘g‘imlari",
+    "action": "unchanged",
+    "suppliedLatin": "Articulationes interphalangeae manus",
+    "number": 2430
+  },
+  {
+    "latin": "articulatio genus",
+    "uz": "Tizza bo‘g‘imi",
+    "previousUz": "Tizza bo‘g‘imi",
+    "action": "unchanged",
+    "suppliedLatin": "Articulatio genus",
+    "number": 2431
+  },
+  {
+    "latin": "articulatio tibiofibularis proximalis",
+    "uz": "Proksimal katta-kichik boldir bo‘g‘imi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Articulatio tibiofibularis proximalis",
+    "number": 2432
+  },
+  {
+    "latin": "syndesmosis tibiofibularis",
+    "uz": "Distal katta-kichik boldir fibroz birikmasi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Syndesmosis tibiofibularis",
+    "number": 2433
+  },
+  {
+    "latin": "articulatio talocruralis",
+    "uz": "Boldir-oshik bo‘g‘imi",
+    "previousUz": "Oshiq-boldir bo‘g‘imi",
+    "action": "updated",
+    "suppliedLatin": "Articulatio talocruralis",
+    "number": 2434
+  },
+  {
+    "latin": "articulatio subtalaris",
+    "uz": "Oshiq-tovon bo‘g‘imi",
+    "previousUz": "subtalar bo‘g‘im",
+    "action": "updated",
+    "suppliedLatin": "Articulatio subtalaris",
+    "number": 2435
+  },
+  {
+    "latin": "articulatio talocalcaneonavicularis",
+    "uz": "Oshiq-tovon-qayiqsimon bo‘g‘im",
+    "previousUz": "talokalkaneonavikular bo‘g‘im",
+    "action": "updated",
+    "suppliedLatin": "Articulatio talocalcaneonavicularis",
+    "number": 2436
+  },
+  {
+    "latin": "articulatio calcaneocuboidea",
+    "uz": "Tovon-kubsimon bo‘g‘im",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Articulatio calcaneocuboidea",
+    "number": 2437
+  },
+  {
+    "latin": "articulationes tarsometatarsales",
+    "uz": "Tarsal-kaft bo‘g‘imlari",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Articulationes tarsometatarsales",
+    "number": 2438
+  },
+  {
+    "latin": "articulationes metatarsophalangeae",
+    "uz": "Oyoq kafti-barmoq bo‘g‘imlari",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Articulationes metatarsophalangeae",
+    "number": 2439
+  },
+  {
+    "latin": "articulationes interphalangeae pedis",
+    "uz": "Oyoq barmoqlari falangalararo bo‘g‘imlari",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Articulationes interphalangeae pedis",
+    "number": 2440
+  },
+  {
+    "latin": "ligamentum collaterale tibiale",
+    "uz": "Tizzaning ichki yon boylami",
+    "previousUz": "katta boldir yonlama boylami",
+    "action": "updated",
+    "suppliedLatin": "Ligamentum collaterale tibiale",
+    "number": 2441
+  },
+  {
+    "latin": "ligamentum collaterale fibulare",
+    "uz": "Tizzaning tashqi yon boylami",
+    "previousUz": "kichik boldir yonlama boylami",
+    "action": "updated",
+    "suppliedLatin": "Ligamentum collaterale fibulare",
+    "number": 2442
+  },
+  {
+    "latin": "ligamentum cruciatum anterius",
+    "uz": "Oldingi xochsimon boylam",
+    "previousUz": "oldingi xochsimon boylam",
+    "action": "updated",
+    "suppliedLatin": "Ligamentum cruciatum anterius",
+    "number": 2443
+  },
+  {
+    "latin": "ligamentum cruciatum posterius",
+    "uz": "Orqa xochsimon boylam",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Ligamentum cruciatum posterius",
+    "number": 2444
+  },
+  {
+    "latin": "ligamentum patellae",
+    "uz": "Tizza qopqog‘i boylami",
+    "previousUz": "tizza qopqog‘i boylam",
+    "action": "updated",
+    "suppliedLatin": "Ligamentum patellae",
+    "number": 2445
+  },
+  {
+    "latin": "ligamentum deltoideum",
+    "uz": "To‘piqning deltasimon boylami",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Ligamentum deltoideum",
+    "number": 2446
+  },
+  {
+    "latin": "ligamentum talofibulare anterius",
+    "uz": "Oldingi oshiq-kichik boldir boylami",
+    "previousUz": "oldingi talofibular boylam",
+    "action": "updated",
+    "suppliedLatin": "Ligamentum talofibulare anterius",
+    "number": 2447
+  },
+  {
+    "latin": "ligamentum calcaneofibulare",
+    "uz": "Tovon-kichik boldir boylami",
+    "previousUz": "tovon-kichik boldir boylami",
+    "action": "updated",
+    "suppliedLatin": "Ligamentum calcaneofibulare",
+    "number": 2448
+  },
+  {
+    "latin": "ligamentum talofibulare posterius",
+    "uz": "Orqa oshiq-kichik boldir boylami",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Ligamentum talofibulare posterius",
+    "number": 2449
+  },
+  {
+    "latin": "ligamentum inguinale",
+    "uz": "Chov boylami",
+    "previousUz": "chov boylami",
+    "action": "updated",
+    "suppliedLatin": "Ligamentum inguinale",
+    "number": 2450
+  },
+  {
+    "latin": "ligamentum sacrospinale",
+    "uz": "Dumg‘aza-o‘tirg‘ich o‘simtasi boylami",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Ligamentum sacrospinale",
+    "number": 2451
+  },
+  {
+    "latin": "ligamentum sacrotuberale",
+    "uz": "Dumg‘aza-o‘tirg‘ich do‘mbog‘i boylami",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Ligamentum sacrotuberale",
+    "number": 2452
+  },
+  {
+    "latin": "ligamentum coracoclaviculare",
+    "uz": "Tumshuqsimon-o‘mrov boylami",
+    "previousUz": "Tumshuqsimon-o‘mrov boylami",
+    "action": "unchanged",
+    "suppliedLatin": "Ligamentum coracoclaviculare",
+    "number": 2453
+  },
+  {
+    "latin": "ligamentum coracoacromiale",
+    "uz": "Tumshuqsimon-akromial boylam",
+    "previousUz": "Tumshuqsimon-akromial boylam",
+    "action": "unchanged",
+    "suppliedLatin": "Ligamentum coracoacromiale",
+    "number": 2454
+  },
+  {
+    "latin": "ligamentum transversum humeri",
+    "uz": "Yelkaning ko‘ndalang boylami",
+    "previousUz": "Yelkaning ko‘ndalang boylami",
+    "action": "unchanged",
+    "suppliedLatin": "Ligamentum transversum humeri",
+    "number": 2455
+  },
+  {
+    "latin": "stabilitas articularis",
+    "uz": "Bo‘g‘im barqarorligi",
+    "previousUz": "Bo‘g‘im barqarorligi",
+    "action": "unchanged",
+    "suppliedLatin": "Stabilitas articularis",
+    "number": 2456
+  },
+  {
+    "latin": "laxitas articularis",
+    "uz": "Bo‘g‘im bo‘shashganligi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Laxitas articularis",
+    "number": 2457
+  },
+  {
+    "latin": "luxatio",
+    "uz": "Chiqish",
+    "previousUz": "chiqish",
+    "action": "updated",
+    "suppliedLatin": "Luxatio",
+    "number": 2458
+  },
+  {
+    "latin": "subluxatio",
+    "uz": "Qisman chiqish",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Subluxatio",
+    "number": 2459
+  },
+  {
+    "latin": "distorsio",
+    "uz": "Bo‘g‘im boylamlarining cho‘zilishi yoki shikastlanishi",
+    "previousUz": "",
+    "action": "added",
+    "suppliedLatin": "Distorsio",
+    "number": 2460
+  }
+]

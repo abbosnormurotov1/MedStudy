@@ -1,0 +1,13 @@
+# MedStudy 1.3.0
+
+Lug‘at: 8 318 faol atama, 8 318 UZ, 8 074 RU va 6 659 EN tarjima. Interfeysda uch tilda “7000+” ko‘rsatiladi.
+
+Ruscha izohi bor, o‘zbekchasi yetishmagan 1 554 atama tibbiy ma’noda o‘zbekchaga tarjima qilindi. Foydalanuvchi bergan 3 512 UZ va 4 115 RU tarjima o‘z holicha saqlandi. Avtomatik, hali tasdiqlanmagan tarjimalar atamama-atama ko‘rib chiqildi: 6 991 yozuvdagi 11 323 til katagi; shundan 3 909 tasi EN solishtirish izohi. 1 150 xato yoki ishonchsiz qo‘shimcha bosh so‘z chiqarildi. Saqlangan foydalanuvchi/kitob atamalaridagi 244 noto‘g‘ri RU va 5 noto‘g‘ri EN izoh olib tashlandi; 29 UZ izoh tuzatildi. Inglizcha mavjud to‘g‘ri ma’nolar solishtirish uchun qoladi.
+
+Bu yordamchining tibbiy-semantik tekshiruvi, mustaqil ekspert sertifikatsiyasi emas. To‘liq qarorlar, chiqarilgan yozuvlar nusxasi va qayta tiklash uchun boshlang‘ich katalog: dictionary/assistant-review-1.3.0. Hisobot: DICTIONARY_1_3_0.md.
+
+Faol katalog: app/src/main/assets/dictionary/catalog-v4.json (lug‘at sxemasi4). Bor tillar aniq ko‘rsatiladi; bo‘sh tarjima qidiruvda qatnashmaydi. Uch tildagi ikki yo‘nalishli qidiruv va EN solishtirish saqlangan. PDF/video, yuklamalar, profil, kutubxona, navigatsiya va sozlamalar o‘zgarmagan.
+
+Build: JDK17, SDK35, Gradle8.9; ./gradlew :app:assembleDebug :app:testDebugUnitTest :app:lintDebug. Paket com.medstudy.app, versionName1.3.0, versionCode29; DBschema3 va avvalgi signer saqlanadi.
+
+Source ZIP foydalanuvchi bergan kitob va ilovani yangilash uchun signing kalitini saqlaydi; shaxsiy foydalanish uchun. Versiya ruxsati: docs/VERSION_POLICY.md.

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.medstudy.app.DictionaryQualityTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-10-29T17:38:06" hostname="59f879db6c79" time="32.906">
+  <properties/>
+  <testcase name="everyCorrectionIsPresentAndSearchableInBothDirections" classname="com.medstudy.app.DictionaryQualityTest" time="14.719"/>
+  <testcase name="reviewMetadataRejectsTamperingMissingEvidenceAndUnknownScopes" classname="com.medstudy.app.DictionaryQualityTest" time="0.958"/>
+  <testcase name="anatomicalMachineTranslationRegressionsStayFixed" classname="com.medstudy.app.DictionaryQualityTest" time="0.506"/>
+  <testcase name="sourcedUzbekCanExistWithoutInventedEnglishAndRetainsAuthorRussian" classname="com.medstudy.app.DictionaryQualityTest" time="16.723"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,171 @@
+604|ru|Filtering verb rendered as load
+608|uz|English columns retained
+614|ru|Commissure rendered as political commissar
+619|ru|Commissure rendered as strip
+620|uz,ru|Valve commissure phrase malformed
+621|uz,ru|Valve leaflets rendered as pamphlets
+622|ru|Communicating adjective rendered as communication
+628|uz|Olivary compound equivalence insufficient
+630|ru|Nasal concha rendered as membrane
+631|ru|Concha rendered as death
+632|ru|Concha rendered as death
+633|ru|Nasal concha rendered as membrane
+638|ru|Medial rendered as middle
+644|uz,ru|Obstetric conjugate rendered as generic joint or conjugation
+645|uz,ru|Obstetric conjugate mistranslated
+646|uz,ru|Obstetric conjugate mistranslated
+649|ru|Consistency rendered as sequence
+650|uz|English constriction retained
+655|ru|Ground rendered as twisted
+656|ru|Crushing verb mistranslated
+658|ru|Botanical name not correctly translated
+660|ru|Thyroid cartilage confused with thyroid gland
+661|ru|Falciform rendered as falsified
+663|ru|Occipital rendered as eastern
+664|uz|Latin phrase repeated without Uzbek equivalent
+666|uz|English fat pad retained
+667|uz|English fat pad retained
+668|uz|English fat retained
+669|uz|English fat retained
+672|uz|Cavernosal body phrase not adequately translated
+674|uz,ru|Juxtarestiform term uncertain
+675|uz|English breast retained
+677|ru|Iliac bone phrase malformed
+681|ru|Phalanx word corrupted
+682|uz|Latin red qualifier retained
+684|ru|Corrugator muscle function mistranslated
+685|ru|Renal lobe noun malformed
+690|ru|Costal rendered as coastline
+691|ru|Hip equivalent insufficiently precise
+695|uz,ru|Intergluteal cleft phrase corrupted
+697|uz,ru|Latin crest phrase repeated
+700|ru|Ampullary crest rendered as mountain ridge
+702|uz|English vomerine retained
+703|ru|Ethmoidal adjective corrupted
+704|uz,ru|English window retained; crest mistranslated
+707|ru|Interosseous rendered as intervascular
+710|ru|Crest rendered as bone
+711|ru|Obturator crest rendered as surrounding crown
+713|uz|English ridge retained
+714|uz,ru|English ridge retained; medial rendered as middle
+717|uz|English ridge retained
+720|ru|Urethral crest rendered as urinary herb
+723|uz|English limbs retained
+724|uz|English limbs retained
+726|uz,ru|Anatomical crus rendered as whole extremity
+727|ru|Crus rendered as corpus
+728|ru|Crus rendered as cow
+729|ru|English inguinal retained and medial lost
+730|uz|Anatomical crus rendered as whole extremity
+731|uz|Anatomical crus rendered as whole extremity
+732|uz,ru|Parietal crus phrase corrupted
+733|uz,ru|Stapes rendered as barbell and crus as extremity
+734|uz|English crypts retained
+735|uz,ru|Palatine rendered as housemaid
+736|uz|English crypts retained
+737|uz|English crypts retained
+739|uz,ru|Extensor hood mistranslated
+747|uz|English primary curvatures retained
+748|uz|English secondary curvatures retained
+749|ru|Valve leaflets rendered as pamphlets
+753|ru|Cutaneous adjective malformed
+756|uz,ru|Cymba conchae equivalent uncertain
+759|ru|Cerebellar declive rendered as downfall
+760|uz,ru|Decussation untranslated and medial lost
+761|uz|English decussation retained
+762|uz|English decussation retained
+763|uz|English decussation retained
+765|ru|Wisdom tooth rendered as intelligent tooth
+768|ru|Muscle name not adequately translated
+770|uz|English diameter retained
+771|uz|English diameters retained
+772|ru|Finger rendered partly as number
+782|ru|Temporal rendered as time related
+783|uz|English distance retained
+787|ru|Diverticulum noun malformed
+792|ru|Iliac adjective malformed
+793|ru|Mandibular nerve rendered as muscular nerve
+798|uz|English divisions and Latin rami retained
+799|uz|English divisions and Latin rami retained
+800|uz,ru|English divisions retained; sacral rendered as sacred
+804|ru|Learned adjective rendered as past verb
+805|ru|Domestic rendered as internal
+809|ru|Leading verb equivalent uncertain
+810|ru|Lacrimal rendered as tear-shaped
+811|uz,ru|Ductules phrase corrupted
+812|uz|English ductule retained
+813|uz|English ductule retained
+814|ru|Caudate lobe noun malformed
+815|uz|Excretory duct phrase insufficient
+816|ru|Frontonasal adjective malformed
+817|uz|English incisive retained
+818|uz|English lactiferous retained
+819|ru|Perilymphatic rendered as dangerous lymphatic
+829|ru|Hard rendered as heavy
+832|ru|Excision rendered partly as secretion
+836|ru|Anatomical eminence equivalent uncertain
+837|ru|Articular rendered as vascular
+838|uz|Latin phrase repeated
+840|uz|Latin phrase repeated
+841|ru|Anatomical eminence rendered as height
+845|ru|Emissary rendered as emission
+846|ru|Medicinal plaster rendered as gypsum
+849|ru|Medial rendered as middle and femoral noun corrupted
+852|ru|Axis vertebra rendered as wasp and uterine neck
+853|ru|Drug name misspelled
+855|ru|Ethmoidal adjective malformed
+858|ru|Exactly rendered as cautiously
+873|uz|Radial qualifier of wrist extensor omitted
+874|ru|Extensor rendered as expander
+877|uz,ru|Anterior end rendered as generic side
+881|ru|Adrenal gland term malformed
+884|ru|Eye lens rendered as camera lens
+888|ru|Superior qualifier omitted
+889|uz|English surfaces retained
+891|ru|Articular surface rendered as joint
+893|ru|Malleus noun corrupted
+894|ru|Stapes rendered as barbell
+898|ru|Articular surface rendered as joints
+900|ru|Mixed-language corrupt anatomical phrase
+901|ru|Malleus noun corrupted
+902|ru|Medial rendered as middle and malleolus corrupted
+903|uz,ru|Axis tooth anatomy corrupted
+904|ru|Stapes rendered as braces
+907|ru|Thyroid cartilage confused with thyroid gland
+909|ru|Buccal surface rendered as oral cavity
+910|ru|Cerebral surface relation reversed
+913|uz,ru|English surfaces retained and dorsal distinction lost
+914|uz,ru|English surfaces retained and toes omitted
+915|ru|Frontal squama phrase unreliable
+921|ru|Interlobar rendered as interfrontal
+923|ru|Parietal bone noun corrupted
+928|ru|Radius bone equivalent uncertain
+929|ru|Lingual surface adjective unreliable
+930|uz,ru|Lunate shape rendered as moon surface
+931|ru|Medial rendered as middle
+932|ru|Medial rendered as middle
+933|ru|Medial rendered as middle
+934|ru|Medial rendered as middle
+945|ru|Patellar surface rendered as thigh surface
+946|ru|Femoral bone noun corrupted
+950|ru|Adrenal gland term malformed
+952|ru|Crystalline lens not adequately distinguished
+954|ru|Radius bone equivalent uncertain
+956|ru|Posteromedial adjective corrupted
+959|ru|Superior component rendered as beyond
+960|ru|Temporal rendered as time related
+961|ru|Temporal rendered as time related
+962|ru|Temporal rendered as time related
+963|uz,ru|Urethral surface of penis mistranslated
+965|ru|Spleen noun corrupted
+969|uz,ru|Latin falx phrase retained without native equivalent
+970|ru|Botanical name mistranslated
+971|ru|Axillary rendered as splinter related
+977|ru|Infraspinous adjective corrupted
+978|uz,ru|Investing fascia rendered as financial investment
+979|uz|English investing retained
+980|uz,ru|Investing and neck fascia mistranslated as uterine cervix
+981|uz,ru|Investing and neck fascia mistranslated as uterine cervix
+988|ru|Phrenicopleural adjective corrupted
+991|ru|Prevertebral adjective corrupted
+1000|ru|Neck fascia confused with uterine cervix

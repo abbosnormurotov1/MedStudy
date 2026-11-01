@@ -1,0 +1,6884 @@
+[
+  {
+    "latin": "flexio",
+    "ru": "Сгибание",
+    "providedMeanings": [
+      "Сгибание"
+    ]
+  },
+  {
+    "latin": "extensio",
+    "ru": "Разгибание",
+    "providedMeanings": [
+      "Разгибание"
+    ]
+  },
+  {
+    "latin": "abductio",
+    "ru": "Отведение",
+    "providedMeanings": [
+      "Отведение"
+    ]
+  },
+  {
+    "latin": "adductio",
+    "ru": "Приведение",
+    "providedMeanings": [
+      "Приведение"
+    ]
+  },
+  {
+    "latin": "rotatio",
+    "ru": "Вращение",
+    "providedMeanings": [
+      "Вращение"
+    ]
+  },
+  {
+    "latin": "circumductio",
+    "ru": "Круговое движение",
+    "providedMeanings": [
+      "Круговое движение"
+    ]
+  },
+  {
+    "latin": "pronatio",
+    "ru": "Пронация",
+    "providedMeanings": [
+      "Пронация"
+    ]
+  },
+  {
+    "latin": "supinatio",
+    "ru": "Супинация",
+    "providedMeanings": [
+      "Супинация"
+    ]
+  },
+  {
+    "latin": "elevatio",
+    "ru": "Поднимание",
+    "providedMeanings": [
+      "Поднимание"
+    ]
+  },
+  {
+    "latin": "depressio",
+    "ru": "Опускание",
+    "providedMeanings": [
+      "Опускание"
+    ]
+  },
+  {
+    "latin": "protractio",
+    "ru": "Выдвижение вперёд",
+    "providedMeanings": [
+      "Выдвижение вперёд"
+    ]
+  },
+  {
+    "latin": "retractio",
+    "ru": "Отведение назад",
+    "providedMeanings": [
+      "Отведение назад"
+    ]
+  },
+  {
+    "latin": "protrusio",
+    "ru": "Выдвижение вперёд",
+    "providedMeanings": [
+      "Выдвижение вперёд"
+    ]
+  },
+  {
+    "latin": "retrusio",
+    "ru": "Смещение назад",
+    "providedMeanings": [
+      "Смещение назад"
+    ]
+  },
+  {
+    "latin": "excursio",
+    "ru": "Перемещение, экскурсия",
+    "providedMeanings": [
+      "Перемещение, экскурсия"
+    ]
+  },
+  {
+    "latin": "inclinatio",
+    "ru": "Наклон",
+    "providedMeanings": [
+      "Наклон"
+    ]
+  },
+  {
+    "latin": "lateroflexio",
+    "ru": "Боковое сгибание",
+    "providedMeanings": [
+      "Боковое сгибание"
+    ]
+  },
+  {
+    "latin": "dorsiflexio",
+    "ru": "Тыльное сгибание",
+    "providedMeanings": [
+      "Тыльное сгибание"
+    ]
+  },
+  {
+    "latin": "plantarflexio",
+    "ru": "Подошвенное сгибание",
+    "providedMeanings": [
+      "Подошвенное сгибание"
+    ]
+  },
+  {
+    "latin": "flexio lateralis",
+    "ru": "Боковое сгибание",
+    "providedMeanings": [
+      "Боковое сгибание"
+    ]
+  },
+  {
+    "latin": "oppositio",
+    "ru": "Противопоставление",
+    "providedMeanings": [
+      "Противопоставление"
+    ]
+  },
+  {
+    "latin": "repositio",
+    "ru": "Возвращение из противопоставления",
+    "providedMeanings": [
+      "Возвращение из противопоставления"
+    ]
+  },
+  {
+    "latin": "repositio pollicis",
+    "ru": "Возвращение большого пальца в исходное положение",
+    "providedMeanings": [
+      "Возвращение большого пальца в исходное положение"
+    ]
+  },
+  {
+    "latin": "anteversio",
+    "ru": "Наклон вперёд",
+    "providedMeanings": [
+      "Наклон вперёд"
+    ]
+  },
+  {
+    "latin": "retroversio",
+    "ru": "Наклон назад",
+    "providedMeanings": [
+      "Наклон назад"
+    ]
+  },
+  {
+    "latin": "anteflexio",
+    "ru": "Сгибание вперёд",
+    "providedMeanings": [
+      "Сгибание вперёд"
+    ]
+  },
+  {
+    "latin": "retroflexio",
+    "ru": "Сгибание назад",
+    "providedMeanings": [
+      "Сгибание назад"
+    ]
+  },
+  {
+    "latin": "inversio",
+    "ru": "Поворот подошвы внутрь",
+    "providedMeanings": [
+      "Поворот подошвы внутрь"
+    ]
+  },
+  {
+    "latin": "eversio",
+    "ru": "Поворот подошвы наружу",
+    "providedMeanings": [
+      "Поворот подошвы наружу"
+    ]
+  },
+  {
+    "latin": "valgatio",
+    "ru": "Отклонение кнаружи",
+    "providedMeanings": [
+      "Отклонение кнаружи"
+    ]
+  },
+  {
+    "latin": "varisatio",
+    "ru": "Отклонение кнутри",
+    "providedMeanings": [
+      "Отклонение кнутри"
+    ]
+  },
+  {
+    "latin": "circumversio",
+    "ru": "Круговое вращательное движение",
+    "providedMeanings": [
+      "Круговое вращательное движение"
+    ]
+  },
+  {
+    "latin": "torsio",
+    "ru": "Скручивание",
+    "providedMeanings": [
+      "Скручивание"
+    ]
+  },
+  {
+    "latin": "nutatio",
+    "ru": "Наклон крестца вперёд",
+    "providedMeanings": [
+      "Наклон крестца вперёд"
+    ]
+  },
+  {
+    "latin": "contranutatio",
+    "ru": "Наклон крестца назад",
+    "providedMeanings": [
+      "Наклон крестца назад"
+    ]
+  },
+  {
+    "latin": "rotatio interna",
+    "ru": "Внутреннее вращение",
+    "providedMeanings": [
+      "Внутреннее вращение"
+    ]
+  },
+  {
+    "latin": "rotatio externa",
+    "ru": "Наружное вращение",
+    "providedMeanings": [
+      "Наружное вращение"
+    ]
+  },
+  {
+    "latin": "rotatio medialis",
+    "ru": "Медиальное вращение",
+    "providedMeanings": [
+      "Медиальное вращение"
+    ]
+  },
+  {
+    "latin": "rotatio lateralis",
+    "ru": "Латеральное вращение",
+    "providedMeanings": [
+      "Латеральное вращение"
+    ]
+  },
+  {
+    "latin": "motus angularis",
+    "ru": "Угловое движение",
+    "providedMeanings": [
+      "Угловое движение"
+    ]
+  },
+  {
+    "latin": "motus linearis",
+    "ru": "Линейное движение",
+    "providedMeanings": [
+      "Линейное движение"
+    ]
+  },
+  {
+    "latin": "motus circularis",
+    "ru": "Круговое движение",
+    "providedMeanings": [
+      "Круговое движение"
+    ]
+  },
+  {
+    "latin": "motus reciprocus",
+    "ru": "Возвратно-поступательное движение",
+    "providedMeanings": [
+      "Возвратно-поступательное движение"
+    ]
+  },
+  {
+    "latin": "motus passivus",
+    "ru": "Пассивное движение",
+    "providedMeanings": [
+      "Пассивное движение"
+    ]
+  },
+  {
+    "latin": "motus activus",
+    "ru": "Активное движение",
+    "providedMeanings": [
+      "Активное движение"
+    ]
+  },
+  {
+    "latin": "motus voluntarius",
+    "ru": "Произвольное движение",
+    "providedMeanings": [
+      "Произвольное движение"
+    ]
+  },
+  {
+    "latin": "motus involuntarius",
+    "ru": "Непроизвольное движение",
+    "providedMeanings": [
+      "Непроизвольное движение"
+    ]
+  },
+  {
+    "latin": "motus reflexus",
+    "ru": "Рефлекторное движение",
+    "providedMeanings": [
+      "Рефлекторное движение"
+    ]
+  },
+  {
+    "latin": "motus coordinatus",
+    "ru": "Координированное движение",
+    "providedMeanings": [
+      "Координированное движение"
+    ]
+  },
+  {
+    "latin": "motus antagonisticus",
+    "ru": "Антагонистическое движение",
+    "providedMeanings": [
+      "Антагонистическое движение"
+    ]
+  },
+  {
+    "latin": "agonista",
+    "ru": "Мышца-агонист",
+    "providedMeanings": [
+      "Мышца-агонист"
+    ]
+  },
+  {
+    "latin": "antagonista",
+    "ru": "Мышца-антагонист",
+    "providedMeanings": [
+      "Мышца-антагонист"
+    ]
+  },
+  {
+    "latin": "synergista",
+    "ru": "Мышца-синергист",
+    "providedMeanings": [
+      "Мышца-синергист"
+    ]
+  },
+  {
+    "latin": "fixator",
+    "ru": "Мышца-фиксатор",
+    "providedMeanings": [
+      "Мышца-фиксатор"
+    ]
+  },
+  {
+    "latin": "stabilizatio",
+    "ru": "Стабилизация",
+    "providedMeanings": [
+      "Стабилизация"
+    ]
+  },
+  {
+    "latin": "mobilitas",
+    "ru": "Подвижность",
+    "providedMeanings": [
+      "Подвижность"
+    ]
+  },
+  {
+    "latin": "immobilitas",
+    "ru": "Неподвижность",
+    "providedMeanings": [
+      "Неподвижность"
+    ]
+  },
+  {
+    "latin": "amplitudo motus",
+    "ru": "Амплитуда движения",
+    "providedMeanings": [
+      "Амплитуда движения"
+    ]
+  },
+  {
+    "latin": "limen motus",
+    "ru": "Порог движения",
+    "providedMeanings": [
+      "Порог движения"
+    ]
+  },
+  {
+    "latin": "axis motus",
+    "ru": "Ось движения",
+    "providedMeanings": [
+      "Ось движения"
+    ]
+  },
+  {
+    "latin": "planum motus",
+    "ru": "Плоскость движения",
+    "providedMeanings": [
+      "Плоскость движения"
+    ]
+  },
+  {
+    "latin": "directio motus",
+    "ru": "Направление движения",
+    "providedMeanings": [
+      "Направление движения"
+    ]
+  },
+  {
+    "latin": "situs initialis",
+    "ru": "Исходное положение",
+    "providedMeanings": [
+      "Исходное положение"
+    ]
+  },
+  {
+    "latin": "situs finalis",
+    "ru": "Конечное положение",
+    "providedMeanings": [
+      "Конечное положение"
+    ]
+  },
+  {
+    "latin": "relatio anatomica",
+    "ru": "Анатомическое взаимоотношение",
+    "providedMeanings": [
+      "Анатомическое взаимоотношение"
+    ]
+  },
+  {
+    "latin": "contiguitas",
+    "ru": "Соприкосновение",
+    "providedMeanings": [
+      "Соприкосновение"
+    ]
+  },
+  {
+    "latin": "continuatio",
+    "ru": "Продолжение, непрерывность",
+    "providedMeanings": [
+      "Продолжение, непрерывность"
+    ]
+  },
+  {
+    "latin": "contiguus",
+    "ru": "Соприкасающийся",
+    "providedMeanings": [
+      "Соприкасающийся"
+    ]
+  },
+  {
+    "latin": "adjacentia",
+    "ru": "Соседство",
+    "providedMeanings": [
+      "Соседство"
+    ]
+  },
+  {
+    "latin": "adjacentis",
+    "ru": "Соседний",
+    "providedMeanings": [
+      "Соседний"
+    ]
+  },
+  {
+    "latin": "superpositio",
+    "ru": "Наложение",
+    "providedMeanings": [
+      "Наложение"
+    ]
+  },
+  {
+    "latin": "interpositio",
+    "ru": "Вставление между структурами",
+    "providedMeanings": [
+      "Вставление между структурами"
+    ]
+  },
+  {
+    "latin": "juxtapositio",
+    "ru": "Расположение рядом",
+    "providedMeanings": [
+      "Расположение рядом"
+    ]
+  },
+  {
+    "latin": "appositio",
+    "ru": "Прилегание",
+    "providedMeanings": [
+      "Прилегание"
+    ]
+  },
+  {
+    "latin": "oppositio anatomica",
+    "ru": "Анатомическое противопоставление",
+    "providedMeanings": [
+      "Анатомическое противопоставление"
+    ]
+  },
+  {
+    "latin": "contactus",
+    "ru": "Контакт",
+    "providedMeanings": [
+      "Контакт"
+    ]
+  },
+  {
+    "latin": "compressio",
+    "ru": "Сдавление",
+    "providedMeanings": [
+      "Сдавление"
+    ]
+  },
+  {
+    "latin": "distensio",
+    "ru": "Растяжение",
+    "providedMeanings": [
+      "Растяжение"
+    ]
+  },
+  {
+    "latin": "tensio",
+    "ru": "Натяжение",
+    "providedMeanings": [
+      "Натяжение"
+    ]
+  },
+  {
+    "latin": "tractio",
+    "ru": "Тяга",
+    "providedMeanings": [
+      "Тяга"
+    ]
+  },
+  {
+    "latin": "pressio",
+    "ru": "Давление",
+    "providedMeanings": [
+      "Давление"
+    ]
+  },
+  {
+    "latin": "frictio",
+    "ru": "Трение",
+    "providedMeanings": [
+      "Трение"
+    ]
+  },
+  {
+    "latin": "attritio",
+    "ru": "Истирание",
+    "providedMeanings": [
+      "Истирание"
+    ]
+  },
+  {
+    "latin": "impulsus",
+    "ru": "Толчок",
+    "providedMeanings": [
+      "Толчок"
+    ]
+  },
+  {
+    "latin": "recoil",
+    "ru": "Обратное движение, отдача",
+    "providedMeanings": [
+      "Обратное движение, отдача"
+    ]
+  },
+  {
+    "latin": "vibratio",
+    "ru": "Вибрация",
+    "providedMeanings": [
+      "Вибрация"
+    ]
+  },
+  {
+    "latin": "oscillatio",
+    "ru": "Колебание",
+    "providedMeanings": [
+      "Колебание"
+    ]
+  },
+  {
+    "latin": "undulatio",
+    "ru": "Волнообразное движение",
+    "providedMeanings": [
+      "Волнообразное движение"
+    ]
+  },
+  {
+    "latin": "pulsatio",
+    "ru": "Пульсация",
+    "providedMeanings": [
+      "Пульсация"
+    ]
+  },
+  {
+    "latin": "contractio",
+    "ru": "Сокращение",
+    "providedMeanings": [
+      "Сокращение"
+    ]
+  },
+  {
+    "latin": "relaxatio",
+    "ru": "Расслабление",
+    "providedMeanings": [
+      "Расслабление"
+    ]
+  },
+  {
+    "latin": "elongatio",
+    "ru": "Удлинение",
+    "providedMeanings": [
+      "Удлинение"
+    ]
+  },
+  {
+    "latin": "shortening",
+    "ru": "Укорочение",
+    "providedMeanings": [
+      "Укорочение"
+    ]
+  },
+  {
+    "latin": "dilatatio",
+    "ru": "Расширение",
+    "providedMeanings": [
+      "Расширение"
+    ]
+  },
+  {
+    "latin": "constrictio",
+    "ru": "Сужение",
+    "providedMeanings": [
+      "Сужение"
+    ]
+  },
+  {
+    "latin": "apertio",
+    "ru": "Открывание",
+    "providedMeanings": [
+      "Открывание"
+    ]
+  },
+  {
+    "latin": "clausura",
+    "ru": "Закрывание",
+    "providedMeanings": [
+      "Закрывание"
+    ]
+  },
+  {
+    "latin": "occlusio",
+    "ru": "Смыкание",
+    "providedMeanings": [
+      "Смыкание"
+    ]
+  },
+  {
+    "latin": "patency",
+    "ru": "Проходимость",
+    "providedMeanings": [
+      "Проходимость"
+    ]
+  },
+  {
+    "latin": "resistentia",
+    "ru": "Сопротивление",
+    "providedMeanings": [
+      "Сопротивление"
+    ]
+  },
+  {
+    "latin": "morbus",
+    "ru": "Болезнь",
+    "providedMeanings": [
+      "Болезнь"
+    ]
+  },
+  {
+    "latin": "pathologia",
+    "ru": "Патология",
+    "providedMeanings": [
+      "Патология"
+    ]
+  },
+  {
+    "latin": "pathologia anatomica",
+    "ru": "Патологическая анатомия",
+    "providedMeanings": [
+      "Патологическая анатомия"
+    ]
+  },
+  {
+    "latin": "laesio",
+    "ru": "Повреждение",
+    "providedMeanings": [
+      "Повреждение"
+    ]
+  },
+  {
+    "latin": "trauma",
+    "ru": "Травма",
+    "providedMeanings": [
+      "Травма"
+    ]
+  },
+  {
+    "latin": "vulnus",
+    "ru": "Рана",
+    "providedMeanings": [
+      "Рана"
+    ]
+  },
+  {
+    "latin": "fractura",
+    "ru": "Перелом",
+    "providedMeanings": [
+      "Перелом"
+    ]
+  },
+  {
+    "latin": "luxatio",
+    "ru": "Вывих",
+    "providedMeanings": [
+      "Вывих"
+    ]
+  },
+  {
+    "latin": "subluxatio",
+    "ru": "Подвывих",
+    "providedMeanings": [
+      "Подвывих"
+    ]
+  },
+  {
+    "latin": "contusio",
+    "ru": "Ушиб",
+    "providedMeanings": [
+      "Ушиб"
+    ]
+  },
+  {
+    "latin": "haematoma",
+    "ru": "Гематома",
+    "providedMeanings": [
+      "Гематома"
+    ]
+  },
+  {
+    "latin": "haemorrhagia",
+    "ru": "Кровоизлияние; Кровотечение",
+    "providedMeanings": [
+      "Кровоизлияние",
+      "Кровотечение"
+    ]
+  },
+  {
+    "latin": "ischaemia",
+    "ru": "Ишемия",
+    "providedMeanings": [
+      "Ишемия"
+    ]
+  },
+  {
+    "latin": "necrosis",
+    "ru": "Некроз",
+    "providedMeanings": [
+      "Некроз"
+    ]
+  },
+  {
+    "latin": "gangraena",
+    "ru": "Гангрена",
+    "providedMeanings": [
+      "Гангрена"
+    ]
+  },
+  {
+    "latin": "atrophia",
+    "ru": "Атрофия",
+    "providedMeanings": [
+      "Атрофия"
+    ]
+  },
+  {
+    "latin": "hypertrophia",
+    "ru": "Гипертрофия",
+    "providedMeanings": [
+      "Гипертрофия"
+    ]
+  },
+  {
+    "latin": "hyperplasia",
+    "ru": "Гиперплазия",
+    "providedMeanings": [
+      "Гиперплазия"
+    ]
+  },
+  {
+    "latin": "hypoplasia",
+    "ru": "Гипоплазия",
+    "providedMeanings": [
+      "Гипоплазия"
+    ]
+  },
+  {
+    "latin": "aplasia",
+    "ru": "Аплазия",
+    "providedMeanings": [
+      "Аплазия"
+    ]
+  },
+  {
+    "latin": "dysplasia",
+    "ru": "Дисплазия",
+    "providedMeanings": [
+      "Дисплазия"
+    ]
+  },
+  {
+    "latin": "metaplasia",
+    "ru": "Метаплазия",
+    "providedMeanings": [
+      "Метаплазия"
+    ]
+  },
+  {
+    "latin": "degeneratio",
+    "ru": "Дегенерация",
+    "providedMeanings": [
+      "Дегенерация"
+    ]
+  },
+  {
+    "latin": "dystrophia",
+    "ru": "Дистрофия",
+    "providedMeanings": [
+      "Дистрофия"
+    ]
+  },
+  {
+    "latin": "inflammatio",
+    "ru": "Воспаление",
+    "providedMeanings": [
+      "Воспаление"
+    ]
+  },
+  {
+    "latin": "oedema",
+    "ru": "Отёк",
+    "providedMeanings": [
+      "Отёк"
+    ]
+  },
+  {
+    "latin": "exsudatio",
+    "ru": "Экссудация",
+    "providedMeanings": [
+      "Экссудация"
+    ]
+  },
+  {
+    "latin": "transsudatum",
+    "ru": "Транссудат",
+    "providedMeanings": [
+      "Транссудат"
+    ]
+  },
+  {
+    "latin": "abscessus",
+    "ru": "Абсцесс",
+    "providedMeanings": [
+      "Абсцесс"
+    ]
+  },
+  {
+    "latin": "phlegmone",
+    "ru": "Флегмона",
+    "providedMeanings": [
+      "Флегмона"
+    ]
+  },
+  {
+    "latin": "empyema",
+    "ru": "Эмпиема",
+    "providedMeanings": [
+      "Эмпиема"
+    ]
+  },
+  {
+    "latin": "ulcus",
+    "ru": "Язва",
+    "providedMeanings": [
+      "Язва"
+    ]
+  },
+  {
+    "latin": "erosio",
+    "ru": "Эрозия",
+    "providedMeanings": [
+      "Эрозия"
+    ]
+  },
+  {
+    "latin": "fistula",
+    "ru": "Свищ",
+    "providedMeanings": [
+      "Свищ"
+    ]
+  },
+  {
+    "latin": "sinus fistulosus",
+    "ru": "Свищевой ход",
+    "providedMeanings": [
+      "Свищевой ход"
+    ]
+  },
+  {
+    "latin": "cicatrix",
+    "ru": "Рубец",
+    "providedMeanings": [
+      "Рубец"
+    ]
+  },
+  {
+    "latin": "adhesio",
+    "ru": "Сращение",
+    "providedMeanings": [
+      "Сращение"
+    ]
+  },
+  {
+    "latin": "adhaesio peritonealis",
+    "ru": "Перитонеальное сращение",
+    "providedMeanings": [
+      "Перитонеальное сращение"
+    ]
+  },
+  {
+    "latin": "stenosis",
+    "ru": "Стеноз",
+    "providedMeanings": [
+      "Стеноз"
+    ]
+  },
+  {
+    "latin": "atresia",
+    "ru": "Атрезия",
+    "providedMeanings": [
+      "Атрезия"
+    ]
+  },
+  {
+    "latin": "obstructio",
+    "ru": "Обструкция",
+    "providedMeanings": [
+      "Обструкция"
+    ]
+  },
+  {
+    "latin": "ruptura",
+    "ru": "Разрыв",
+    "providedMeanings": [
+      "Разрыв"
+    ]
+  },
+  {
+    "latin": "perforatio",
+    "ru": "Перфорация",
+    "providedMeanings": [
+      "Перфорация"
+    ]
+  },
+  {
+    "latin": "prolapsus",
+    "ru": "Выпадение органа",
+    "providedMeanings": [
+      "Выпадение органа"
+    ]
+  },
+  {
+    "latin": "hernia",
+    "ru": "Грыжа",
+    "providedMeanings": [
+      "Грыжа"
+    ]
+  },
+  {
+    "latin": "eventratio",
+    "ru": "Эвентрация",
+    "providedMeanings": [
+      "Эвентрация"
+    ]
+  },
+  {
+    "latin": "torsio organi",
+    "ru": "Перекрут органа",
+    "providedMeanings": [
+      "Перекрут органа"
+    ]
+  },
+  {
+    "latin": "volvulus",
+    "ru": "Заворот кишки",
+    "providedMeanings": [
+      "Заворот кишки"
+    ]
+  },
+  {
+    "latin": "intussusceptio",
+    "ru": "Инвагинация",
+    "providedMeanings": [
+      "Инвагинация"
+    ]
+  },
+  {
+    "latin": "thrombosis",
+    "ru": "Тромбоз",
+    "providedMeanings": [
+      "Тромбоз"
+    ]
+  },
+  {
+    "latin": "thrombus",
+    "ru": "Тромб",
+    "providedMeanings": [
+      "Тромб"
+    ]
+  },
+  {
+    "latin": "embolia",
+    "ru": "Эмболия",
+    "providedMeanings": [
+      "Эмболия"
+    ]
+  },
+  {
+    "latin": "embolus",
+    "ru": "Эмбол",
+    "providedMeanings": [
+      "Эмбол"
+    ]
+  },
+  {
+    "latin": "aneurysma",
+    "ru": "Аневризма",
+    "providedMeanings": [
+      "Аневризма"
+    ]
+  },
+  {
+    "latin": "varix",
+    "ru": "Варикозно расширенная вена",
+    "providedMeanings": [
+      "Варикозно расширенная вена"
+    ]
+  },
+  {
+    "latin": "varicosis",
+    "ru": "Варикозное расширение вен",
+    "providedMeanings": [
+      "Варикозное расширение вен"
+    ]
+  },
+  {
+    "latin": "arteriosclerosis",
+    "ru": "Артериосклероз",
+    "providedMeanings": [
+      "Артериосклероз"
+    ]
+  },
+  {
+    "latin": "atherosclerosis",
+    "ru": "Атеросклероз",
+    "providedMeanings": [
+      "Атеросклероз"
+    ]
+  },
+  {
+    "latin": "infarctus",
+    "ru": "Инфаркт",
+    "providedMeanings": [
+      "Инфаркт"
+    ]
+  },
+  {
+    "latin": "haemorrhagicus infarctus",
+    "ru": "Геморрагический инфаркт",
+    "providedMeanings": [
+      "Геморрагический инфаркт"
+    ]
+  },
+  {
+    "latin": "ischaemicus infarctus",
+    "ru": "Ишемический инфаркт",
+    "providedMeanings": [
+      "Ишемический инфаркт"
+    ]
+  },
+  {
+    "latin": "tumor",
+    "ru": "Опухоль",
+    "providedMeanings": [
+      "Опухоль"
+    ]
+  },
+  {
+    "latin": "neoplasma benignum",
+    "ru": "Доброкачественное новообразование",
+    "providedMeanings": [
+      "Доброкачественное новообразование"
+    ]
+  },
+  {
+    "latin": "neoplasma malignum",
+    "ru": "Злокачественное новообразование",
+    "providedMeanings": [
+      "Злокачественное новообразование"
+    ]
+  },
+  {
+    "latin": "carcinoma",
+    "ru": "Карцинома",
+    "providedMeanings": [
+      "Карцинома"
+    ]
+  },
+  {
+    "latin": "sarcoma",
+    "ru": "Саркома",
+    "providedMeanings": [
+      "Саркома"
+    ]
+  },
+  {
+    "latin": "metastasis",
+    "ru": "Метастаз",
+    "providedMeanings": [
+      "Метастаз"
+    ]
+  },
+  {
+    "latin": "metastasis lymphatica",
+    "ru": "Лимфогенный метастаз",
+    "providedMeanings": [
+      "Лимфогенный метастаз"
+    ]
+  },
+  {
+    "latin": "metastasis haematogena",
+    "ru": "Гематогенный метастаз",
+    "providedMeanings": [
+      "Гематогенный метастаз"
+    ]
+  },
+  {
+    "latin": "invasio tumoris",
+    "ru": "Инвазия опухоли",
+    "providedMeanings": [
+      "Инвазия опухоли"
+    ]
+  },
+  {
+    "latin": "necrosis caseosa",
+    "ru": "Казеозный некроз",
+    "providedMeanings": [
+      "Казеозный некроз"
+    ]
+  },
+  {
+    "latin": "necrosis coagulativa",
+    "ru": "Коагуляционный некроз",
+    "providedMeanings": [
+      "Коагуляционный некроз"
+    ]
+  },
+  {
+    "latin": "necrosis colliquativa",
+    "ru": "Колликвационный некроз",
+    "providedMeanings": [
+      "Колликвационный некроз"
+    ]
+  },
+  {
+    "latin": "apoptosis",
+    "ru": "Апоптоз",
+    "providedMeanings": [
+      "Апоптоз"
+    ]
+  },
+  {
+    "latin": "autolysis",
+    "ru": "Аутолиз",
+    "providedMeanings": [
+      "Аутолиз"
+    ]
+  },
+  {
+    "latin": "putrefactio",
+    "ru": "Гниение",
+    "providedMeanings": [
+      "Гниение"
+    ]
+  },
+  {
+    "latin": "calcificatio",
+    "ru": "Кальцификация",
+    "providedMeanings": [
+      "Кальцификация"
+    ]
+  },
+  {
+    "latin": "fibrosis",
+    "ru": "Фиброз",
+    "providedMeanings": [
+      "Фиброз"
+    ]
+  },
+  {
+    "latin": "sclerosis",
+    "ru": "Склероз",
+    "providedMeanings": [
+      "Склероз"
+    ]
+  },
+  {
+    "latin": "cirrhosis",
+    "ru": "Цирроз",
+    "providedMeanings": [
+      "Цирроз"
+    ]
+  },
+  {
+    "latin": "amyloidosis",
+    "ru": "Амилоидоз",
+    "providedMeanings": [
+      "Амилоидоз"
+    ]
+  },
+  {
+    "latin": "thesaurismosis",
+    "ru": "Болезнь накопления",
+    "providedMeanings": [
+      "Болезнь накопления"
+    ]
+  },
+  {
+    "latin": "haemorrhagia interna",
+    "ru": "Внутреннее кровотечение",
+    "providedMeanings": [
+      "Внутреннее кровотечение"
+    ]
+  },
+  {
+    "latin": "haemorrhagia externa",
+    "ru": "Наружное кровотечение",
+    "providedMeanings": [
+      "Наружное кровотечение"
+    ]
+  },
+  {
+    "latin": "petechia",
+    "ru": "Петехия",
+    "providedMeanings": [
+      "Петехия"
+    ]
+  },
+  {
+    "latin": "ecchymosis",
+    "ru": "Экхимоз",
+    "providedMeanings": [
+      "Экхимоз"
+    ]
+  },
+  {
+    "latin": "purpura",
+    "ru": "Пурпура",
+    "providedMeanings": [
+      "Пурпура"
+    ]
+  },
+  {
+    "latin": "thrombocytopenia",
+    "ru": "Тромбоцитопения",
+    "providedMeanings": [
+      "Тромбоцитопения"
+    ]
+  },
+  {
+    "latin": "anaemia",
+    "ru": "Анемия",
+    "providedMeanings": [
+      "Анемия"
+    ]
+  },
+  {
+    "latin": "leucocytosis",
+    "ru": "Лейкоцитоз",
+    "providedMeanings": [
+      "Лейкоцитоз"
+    ]
+  },
+  {
+    "latin": "leucopenia",
+    "ru": "Лейкопения",
+    "providedMeanings": [
+      "Лейкопения"
+    ]
+  },
+  {
+    "latin": "lymphadenopathia",
+    "ru": "Лимфаденопатия",
+    "providedMeanings": [
+      "Лимфаденопатия"
+    ]
+  },
+  {
+    "latin": "lymphadenitis",
+    "ru": "Лимфаденит",
+    "providedMeanings": [
+      "Лимфаденит"
+    ]
+  },
+  {
+    "latin": "lymphangitis",
+    "ru": "Лимфангит",
+    "providedMeanings": [
+      "Лимфангит"
+    ]
+  },
+  {
+    "latin": "sepsis",
+    "ru": "Сепсис",
+    "providedMeanings": [
+      "Сепсис"
+    ]
+  },
+  {
+    "latin": "septicaemia",
+    "ru": "Септицемия",
+    "providedMeanings": [
+      "Септицемия"
+    ]
+  },
+  {
+    "latin": "bacteraemia",
+    "ru": "Бактериемия",
+    "providedMeanings": [
+      "Бактериемия"
+    ]
+  },
+  {
+    "latin": "toxaemia",
+    "ru": "Токсемия",
+    "providedMeanings": [
+      "Токсемия"
+    ]
+  },
+  {
+    "latin": "febris",
+    "ru": "Лихорадка",
+    "providedMeanings": [
+      "Лихорадка"
+    ]
+  },
+  {
+    "latin": "dolor",
+    "ru": "Боль",
+    "providedMeanings": [
+      "Боль"
+    ]
+  },
+  {
+    "latin": "diagnosis",
+    "ru": "Диагноз",
+    "providedMeanings": [
+      "Диагноз"
+    ]
+  },
+  {
+    "latin": "diagnosis clinica",
+    "ru": "Клинический диагноз",
+    "providedMeanings": [
+      "Клинический диагноз"
+    ]
+  },
+  {
+    "latin": "diagnosis differentialis",
+    "ru": "Дифференциальный диагноз",
+    "providedMeanings": [
+      "Дифференциальный диагноз"
+    ]
+  },
+  {
+    "latin": "prognosis",
+    "ru": "Прогноз",
+    "providedMeanings": [
+      "Прогноз"
+    ]
+  },
+  {
+    "latin": "anamnesis",
+    "ru": "Анамнез",
+    "providedMeanings": [
+      "Анамнез"
+    ]
+  },
+  {
+    "latin": "symptoma",
+    "ru": "Симптом",
+    "providedMeanings": [
+      "Симптом"
+    ]
+  },
+  {
+    "latin": "syndroma",
+    "ru": "Синдром",
+    "providedMeanings": [
+      "Синдром"
+    ]
+  },
+  {
+    "latin": "signum clinicum",
+    "ru": "Клинический признак",
+    "providedMeanings": [
+      "Клинический признак"
+    ]
+  },
+  {
+    "latin": "status praesens",
+    "ru": "Текущее состояние пациента",
+    "providedMeanings": [
+      "Текущее состояние пациента"
+    ]
+  },
+  {
+    "latin": "examinatio clinica",
+    "ru": "Клиническое обследование",
+    "providedMeanings": [
+      "Клиническое обследование"
+    ]
+  },
+  {
+    "latin": "palpatio",
+    "ru": "Пальпация",
+    "providedMeanings": [
+      "Пальпация"
+    ]
+  },
+  {
+    "latin": "percussio",
+    "ru": "Перкуссия",
+    "providedMeanings": [
+      "Перкуссия"
+    ]
+  },
+  {
+    "latin": "auscultatio",
+    "ru": "Аускультация",
+    "providedMeanings": [
+      "Аускультация"
+    ]
+  },
+  {
+    "latin": "inspectio",
+    "ru": "Осмотр",
+    "providedMeanings": [
+      "Осмотр"
+    ]
+  },
+  {
+    "latin": "mensuratio",
+    "ru": "Измерение",
+    "providedMeanings": [
+      "Измерение"
+    ]
+  },
+  {
+    "latin": "thermometria",
+    "ru": "Измерение температуры",
+    "providedMeanings": [
+      "Измерение температуры"
+    ]
+  },
+  {
+    "latin": "pulsus",
+    "ru": "Пульс",
+    "providedMeanings": [
+      "Пульс"
+    ]
+  },
+  {
+    "latin": "pressio sanguinis",
+    "ru": "Кровяное давление",
+    "providedMeanings": [
+      "Кровяное давление"
+    ]
+  },
+  {
+    "latin": "frequentia cardiaca",
+    "ru": "Частота сердечных сокращений",
+    "providedMeanings": [
+      "Частота сердечных сокращений"
+    ]
+  },
+  {
+    "latin": "frequentia respiratoria",
+    "ru": "Частота дыхания",
+    "providedMeanings": [
+      "Частота дыхания"
+    ]
+  },
+  {
+    "latin": "saturatio oxygenii",
+    "ru": "Насыщение крови кислородом",
+    "providedMeanings": [
+      "Насыщение крови кислородом"
+    ]
+  },
+  {
+    "latin": "electrocardiographia",
+    "ru": "Электрокардиография",
+    "providedMeanings": [
+      "Электрокардиография"
+    ]
+  },
+  {
+    "latin": "echocardiographia",
+    "ru": "Эхокардиография",
+    "providedMeanings": [
+      "Эхокардиография"
+    ]
+  },
+  {
+    "latin": "spirometria",
+    "ru": "Спирометрия",
+    "providedMeanings": [
+      "Спирометрия"
+    ]
+  },
+  {
+    "latin": "endoscopia",
+    "ru": "Эндоскопия",
+    "providedMeanings": [
+      "Эндоскопия"
+    ]
+  },
+  {
+    "latin": "gastroscopia",
+    "ru": "Гастроскопия",
+    "providedMeanings": [
+      "Гастроскопия"
+    ]
+  },
+  {
+    "latin": "colonoscopia",
+    "ru": "Колоноскопия",
+    "providedMeanings": [
+      "Колоноскопия"
+    ]
+  },
+  {
+    "latin": "bronchoscopia",
+    "ru": "Бронхоскопия",
+    "providedMeanings": [
+      "Бронхоскопия"
+    ]
+  },
+  {
+    "latin": "cystoscopia",
+    "ru": "Цистоскопия",
+    "providedMeanings": [
+      "Цистоскопия"
+    ]
+  },
+  {
+    "latin": "laryngoscopia",
+    "ru": "Ларингоскопия",
+    "providedMeanings": [
+      "Ларингоскопия"
+    ]
+  },
+  {
+    "latin": "biopsia",
+    "ru": "Биопсия",
+    "providedMeanings": [
+      "Биопсия"
+    ]
+  },
+  {
+    "latin": "biopsia excisionalis",
+    "ru": "Эксцизионная биопсия",
+    "providedMeanings": [
+      "Эксцизионная биопсия"
+    ]
+  },
+  {
+    "latin": "biopsia incisionalis",
+    "ru": "Инцизионная биопсия",
+    "providedMeanings": [
+      "Инцизионная биопсия"
+    ]
+  },
+  {
+    "latin": "punctio",
+    "ru": "Пункция",
+    "providedMeanings": [
+      "Пункция"
+    ]
+  },
+  {
+    "latin": "aspiratio",
+    "ru": "Аспирация",
+    "providedMeanings": [
+      "Аспирация"
+    ]
+  },
+  {
+    "latin": "paracentesis",
+    "ru": "Парацентез",
+    "providedMeanings": [
+      "Парацентез"
+    ]
+  },
+  {
+    "latin": "thoracocentesis",
+    "ru": "Торакоцентез",
+    "providedMeanings": [
+      "Торакоцентез"
+    ]
+  },
+  {
+    "latin": "laparocentesis",
+    "ru": "Лапароцентез",
+    "providedMeanings": [
+      "Лапароцентез"
+    ]
+  },
+  {
+    "latin": "arthrocentesis",
+    "ru": "Артроцентез",
+    "providedMeanings": [
+      "Артроцентез"
+    ]
+  },
+  {
+    "latin": "venipunctio",
+    "ru": "Венепункция",
+    "providedMeanings": [
+      "Венепункция"
+    ]
+  },
+  {
+    "latin": "incisio",
+    "ru": "Разрез",
+    "providedMeanings": [
+      "Разрез"
+    ]
+  },
+  {
+    "latin": "excisio",
+    "ru": "Иссечение",
+    "providedMeanings": [
+      "Иссечение"
+    ]
+  },
+  {
+    "latin": "resectio",
+    "ru": "Резекция",
+    "providedMeanings": [
+      "Резекция"
+    ]
+  },
+  {
+    "latin": "exstirpatio",
+    "ru": "Полное удаление",
+    "providedMeanings": [
+      "Полное удаление"
+    ]
+  },
+  {
+    "latin": "extirpatio tumoris",
+    "ru": "Удаление опухоли",
+    "providedMeanings": [
+      "Удаление опухоли"
+    ]
+  },
+  {
+    "latin": "amputatio",
+    "ru": "Ампутация",
+    "providedMeanings": [
+      "Ампутация"
+    ]
+  },
+  {
+    "latin": "disarticulatio",
+    "ru": "Экзартикуляция",
+    "providedMeanings": [
+      "Экзартикуляция"
+    ]
+  },
+  {
+    "latin": "anastomosis",
+    "ru": "Анастомоз",
+    "providedMeanings": [
+      "Анастомоз"
+    ]
+  },
+  {
+    "latin": "sutura",
+    "ru": "Шов",
+    "providedMeanings": [
+      "Шов"
+    ]
+  },
+  {
+    "latin": "haemostasis",
+    "ru": "Гемостаз",
+    "providedMeanings": [
+      "Гемостаз"
+    ]
+  },
+  {
+    "latin": "ligatura",
+    "ru": "Лигатура, перевязка",
+    "providedMeanings": [
+      "Лигатура, перевязка"
+    ]
+  },
+  {
+    "latin": "cauterisatio",
+    "ru": "Прижигание",
+    "providedMeanings": [
+      "Прижигание"
+    ]
+  },
+  {
+    "latin": "coagulatio",
+    "ru": "Коагуляция",
+    "providedMeanings": [
+      "Коагуляция"
+    ]
+  },
+  {
+    "latin": "drainagium",
+    "ru": "Дренирование",
+    "providedMeanings": [
+      "Дренирование"
+    ]
+  },
+  {
+    "latin": "drenus",
+    "ru": "Дренаж",
+    "providedMeanings": [
+      "Дренаж"
+    ]
+  },
+  {
+    "latin": "lavatio",
+    "ru": "Промывание",
+    "providedMeanings": [
+      "Промывание"
+    ]
+  },
+  {
+    "latin": "irrigatio",
+    "ru": "Орошение",
+    "providedMeanings": [
+      "Орошение"
+    ]
+  },
+  {
+    "latin": "debridementum",
+    "ru": "Хирургическая обработка раны",
+    "providedMeanings": [
+      "Хирургическая обработка раны"
+    ]
+  },
+  {
+    "latin": "necrotomia",
+    "ru": "Рассечение некротических тканей",
+    "providedMeanings": [
+      "Рассечение некротических тканей"
+    ]
+  },
+  {
+    "latin": "sequestrectomia",
+    "ru": "Удаление костного секвестра",
+    "providedMeanings": [
+      "Удаление костного секвестра"
+    ]
+  },
+  {
+    "latin": "osteotomia",
+    "ru": "Остеотомия",
+    "providedMeanings": [
+      "Остеотомия"
+    ]
+  },
+  {
+    "latin": "osteosynthesis",
+    "ru": "Остеосинтез",
+    "providedMeanings": [
+      "Остеосинтез"
+    ]
+  },
+  {
+    "latin": "arthrotomia",
+    "ru": "Артротомия",
+    "providedMeanings": [
+      "Артротомия"
+    ]
+  },
+  {
+    "latin": "arthroscopia",
+    "ru": "Артроскопия",
+    "providedMeanings": [
+      "Артроскопия"
+    ]
+  },
+  {
+    "latin": "arthroplastica",
+    "ru": "Артропластика",
+    "providedMeanings": [
+      "Артропластика"
+    ]
+  },
+  {
+    "latin": "endoprothesis",
+    "ru": "Эндопротез",
+    "providedMeanings": [
+      "Эндопротез"
+    ]
+  },
+  {
+    "latin": "tenotomia",
+    "ru": "Тенотомия",
+    "providedMeanings": [
+      "Тенотомия"
+    ]
+  },
+  {
+    "latin": "tenorrhaphia",
+    "ru": "Теноррафия, сшивание сухожилия",
+    "providedMeanings": [
+      "Теноррафия, сшивание сухожилия"
+    ]
+  },
+  {
+    "latin": "myotomia",
+    "ru": "Миотомия",
+    "providedMeanings": [
+      "Миотомия"
+    ]
+  },
+  {
+    "latin": "myorrhaphia",
+    "ru": "Миоррафия, сшивание мышцы",
+    "providedMeanings": [
+      "Миоррафия, сшивание мышцы"
+    ]
+  },
+  {
+    "latin": "fasciotomia",
+    "ru": "Фасциотомия",
+    "providedMeanings": [
+      "Фасциотомия"
+    ]
+  },
+  {
+    "latin": "neurorrhaphia",
+    "ru": "Нейрорафия, сшивание нерва",
+    "providedMeanings": [
+      "Нейрорафия, сшивание нерва"
+    ]
+  },
+  {
+    "latin": "neurolysis",
+    "ru": "Нейролиз",
+    "providedMeanings": [
+      "Нейролиз"
+    ]
+  },
+  {
+    "latin": "neurectomia",
+    "ru": "Неврэктомия",
+    "providedMeanings": [
+      "Неврэктомия"
+    ]
+  },
+  {
+    "latin": "craniotomia",
+    "ru": "Краниотомия",
+    "providedMeanings": [
+      "Краниотомия"
+    ]
+  },
+  {
+    "latin": "craniectomia",
+    "ru": "Краниэктомия",
+    "providedMeanings": [
+      "Краниэктомия"
+    ]
+  },
+  {
+    "latin": "laminectomia",
+    "ru": "Ламинэктомия",
+    "providedMeanings": [
+      "Ламинэктомия"
+    ]
+  },
+  {
+    "latin": "discectomia",
+    "ru": "Дискэктомия",
+    "providedMeanings": [
+      "Дискэктомия"
+    ]
+  },
+  {
+    "latin": "laparotomia",
+    "ru": "Лапаротомия",
+    "providedMeanings": [
+      "Лапаротомия"
+    ]
+  },
+  {
+    "latin": "laparoscopia",
+    "ru": "Лапароскопия",
+    "providedMeanings": [
+      "Лапароскопия"
+    ]
+  },
+  {
+    "latin": "thoracotomia",
+    "ru": "Торакотомия",
+    "providedMeanings": [
+      "Торакотомия"
+    ]
+  },
+  {
+    "latin": "sternotomia",
+    "ru": "Стернотомия",
+    "providedMeanings": [
+      "Стернотомия"
+    ]
+  },
+  {
+    "latin": "tracheotomia",
+    "ru": "Трахеотомия",
+    "providedMeanings": [
+      "Трахеотомия"
+    ]
+  },
+  {
+    "latin": "tracheostomia",
+    "ru": "Трахеостомия",
+    "providedMeanings": [
+      "Трахеостомия"
+    ]
+  },
+  {
+    "latin": "bronchotomia",
+    "ru": "Бронхотомия",
+    "providedMeanings": [
+      "Бронхотомия"
+    ]
+  },
+  {
+    "latin": "gastrotomia",
+    "ru": "Гастротомия",
+    "providedMeanings": [
+      "Гастротомия"
+    ]
+  },
+  {
+    "latin": "gastrectomia",
+    "ru": "Гастрэктомия",
+    "providedMeanings": [
+      "Гастрэктомия"
+    ]
+  },
+  {
+    "latin": "enterotomia",
+    "ru": "Энтеротомия",
+    "providedMeanings": [
+      "Энтеротомия"
+    ]
+  },
+  {
+    "latin": "enterectomia",
+    "ru": "Энтерэктомия",
+    "providedMeanings": [
+      "Энтерэктомия"
+    ]
+  },
+  {
+    "latin": "colectomia",
+    "ru": "Колэктомия",
+    "providedMeanings": [
+      "Колэктомия"
+    ]
+  },
+  {
+    "latin": "appendectomia",
+    "ru": "Аппендэктомия",
+    "providedMeanings": [
+      "Аппендэктомия"
+    ]
+  },
+  {
+    "latin": "cholecystectomia",
+    "ru": "Холецистэктомия",
+    "providedMeanings": [
+      "Холецистэктомия"
+    ]
+  },
+  {
+    "latin": "splenectomia",
+    "ru": "Спленэктомия",
+    "providedMeanings": [
+      "Спленэктомия"
+    ]
+  },
+  {
+    "latin": "nephrectomia",
+    "ru": "Нефрэктомия",
+    "providedMeanings": [
+      "Нефрэктомия"
+    ]
+  },
+  {
+    "latin": "nephrotomia",
+    "ru": "Нефротомия",
+    "providedMeanings": [
+      "Нефротомия"
+    ]
+  },
+  {
+    "latin": "cystectomia",
+    "ru": "Цистэктомия",
+    "providedMeanings": [
+      "Цистэктомия"
+    ]
+  },
+  {
+    "latin": "prostatectomia",
+    "ru": "Простатэктомия",
+    "providedMeanings": [
+      "Простатэктомия"
+    ]
+  },
+  {
+    "latin": "hysterectomia",
+    "ru": "Гистерэктомия",
+    "providedMeanings": [
+      "Гистерэктомия"
+    ]
+  },
+  {
+    "latin": "oophorectomia",
+    "ru": "Оофорэктомия",
+    "providedMeanings": [
+      "Оофорэктомия"
+    ]
+  },
+  {
+    "latin": "mastectomia",
+    "ru": "Мастэктомия",
+    "providedMeanings": [
+      "Мастэктомия"
+    ]
+  },
+  {
+    "latin": "pharmacologia",
+    "ru": "Фармакология",
+    "providedMeanings": [
+      "Фармакология"
+    ]
+  },
+  {
+    "latin": "therapeutica",
+    "ru": "Терапия",
+    "providedMeanings": [
+      "Терапия"
+    ]
+  },
+  {
+    "latin": "medicamentum",
+    "ru": "Лекарственное средство",
+    "providedMeanings": [
+      "Лекарственное средство"
+    ]
+  },
+  {
+    "latin": "substantia activa",
+    "ru": "Действующее вещество",
+    "providedMeanings": [
+      "Действующее вещество"
+    ]
+  },
+  {
+    "latin": "excipientia",
+    "ru": "Вспомогательные вещества",
+    "providedMeanings": [
+      "Вспомогательные вещества"
+    ]
+  },
+  {
+    "latin": "forma pharmaceutica",
+    "ru": "Лекарственная форма",
+    "providedMeanings": [
+      "Лекарственная форма"
+    ]
+  },
+  {
+    "latin": "dosis",
+    "ru": "Доза",
+    "providedMeanings": [
+      "Доза"
+    ]
+  },
+  {
+    "latin": "dosis therapeutica",
+    "ru": "Терапевтическая доза",
+    "providedMeanings": [
+      "Терапевтическая доза"
+    ]
+  },
+  {
+    "latin": "dosis minima",
+    "ru": "Минимальная доза",
+    "providedMeanings": [
+      "Минимальная доза"
+    ]
+  },
+  {
+    "latin": "dosis maxima",
+    "ru": "Максимальная доза",
+    "providedMeanings": [
+      "Максимальная доза"
+    ]
+  },
+  {
+    "latin": "dosis toxica",
+    "ru": "Токсическая доза",
+    "providedMeanings": [
+      "Токсическая доза"
+    ]
+  },
+  {
+    "latin": "dosis letalis",
+    "ru": "Смертельная доза",
+    "providedMeanings": [
+      "Смертельная доза"
+    ]
+  },
+  {
+    "latin": "dosis unica",
+    "ru": "Разовая доза",
+    "providedMeanings": [
+      "Разовая доза"
+    ]
+  },
+  {
+    "latin": "dosis quotidiana",
+    "ru": "Суточная доза",
+    "providedMeanings": [
+      "Суточная доза"
+    ]
+  },
+  {
+    "latin": "dosis cumulativa",
+    "ru": "Кумулятивная доза",
+    "providedMeanings": [
+      "Кумулятивная доза"
+    ]
+  },
+  {
+    "latin": "concentratio",
+    "ru": "Концентрация",
+    "providedMeanings": [
+      "Концентрация"
+    ]
+  },
+  {
+    "latin": "solutio",
+    "ru": "Раствор",
+    "providedMeanings": [
+      "Раствор"
+    ]
+  },
+  {
+    "latin": "suspensio",
+    "ru": "Суспензия",
+    "providedMeanings": [
+      "Суспензия"
+    ]
+  },
+  {
+    "latin": "emulsio",
+    "ru": "Эмульсия",
+    "providedMeanings": [
+      "Эмульсия"
+    ]
+  },
+  {
+    "latin": "tinctura",
+    "ru": "Настойка",
+    "providedMeanings": [
+      "Настойка"
+    ]
+  },
+  {
+    "latin": "extractum",
+    "ru": "Экстракт",
+    "providedMeanings": [
+      "Экстракт"
+    ]
+  },
+  {
+    "latin": "infusum",
+    "ru": "Настой",
+    "providedMeanings": [
+      "Настой"
+    ]
+  },
+  {
+    "latin": "decoctum",
+    "ru": "Отвар",
+    "providedMeanings": [
+      "Отвар"
+    ]
+  },
+  {
+    "latin": "sirupus",
+    "ru": "Сироп",
+    "providedMeanings": [
+      "Сироп"
+    ]
+  },
+  {
+    "latin": "pulvis",
+    "ru": "Порошок",
+    "providedMeanings": [
+      "Порошок"
+    ]
+  },
+  {
+    "latin": "granulum",
+    "ru": "Гранула",
+    "providedMeanings": [
+      "Гранула"
+    ]
+  },
+  {
+    "latin": "tabuletta",
+    "ru": "Таблетка",
+    "providedMeanings": [
+      "Таблетка"
+    ]
+  },
+  {
+    "latin": "capsula",
+    "ru": "Капсула",
+    "providedMeanings": [
+      "Капсула"
+    ]
+  },
+  {
+    "latin": "dragee",
+    "ru": "Драже",
+    "providedMeanings": [
+      "Драже"
+    ]
+  },
+  {
+    "latin": "suppositorium",
+    "ru": "Суппозиторий",
+    "providedMeanings": [
+      "Суппозиторий"
+    ]
+  },
+  {
+    "latin": "unguentum",
+    "ru": "Мазь",
+    "providedMeanings": [
+      "Мазь"
+    ]
+  },
+  {
+    "latin": "cremor",
+    "ru": "Крем",
+    "providedMeanings": [
+      "Крем"
+    ]
+  },
+  {
+    "latin": "gelum",
+    "ru": "Гель",
+    "providedMeanings": [
+      "Гель"
+    ]
+  },
+  {
+    "latin": "pasta",
+    "ru": "Паста",
+    "providedMeanings": [
+      "Паста"
+    ]
+  },
+  {
+    "latin": "linimentum",
+    "ru": "Линимент",
+    "providedMeanings": [
+      "Линимент"
+    ]
+  },
+  {
+    "latin": "aerosolum",
+    "ru": "Аэрозоль",
+    "providedMeanings": [
+      "Аэрозоль"
+    ]
+  },
+  {
+    "latin": "guttae",
+    "ru": "Капли",
+    "providedMeanings": [
+      "Капли"
+    ]
+  },
+  {
+    "latin": "solutio injectabilis",
+    "ru": "Раствор для инъекций",
+    "providedMeanings": [
+      "Раствор для инъекций"
+    ]
+  },
+  {
+    "latin": "infusio intravenosa",
+    "ru": "Внутривенная инфузия",
+    "providedMeanings": [
+      "Внутривенная инфузия"
+    ]
+  },
+  {
+    "latin": "injectio intramuscularis",
+    "ru": "Внутримышечная инъекция",
+    "providedMeanings": [
+      "Внутримышечная инъекция"
+    ]
+  },
+  {
+    "latin": "injectio subcutanea",
+    "ru": "Подкожная инъекция",
+    "providedMeanings": [
+      "Подкожная инъекция"
+    ]
+  },
+  {
+    "latin": "administratio oralis",
+    "ru": "Пероральное введение",
+    "providedMeanings": [
+      "Пероральное введение"
+    ]
+  },
+  {
+    "latin": "administratio parenteralis",
+    "ru": "Парентеральное введение",
+    "providedMeanings": [
+      "Парентеральное введение"
+    ]
+  },
+  {
+    "latin": "administratio topica",
+    "ru": "Местное применение",
+    "providedMeanings": [
+      "Местное применение"
+    ]
+  },
+  {
+    "latin": "administratio rectalis",
+    "ru": "Ректальное введение",
+    "providedMeanings": [
+      "Ректальное введение"
+    ]
+  },
+  {
+    "latin": "administratio inhalatoria",
+    "ru": "Ингаляционное введение",
+    "providedMeanings": [
+      "Ингаляционное введение"
+    ]
+  },
+  {
+    "latin": "absorptio",
+    "ru": "Всасывание",
+    "providedMeanings": [
+      "Всасывание"
+    ]
+  },
+  {
+    "latin": "distributio",
+    "ru": "Распределение",
+    "providedMeanings": [
+      "Распределение"
+    ]
+  },
+  {
+    "latin": "metabolismus medicamenti",
+    "ru": "Метаболизм лекарственного средства",
+    "providedMeanings": [
+      "Метаболизм лекарственного средства"
+    ]
+  },
+  {
+    "latin": "excretio",
+    "ru": "Выведение",
+    "providedMeanings": [
+      "Выведение"
+    ]
+  },
+  {
+    "latin": "biodisponibilitas",
+    "ru": "Биодоступность",
+    "providedMeanings": [
+      "Биодоступность"
+    ]
+  },
+  {
+    "latin": "semivita biologica",
+    "ru": "Биологический период полувыведения",
+    "providedMeanings": [
+      "Биологический период полувыведения"
+    ]
+  },
+  {
+    "latin": "clearance",
+    "ru": "Клиренс",
+    "providedMeanings": [
+      "Клиренс"
+    ]
+  },
+  {
+    "latin": "pharmacokinetica",
+    "ru": "Фармакокинетика",
+    "providedMeanings": [
+      "Фармакокинетика"
+    ]
+  },
+  {
+    "latin": "pharmacodynamica",
+    "ru": "Фармакодинамика",
+    "providedMeanings": [
+      "Фармакодинамика"
+    ]
+  },
+  {
+    "latin": "receptor",
+    "ru": "Рецептор",
+    "providedMeanings": [
+      "Рецептор"
+    ]
+  },
+  {
+    "latin": "agonista receptoris",
+    "ru": "Агонист рецептора",
+    "providedMeanings": [
+      "Агонист рецептора"
+    ]
+  },
+  {
+    "latin": "antagonista receptoris",
+    "ru": "Антагонист рецептора",
+    "providedMeanings": [
+      "Антагонист рецептора"
+    ]
+  },
+  {
+    "latin": "agonista partialis",
+    "ru": "Частичный агонист",
+    "providedMeanings": [
+      "Частичный агонист"
+    ]
+  },
+  {
+    "latin": "antagonismus competitivus",
+    "ru": "Конкурентный антагонизм",
+    "providedMeanings": [
+      "Конкурентный антагонизм"
+    ]
+  },
+  {
+    "latin": "antagonismus noncompetitivus",
+    "ru": "Неконкурентный антагонизм",
+    "providedMeanings": [
+      "Неконкурентный антагонизм"
+    ]
+  },
+  {
+    "latin": "effectus therapeuticus",
+    "ru": "Терапевтический эффект",
+    "providedMeanings": [
+      "Терапевтический эффект"
+    ]
+  },
+  {
+    "latin": "effectus adversus",
+    "ru": "Нежелательный эффект",
+    "providedMeanings": [
+      "Нежелательный эффект"
+    ]
+  },
+  {
+    "latin": "reactio adversa",
+    "ru": "Нежелательная реакция",
+    "providedMeanings": [
+      "Нежелательная реакция"
+    ]
+  },
+  {
+    "latin": "toxicitas",
+    "ru": "Токсичность",
+    "providedMeanings": [
+      "Токсичность"
+    ]
+  },
+  {
+    "latin": "intoxicatio",
+    "ru": "Интоксикация",
+    "providedMeanings": [
+      "Интоксикация"
+    ]
+  },
+  {
+    "latin": "allergia medicamentosa",
+    "ru": "Лекарственная аллергия",
+    "providedMeanings": [
+      "Лекарственная аллергия"
+    ]
+  },
+  {
+    "latin": "tolerantia",
+    "ru": "Толерантность",
+    "providedMeanings": [
+      "Толерантность"
+    ]
+  },
+  {
+    "latin": "tachyphylaxis",
+    "ru": "Тахифилаксия",
+    "providedMeanings": [
+      "Тахифилаксия"
+    ]
+  },
+  {
+    "latin": "dependentia medicamentosa",
+    "ru": "Лекарственная зависимость",
+    "providedMeanings": [
+      "Лекарственная зависимость"
+    ]
+  },
+  {
+    "latin": "interactio medicamentorum",
+    "ru": "Лекарственное взаимодействие",
+    "providedMeanings": [
+      "Лекарственное взаимодействие"
+    ]
+  },
+  {
+    "latin": "synergismus",
+    "ru": "Синергизм",
+    "providedMeanings": [
+      "Синергизм"
+    ]
+  },
+  {
+    "latin": "antagonismus",
+    "ru": "Антагонизм",
+    "providedMeanings": [
+      "Антагонизм"
+    ]
+  },
+  {
+    "latin": "inductio enzymatica",
+    "ru": "Индукция ферментов",
+    "providedMeanings": [
+      "Индукция ферментов"
+    ]
+  },
+  {
+    "latin": "inhibitio enzymatica",
+    "ru": "Ингибирование ферментов",
+    "providedMeanings": [
+      "Ингибирование ферментов"
+    ]
+  },
+  {
+    "latin": "antibioticum",
+    "ru": "Антибиотик",
+    "providedMeanings": [
+      "Антибиотик"
+    ]
+  },
+  {
+    "latin": "antimicrobicum",
+    "ru": "Противомикробное средство",
+    "providedMeanings": [
+      "Противомикробное средство"
+    ]
+  },
+  {
+    "latin": "antivirale",
+    "ru": "Противовирусное средство",
+    "providedMeanings": [
+      "Противовирусное средство"
+    ]
+  },
+  {
+    "latin": "antimycoticum",
+    "ru": "Противогрибковое средство",
+    "providedMeanings": [
+      "Противогрибковое средство"
+    ]
+  },
+  {
+    "latin": "antiparasiticum",
+    "ru": "Противопаразитарное средство",
+    "providedMeanings": [
+      "Противопаразитарное средство"
+    ]
+  },
+  {
+    "latin": "analgeticum",
+    "ru": "Анальгетик",
+    "providedMeanings": [
+      "Анальгетик"
+    ]
+  },
+  {
+    "latin": "anaestheticum",
+    "ru": "Анестетик",
+    "providedMeanings": [
+      "Анестетик"
+    ]
+  },
+  {
+    "latin": "anaestheticum locale",
+    "ru": "Местный анестетик",
+    "providedMeanings": [
+      "Местный анестетик"
+    ]
+  },
+  {
+    "latin": "anaestheticum generale",
+    "ru": "Средство для общей анестезии",
+    "providedMeanings": [
+      "Средство для общей анестезии"
+    ]
+  },
+  {
+    "latin": "antipyreticum",
+    "ru": "Жаропонижающее средство",
+    "providedMeanings": [
+      "Жаропонижающее средство"
+    ]
+  },
+  {
+    "latin": "antiphlogisticum",
+    "ru": "Противовоспалительное средство",
+    "providedMeanings": [
+      "Противовоспалительное средство"
+    ]
+  },
+  {
+    "latin": "antihistaminicum",
+    "ru": "Антигистаминное средство",
+    "providedMeanings": [
+      "Антигистаминное средство"
+    ]
+  },
+  {
+    "latin": "antihypertensivum",
+    "ru": "Антигипертензивное средство",
+    "providedMeanings": [
+      "Антигипертензивное средство"
+    ]
+  },
+  {
+    "latin": "diureticum",
+    "ru": "Диуретик",
+    "providedMeanings": [
+      "Диуретик"
+    ]
+  },
+  {
+    "latin": "vasodilatator",
+    "ru": "Сосудорасширяющее средство",
+    "providedMeanings": [
+      "Сосудорасширяющее средство"
+    ]
+  },
+  {
+    "latin": "vasoconstrictor",
+    "ru": "Сосудосуживающее средство",
+    "providedMeanings": [
+      "Сосудосуживающее средство"
+    ]
+  },
+  {
+    "latin": "anticoagulans",
+    "ru": "Антикоагулянт",
+    "providedMeanings": [
+      "Антикоагулянт"
+    ]
+  },
+  {
+    "latin": "antiaggregans",
+    "ru": "Антиагрегант",
+    "providedMeanings": [
+      "Антиагрегант"
+    ]
+  },
+  {
+    "latin": "thrombolyticum",
+    "ru": "Тромболитическое средство",
+    "providedMeanings": [
+      "Тромболитическое средство"
+    ]
+  },
+  {
+    "latin": "bronchodilatator",
+    "ru": "Бронходилататор",
+    "providedMeanings": [
+      "Бронходилататор"
+    ]
+  },
+  {
+    "latin": "mucolyticum",
+    "ru": "Муколитическое средство",
+    "providedMeanings": [
+      "Муколитическое средство"
+    ]
+  },
+  {
+    "latin": "expectorans",
+    "ru": "Отхаркивающее средство",
+    "providedMeanings": [
+      "Отхаркивающее средство"
+    ]
+  },
+  {
+    "latin": "antitussivum",
+    "ru": "Противокашлевое средство",
+    "providedMeanings": [
+      "Противокашлевое средство"
+    ]
+  },
+  {
+    "latin": "laxans",
+    "ru": "Слабительное средство",
+    "providedMeanings": [
+      "Слабительное средство"
+    ]
+  },
+  {
+    "latin": "antidiarrhoicum",
+    "ru": "Противодиарейное средство",
+    "providedMeanings": [
+      "Противодиарейное средство"
+    ]
+  },
+  {
+    "latin": "microbiologia",
+    "ru": "Микробиология",
+    "providedMeanings": [
+      "Микробиология"
+    ]
+  },
+  {
+    "latin": "immunologia",
+    "ru": "Иммунология",
+    "providedMeanings": [
+      "Иммунология"
+    ]
+  },
+  {
+    "latin": "microorganismus",
+    "ru": "Микроорганизм",
+    "providedMeanings": [
+      "Микроорганизм"
+    ]
+  },
+  {
+    "latin": "bacterium",
+    "ru": "Бактерия",
+    "providedMeanings": [
+      "Бактерия"
+    ]
+  },
+  {
+    "latin": "virus",
+    "ru": "Вирус",
+    "providedMeanings": [
+      "Вирус"
+    ]
+  },
+  {
+    "latin": "fungus",
+    "ru": "Гриб",
+    "providedMeanings": [
+      "Гриб"
+    ]
+  },
+  {
+    "latin": "protozoon",
+    "ru": "Простейшее",
+    "providedMeanings": [
+      "Простейшее"
+    ]
+  },
+  {
+    "latin": "parasitus",
+    "ru": "Паразит",
+    "providedMeanings": [
+      "Паразит"
+    ]
+  },
+  {
+    "latin": "bacterium pathogenicum",
+    "ru": "Патогенная бактерия",
+    "providedMeanings": [
+      "Патогенная бактерия"
+    ]
+  },
+  {
+    "latin": "bacterium opportunisticum",
+    "ru": "Условно-патогенная бактерия",
+    "providedMeanings": [
+      "Условно-патогенная бактерия"
+    ]
+  },
+  {
+    "latin": "flora microbialis",
+    "ru": "Микробная флора",
+    "providedMeanings": [
+      "Микробная флора"
+    ]
+  },
+  {
+    "latin": "microbiota",
+    "ru": "Микробиота",
+    "providedMeanings": [
+      "Микробиота"
+    ]
+  },
+  {
+    "latin": "infectio",
+    "ru": "Инфекция",
+    "providedMeanings": [
+      "Инфекция"
+    ]
+  },
+  {
+    "latin": "infectio bacterialis",
+    "ru": "Бактериальная инфекция",
+    "providedMeanings": [
+      "Бактериальная инфекция"
+    ]
+  },
+  {
+    "latin": "infectio viralis",
+    "ru": "Вирусная инфекция",
+    "providedMeanings": [
+      "Вирусная инфекция"
+    ]
+  },
+  {
+    "latin": "infectio fungalis",
+    "ru": "Грибковая инфекция",
+    "providedMeanings": [
+      "Грибковая инфекция"
+    ]
+  },
+  {
+    "latin": "infectio parasitaria",
+    "ru": "Паразитарная инфекция",
+    "providedMeanings": [
+      "Паразитарная инфекция"
+    ]
+  },
+  {
+    "latin": "contagium",
+    "ru": "Инфекционный агент",
+    "providedMeanings": [
+      "Инфекционный агент"
+    ]
+  },
+  {
+    "latin": "transmissio infectionis",
+    "ru": "Передача инфекции",
+    "providedMeanings": [
+      "Передача инфекции"
+    ]
+  },
+  {
+    "latin": "incubatio",
+    "ru": "Инкубационный период",
+    "providedMeanings": [
+      "Инкубационный период"
+    ]
+  },
+  {
+    "latin": "virulentia",
+    "ru": "Вирулентность",
+    "providedMeanings": [
+      "Вирулентность"
+    ]
+  },
+  {
+    "latin": "pathogenicitas",
+    "ru": "Патогенность",
+    "providedMeanings": [
+      "Патогенность"
+    ]
+  },
+  {
+    "latin": "toxinum",
+    "ru": "Токсин",
+    "providedMeanings": [
+      "Токсин"
+    ]
+  },
+  {
+    "latin": "endotoxinum",
+    "ru": "Эндотоксин",
+    "providedMeanings": [
+      "Эндотоксин"
+    ]
+  },
+  {
+    "latin": "exotoxinum",
+    "ru": "Экзотоксин",
+    "providedMeanings": [
+      "Экзотоксин"
+    ]
+  },
+  {
+    "latin": "antigenum",
+    "ru": "Антиген",
+    "providedMeanings": [
+      "Антиген"
+    ]
+  },
+  {
+    "latin": "anticorpus",
+    "ru": "Антитело",
+    "providedMeanings": [
+      "Антитело"
+    ]
+  },
+  {
+    "latin": "immunoglobulinum",
+    "ru": "Иммуноглобулин",
+    "providedMeanings": [
+      "Иммуноглобулин"
+    ]
+  },
+  {
+    "latin": "immunitas",
+    "ru": "Иммунитет",
+    "providedMeanings": [
+      "Иммунитет"
+    ]
+  },
+  {
+    "latin": "immunitas innata",
+    "ru": "Врожденный иммунитет",
+    "providedMeanings": [
+      "Врожденный иммунитет"
+    ]
+  },
+  {
+    "latin": "immunitas acquisita",
+    "ru": "Приобретённый иммунитет",
+    "providedMeanings": [
+      "Приобретённый иммунитет"
+    ]
+  },
+  {
+    "latin": "immunitas activa",
+    "ru": "Активный иммунитет",
+    "providedMeanings": [
+      "Активный иммунитет"
+    ]
+  },
+  {
+    "latin": "immunitas passiva",
+    "ru": "Пассивный иммунитет",
+    "providedMeanings": [
+      "Пассивный иммунитет"
+    ]
+  },
+  {
+    "latin": "immunitas cellularis",
+    "ru": "Клеточный иммунитет",
+    "providedMeanings": [
+      "Клеточный иммунитет"
+    ]
+  },
+  {
+    "latin": "immunitas humoralis",
+    "ru": "Гуморальный иммунитет",
+    "providedMeanings": [
+      "Гуморальный иммунитет"
+    ]
+  },
+  {
+    "latin": "immunodeficientia",
+    "ru": "Иммунодефицит",
+    "providedMeanings": [
+      "Иммунодефицит"
+    ]
+  },
+  {
+    "latin": "immunosuppressio",
+    "ru": "Иммуносупрессия",
+    "providedMeanings": [
+      "Иммуносупрессия"
+    ]
+  },
+  {
+    "latin": "immunostimulatio",
+    "ru": "Иммуностимуляция",
+    "providedMeanings": [
+      "Иммуностимуляция"
+    ]
+  },
+  {
+    "latin": "autoimmunitas",
+    "ru": "Аутоиммунитет",
+    "providedMeanings": [
+      "Аутоиммунитет"
+    ]
+  },
+  {
+    "latin": "morbus autoimmunis",
+    "ru": "Аутоиммунное заболевание",
+    "providedMeanings": [
+      "Аутоиммунное заболевание"
+    ]
+  },
+  {
+    "latin": "allergia",
+    "ru": "Аллергия",
+    "providedMeanings": [
+      "Аллергия"
+    ]
+  },
+  {
+    "latin": "hypersensibilitas",
+    "ru": "Гиперчувствительность",
+    "providedMeanings": [
+      "Гиперчувствительность"
+    ]
+  },
+  {
+    "latin": "anaphylaxis",
+    "ru": "Анафилаксия",
+    "providedMeanings": [
+      "Анафилаксия"
+    ]
+  },
+  {
+    "latin": "antigenum specificum",
+    "ru": "Специфический антиген",
+    "providedMeanings": [
+      "Специфический антиген"
+    ]
+  },
+  {
+    "latin": "complexus antigeno-anticorporalis",
+    "ru": "Комплекс антиген–антитело",
+    "providedMeanings": [
+      "Комплекс антиген–антитело"
+    ]
+  },
+  {
+    "latin": "lymphocytus",
+    "ru": "Лимфоцит",
+    "providedMeanings": [
+      "Лимфоцит"
+    ]
+  },
+  {
+    "latin": "lymphocytus t",
+    "ru": "Т-лимфоцит",
+    "providedMeanings": [
+      "Т-лимфоцит"
+    ]
+  },
+  {
+    "latin": "lymphocytus b",
+    "ru": "В-лимфоцит",
+    "providedMeanings": [
+      "В-лимфоцит"
+    ]
+  },
+  {
+    "latin": "lymphocytus nk",
+    "ru": "NK-клетка, естественный киллер",
+    "providedMeanings": [
+      "NK-клетка, естественный киллер"
+    ]
+  },
+  {
+    "latin": "plasmocytus",
+    "ru": "Плазматическая клетка",
+    "providedMeanings": [
+      "Плазматическая клетка"
+    ]
+  },
+  {
+    "latin": "macrophagus",
+    "ru": "Макрофаг",
+    "providedMeanings": [
+      "Макрофаг"
+    ]
+  },
+  {
+    "latin": "monocytus",
+    "ru": "Моноцит",
+    "providedMeanings": [
+      "Моноцит"
+    ]
+  },
+  {
+    "latin": "neutrophilus",
+    "ru": "Нейтрофил",
+    "providedMeanings": [
+      "Нейтрофил"
+    ]
+  },
+  {
+    "latin": "eosinophilus",
+    "ru": "Эозинофил",
+    "providedMeanings": [
+      "Эозинофил"
+    ]
+  },
+  {
+    "latin": "basophilus",
+    "ru": "Базофил",
+    "providedMeanings": [
+      "Базофил"
+    ]
+  },
+  {
+    "latin": "mastocytus",
+    "ru": "Тучная клетка",
+    "providedMeanings": [
+      "Тучная клетка"
+    ]
+  },
+  {
+    "latin": "cellula dendritica",
+    "ru": "Дендритная клетка",
+    "providedMeanings": [
+      "Дендритная клетка"
+    ]
+  },
+  {
+    "latin": "phagocytosis",
+    "ru": "Фагоцитоз",
+    "providedMeanings": [
+      "Фагоцитоз"
+    ]
+  },
+  {
+    "latin": "chemotaxis",
+    "ru": "Хемотаксис",
+    "providedMeanings": [
+      "Хемотаксис"
+    ]
+  },
+  {
+    "latin": "opsonisatio",
+    "ru": "Опсонизация",
+    "providedMeanings": [
+      "Опсонизация"
+    ]
+  },
+  {
+    "latin": "complementum",
+    "ru": "Система комплемента",
+    "providedMeanings": [
+      "Система комплемента"
+    ]
+  },
+  {
+    "latin": "cytokinum",
+    "ru": "Цитокин",
+    "providedMeanings": [
+      "Цитокин"
+    ]
+  },
+  {
+    "latin": "interleukinum",
+    "ru": "Интерлейкин",
+    "providedMeanings": [
+      "Интерлейкин"
+    ]
+  },
+  {
+    "latin": "interferonum",
+    "ru": "Интерферон",
+    "providedMeanings": [
+      "Интерферон"
+    ]
+  },
+  {
+    "latin": "tumoris necrosis factor",
+    "ru": "Фактор некроза опухоли",
+    "providedMeanings": [
+      "Фактор некроза опухоли"
+    ]
+  },
+  {
+    "latin": "histocompatibilitas",
+    "ru": "Гистосовместимость",
+    "providedMeanings": [
+      "Гистосовместимость"
+    ]
+  },
+  {
+    "latin": "complexus maioris histocompatibilitatis",
+    "ru": "Главный комплекс гистосовместимости",
+    "providedMeanings": [
+      "Главный комплекс гистосовместимости"
+    ]
+  },
+  {
+    "latin": "immunoglobulinum a",
+    "ru": "Иммуноглобулин A",
+    "providedMeanings": [
+      "Иммуноглобулин A"
+    ]
+  },
+  {
+    "latin": "immunoglobulinum g",
+    "ru": "Иммуноглобулин G",
+    "providedMeanings": [
+      "Иммуноглобулин G"
+    ]
+  },
+  {
+    "latin": "immunoglobulinum m",
+    "ru": "Иммуноглобулин M",
+    "providedMeanings": [
+      "Иммуноглобулин M"
+    ]
+  },
+  {
+    "latin": "immunoglobulinum e",
+    "ru": "Иммуноглобулин E",
+    "providedMeanings": [
+      "Иммуноглобулин E"
+    ]
+  },
+  {
+    "latin": "immunoglobulinum d",
+    "ru": "Иммуноглобулин D",
+    "providedMeanings": [
+      "Иммуноглобулин D"
+    ]
+  },
+  {
+    "latin": "vaccinum",
+    "ru": "Вакцина",
+    "providedMeanings": [
+      "Вакцина"
+    ]
+  },
+  {
+    "latin": "vaccinatio",
+    "ru": "Вакцинация",
+    "providedMeanings": [
+      "Вакцинация"
+    ]
+  },
+  {
+    "latin": "immunisatio",
+    "ru": "Иммунизация",
+    "providedMeanings": [
+      "Иммунизация"
+    ]
+  },
+  {
+    "latin": "serum immune",
+    "ru": "Иммунная сыворотка",
+    "providedMeanings": [
+      "Иммунная сыворотка"
+    ]
+  },
+  {
+    "latin": "serotherapia",
+    "ru": "Серотерапия",
+    "providedMeanings": [
+      "Серотерапия"
+    ]
+  },
+  {
+    "latin": "resistentia antimicrobialis",
+    "ru": "Антимикробная резистентность",
+    "providedMeanings": [
+      "Антимикробная резистентность"
+    ]
+  },
+  {
+    "latin": "cultura bacterialis",
+    "ru": "Бактериальная культура",
+    "providedMeanings": [
+      "Бактериальная культура"
+    ]
+  },
+  {
+    "latin": "cultivatio microorganismorum",
+    "ru": "Культивирование микроорганизмов",
+    "providedMeanings": [
+      "Культивирование микроорганизмов"
+    ]
+  },
+  {
+    "latin": "medium nutritivum",
+    "ru": "Питательная среда",
+    "providedMeanings": [
+      "Питательная среда"
+    ]
+  },
+  {
+    "latin": "agar nutritivus",
+    "ru": "Питательный агар",
+    "providedMeanings": [
+      "Питательный агар"
+    ]
+  },
+  {
+    "latin": "sterilisatio",
+    "ru": "Стерилизация",
+    "providedMeanings": [
+      "Стерилизация"
+    ]
+  },
+  {
+    "latin": "disinfectio",
+    "ru": "Дезинфекция",
+    "providedMeanings": [
+      "Дезинфекция"
+    ]
+  },
+  {
+    "latin": "antisepsis",
+    "ru": "Антисептика",
+    "providedMeanings": [
+      "Антисептика"
+    ]
+  },
+  {
+    "latin": "asepsis",
+    "ru": "Асептика",
+    "providedMeanings": [
+      "Асептика"
+    ]
+  },
+  {
+    "latin": "contaminatio",
+    "ru": "Контаминация",
+    "providedMeanings": [
+      "Контаминация"
+    ]
+  },
+  {
+    "latin": "colonisatio",
+    "ru": "Колонизация",
+    "providedMeanings": [
+      "Колонизация"
+    ]
+  },
+  {
+    "latin": "viraemia",
+    "ru": "Вирусемия",
+    "providedMeanings": [
+      "Вирусемия"
+    ]
+  },
+  {
+    "latin": "fungaemia",
+    "ru": "Фунгемия",
+    "providedMeanings": [
+      "Фунгемия"
+    ]
+  },
+  {
+    "latin": "zoonosis",
+    "ru": "Зооноз",
+    "providedMeanings": [
+      "Зооноз"
+    ]
+  },
+  {
+    "latin": "epidemia",
+    "ru": "Эпидемия",
+    "providedMeanings": [
+      "Эпидемия"
+    ]
+  },
+  {
+    "latin": "pandemia",
+    "ru": "Пандемия",
+    "providedMeanings": [
+      "Пандемия"
+    ]
+  },
+  {
+    "latin": "endemia",
+    "ru": "Эндемия",
+    "providedMeanings": [
+      "Эндемия"
+    ]
+  },
+  {
+    "latin": "prophylaxis",
+    "ru": "Профилактика",
+    "providedMeanings": [
+      "Профилактика"
+    ]
+  },
+  {
+    "latin": "infectio nosocomialis",
+    "ru": "Внутрибольничная инфекция",
+    "providedMeanings": [
+      "Внутрибольничная инфекция"
+    ]
+  },
+  {
+    "latin": "haematologia",
+    "ru": "Гематология",
+    "providedMeanings": [
+      "Гематология"
+    ]
+  },
+  {
+    "latin": "sanguis",
+    "ru": "Кровь",
+    "providedMeanings": [
+      "Кровь"
+    ]
+  },
+  {
+    "latin": "plasma sanguinis",
+    "ru": "Плазма крови",
+    "providedMeanings": [
+      "Плазма крови"
+    ]
+  },
+  {
+    "latin": "serum sanguinis",
+    "ru": "Сыворотка крови",
+    "providedMeanings": [
+      "Сыворотка крови"
+    ]
+  },
+  {
+    "latin": "elementa figurata sanguinis",
+    "ru": "Форменные элементы крови",
+    "providedMeanings": [
+      "Форменные элементы крови"
+    ]
+  },
+  {
+    "latin": "erythrocytus",
+    "ru": "Эритроцит",
+    "providedMeanings": [
+      "Эритроцит"
+    ]
+  },
+  {
+    "latin": "leucocytus",
+    "ru": "Лейкоцит",
+    "providedMeanings": [
+      "Лейкоцит"
+    ]
+  },
+  {
+    "latin": "thrombocytus",
+    "ru": "Тромбоцит",
+    "providedMeanings": [
+      "Тромбоцит"
+    ]
+  },
+  {
+    "latin": "haemoglobinum",
+    "ru": "Гемоглобин",
+    "providedMeanings": [
+      "Гемоглобин"
+    ]
+  },
+  {
+    "latin": "haematocritus",
+    "ru": "Гематокрит",
+    "providedMeanings": [
+      "Гематокрит"
+    ]
+  },
+  {
+    "latin": "erythropoiesis",
+    "ru": "Эритропоэз",
+    "providedMeanings": [
+      "Эритропоэз"
+    ]
+  },
+  {
+    "latin": "leucopoiesis",
+    "ru": "Лейкопоэз",
+    "providedMeanings": [
+      "Лейкопоэз"
+    ]
+  },
+  {
+    "latin": "thrombocytopoiesis",
+    "ru": "Тромбоцитопоэз",
+    "providedMeanings": [
+      "Тромбоцитопоэз"
+    ]
+  },
+  {
+    "latin": "haematopoiesis",
+    "ru": "Кроветворение",
+    "providedMeanings": [
+      "Кроветворение"
+    ]
+  },
+  {
+    "latin": "medulla ossium rubra",
+    "ru": "Красный костный мозг",
+    "providedMeanings": [
+      "Красный костный мозг"
+    ]
+  },
+  {
+    "latin": "medulla ossium flava",
+    "ru": "Жёлтый костный мозг",
+    "providedMeanings": [
+      "Жёлтый костный мозг"
+    ]
+  },
+  {
+    "latin": "cellula progenitor",
+    "ru": "Клетка-предшественник",
+    "providedMeanings": [
+      "Клетка-предшественник"
+    ]
+  },
+  {
+    "latin": "cellula haematopoietica steminalis",
+    "ru": "Гемопоэтическая стволовая клетка",
+    "providedMeanings": [
+      "Гемопоэтическая стволовая клетка"
+    ]
+  },
+  {
+    "latin": "reticulocytus",
+    "ru": "Ретикулоцит",
+    "providedMeanings": [
+      "Ретикулоцит"
+    ]
+  },
+  {
+    "latin": "normocytus",
+    "ru": "Нормоцит",
+    "providedMeanings": [
+      "Нормоцит"
+    ]
+  },
+  {
+    "latin": "microcytus",
+    "ru": "Микроцит",
+    "providedMeanings": [
+      "Микроцит"
+    ]
+  },
+  {
+    "latin": "macrocytus",
+    "ru": "Макроцит",
+    "providedMeanings": [
+      "Макроцит"
+    ]
+  },
+  {
+    "latin": "anisocytosis",
+    "ru": "Анизоцитоз",
+    "providedMeanings": [
+      "Анизоцитоз"
+    ]
+  },
+  {
+    "latin": "poikilocytosis",
+    "ru": "Пойкилоцитоз",
+    "providedMeanings": [
+      "Пойкилоцитоз"
+    ]
+  },
+  {
+    "latin": "spherocytus",
+    "ru": "Сфероцит",
+    "providedMeanings": [
+      "Сфероцит"
+    ]
+  },
+  {
+    "latin": "schistocytus",
+    "ru": "Шистоцит",
+    "providedMeanings": [
+      "Шистоцит"
+    ]
+  },
+  {
+    "latin": "siderocytus",
+    "ru": "Сидероцит",
+    "providedMeanings": [
+      "Сидероцит"
+    ]
+  },
+  {
+    "latin": "erythroblastus",
+    "ru": "Эритробласт",
+    "providedMeanings": [
+      "Эритробласт"
+    ]
+  },
+  {
+    "latin": "proerythroblastus",
+    "ru": "Проэритробласт",
+    "providedMeanings": [
+      "Проэритробласт"
+    ]
+  },
+  {
+    "latin": "myeloblastus",
+    "ru": "Миелобласт",
+    "providedMeanings": [
+      "Миелобласт"
+    ]
+  },
+  {
+    "latin": "promyelocytus",
+    "ru": "Промиелоцит",
+    "providedMeanings": [
+      "Промиелоцит"
+    ]
+  },
+  {
+    "latin": "myelocytus",
+    "ru": "Миелоцит",
+    "providedMeanings": [
+      "Миелоцит"
+    ]
+  },
+  {
+    "latin": "metamyelocytus",
+    "ru": "Метамиелоцит",
+    "providedMeanings": [
+      "Метамиелоцит"
+    ]
+  },
+  {
+    "latin": "neutrophilus bacilliformis",
+    "ru": "Палочкоядерный нейтрофил",
+    "providedMeanings": [
+      "Палочкоядерный нейтрофил"
+    ]
+  },
+  {
+    "latin": "neutrophilus segmentatus",
+    "ru": "Сегментоядерный нейтрофил",
+    "providedMeanings": [
+      "Сегментоядерный нейтрофил"
+    ]
+  },
+  {
+    "latin": "lymphocytus parvus",
+    "ru": "Малый лимфоцит",
+    "providedMeanings": [
+      "Малый лимфоцит"
+    ]
+  },
+  {
+    "latin": "lymphocytus magnus",
+    "ru": "Большой лимфоцит",
+    "providedMeanings": [
+      "Большой лимфоцит"
+    ]
+  },
+  {
+    "latin": "megakaryocytus",
+    "ru": "Мегакариоцит",
+    "providedMeanings": [
+      "Мегакариоцит"
+    ]
+  },
+  {
+    "latin": "megakaryoblastus",
+    "ru": "Мегакариобласт",
+    "providedMeanings": [
+      "Мегакариобласт"
+    ]
+  },
+  {
+    "latin": "granulocytus",
+    "ru": "Гранулоцит",
+    "providedMeanings": [
+      "Гранулоцит"
+    ]
+  },
+  {
+    "latin": "agranulocytus",
+    "ru": "Агранулоцит",
+    "providedMeanings": [
+      "Агранулоцит"
+    ]
+  },
+  {
+    "latin": "formula leucocytaria",
+    "ru": "Лейкоцитарная формула",
+    "providedMeanings": [
+      "Лейкоцитарная формула"
+    ]
+  },
+  {
+    "latin": "neutrophilia",
+    "ru": "Нейтрофилия",
+    "providedMeanings": [
+      "Нейтрофилия"
+    ]
+  },
+  {
+    "latin": "neutropenia",
+    "ru": "Нейтропения",
+    "providedMeanings": [
+      "Нейтропения"
+    ]
+  },
+  {
+    "latin": "eosinophilia",
+    "ru": "Эозинофилия",
+    "providedMeanings": [
+      "Эозинофилия"
+    ]
+  },
+  {
+    "latin": "eosinopenia",
+    "ru": "Эозинопения",
+    "providedMeanings": [
+      "Эозинопения"
+    ]
+  },
+  {
+    "latin": "basophilia",
+    "ru": "Базофилия",
+    "providedMeanings": [
+      "Базофилия"
+    ]
+  },
+  {
+    "latin": "lymphocytosis",
+    "ru": "Лимфоцитоз",
+    "providedMeanings": [
+      "Лимфоцитоз"
+    ]
+  },
+  {
+    "latin": "lymphopenia",
+    "ru": "Лимфопения",
+    "providedMeanings": [
+      "Лимфопения"
+    ]
+  },
+  {
+    "latin": "monocytosis",
+    "ru": "Моноцитоз",
+    "providedMeanings": [
+      "Моноцитоз"
+    ]
+  },
+  {
+    "latin": "monocytopenia",
+    "ru": "Моноцитопения",
+    "providedMeanings": [
+      "Моноцитопения"
+    ]
+  },
+  {
+    "latin": "erythrocytosis",
+    "ru": "Эритроцитоз",
+    "providedMeanings": [
+      "Эритроцитоз"
+    ]
+  },
+  {
+    "latin": "erythropenia",
+    "ru": "Эритропения",
+    "providedMeanings": [
+      "Эритропения"
+    ]
+  },
+  {
+    "latin": "polycythaemia",
+    "ru": "Полицитемия",
+    "providedMeanings": [
+      "Полицитемия"
+    ]
+  },
+  {
+    "latin": "anaemia sideropenica",
+    "ru": "Железодефицитная анемия",
+    "providedMeanings": [
+      "Железодефицитная анемия"
+    ]
+  },
+  {
+    "latin": "anaemia megaloblastica",
+    "ru": "Мегалобластная анемия",
+    "providedMeanings": [
+      "Мегалобластная анемия"
+    ]
+  },
+  {
+    "latin": "anaemia perniciosa",
+    "ru": "Пернициозная анемия",
+    "providedMeanings": [
+      "Пернициозная анемия"
+    ]
+  },
+  {
+    "latin": "anaemia haemolytica",
+    "ru": "Гемолитическая анемия",
+    "providedMeanings": [
+      "Гемолитическая анемия"
+    ]
+  },
+  {
+    "latin": "anaemia aplastica",
+    "ru": "Апластическая анемия",
+    "providedMeanings": [
+      "Апластическая анемия"
+    ]
+  },
+  {
+    "latin": "anaemia posthaemorrhagica",
+    "ru": "Постгеморрагическая анемия",
+    "providedMeanings": [
+      "Постгеморрагическая анемия"
+    ]
+  },
+  {
+    "latin": "reticulocytosis",
+    "ru": "Ретикулоцитоз",
+    "providedMeanings": [
+      "Ретикулоцитоз"
+    ]
+  },
+  {
+    "latin": "reticulocytopenia",
+    "ru": "Ретикулоцитопения",
+    "providedMeanings": [
+      "Ретикулоцитопения"
+    ]
+  },
+  {
+    "latin": "thrombocytosis",
+    "ru": "Тромбоцитоз",
+    "providedMeanings": [
+      "Тромбоцитоз"
+    ]
+  },
+  {
+    "latin": "thrombocytopathia",
+    "ru": "Тромбоцитопатия",
+    "providedMeanings": [
+      "Тромбоцитопатия"
+    ]
+  },
+  {
+    "latin": "coagulatio sanguinis",
+    "ru": "Свёртывание крови",
+    "providedMeanings": [
+      "Свёртывание крови"
+    ]
+  },
+  {
+    "latin": "coagulopathia",
+    "ru": "Коагулопатия",
+    "providedMeanings": [
+      "Коагулопатия"
+    ]
+  },
+  {
+    "latin": "haemophilia",
+    "ru": "Гемофилия",
+    "providedMeanings": [
+      "Гемофилия"
+    ]
+  },
+  {
+    "latin": "thrombophilia",
+    "ru": "Тромбофилия",
+    "providedMeanings": [
+      "Тромбофилия"
+    ]
+  },
+  {
+    "latin": "fibrinogenum",
+    "ru": "Фибриноген",
+    "providedMeanings": [
+      "Фибриноген"
+    ]
+  },
+  {
+    "latin": "fibrinum",
+    "ru": "Фибрин",
+    "providedMeanings": [
+      "Фибрин"
+    ]
+  },
+  {
+    "latin": "prothrombinum",
+    "ru": "Протромбин",
+    "providedMeanings": [
+      "Протромбин"
+    ]
+  },
+  {
+    "latin": "thrombinum",
+    "ru": "Тромбин",
+    "providedMeanings": [
+      "Тромбин"
+    ]
+  },
+  {
+    "latin": "plasminogenum",
+    "ru": "Плазминоген",
+    "providedMeanings": [
+      "Плазминоген"
+    ]
+  },
+  {
+    "latin": "plasminum",
+    "ru": "Плазмин",
+    "providedMeanings": [
+      "Плазмин"
+    ]
+  },
+  {
+    "latin": "factor viii coagulationis",
+    "ru": "VIII фактор свёртывания крови",
+    "providedMeanings": [
+      "VIII фактор свёртывания крови"
+    ]
+  },
+  {
+    "latin": "factor ix coagulationis",
+    "ru": "IX фактор свёртывания крови",
+    "providedMeanings": [
+      "IX фактор свёртывания крови"
+    ]
+  },
+  {
+    "latin": "antithrombinum",
+    "ru": "Антитромбин",
+    "providedMeanings": [
+      "Антитромбин"
+    ]
+  },
+  {
+    "latin": "d-dimerum",
+    "ru": "D-димер",
+    "providedMeanings": [
+      "D-димер"
+    ]
+  },
+  {
+    "latin": "sedimentatio erythrocytorum",
+    "ru": "Оседание эритроцитов",
+    "providedMeanings": [
+      "Оседание эритроцитов"
+    ]
+  },
+  {
+    "latin": "coagulogramma",
+    "ru": "Коагулограмма",
+    "providedMeanings": [
+      "Коагулограмма"
+    ]
+  },
+  {
+    "latin": "haemolysis",
+    "ru": "Гемолиз",
+    "providedMeanings": [
+      "Гемолиз"
+    ]
+  },
+  {
+    "latin": "agglutinatio",
+    "ru": "Агглютинация",
+    "providedMeanings": [
+      "Агглютинация"
+    ]
+  },
+  {
+    "latin": "agglutinogenum",
+    "ru": "Агглютиноген",
+    "providedMeanings": [
+      "Агглютиноген"
+    ]
+  },
+  {
+    "latin": "agglutininum",
+    "ru": "Агглютинин",
+    "providedMeanings": [
+      "Агглютинин"
+    ]
+  },
+  {
+    "latin": "antigenum erythrocyticum",
+    "ru": "Эритроцитарный антиген",
+    "providedMeanings": [
+      "Эритроцитарный антиген"
+    ]
+  },
+  {
+    "latin": "systema abo",
+    "ru": "Система групп крови ABO",
+    "providedMeanings": [
+      "Система групп крови ABO"
+    ]
+  },
+  {
+    "latin": "factor rh",
+    "ru": "Резус-фактор",
+    "providedMeanings": [
+      "Резус-фактор"
+    ]
+  },
+  {
+    "latin": "transfusio sanguinis",
+    "ru": "Переливание крови",
+    "providedMeanings": [
+      "Переливание крови"
+    ]
+  },
+  {
+    "latin": "donator sanguinis",
+    "ru": "Донор крови",
+    "providedMeanings": [
+      "Донор крови"
+    ]
+  },
+  {
+    "latin": "recipiens sanguinis",
+    "ru": "Реципиент крови",
+    "providedMeanings": [
+      "Реципиент крови"
+    ]
+  },
+  {
+    "latin": "cardiologia",
+    "ru": "Кардиология",
+    "providedMeanings": [
+      "Кардиология"
+    ]
+  },
+  {
+    "latin": "angiologia",
+    "ru": "Ангиология",
+    "providedMeanings": [
+      "Ангиология"
+    ]
+  },
+  {
+    "latin": "cor",
+    "ru": "Сердце",
+    "providedMeanings": [
+      "Сердце"
+    ]
+  },
+  {
+    "latin": "apex cordis",
+    "ru": "Верхушка сердца",
+    "providedMeanings": [
+      "Верхушка сердца"
+    ]
+  },
+  {
+    "latin": "basis cordis",
+    "ru": "Основание сердца",
+    "providedMeanings": [
+      "Основание сердца"
+    ]
+  },
+  {
+    "latin": "facies sternocostalis cordis",
+    "ru": "Грудино-рёберная поверхность сердца",
+    "providedMeanings": [
+      "Грудино-рёберная поверхность сердца"
+    ]
+  },
+  {
+    "latin": "facies diaphragmatica cordis",
+    "ru": "Диафрагмальная поверхность сердца",
+    "providedMeanings": [
+      "Диафрагмальная поверхность сердца"
+    ]
+  },
+  {
+    "latin": "margo dexter cordis",
+    "ru": "Правый край сердца",
+    "providedMeanings": [
+      "Правый край сердца"
+    ]
+  },
+  {
+    "latin": "margo sinister cordis",
+    "ru": "Левый край сердца",
+    "providedMeanings": [
+      "Левый край сердца"
+    ]
+  },
+  {
+    "latin": "atrium dextrum",
+    "ru": "Правое предсердие",
+    "providedMeanings": [
+      "Правое предсердие"
+    ]
+  },
+  {
+    "latin": "atrium sinistrum",
+    "ru": "Левое предсердие",
+    "providedMeanings": [
+      "Левое предсердие"
+    ]
+  },
+  {
+    "latin": "ventriculus dexter",
+    "ru": "Правый желудочек",
+    "providedMeanings": [
+      "Правый желудочек"
+    ]
+  },
+  {
+    "latin": "ventriculus sinister",
+    "ru": "Левый желудочек",
+    "providedMeanings": [
+      "Левый желудочек"
+    ]
+  },
+  {
+    "latin": "septum interatriale",
+    "ru": "Межпредсердная перегородка",
+    "providedMeanings": [
+      "Межпредсердная перегородка"
+    ]
+  },
+  {
+    "latin": "septum interventriculare",
+    "ru": "Межжелудочковая перегородка",
+    "providedMeanings": [
+      "Межжелудочковая перегородка"
+    ]
+  },
+  {
+    "latin": "valva tricuspidalis",
+    "ru": "Трёхстворчатый клапан",
+    "providedMeanings": [
+      "Трёхстворчатый клапан"
+    ]
+  },
+  {
+    "latin": "valva mitralis",
+    "ru": "Митральный клапан",
+    "providedMeanings": [
+      "Митральный клапан"
+    ]
+  },
+  {
+    "latin": "valva pulmonalis",
+    "ru": "Клапан лёгочного ствола",
+    "providedMeanings": [
+      "Клапан лёгочного ствола"
+    ]
+  },
+  {
+    "latin": "valva aortae",
+    "ru": "Клапан аорты",
+    "providedMeanings": [
+      "Клапан аорты"
+    ]
+  },
+  {
+    "latin": "chordae tendineae",
+    "ru": "Сухожильные хорды",
+    "providedMeanings": [
+      "Сухожильные хорды"
+    ]
+  },
+  {
+    "latin": "musculi papillares",
+    "ru": "Сосочковые мышцы",
+    "providedMeanings": [
+      "Сосочковые мышцы"
+    ]
+  },
+  {
+    "latin": "trabeculae carneae",
+    "ru": "Мясистые трабекулы",
+    "providedMeanings": [
+      "Мясистые трабекулы"
+    ]
+  },
+  {
+    "latin": "auricula dextra",
+    "ru": "Правое ушко сердца",
+    "providedMeanings": [
+      "Правое ушко сердца"
+    ]
+  },
+  {
+    "latin": "auricula sinistra",
+    "ru": "Левое ушко сердца",
+    "providedMeanings": [
+      "Левое ушко сердца"
+    ]
+  },
+  {
+    "latin": "sulcus coronarius",
+    "ru": "Венечная борозда сердца",
+    "providedMeanings": [
+      "Венечная борозда сердца"
+    ]
+  },
+  {
+    "latin": "sulcus interventricularis anterior",
+    "ru": "Передняя межжелудочковая борозда",
+    "providedMeanings": [
+      "Передняя межжелудочковая борозда"
+    ]
+  },
+  {
+    "latin": "sulcus interventricularis posterior",
+    "ru": "Задняя межжелудочковая борозда",
+    "providedMeanings": [
+      "Задняя межжелудочковая борозда"
+    ]
+  },
+  {
+    "latin": "myocardium",
+    "ru": "Миокард",
+    "providedMeanings": [
+      "Миокард"
+    ]
+  },
+  {
+    "latin": "endocardium",
+    "ru": "Эндокард",
+    "providedMeanings": [
+      "Эндокард"
+    ]
+  },
+  {
+    "latin": "epicardium",
+    "ru": "Эпикард",
+    "providedMeanings": [
+      "Эпикард"
+    ]
+  },
+  {
+    "latin": "pericardium",
+    "ru": "Перикард",
+    "providedMeanings": [
+      "Перикард"
+    ]
+  },
+  {
+    "latin": "cavitas pericardiaca",
+    "ru": "Полость перикарда",
+    "providedMeanings": [
+      "Полость перикарда"
+    ]
+  },
+  {
+    "latin": "liquor pericardiacus",
+    "ru": "Перикардиальная жидкость",
+    "providedMeanings": [
+      "Перикардиальная жидкость"
+    ]
+  },
+  {
+    "latin": "arteria coronaria dextra",
+    "ru": "Правая венечная артерия",
+    "providedMeanings": [
+      "Правая венечная артерия"
+    ]
+  },
+  {
+    "latin": "arteria coronaria sinistra",
+    "ru": "Левая венечная артерия",
+    "providedMeanings": [
+      "Левая венечная артерия"
+    ]
+  },
+  {
+    "latin": "ramus interventricularis anterior",
+    "ru": "Передняя межжелудочковая ветвь",
+    "providedMeanings": [
+      "Передняя межжелудочковая ветвь"
+    ]
+  },
+  {
+    "latin": "ramus circumflexus",
+    "ru": "Огибающая ветвь",
+    "providedMeanings": [
+      "Огибающая ветвь"
+    ]
+  },
+  {
+    "latin": "sinus coronarius",
+    "ru": "Венечный синус",
+    "providedMeanings": [
+      "Венечный синус"
+    ]
+  },
+  {
+    "latin": "vena cardiaca magna",
+    "ru": "Большая вена сердца",
+    "providedMeanings": [
+      "Большая вена сердца"
+    ]
+  },
+  {
+    "latin": "vena cardiaca media",
+    "ru": "Средняя вена сердца",
+    "providedMeanings": [
+      "Средняя вена сердца"
+    ]
+  },
+  {
+    "latin": "vena cardiaca parva",
+    "ru": "Малая вена сердца",
+    "providedMeanings": [
+      "Малая вена сердца"
+    ]
+  },
+  {
+    "latin": "aorta",
+    "ru": "Аорта",
+    "providedMeanings": [
+      "Аорта"
+    ]
+  },
+  {
+    "latin": "aorta ascendens",
+    "ru": "Восходящая аорта",
+    "providedMeanings": [
+      "Восходящая аорта"
+    ]
+  },
+  {
+    "latin": "arcus aortae",
+    "ru": "Дуга аорты",
+    "providedMeanings": [
+      "Дуга аорты"
+    ]
+  },
+  {
+    "latin": "aorta descendens",
+    "ru": "Нисходящая аорта",
+    "providedMeanings": [
+      "Нисходящая аорта"
+    ]
+  },
+  {
+    "latin": "truncus brachiocephalicus",
+    "ru": "Плечеголовной ствол",
+    "providedMeanings": [
+      "Плечеголовной ствол"
+    ]
+  },
+  {
+    "latin": "arteria carotis communis",
+    "ru": "Общая сонная артерия",
+    "providedMeanings": [
+      "Общая сонная артерия"
+    ]
+  },
+  {
+    "latin": "arteria carotis interna",
+    "ru": "Внутренняя сонная артерия",
+    "providedMeanings": [
+      "Внутренняя сонная артерия"
+    ]
+  },
+  {
+    "latin": "arteria carotis externa",
+    "ru": "Наружная сонная артерия",
+    "providedMeanings": [
+      "Наружная сонная артерия"
+    ]
+  },
+  {
+    "latin": "arteria vertebralis",
+    "ru": "Позвоночная артерия",
+    "providedMeanings": [
+      "Позвоночная артерия"
+    ]
+  },
+  {
+    "latin": "arteria subclavia",
+    "ru": "Подключичная артерия",
+    "providedMeanings": [
+      "Подключичная артерия"
+    ]
+  },
+  {
+    "latin": "arteria axillaris",
+    "ru": "Подмышечная артерия",
+    "providedMeanings": [
+      "Подмышечная артерия"
+    ]
+  },
+  {
+    "latin": "arteria brachialis",
+    "ru": "Плечевая артерия",
+    "providedMeanings": [
+      "Плечевая артерия"
+    ]
+  },
+  {
+    "latin": "arteria radialis",
+    "ru": "Лучевая артерия",
+    "providedMeanings": [
+      "Лучевая артерия"
+    ]
+  },
+  {
+    "latin": "arteria ulnaris",
+    "ru": "Локтевая артерия",
+    "providedMeanings": [
+      "Локтевая артерия"
+    ]
+  },
+  {
+    "latin": "arcus palmaris superficialis",
+    "ru": "Поверхностная ладонная дуга",
+    "providedMeanings": [
+      "Поверхностная ладонная дуга"
+    ]
+  },
+  {
+    "latin": "arcus palmaris profundus",
+    "ru": "Глубокая ладонная дуга",
+    "providedMeanings": [
+      "Глубокая ладонная дуга"
+    ]
+  },
+  {
+    "latin": "aorta thoracica",
+    "ru": "Грудная аорта",
+    "providedMeanings": [
+      "Грудная аорта"
+    ]
+  },
+  {
+    "latin": "aorta abdominalis",
+    "ru": "Брюшная аорта",
+    "providedMeanings": [
+      "Брюшная аорта"
+    ]
+  },
+  {
+    "latin": "truncus coeliacus",
+    "ru": "Чревный ствол",
+    "providedMeanings": [
+      "Чревный ствол"
+    ]
+  },
+  {
+    "latin": "arteria mesenterica superior",
+    "ru": "Верхняя брыжеечная артерия",
+    "providedMeanings": [
+      "Верхняя брыжеечная артерия"
+    ]
+  },
+  {
+    "latin": "arteria mesenterica inferior",
+    "ru": "Нижняя брыжеечная артерия",
+    "providedMeanings": [
+      "Нижняя брыжеечная артерия"
+    ]
+  },
+  {
+    "latin": "arteria renalis",
+    "ru": "Почечная артерия",
+    "providedMeanings": [
+      "Почечная артерия"
+    ]
+  },
+  {
+    "latin": "arteria iliaca communis",
+    "ru": "Общая подвздошная артерия",
+    "providedMeanings": [
+      "Общая подвздошная артерия"
+    ]
+  },
+  {
+    "latin": "arteria iliaca interna",
+    "ru": "Внутренняя подвздошная артерия",
+    "providedMeanings": [
+      "Внутренняя подвздошная артерия"
+    ]
+  },
+  {
+    "latin": "arteria iliaca externa",
+    "ru": "Наружная подвздошная артерия",
+    "providedMeanings": [
+      "Наружная подвздошная артерия"
+    ]
+  },
+  {
+    "latin": "arteria femoralis",
+    "ru": "Бедренная артерия",
+    "providedMeanings": [
+      "Бедренная артерия"
+    ]
+  },
+  {
+    "latin": "arteria profunda femoris",
+    "ru": "Глубокая артерия бедра",
+    "providedMeanings": [
+      "Глубокая артерия бедра"
+    ]
+  },
+  {
+    "latin": "arteria poplitea",
+    "ru": "Подколенная артерия",
+    "providedMeanings": [
+      "Подколенная артерия"
+    ]
+  },
+  {
+    "latin": "arteria tibialis anterior",
+    "ru": "Передняя большеберцовая артерия",
+    "providedMeanings": [
+      "Передняя большеберцовая артерия"
+    ]
+  },
+  {
+    "latin": "arteria tibialis posterior",
+    "ru": "Задняя большеберцовая артерия",
+    "providedMeanings": [
+      "Задняя большеберцовая артерия"
+    ]
+  },
+  {
+    "latin": "arteria dorsalis pedis",
+    "ru": "Тыльная артерия стопы",
+    "providedMeanings": [
+      "Тыльная артерия стопы"
+    ]
+  },
+  {
+    "latin": "vena cava superior",
+    "ru": "Верхняя полая вена",
+    "providedMeanings": [
+      "Верхняя полая вена"
+    ]
+  },
+  {
+    "latin": "vena cava inferior",
+    "ru": "Нижняя полая вена",
+    "providedMeanings": [
+      "Нижняя полая вена"
+    ]
+  },
+  {
+    "latin": "vena jugularis interna",
+    "ru": "Внутренняя яремная вена",
+    "providedMeanings": [
+      "Внутренняя яремная вена"
+    ]
+  },
+  {
+    "latin": "vena jugularis externa",
+    "ru": "Наружная яремная вена",
+    "providedMeanings": [
+      "Наружная яремная вена"
+    ]
+  },
+  {
+    "latin": "vena subclavia",
+    "ru": "Подключичная вена",
+    "providedMeanings": [
+      "Подключичная вена"
+    ]
+  },
+  {
+    "latin": "vena axillaris",
+    "ru": "Подмышечная вена",
+    "providedMeanings": [
+      "Подмышечная вена"
+    ]
+  },
+  {
+    "latin": "vena brachialis",
+    "ru": "Плечевая вена",
+    "providedMeanings": [
+      "Плечевая вена"
+    ]
+  },
+  {
+    "latin": "vena cephalica",
+    "ru": "Головная вена",
+    "providedMeanings": [
+      "Головная вена"
+    ]
+  },
+  {
+    "latin": "vena basilica",
+    "ru": "Основная вена",
+    "providedMeanings": [
+      "Основная вена"
+    ]
+  },
+  {
+    "latin": "vena mediana cubiti",
+    "ru": "Срединная вена локтя",
+    "providedMeanings": [
+      "Срединная вена локтя"
+    ]
+  },
+  {
+    "latin": "vena azygos",
+    "ru": "Непарная вена",
+    "providedMeanings": [
+      "Непарная вена"
+    ]
+  },
+  {
+    "latin": "vena hemiazygos",
+    "ru": "Полунепарная вена",
+    "providedMeanings": [
+      "Полунепарная вена"
+    ]
+  },
+  {
+    "latin": "vena portae hepatis",
+    "ru": "Воротная вена печени",
+    "providedMeanings": [
+      "Воротная вена печени"
+    ]
+  },
+  {
+    "latin": "vena hepatica",
+    "ru": "Печёночная вена",
+    "providedMeanings": [
+      "Печёночная вена"
+    ]
+  },
+  {
+    "latin": "vena renalis",
+    "ru": "Почечная вена",
+    "providedMeanings": [
+      "Почечная вена"
+    ]
+  },
+  {
+    "latin": "vena iliaca communis",
+    "ru": "Общая подвздошная вена",
+    "providedMeanings": [
+      "Общая подвздошная вена"
+    ]
+  },
+  {
+    "latin": "vena iliaca interna",
+    "ru": "Внутренняя подвздошная вена",
+    "providedMeanings": [
+      "Внутренняя подвздошная вена"
+    ]
+  },
+  {
+    "latin": "vena iliaca externa",
+    "ru": "Наружная подвздошная вена",
+    "providedMeanings": [
+      "Наружная подвздошная вена"
+    ]
+  },
+  {
+    "latin": "vena femoralis",
+    "ru": "Бедренная вена",
+    "providedMeanings": [
+      "Бедренная вена"
+    ]
+  },
+  {
+    "latin": "vena poplitea",
+    "ru": "Подколенная вена",
+    "providedMeanings": [
+      "Подколенная вена"
+    ]
+  },
+  {
+    "latin": "vena saphena magna",
+    "ru": "Большая подкожная вена ноги",
+    "providedMeanings": [
+      "Большая подкожная вена ноги"
+    ]
+  },
+  {
+    "latin": "vena saphena parva",
+    "ru": "Малая подкожная вена ноги",
+    "providedMeanings": [
+      "Малая подкожная вена ноги"
+    ]
+  },
+  {
+    "latin": "vas capillare",
+    "ru": "Капилляр",
+    "providedMeanings": [
+      "Капилляр"
+    ]
+  },
+  {
+    "latin": "anastomosis arteriovenosa",
+    "ru": "Артериовенозный анастомоз",
+    "providedMeanings": [
+      "Артериовенозный анастомоз"
+    ]
+  },
+  {
+    "latin": "anastomosis portocavalis",
+    "ru": "Портокавальный анастомоз",
+    "providedMeanings": [
+      "Портокавальный анастомоз"
+    ]
+  },
+  {
+    "latin": "circulatio pulmonalis",
+    "ru": "Малый круг кровообращения",
+    "providedMeanings": [
+      "Малый круг кровообращения"
+    ]
+  },
+  {
+    "latin": "circulatio systemica",
+    "ru": "Большой круг кровообращения",
+    "providedMeanings": [
+      "Большой круг кровообращения"
+    ]
+  },
+  {
+    "latin": "systema conductionis cordis",
+    "ru": "Проводящая система сердца",
+    "providedMeanings": [
+      "Проводящая система сердца"
+    ]
+  },
+  {
+    "latin": "systema respiratorium",
+    "ru": "Дыхательная система",
+    "providedMeanings": [
+      "Дыхательная система"
+    ]
+  },
+  {
+    "latin": "rhinologia",
+    "ru": "Ринология",
+    "providedMeanings": [
+      "Ринология"
+    ]
+  },
+  {
+    "latin": "pulmonologia",
+    "ru": "Пульмонология",
+    "providedMeanings": [
+      "Пульмонология"
+    ]
+  },
+  {
+    "latin": "nasus externus",
+    "ru": "Наружный нос",
+    "providedMeanings": [
+      "Наружный нос"
+    ]
+  },
+  {
+    "latin": "cavitas nasi",
+    "ru": "Полость носа",
+    "providedMeanings": [
+      "Полость носа"
+    ]
+  },
+  {
+    "latin": "septum nasi",
+    "ru": "Перегородка носа",
+    "providedMeanings": [
+      "Перегородка носа"
+    ]
+  },
+  {
+    "latin": "concha nasalis superior",
+    "ru": "Верхняя носовая раковина",
+    "providedMeanings": [
+      "Верхняя носовая раковина"
+    ]
+  },
+  {
+    "latin": "concha nasalis media",
+    "ru": "Средняя носовая раковина",
+    "providedMeanings": [
+      "Средняя носовая раковина"
+    ]
+  },
+  {
+    "latin": "concha nasalis inferior",
+    "ru": "Нижняя носовая раковина",
+    "providedMeanings": [
+      "Нижняя носовая раковина"
+    ]
+  },
+  {
+    "latin": "meatus nasi superior",
+    "ru": "Верхний носовой ход",
+    "providedMeanings": [
+      "Верхний носовой ход"
+    ]
+  },
+  {
+    "latin": "meatus nasi medius",
+    "ru": "Средний носовой ход",
+    "providedMeanings": [
+      "Средний носовой ход"
+    ]
+  },
+  {
+    "latin": "meatus nasi inferior",
+    "ru": "Нижний носовой ход",
+    "providedMeanings": [
+      "Нижний носовой ход"
+    ]
+  },
+  {
+    "latin": "choana",
+    "ru": "Хоана",
+    "providedMeanings": [
+      "Хоана"
+    ]
+  },
+  {
+    "latin": "sinus frontalis",
+    "ru": "Лобная пазуха",
+    "providedMeanings": [
+      "Лобная пазуха"
+    ]
+  },
+  {
+    "latin": "sinus maxillaris",
+    "ru": "Верхнечелюстная пазуха",
+    "providedMeanings": [
+      "Верхнечелюстная пазуха"
+    ]
+  },
+  {
+    "latin": "sinus sphenoidalis",
+    "ru": "Клиновидная пазуха",
+    "providedMeanings": [
+      "Клиновидная пазуха"
+    ]
+  },
+  {
+    "latin": "cellulae ethmoidales",
+    "ru": "Решётчатые ячейки",
+    "providedMeanings": [
+      "Решётчатые ячейки"
+    ]
+  },
+  {
+    "latin": "mucosa nasi",
+    "ru": "Слизистая оболочка носа",
+    "providedMeanings": [
+      "Слизистая оболочка носа"
+    ]
+  },
+  {
+    "latin": "plexus venosus nasi",
+    "ru": "Венозное сплетение носа",
+    "providedMeanings": [
+      "Венозное сплетение носа"
+    ]
+  },
+  {
+    "latin": "organum olfactorium",
+    "ru": "Орган обоняния",
+    "providedMeanings": [
+      "Орган обоняния"
+    ]
+  },
+  {
+    "latin": "pharynx",
+    "ru": "Глотка",
+    "providedMeanings": [
+      "Глотка"
+    ]
+  },
+  {
+    "latin": "pars nasalis pharyngis",
+    "ru": "Носовая часть глотки",
+    "providedMeanings": [
+      "Носовая часть глотки"
+    ]
+  },
+  {
+    "latin": "pars oralis pharyngis",
+    "ru": "Ротовая часть глотки",
+    "providedMeanings": [
+      "Ротовая часть глотки"
+    ]
+  },
+  {
+    "latin": "pars laryngea pharyngis",
+    "ru": "Гортанная часть глотки",
+    "providedMeanings": [
+      "Гортанная часть глотки"
+    ]
+  },
+  {
+    "latin": "tonsilla pharyngealis",
+    "ru": "Глоточная миндалина",
+    "providedMeanings": [
+      "Глоточная миндалина"
+    ]
+  },
+  {
+    "latin": "tonsilla palatina",
+    "ru": "Нёбная миндалина",
+    "providedMeanings": [
+      "Нёбная миндалина"
+    ]
+  },
+  {
+    "latin": "tonsilla lingualis",
+    "ru": "Язычная миндалина",
+    "providedMeanings": [
+      "Язычная миндалина"
+    ]
+  },
+  {
+    "latin": "larynx",
+    "ru": "Гортань",
+    "providedMeanings": [
+      "Гортань"
+    ]
+  },
+  {
+    "latin": "cartilago thyroidea",
+    "ru": "Щитовидный хрящ",
+    "providedMeanings": [
+      "Щитовидный хрящ"
+    ]
+  },
+  {
+    "latin": "cartilago cricoidea",
+    "ru": "Перстневидный хрящ",
+    "providedMeanings": [
+      "Перстневидный хрящ"
+    ]
+  },
+  {
+    "latin": "cartilago epiglottica",
+    "ru": "Надгортанный хрящ",
+    "providedMeanings": [
+      "Надгортанный хрящ"
+    ]
+  },
+  {
+    "latin": "cartilago arytenoidea",
+    "ru": "Черпаловидный хрящ",
+    "providedMeanings": [
+      "Черпаловидный хрящ"
+    ]
+  },
+  {
+    "latin": "cartilago corniculata",
+    "ru": "Рожковидный хрящ",
+    "providedMeanings": [
+      "Рожковидный хрящ"
+    ]
+  },
+  {
+    "latin": "cartilago cuneiformis",
+    "ru": "Клиновидный хрящ",
+    "providedMeanings": [
+      "Клиновидный хрящ"
+    ]
+  },
+  {
+    "latin": "epiglottis",
+    "ru": "Надгортанник",
+    "providedMeanings": [
+      "Надгортанник"
+    ]
+  },
+  {
+    "latin": "glottis",
+    "ru": "Голосовой аппарат",
+    "providedMeanings": [
+      "Голосовой аппарат"
+    ]
+  },
+  {
+    "latin": "plica vocalis",
+    "ru": "Голосовая складка",
+    "providedMeanings": [
+      "Голосовая складка"
+    ]
+  },
+  {
+    "latin": "plica vestibularis",
+    "ru": "Преддверная складка",
+    "providedMeanings": [
+      "Преддверная складка"
+    ]
+  },
+  {
+    "latin": "ventriculus laryngis",
+    "ru": "Желудочек гортани",
+    "providedMeanings": [
+      "Желудочек гортани"
+    ]
+  },
+  {
+    "latin": "cavitas infraglottica",
+    "ru": "Подголосовая полость",
+    "providedMeanings": [
+      "Подголосовая полость"
+    ]
+  },
+  {
+    "latin": "musculus vocalis",
+    "ru": "Голосовая мышца",
+    "providedMeanings": [
+      "Голосовая мышца"
+    ]
+  },
+  {
+    "latin": "musculus cricoarytenoideus posterior",
+    "ru": "Задняя перстнечерпаловидная мышца",
+    "providedMeanings": [
+      "Задняя перстнечерпаловидная мышца"
+    ]
+  },
+  {
+    "latin": "musculus cricoarytenoideus lateralis",
+    "ru": "Латеральная перстнечерпаловидная мышца",
+    "providedMeanings": [
+      "Латеральная перстнечерпаловидная мышца"
+    ]
+  },
+  {
+    "latin": "musculus cricothyroideus",
+    "ru": "Перстнещитовидная мышца",
+    "providedMeanings": [
+      "Перстнещитовидная мышца"
+    ]
+  },
+  {
+    "latin": "musculus thyroarytenoideus",
+    "ru": "Щиточерпаловидная мышца",
+    "providedMeanings": [
+      "Щиточерпаловидная мышца"
+    ]
+  },
+  {
+    "latin": "trachea",
+    "ru": "Трахея",
+    "providedMeanings": [
+      "Трахея"
+    ]
+  },
+  {
+    "latin": "cartilagines tracheales",
+    "ru": "Хрящи трахеи",
+    "providedMeanings": [
+      "Хрящи трахеи"
+    ]
+  },
+  {
+    "latin": "ligamenta anularia tracheae",
+    "ru": "Кольцевые связки трахеи",
+    "providedMeanings": [
+      "Кольцевые связки трахеи"
+    ]
+  },
+  {
+    "latin": "paries membranaceus tracheae",
+    "ru": "Перепончатая стенка трахеи",
+    "providedMeanings": [
+      "Перепончатая стенка трахеи"
+    ]
+  },
+  {
+    "latin": "bifurcatio tracheae",
+    "ru": "Бифуркация трахеи",
+    "providedMeanings": [
+      "Бифуркация трахеи"
+    ]
+  },
+  {
+    "latin": "carina tracheae",
+    "ru": "Киль трахеи",
+    "providedMeanings": [
+      "Киль трахеи"
+    ]
+  },
+  {
+    "latin": "bronchus principalis dexter",
+    "ru": "Правый главный бронх",
+    "providedMeanings": [
+      "Правый главный бронх"
+    ]
+  },
+  {
+    "latin": "bronchus principalis sinister",
+    "ru": "Левый главный бронх",
+    "providedMeanings": [
+      "Левый главный бронх"
+    ]
+  },
+  {
+    "latin": "bronchus lobaris superior dexter",
+    "ru": "Верхний долевой бронх правого лёгкого",
+    "providedMeanings": [
+      "Верхний долевой бронх правого лёгкого"
+    ]
+  },
+  {
+    "latin": "bronchus lobaris medius dexter",
+    "ru": "Средний долевой бронх правого лёгкого",
+    "providedMeanings": [
+      "Средний долевой бронх правого лёгкого"
+    ]
+  },
+  {
+    "latin": "bronchus lobaris inferior dexter",
+    "ru": "Нижний долевой бронх правого лёгкого",
+    "providedMeanings": [
+      "Нижний долевой бронх правого лёгкого"
+    ]
+  },
+  {
+    "latin": "bronchus lobaris superior sinister",
+    "ru": "Верхний долевой бронх левого лёгкого",
+    "providedMeanings": [
+      "Верхний долевой бронх левого лёгкого"
+    ]
+  },
+  {
+    "latin": "bronchus lobaris inferior sinister",
+    "ru": "Нижний долевой бронх левого лёгкого",
+    "providedMeanings": [
+      "Нижний долевой бронх левого лёгкого"
+    ]
+  },
+  {
+    "latin": "bronchus segmentalis",
+    "ru": "Сегментарный бронх",
+    "providedMeanings": [
+      "Сегментарный бронх"
+    ]
+  },
+  {
+    "latin": "bronchiolus",
+    "ru": "Бронхиола",
+    "providedMeanings": [
+      "Бронхиола"
+    ]
+  },
+  {
+    "latin": "bronchiolus terminalis",
+    "ru": "Терминальная бронхиола",
+    "providedMeanings": [
+      "Терминальная бронхиола"
+    ]
+  },
+  {
+    "latin": "bronchiolus respiratorius",
+    "ru": "Респираторная бронхиола",
+    "providedMeanings": [
+      "Респираторная бронхиола"
+    ]
+  },
+  {
+    "latin": "ductus alveolaris",
+    "ru": "Альвеолярный ход",
+    "providedMeanings": [
+      "Альвеолярный ход"
+    ]
+  },
+  {
+    "latin": "sacculus alveolaris",
+    "ru": "Альвеолярный мешочек",
+    "providedMeanings": [
+      "Альвеолярный мешочек"
+    ]
+  },
+  {
+    "latin": "alveolus pulmonis",
+    "ru": "Лёгочная альвеола",
+    "providedMeanings": [
+      "Лёгочная альвеола"
+    ]
+  },
+  {
+    "latin": "septum interalveolare",
+    "ru": "Межальвеолярная перегородка",
+    "providedMeanings": [
+      "Межальвеолярная перегородка"
+    ]
+  },
+  {
+    "latin": "pneumocytus typi i",
+    "ru": "Пневмоцит I типа",
+    "providedMeanings": [
+      "Пневмоцит I типа"
+    ]
+  },
+  {
+    "latin": "pneumocytus typi ii",
+    "ru": "Пневмоцит II типа",
+    "providedMeanings": [
+      "Пневмоцит II типа"
+    ]
+  },
+  {
+    "latin": "surfactans pulmonalis",
+    "ru": "Лёгочный сурфактант",
+    "providedMeanings": [
+      "Лёгочный сурфактант"
+    ]
+  },
+  {
+    "latin": "macrophagus alveolaris",
+    "ru": "Альвеолярный макрофаг",
+    "providedMeanings": [
+      "Альвеолярный макрофаг"
+    ]
+  },
+  {
+    "latin": "pulmo dexter",
+    "ru": "Правое лёгкое",
+    "providedMeanings": [
+      "Правое лёгкое"
+    ]
+  },
+  {
+    "latin": "pulmo sinister",
+    "ru": "Левое лёгкое",
+    "providedMeanings": [
+      "Левое лёгкое"
+    ]
+  },
+  {
+    "latin": "apex pulmonis",
+    "ru": "Верхушка лёгкого",
+    "providedMeanings": [
+      "Верхушка лёгкого"
+    ]
+  },
+  {
+    "latin": "basis pulmonis",
+    "ru": "Основание лёгкого",
+    "providedMeanings": [
+      "Основание лёгкого"
+    ]
+  },
+  {
+    "latin": "lobus superior pulmonis",
+    "ru": "Верхняя доля лёгкого",
+    "providedMeanings": [
+      "Верхняя доля лёгкого"
+    ]
+  },
+  {
+    "latin": "lobus medius pulmonis dextri",
+    "ru": "Средняя доля правого лёгкого",
+    "providedMeanings": [
+      "Средняя доля правого лёгкого"
+    ]
+  },
+  {
+    "latin": "lobus inferior pulmonis",
+    "ru": "Нижняя доля лёгкого",
+    "providedMeanings": [
+      "Нижняя доля лёгкого"
+    ]
+  },
+  {
+    "latin": "fissura obliqua pulmonis",
+    "ru": "Косая щель лёгкого",
+    "providedMeanings": [
+      "Косая щель лёгкого"
+    ]
+  },
+  {
+    "latin": "fissura horizontalis pulmonis dextri",
+    "ru": "Горизонтальная щель правого лёгкого",
+    "providedMeanings": [
+      "Горизонтальная щель правого лёгкого"
+    ]
+  },
+  {
+    "latin": "segmentum bronchopulmonale",
+    "ru": "Бронхолёгочный сегмент",
+    "providedMeanings": [
+      "Бронхолёгочный сегмент"
+    ]
+  },
+  {
+    "latin": "hilum pulmonis",
+    "ru": "Ворота лёгкого",
+    "providedMeanings": [
+      "Ворота лёгкого"
+    ]
+  },
+  {
+    "latin": "radix pulmonis",
+    "ru": "Корень лёгкого",
+    "providedMeanings": [
+      "Корень лёгкого"
+    ]
+  },
+  {
+    "latin": "pleura",
+    "ru": "Плевра",
+    "providedMeanings": [
+      "Плевра"
+    ]
+  },
+  {
+    "latin": "pleura visceralis",
+    "ru": "Висцеральная плевра",
+    "providedMeanings": [
+      "Висцеральная плевра"
+    ]
+  },
+  {
+    "latin": "pleura parietalis",
+    "ru": "Париетальная плевра",
+    "providedMeanings": [
+      "Париетальная плевра"
+    ]
+  },
+  {
+    "latin": "cavitas pleuralis",
+    "ru": "Плевральная полость",
+    "providedMeanings": [
+      "Плевральная полость"
+    ]
+  },
+  {
+    "latin": "recessus costodiaphragmaticus",
+    "ru": "Рёберно-диафрагмальный синус",
+    "providedMeanings": [
+      "Рёберно-диафрагмальный синус"
+    ]
+  },
+  {
+    "latin": "recessus costomediastinalis",
+    "ru": "Рёберно-средостенный синус",
+    "providedMeanings": [
+      "Рёберно-средостенный синус"
+    ]
+  },
+  {
+    "latin": "cupula pleurae",
+    "ru": "Купол плевры",
+    "providedMeanings": [
+      "Купол плевры"
+    ]
+  },
+  {
+    "latin": "mediastinum",
+    "ru": "Средостение",
+    "providedMeanings": [
+      "Средостение"
+    ]
+  },
+  {
+    "latin": "mediastinum superius",
+    "ru": "Верхнее средостение",
+    "providedMeanings": [
+      "Верхнее средостение"
+    ]
+  },
+  {
+    "latin": "mediastinum anterius",
+    "ru": "Переднее средостение",
+    "providedMeanings": [
+      "Переднее средостение"
+    ]
+  },
+  {
+    "latin": "mediastinum medium",
+    "ru": "Среднее средостение",
+    "providedMeanings": [
+      "Среднее средостение"
+    ]
+  },
+  {
+    "latin": "mediastinum posterius",
+    "ru": "Заднее средостение",
+    "providedMeanings": [
+      "Заднее средостение"
+    ]
+  },
+  {
+    "latin": "diaphragma",
+    "ru": "Диафрагма",
+    "providedMeanings": [
+      "Диафрагма"
+    ]
+  },
+  {
+    "latin": "centrum tendineum diaphragmatis",
+    "ru": "Сухожильный центр диафрагмы",
+    "providedMeanings": [
+      "Сухожильный центр диафрагмы"
+    ]
+  },
+  {
+    "latin": "hiatus aorticus",
+    "ru": "Аортальное отверстие диафрагмы",
+    "providedMeanings": [
+      "Аортальное отверстие диафрагмы"
+    ]
+  },
+  {
+    "latin": "hiatus oesophageus",
+    "ru": "Пищеводное отверстие диафрагмы",
+    "providedMeanings": [
+      "Пищеводное отверстие диафрагмы"
+    ]
+  },
+  {
+    "latin": "foramen venae cavae",
+    "ru": "Отверстие нижней полой вены",
+    "providedMeanings": [
+      "Отверстие нижней полой вены"
+    ]
+  },
+  {
+    "latin": "musculus intercostalis externus",
+    "ru": "Наружная межрёберная мышца",
+    "providedMeanings": [
+      "Наружная межрёберная мышца"
+    ]
+  },
+  {
+    "latin": "gastroenterologia",
+    "ru": "Гастроэнтерология",
+    "providedMeanings": [
+      "Гастроэнтерология"
+    ]
+  },
+  {
+    "latin": "systema digestorium",
+    "ru": "Пищеварительная система",
+    "providedMeanings": [
+      "Пищеварительная система"
+    ]
+  },
+  {
+    "latin": "cavitas oris",
+    "ru": "Полость рта",
+    "providedMeanings": [
+      "Полость рта"
+    ]
+  },
+  {
+    "latin": "labium superius",
+    "ru": "Верхняя губа",
+    "providedMeanings": [
+      "Верхняя губа"
+    ]
+  },
+  {
+    "latin": "labium inferius",
+    "ru": "Нижняя губа",
+    "providedMeanings": [
+      "Нижняя губа"
+    ]
+  },
+  {
+    "latin": "buccae",
+    "ru": "Щёки",
+    "providedMeanings": [
+      "Щёки"
+    ]
+  },
+  {
+    "latin": "vestibulum oris",
+    "ru": "Преддверие рта",
+    "providedMeanings": [
+      "Преддверие рта"
+    ]
+  },
+  {
+    "latin": "cavitas oris propria",
+    "ru": "Собственно полость рта",
+    "providedMeanings": [
+      "Собственно полость рта"
+    ]
+  },
+  {
+    "latin": "palatum durum",
+    "ru": "Твёрдое нёбо",
+    "providedMeanings": [
+      "Твёрдое нёбо"
+    ]
+  },
+  {
+    "latin": "palatum molle",
+    "ru": "Мягкое нёбо",
+    "providedMeanings": [
+      "Мягкое нёбо"
+    ]
+  },
+  {
+    "latin": "uvula palatina",
+    "ru": "Нёбный язычок",
+    "providedMeanings": [
+      "Нёбный язычок"
+    ]
+  },
+  {
+    "latin": "lingua",
+    "ru": "Язык",
+    "providedMeanings": [
+      "Язык"
+    ]
+  },
+  {
+    "latin": "apex linguae",
+    "ru": "Верхушка языка",
+    "providedMeanings": [
+      "Верхушка языка"
+    ]
+  },
+  {
+    "latin": "corpus linguae",
+    "ru": "Тело языка",
+    "providedMeanings": [
+      "Тело языка"
+    ]
+  },
+  {
+    "latin": "radix linguae",
+    "ru": "Корень языка",
+    "providedMeanings": [
+      "Корень языка"
+    ]
+  },
+  {
+    "latin": "dorsum linguae",
+    "ru": "Спинка языка",
+    "providedMeanings": [
+      "Спинка языка"
+    ]
+  },
+  {
+    "latin": "papillae filiformes",
+    "ru": "Нитевидные сосочки",
+    "providedMeanings": [
+      "Нитевидные сосочки"
+    ]
+  },
+  {
+    "latin": "papillae fungiformes",
+    "ru": "Грибовидные сосочки",
+    "providedMeanings": [
+      "Грибовидные сосочки"
+    ]
+  },
+  {
+    "latin": "papillae vallatae",
+    "ru": "Желобовидные сосочки",
+    "providedMeanings": [
+      "Желобовидные сосочки"
+    ]
+  },
+  {
+    "latin": "papillae foliatae",
+    "ru": "Листовидные сосочки",
+    "providedMeanings": [
+      "Листовидные сосочки"
+    ]
+  },
+  {
+    "latin": "glandulae linguales",
+    "ru": "Язычные железы",
+    "providedMeanings": [
+      "Язычные железы"
+    ]
+  },
+  {
+    "latin": "dentes",
+    "ru": "Зубы",
+    "providedMeanings": [
+      "Зубы"
+    ]
+  },
+  {
+    "latin": "dens incisivus",
+    "ru": "Резец",
+    "providedMeanings": [
+      "Резец"
+    ]
+  },
+  {
+    "latin": "dens caninus",
+    "ru": "Клык",
+    "providedMeanings": [
+      "Клык"
+    ]
+  },
+  {
+    "latin": "dens premolaris",
+    "ru": "Малый коренной зуб",
+    "providedMeanings": [
+      "Малый коренной зуб"
+    ]
+  },
+  {
+    "latin": "dens molaris",
+    "ru": "Большой коренной зуб",
+    "providedMeanings": [
+      "Большой коренной зуб"
+    ]
+  },
+  {
+    "latin": "corona dentis",
+    "ru": "Коронка зуба",
+    "providedMeanings": [
+      "Коронка зуба"
+    ]
+  },
+  {
+    "latin": "collum dentis",
+    "ru": "Шейка зуба",
+    "providedMeanings": [
+      "Шейка зуба"
+    ]
+  },
+  {
+    "latin": "radix dentis",
+    "ru": "Корень зуба",
+    "providedMeanings": [
+      "Корень зуба"
+    ]
+  },
+  {
+    "latin": "enamelum",
+    "ru": "Эмаль",
+    "providedMeanings": [
+      "Эмаль"
+    ]
+  },
+  {
+    "latin": "dentinum",
+    "ru": "Дентин",
+    "providedMeanings": [
+      "Дентин"
+    ]
+  },
+  {
+    "latin": "cementum",
+    "ru": "Цемент зуба",
+    "providedMeanings": [
+      "Цемент зуба"
+    ]
+  },
+  {
+    "latin": "pulpa dentis",
+    "ru": "Пульпа зуба",
+    "providedMeanings": [
+      "Пульпа зуба"
+    ]
+  },
+  {
+    "latin": "cavitas dentis",
+    "ru": "Полость зуба",
+    "providedMeanings": [
+      "Полость зуба"
+    ]
+  },
+  {
+    "latin": "gingiva",
+    "ru": "Десна",
+    "providedMeanings": [
+      "Десна"
+    ]
+  },
+  {
+    "latin": "periodontium",
+    "ru": "Периодонт",
+    "providedMeanings": [
+      "Периодонт"
+    ]
+  },
+  {
+    "latin": "glandula parotidea",
+    "ru": "Околоушная железа",
+    "providedMeanings": [
+      "Околоушная железа"
+    ]
+  },
+  {
+    "latin": "glandula submandibularis",
+    "ru": "Поднижнечелюстная железа",
+    "providedMeanings": [
+      "Поднижнечелюстная железа"
+    ]
+  },
+  {
+    "latin": "glandula sublingualis",
+    "ru": "Подъязычная железа",
+    "providedMeanings": [
+      "Подъязычная железа"
+    ]
+  },
+  {
+    "latin": "ductus parotideus",
+    "ru": "Проток околоушной железы",
+    "providedMeanings": [
+      "Проток околоушной железы"
+    ]
+  },
+  {
+    "latin": "ductus submandibularis",
+    "ru": "Проток поднижнечелюстной железы",
+    "providedMeanings": [
+      "Проток поднижнечелюстной железы"
+    ]
+  },
+  {
+    "latin": "ductus sublingualis major",
+    "ru": "Большой подъязычный проток",
+    "providedMeanings": [
+      "Большой подъязычный проток"
+    ]
+  },
+  {
+    "latin": "oropharynx",
+    "ru": "Ротоглотка",
+    "providedMeanings": [
+      "Ротоглотка"
+    ]
+  },
+  {
+    "latin": "laryngopharynx",
+    "ru": "Гортаноглотка",
+    "providedMeanings": [
+      "Гортаноглотка"
+    ]
+  },
+  {
+    "latin": "oesophagus",
+    "ru": "Пищевод",
+    "providedMeanings": [
+      "Пищевод"
+    ]
+  },
+  {
+    "latin": "pars cervicalis oesophagi",
+    "ru": "Шейная часть пищевода",
+    "providedMeanings": [
+      "Шейная часть пищевода"
+    ]
+  },
+  {
+    "latin": "pars thoracica oesophagi",
+    "ru": "Грудная часть пищевода",
+    "providedMeanings": [
+      "Грудная часть пищевода"
+    ]
+  },
+  {
+    "latin": "pars abdominalis oesophagi",
+    "ru": "Брюшная часть пищевода",
+    "providedMeanings": [
+      "Брюшная часть пищевода"
+    ]
+  },
+  {
+    "latin": "cardia",
+    "ru": "Кардия",
+    "providedMeanings": [
+      "Кардия"
+    ]
+  },
+  {
+    "latin": "gaster",
+    "ru": "Желудок",
+    "providedMeanings": [
+      "Желудок"
+    ]
+  },
+  {
+    "latin": "curvatura minor ventriculi",
+    "ru": "Малая кривизна желудка",
+    "providedMeanings": [
+      "Малая кривизна желудка"
+    ]
+  },
+  {
+    "latin": "curvatura major ventriculi",
+    "ru": "Большая кривизна желудка",
+    "providedMeanings": [
+      "Большая кривизна желудка"
+    ]
+  },
+  {
+    "latin": "fundus gastricus",
+    "ru": "Дно желудка",
+    "providedMeanings": [
+      "Дно желудка"
+    ]
+  },
+  {
+    "latin": "corpus gastricum",
+    "ru": "Тело желудка",
+    "providedMeanings": [
+      "Тело желудка"
+    ]
+  },
+  {
+    "latin": "antrum pyloricum",
+    "ru": "Привратниковая пещера",
+    "providedMeanings": [
+      "Привратниковая пещера"
+    ]
+  },
+  {
+    "latin": "canalis pyloricus",
+    "ru": "Привратниковый канал",
+    "providedMeanings": [
+      "Привратниковый канал"
+    ]
+  },
+  {
+    "latin": "pylorus",
+    "ru": "Привратник",
+    "providedMeanings": [
+      "Привратник"
+    ]
+  },
+  {
+    "latin": "plicae gastricae",
+    "ru": "Складки желудка",
+    "providedMeanings": [
+      "Складки желудка"
+    ]
+  },
+  {
+    "latin": "glandulae gastricae",
+    "ru": "Желудочные железы",
+    "providedMeanings": [
+      "Желудочные железы"
+    ]
+  },
+  {
+    "latin": "cellulae parietales",
+    "ru": "Париетальные клетки",
+    "providedMeanings": [
+      "Париетальные клетки"
+    ]
+  },
+  {
+    "latin": "cellulae principales",
+    "ru": "Главные клетки",
+    "providedMeanings": [
+      "Главные клетки"
+    ]
+  },
+  {
+    "latin": "cellulae mucosae",
+    "ru": "Слизистые клетки",
+    "providedMeanings": [
+      "Слизистые клетки"
+    ]
+  },
+  {
+    "latin": "duodenum",
+    "ru": "Двенадцатиперстная кишка",
+    "providedMeanings": [
+      "Двенадцатиперстная кишка"
+    ]
+  },
+  {
+    "latin": "pars superior duodeni",
+    "ru": "Верхняя часть двенадцатиперстной кишки",
+    "providedMeanings": [
+      "Верхняя часть двенадцатиперстной кишки"
+    ]
+  },
+  {
+    "latin": "pars descendens duodeni",
+    "ru": "Нисходящая часть двенадцатиперстной кишки",
+    "providedMeanings": [
+      "Нисходящая часть двенадцатиперстной кишки"
+    ]
+  },
+  {
+    "latin": "pars horizontalis duodeni",
+    "ru": "Горизонтальная часть двенадцатиперстной кишки",
+    "providedMeanings": [
+      "Горизонтальная часть двенадцатиперстной кишки"
+    ]
+  },
+  {
+    "latin": "pars ascendens duodeni",
+    "ru": "Восходящая часть двенадцатиперстной кишки",
+    "providedMeanings": [
+      "Восходящая часть двенадцатиперстной кишки"
+    ]
+  },
+  {
+    "latin": "flexura duodenojejunalis",
+    "ru": "Двенадцатиперстно-тощий изгиб",
+    "providedMeanings": [
+      "Двенадцатиперстно-тощий изгиб"
+    ]
+  },
+  {
+    "latin": "jejunum",
+    "ru": "Тощая кишка",
+    "providedMeanings": [
+      "Тощая кишка"
+    ]
+  },
+  {
+    "latin": "ileum",
+    "ru": "Подвздошная кишка",
+    "providedMeanings": [
+      "Подвздошная кишка"
+    ]
+  },
+  {
+    "latin": "plicae circulares",
+    "ru": "Круговые складки",
+    "providedMeanings": [
+      "Круговые складки"
+    ]
+  },
+  {
+    "latin": "villi intestinales",
+    "ru": "Кишечные ворсинки",
+    "providedMeanings": [
+      "Кишечные ворсинки"
+    ]
+  },
+  {
+    "latin": "cryptae intestinales",
+    "ru": "Кишечные крипты",
+    "providedMeanings": [
+      "Кишечные крипты"
+    ]
+  },
+  {
+    "latin": "glandulae duodenales",
+    "ru": "Дуоденальные железы",
+    "providedMeanings": [
+      "Дуоденальные железы"
+    ]
+  },
+  {
+    "latin": "noduli lymphoidei aggregati",
+    "ru": "Скопления лимфоидных узелков",
+    "providedMeanings": [
+      "Скопления лимфоидных узелков"
+    ]
+  },
+  {
+    "latin": "valva ileocaecalis",
+    "ru": "Подвздошно-слепокишечный клапан",
+    "providedMeanings": [
+      "Подвздошно-слепокишечный клапан"
+    ]
+  },
+  {
+    "latin": "caecum",
+    "ru": "Слепая кишка",
+    "providedMeanings": [
+      "Слепая кишка"
+    ]
+  },
+  {
+    "latin": "appendix vermiformis",
+    "ru": "Червеобразный отросток",
+    "providedMeanings": [
+      "Червеобразный отросток"
+    ]
+  },
+  {
+    "latin": "colon ascendens",
+    "ru": "Восходящая ободочная кишка",
+    "providedMeanings": [
+      "Восходящая ободочная кишка"
+    ]
+  },
+  {
+    "latin": "flexura coli dextra",
+    "ru": "Правый ободочный изгиб",
+    "providedMeanings": [
+      "Правый ободочный изгиб"
+    ]
+  },
+  {
+    "latin": "colon transversum",
+    "ru": "Поперечная ободочная кишка",
+    "providedMeanings": [
+      "Поперечная ободочная кишка"
+    ]
+  },
+  {
+    "latin": "flexura coli sinistra",
+    "ru": "Левый ободочный изгиб",
+    "providedMeanings": [
+      "Левый ободочный изгиб"
+    ]
+  },
+  {
+    "latin": "colon descendens",
+    "ru": "Нисходящая ободочная кишка",
+    "providedMeanings": [
+      "Нисходящая ободочная кишка"
+    ]
+  },
+  {
+    "latin": "colon sigmoideum",
+    "ru": "Сигмовидная ободочная кишка",
+    "providedMeanings": [
+      "Сигмовидная ободочная кишка"
+    ]
+  },
+  {
+    "latin": "taeniae coli",
+    "ru": "Ленты ободочной кишки",
+    "providedMeanings": [
+      "Ленты ободочной кишки"
+    ]
+  },
+  {
+    "latin": "haustra coli",
+    "ru": "Гаустры ободочной кишки",
+    "providedMeanings": [
+      "Гаустры ободочной кишки"
+    ]
+  },
+  {
+    "latin": "appendices epiploicae",
+    "ru": "Сальниковые отростки",
+    "providedMeanings": [
+      "Сальниковые отростки"
+    ]
+  },
+  {
+    "latin": "rectum",
+    "ru": "Прямая кишка",
+    "providedMeanings": [
+      "Прямая кишка"
+    ]
+  },
+  {
+    "latin": "ampulla recti",
+    "ru": "Ампула прямой кишки",
+    "providedMeanings": [
+      "Ампула прямой кишки"
+    ]
+  },
+  {
+    "latin": "canalis analis",
+    "ru": "Анальный канал",
+    "providedMeanings": [
+      "Анальный канал"
+    ]
+  },
+  {
+    "latin": "columnae anales",
+    "ru": "Анальные столбы",
+    "providedMeanings": [
+      "Анальные столбы"
+    ]
+  },
+  {
+    "latin": "valvulae anales",
+    "ru": "Анальные клапаны",
+    "providedMeanings": [
+      "Анальные клапаны"
+    ]
+  },
+  {
+    "latin": "sinus anales",
+    "ru": "Анальные синусы",
+    "providedMeanings": [
+      "Анальные синусы"
+    ]
+  },
+  {
+    "latin": "anus",
+    "ru": "Задний проход",
+    "providedMeanings": [
+      "Задний проход"
+    ]
+  },
+  {
+    "latin": "peritoneum",
+    "ru": "Брюшина",
+    "providedMeanings": [
+      "Брюшина"
+    ]
+  },
+  {
+    "latin": "omentum majus",
+    "ru": "Большой сальник",
+    "providedMeanings": [
+      "Большой сальник"
+    ]
+  },
+  {
+    "latin": "omentum minus",
+    "ru": "Малый сальник",
+    "providedMeanings": [
+      "Малый сальник"
+    ]
+  },
+  {
+    "latin": "mesenterium",
+    "ru": "Брыжейка",
+    "providedMeanings": [
+      "Брыжейка"
+    ]
+  },
+  {
+    "latin": "hepar",
+    "ru": "Печень",
+    "providedMeanings": [
+      "Печень"
+    ]
+  },
+  {
+    "latin": "facies diaphragmatica hepatis",
+    "ru": "Диафрагмальная поверхность печени",
+    "providedMeanings": [
+      "Диафрагмальная поверхность печени"
+    ]
+  },
+  {
+    "latin": "facies visceralis hepatis",
+    "ru": "Висцеральная поверхность печени",
+    "providedMeanings": [
+      "Висцеральная поверхность печени"
+    ]
+  },
+  {
+    "latin": "margo inferior hepatis",
+    "ru": "Нижний край печени",
+    "providedMeanings": [
+      "Нижний край печени"
+    ]
+  },
+  {
+    "latin": "margo posterior hepatis",
+    "ru": "Задний край печени",
+    "providedMeanings": [
+      "Задний край печени"
+    ]
+  },
+  {
+    "latin": "lobus hepatis dexter",
+    "ru": "Правая доля печени",
+    "providedMeanings": [
+      "Правая доля печени"
+    ]
+  },
+  {
+    "latin": "lobus hepatis sinister",
+    "ru": "Левая доля печени",
+    "providedMeanings": [
+      "Левая доля печени"
+    ]
+  },
+  {
+    "latin": "lobus quadratus hepatis",
+    "ru": "Квадратная доля печени",
+    "providedMeanings": [
+      "Квадратная доля печени"
+    ]
+  },
+  {
+    "latin": "lobus caudatus hepatis",
+    "ru": "Хвостатая доля печени",
+    "providedMeanings": [
+      "Хвостатая доля печени"
+    ]
+  },
+  {
+    "latin": "ligamentum falciforme hepatis",
+    "ru": "Серповидная связка печени",
+    "providedMeanings": [
+      "Серповидная связка печени"
+    ]
+  },
+  {
+    "latin": "ligamentum coronarium hepatis",
+    "ru": "Венечная связка печени",
+    "providedMeanings": [
+      "Венечная связка печени"
+    ]
+  },
+  {
+    "latin": "ligamentum triangulare dextrum",
+    "ru": "Правая треугольная связка",
+    "providedMeanings": [
+      "Правая треугольная связка"
+    ]
+  },
+  {
+    "latin": "ligamentum triangulare sinistrum",
+    "ru": "Левая треугольная связка",
+    "providedMeanings": [
+      "Левая треугольная связка"
+    ]
+  },
+  {
+    "latin": "ligamentum teres hepatis",
+    "ru": "Круглая связка печени",
+    "providedMeanings": [
+      "Круглая связка печени"
+    ]
+  },
+  {
+    "latin": "porta hepatis",
+    "ru": "Ворота печени",
+    "providedMeanings": [
+      "Ворота печени"
+    ]
+  },
+  {
+    "latin": "hilum hepatis",
+    "ru": "Ворота печени",
+    "providedMeanings": [
+      "Ворота печени"
+    ]
+  },
+  {
+    "latin": "area nuda hepatis",
+    "ru": "Голое поле печени",
+    "providedMeanings": [
+      "Голое поле печени"
+    ]
+  },
+  {
+    "latin": "impressio gastrica hepatis",
+    "ru": "Желудочное вдавление печени",
+    "providedMeanings": [
+      "Желудочное вдавление печени"
+    ]
+  },
+  {
+    "latin": "impressio renalis hepatis",
+    "ru": "Почечное вдавление печени",
+    "providedMeanings": [
+      "Почечное вдавление печени"
+    ]
+  },
+  {
+    "latin": "impressio colica hepatis",
+    "ru": "Ободочное вдавление печени",
+    "providedMeanings": [
+      "Ободочное вдавление печени"
+    ]
+  },
+  {
+    "latin": "impressio duodenalis hepatis",
+    "ru": "Дуоденальное вдавление печени",
+    "providedMeanings": [
+      "Дуоденальное вдавление печени"
+    ]
+  },
+  {
+    "latin": "impressio oesophagea hepatis",
+    "ru": "Пищеводное вдавление печени",
+    "providedMeanings": [
+      "Пищеводное вдавление печени"
+    ]
+  },
+  {
+    "latin": "fossa vesicae biliaris",
+    "ru": "Ямка желчного пузыря",
+    "providedMeanings": [
+      "Ямка желчного пузыря"
+    ]
+  },
+  {
+    "latin": "sulcus venae cavae",
+    "ru": "Борозда нижней полой вены",
+    "providedMeanings": [
+      "Борозда нижней полой вены"
+    ]
+  },
+  {
+    "latin": "fissura ligamenti teretis",
+    "ru": "Щель круглой связки печени",
+    "providedMeanings": [
+      "Щель круглой связки печени"
+    ]
+  },
+  {
+    "latin": "fissura ligamenti venosi",
+    "ru": "Щель венозной связки",
+    "providedMeanings": [
+      "Щель венозной связки"
+    ]
+  },
+  {
+    "latin": "pars anterior hepatis",
+    "ru": "Передняя часть печени",
+    "providedMeanings": [
+      "Передняя часть печени"
+    ]
+  },
+  {
+    "latin": "pars posterior hepatis",
+    "ru": "Задняя часть печени",
+    "providedMeanings": [
+      "Задняя часть печени"
+    ]
+  },
+  {
+    "latin": "pars superior hepatis",
+    "ru": "Верхняя часть печени",
+    "providedMeanings": [
+      "Верхняя часть печени"
+    ]
+  },
+  {
+    "latin": "pars inferior hepatis",
+    "ru": "Нижняя часть печени",
+    "providedMeanings": [
+      "Нижняя часть печени"
+    ]
+  },
+  {
+    "latin": "segmentum hepaticum",
+    "ru": "Печёночный сегмент",
+    "providedMeanings": [
+      "Печёночный сегмент"
+    ]
+  },
+  {
+    "latin": "segmenta hepatis",
+    "ru": "Сегменты печени",
+    "providedMeanings": [
+      "Сегменты печени"
+    ]
+  },
+  {
+    "latin": "lobulus hepaticus",
+    "ru": "Печёночная долька",
+    "providedMeanings": [
+      "Печёночная долька"
+    ]
+  },
+  {
+    "latin": "acinus hepaticus",
+    "ru": "Печёночный ацинус",
+    "providedMeanings": [
+      "Печёночный ацинус"
+    ]
+  },
+  {
+    "latin": "hepatocytus",
+    "ru": "Гепатоцит",
+    "providedMeanings": [
+      "Гепатоцит"
+    ]
+  },
+  {
+    "latin": "sinusoideum hepaticum",
+    "ru": "Печёночный синусоид",
+    "providedMeanings": [
+      "Печёночный синусоид"
+    ]
+  },
+  {
+    "latin": "capillare sinusoidale hepatis",
+    "ru": "Синусоидный капилляр печени",
+    "providedMeanings": [
+      "Синусоидный капилляр печени"
+    ]
+  },
+  {
+    "latin": "vena centralis lobuli hepatis",
+    "ru": "Центральная вена печёночной дольки",
+    "providedMeanings": [
+      "Центральная вена печёночной дольки"
+    ]
+  },
+  {
+    "latin": "trias portalis hepatis",
+    "ru": "Портальная триада печени",
+    "providedMeanings": [
+      "Портальная триада печени"
+    ]
+  },
+  {
+    "latin": "ramus dexter venae portae",
+    "ru": "Правая ветвь воротной вены",
+    "providedMeanings": [
+      "Правая ветвь воротной вены"
+    ]
+  },
+  {
+    "latin": "ramus sinister venae portae",
+    "ru": "Левая ветвь воротной вены",
+    "providedMeanings": [
+      "Левая ветвь воротной вены"
+    ]
+  },
+  {
+    "latin": "arteria hepatica propria",
+    "ru": "Собственная печёночная артерия",
+    "providedMeanings": [
+      "Собственная печёночная артерия"
+    ]
+  },
+  {
+    "latin": "ramus dexter arteriae hepaticae propriae",
+    "ru": "Правая ветвь собственной печёночной артерии",
+    "providedMeanings": [
+      "Правая ветвь собственной печёночной артерии"
+    ]
+  },
+  {
+    "latin": "ramus sinister arteriae hepaticae propriae",
+    "ru": "Левая ветвь собственной печёночной артерии",
+    "providedMeanings": [
+      "Левая ветвь собственной печёночной артерии"
+    ]
+  },
+  {
+    "latin": "venae hepaticae",
+    "ru": "Печёночные вены",
+    "providedMeanings": [
+      "Печёночные вены"
+    ]
+  },
+  {
+    "latin": "ductus hepaticus dexter",
+    "ru": "Правый печёночный проток",
+    "providedMeanings": [
+      "Правый печёночный проток"
+    ]
+  },
+  {
+    "latin": "ductus hepaticus sinister",
+    "ru": "Левый печёночный проток",
+    "providedMeanings": [
+      "Левый печёночный проток"
+    ]
+  },
+  {
+    "latin": "ductus hepaticus communis",
+    "ru": "Общий печёночный проток",
+    "providedMeanings": [
+      "Общий печёночный проток"
+    ]
+  },
+  {
+    "latin": "ductus choledochus",
+    "ru": "Общий желчный проток",
+    "providedMeanings": [
+      "Общий желчный проток"
+    ]
+  },
+  {
+    "latin": "vesica biliaris",
+    "ru": "Желчный пузырь",
+    "providedMeanings": [
+      "Желчный пузырь"
+    ]
+  },
+  {
+    "latin": "fundus vesicae biliaris",
+    "ru": "Дно желчного пузыря",
+    "providedMeanings": [
+      "Дно желчного пузыря"
+    ]
+  },
+  {
+    "latin": "corpus vesicae biliaris",
+    "ru": "Тело желчного пузыря",
+    "providedMeanings": [
+      "Тело желчного пузыря"
+    ]
+  },
+  {
+    "latin": "collum vesicae biliaris",
+    "ru": "Шейка желчного пузыря",
+    "providedMeanings": [
+      "Шейка желчного пузыря"
+    ]
+  },
+  {
+    "latin": "infundibulum vesicae biliaris",
+    "ru": "Воронка желчного пузыря",
+    "providedMeanings": [
+      "Воронка желчного пузыря"
+    ]
+  },
+  {
+    "latin": "ductus cysticus",
+    "ru": "Пузырный проток",
+    "providedMeanings": [
+      "Пузырный проток"
+    ]
+  },
+  {
+    "latin": "plica spiralis ductus cystici",
+    "ru": "Спиральная складка пузырного протока",
+    "providedMeanings": [
+      "Спиральная складка пузырного протока"
+    ]
+  },
+  {
+    "latin": "ampulla ductus cystici",
+    "ru": "Ампула пузырного протока",
+    "providedMeanings": [
+      "Ампула пузырного протока"
+    ]
+  },
+  {
+    "latin": "mucosa vesicae biliaris",
+    "ru": "Слизистая оболочка желчного пузыря",
+    "providedMeanings": [
+      "Слизистая оболочка желчного пузыря"
+    ]
+  },
+  {
+    "latin": "tunica muscularis vesicae biliaris",
+    "ru": "Мышечная оболочка желчного пузыря",
+    "providedMeanings": [
+      "Мышечная оболочка желчного пузыря"
+    ]
+  },
+  {
+    "latin": "tunica serosa vesicae biliaris",
+    "ru": "Серозная оболочка желчного пузыря",
+    "providedMeanings": [
+      "Серозная оболочка желчного пузыря"
+    ]
+  },
+  {
+    "latin": "bilis",
+    "ru": "Желчь",
+    "providedMeanings": [
+      "Желчь"
+    ]
+  },
+  {
+    "latin": "canaliculi biliferi",
+    "ru": "Желчные канальцы",
+    "providedMeanings": [
+      "Желчные канальцы"
+    ]
+  },
+  {
+    "latin": "ductuli biliferi",
+    "ru": "Желчные проточки",
+    "providedMeanings": [
+      "Желчные проточки"
+    ]
+  },
+  {
+    "latin": "ductus interlobulares biliferi",
+    "ru": "Междольковые желчные протоки",
+    "providedMeanings": [
+      "Междольковые желчные протоки"
+    ]
+  },
+  {
+    "latin": "ductus biliferi intrahepatici",
+    "ru": "Внутрипечёночные желчные протоки",
+    "providedMeanings": [
+      "Внутрипечёночные желчные протоки"
+    ]
+  },
+  {
+    "latin": "ductus biliferi extrahepatici",
+    "ru": "Внепечёночные желчные протоки",
+    "providedMeanings": [
+      "Внепечёночные желчные протоки"
+    ]
+  },
+  {
+    "latin": "papilla duodeni major",
+    "ru": "Большой сосочек двенадцатиперстной кишки",
+    "providedMeanings": [
+      "Большой сосочек двенадцатиперстной кишки"
+    ]
+  },
+  {
+    "latin": "papilla duodeni minor",
+    "ru": "Малый сосочек двенадцатиперстной кишки",
+    "providedMeanings": [
+      "Малый сосочек двенадцатиперстной кишки"
+    ]
+  },
+  {
+    "latin": "ampulla hepatopancreatica",
+    "ru": "Печёночно-поджелудочная ампула",
+    "providedMeanings": [
+      "Печёночно-поджелудочная ампула"
+    ]
+  },
+  {
+    "latin": "sphincter ampullae hepatopancreaticae",
+    "ru": "Сфинктер печёночно-поджелудочной ампулы",
+    "providedMeanings": [
+      "Сфинктер печёночно-поджелудочной ампулы"
+    ]
+  },
+  {
+    "latin": "pancreas",
+    "ru": "Поджелудочная железа",
+    "providedMeanings": [
+      "Поджелудочная железа"
+    ]
+  },
+  {
+    "latin": "caput pancreatis",
+    "ru": "Головка поджелудочной железы",
+    "providedMeanings": [
+      "Головка поджелудочной железы"
+    ]
+  },
+  {
+    "latin": "collum pancreatis",
+    "ru": "Шейка поджелудочной железы",
+    "providedMeanings": [
+      "Шейка поджелудочной железы"
+    ]
+  },
+  {
+    "latin": "corpus pancreatis",
+    "ru": "Тело поджелудочной железы",
+    "providedMeanings": [
+      "Тело поджелудочной железы"
+    ]
+  },
+  {
+    "latin": "cauda pancreatis",
+    "ru": "Хвост поджелудочной железы",
+    "providedMeanings": [
+      "Хвост поджелудочной железы"
+    ]
+  },
+  {
+    "latin": "processus uncinatus pancreatis",
+    "ru": "Крючковидный отросток поджелудочной железы",
+    "providedMeanings": [
+      "Крючковидный отросток поджелудочной железы"
+    ]
+  },
+  {
+    "latin": "incisura pancreatis",
+    "ru": "Вырезка поджелудочной железы",
+    "providedMeanings": [
+      "Вырезка поджелудочной железы"
+    ]
+  },
+  {
+    "latin": "facies anterior pancreatis",
+    "ru": "Передняя поверхность поджелудочной железы",
+    "providedMeanings": [
+      "Передняя поверхность поджелудочной железы"
+    ]
+  },
+  {
+    "latin": "facies posterior pancreatis",
+    "ru": "Задняя поверхность поджелудочной железы",
+    "providedMeanings": [
+      "Задняя поверхность поджелудочной железы"
+    ]
+  },
+  {
+    "latin": "margo superior pancreatis",
+    "ru": "Верхний край поджелудочной железы",
+    "providedMeanings": [
+      "Верхний край поджелудочной железы"
+    ]
+  },
+  {
+    "latin": "margo anterior pancreatis",
+    "ru": "Передний край поджелудочной железы",
+    "providedMeanings": [
+      "Передний край поджелудочной железы"
+    ]
+  },
+  {
+    "latin": "margo inferior pancreatis",
+    "ru": "Нижний край поджелудочной железы",
+    "providedMeanings": [
+      "Нижний край поджелудочной железы"
+    ]
+  },
+  {
+    "latin": "ductus pancreaticus",
+    "ru": "Проток поджелудочной железы",
+    "providedMeanings": [
+      "Проток поджелудочной железы"
+    ]
+  },
+  {
+    "latin": "ductus pancreaticus accessorius",
+    "ru": "Добавочный проток поджелудочной железы",
+    "providedMeanings": [
+      "Добавочный проток поджелудочной железы"
+    ]
+  },
+  {
+    "latin": "ductuli pancreatici",
+    "ru": "Протоки поджелудочной железы",
+    "providedMeanings": [
+      "Протоки поджелудочной железы"
+    ]
+  },
+  {
+    "latin": "acinus pancreaticus",
+    "ru": "Ацинус поджелудочной железы",
+    "providedMeanings": [
+      "Ацинус поджелудочной железы"
+    ]
+  },
+  {
+    "latin": "cellulae acinares pancreatis",
+    "ru": "Ацинарные клетки поджелудочной железы",
+    "providedMeanings": [
+      "Ацинарные клетки поджелудочной железы"
+    ]
+  },
+  {
+    "latin": "insulae pancreaticae",
+    "ru": "Островки поджелудочной железы",
+    "providedMeanings": [
+      "Островки поджелудочной железы"
+    ]
+  },
+  {
+    "latin": "insula langerhansii",
+    "ru": "Островок Лангерганса",
+    "providedMeanings": [
+      "Островок Лангерганса"
+    ]
+  },
+  {
+    "latin": "cellulae alpha pancreatis",
+    "ru": "Альфа-клетки поджелудочной железы",
+    "providedMeanings": [
+      "Альфа-клетки поджелудочной железы"
+    ]
+  },
+  {
+    "latin": "cellulae beta pancreatis",
+    "ru": "Бета-клетки поджелудочной железы",
+    "providedMeanings": [
+      "Бета-клетки поджелудочной железы"
+    ]
+  },
+  {
+    "latin": "cellulae delta pancreatis",
+    "ru": "Дельта-клетки поджелудочной железы",
+    "providedMeanings": [
+      "Дельта-клетки поджелудочной железы"
+    ]
+  },
+  {
+    "latin": "cellulae pp pancreatis",
+    "ru": "PP-клетки поджелудочной железы",
+    "providedMeanings": [
+      "PP-клетки поджелудочной железы"
+    ]
+  },
+  {
+    "latin": "pars exocrina pancreatis",
+    "ru": "Экзокринная часть поджелудочной железы",
+    "providedMeanings": [
+      "Экзокринная часть поджелудочной железы"
+    ]
+  },
+  {
+    "latin": "pars endocrina pancreatis",
+    "ru": "Эндокринная часть поджелудочной железы",
+    "providedMeanings": [
+      "Эндокринная часть поджелудочной железы"
+    ]
+  },
+  {
+    "latin": "enzymata pancreatica",
+    "ru": "Ферменты поджелудочной железы",
+    "providedMeanings": [
+      "Ферменты поджелудочной железы"
+    ]
+  },
+  {
+    "latin": "secretum pancreaticum",
+    "ru": "Секрет поджелудочной железы",
+    "providedMeanings": [
+      "Секрет поджелудочной железы"
+    ]
+  },
+  {
+    "latin": "secretio bilis",
+    "ru": "Секреция желчи",
+    "providedMeanings": [
+      "Секреция желчи"
+    ]
+  },
+  {
+    "latin": "circulatio enterohepatica",
+    "ru": "Энтерогепатическая циркуляция",
+    "providedMeanings": [
+      "Энтерогепатическая циркуляция"
+    ]
+  }
+]

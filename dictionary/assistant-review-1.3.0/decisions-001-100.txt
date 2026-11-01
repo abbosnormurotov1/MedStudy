@@ -1,0 +1,22 @@
+24|uz,ru|Untranslated muscle qualifier; malformed Russian
+26|ru|Noun fat rendered as an adjective
+27|ru|Lard rendered as dirty
+28|uz,ru|Untranslated or unreliable interthalamic terminology
+32|ru|Entrance rendered as attachment
+34|ru|Cardiac ventricle rendered as stomach
+36|uz,ru|Anatomical attachment equivalence uncertain
+39|ru|Adrenal adjective rendered as organ name
+47|ru|Lens of the eye rendered as optical equipment
+53|ru|Mediastinal rendered as medieval
+55|uz|Latin head repeated instead of Uzbek equivalent
+59|uz,ru|Wing terminology corrupted
+60|uz,ru|Wing terminology corrupted
+61|uz|Latin stem retained without adequate Uzbek meaning
+72|ru|Medicinal marshmallow rendered as confectionery loan
+75|ru|Mandible qualifier missing
+76|ru|Maxilla not adequately distinguished
+77|uz,ru|Hippocampus qualifier missing; uncertain loan
+80|uz,ru|Olivary anatomical term mistranslated
+83|ru|Ammonium distinction lost
+84|ru|Preparation process substituted for medicinal preparation
+97|ru|Prescription equally/of each not correctly expressed

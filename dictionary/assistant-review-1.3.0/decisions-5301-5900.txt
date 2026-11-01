@@ -1,0 +1,25 @@
+5336|ru|Medulla definition contains nonsensical brain brain
+5409|ru|Dorsal interossei mistaken for spinal hand muscles
+5424|ru|Subcostal mistaken for subosseous
+5438|uz|Articular muscle name merely transliterated
+5442|ru|Posterior auricular muscle mistaken for auditory cavity muscles
+5443|ru|Superior auricular muscle mistaken for auditory brain muscle
+5458|ru|Digastric mistaken for digestive
+5474|uz|Third qualifier untranslated
+5494|ru|Entire Latin muscle name untranslated
+5507|ru|Longissimus capitis mistaken for intestine muscle
+5509|ru|Longest thoracic muscle name incomplete
+5511|ru|Long neck muscle mistaken for long circle muscle
+5513|ru|Mentalis mistaken for brain muscles
+5525|ru|Entire Latin muscle name untranslated
+5528|uz|Opponens action untranslated
+5529|ru|Orbicularis oris target missing
+5544|ru|Medial mistaken for middle
+5562|ru|Posterior scalene mistaken for spinal scalene
+5577|ru|Splenius capitis phrase merely transliterated
+5590|ru|Temporal mistaken for temporary
+5591|ru|Entire Latin muscle name untranslated
+5603|ru|Minor zygomatic muscle name malformed
+5666|ru|Medial mistaken for middle
+5766|ru|Untranslated English dentate
+5782|uz|Pulposus qualifier untranslated

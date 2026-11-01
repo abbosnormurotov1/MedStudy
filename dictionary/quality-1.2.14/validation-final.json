@@ -1,0 +1,10 @@
+{
+  "counts": {
+    "tests": 6,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "catalogSha256": "49593801ce06863eb48d3bdf986086f0c02c78d91cc46e2a3597fe8491d213f9",
+  "scope": "Final DictionaryQualityTest and DictionaryDirectionsTest; all 1022 edits, both directions, partial scopes and corrupted review data. Full application baseline: validation-full.json."
+}

@@ -1,0 +1,464 @@
+0	organ of vision	орган зрения
+1	anterior pole of eyeball	передний полюс глазного яблока
+2	posterior pole of eyeball	задний полюс глазного яблока
+3	external axis of eyeball	наружная ось глазного яблока
+4	internal axis of eyeball	внутренняя ось глазного яблока
+5	equator of eyeball	экватор глазного яблока
+6	meridians of eyeball	меридианы глазного яблока
+7	fibrous coat of eyeball	фиброзная оболочка глазного яблока
+8	vascular coat of eyeball	сосудистая оболочка глазного яблока
+9	internal coat of eyeball	внутренняя оболочка глазного яблока
+10	anterior chamber of eyeball	передняя камера глазного яблока
+11	posterior chamber of eyeball	задняя камера глазного яблока
+12	vitreous body	стекловидное тело
+13	sclera	склера
+14	cornea	роговица
+15	external scleral sulcus	наружная борозда склеры
+16	internal scleral sulcus	внутренняя борозда склеры
+17	lamina cribrosa of sclera	решётчатая пластинка склеры
+18	corneal epithelium	эпителий роговицы
+19	corneal stroma	строма роговицы
+20	corneal endothelium	эндотелий роговицы
+21	anterior limiting membrane	передняя пограничная мембрана
+22	posterior limiting membrane	задняя пограничная мембрана
+23	choroid	собственно сосудистая оболочка
+24	ciliary body	ресничное тело
+25	ciliary processes	ресничные отростки
+26	ciliary muscle	ресничная мышца
+27	pupillary margin	зрачковый край
+28	stroma of iris	строма радужки
+29	sphincter pupillae muscle	мышца, суживающая зрачок
+30	dilator pupillae muscle	мышца, расширяющая зрачок
+31	pectinate ligament of iris	гребенчатая связка радужки
+32	iridocorneal angle	радужно-роговичный угол
+33	spaces of iridocorneal angle	пространства радужно-роговичного угла
+34	ciliary part of retina	ресничная часть сетчатки
+35	macula lutea	жёлтое пятно
+36	optic disc	диск зрительного нерва
+37	pigment layer of retina	пигментный слой сетчатки
+38	neural layer of retina	нервный слой сетчатки
+39	photoreceptor cells	фоторецепторные клетки
+40	retinal rods	палочки сетчатки
+41	retinal cones	колбочки сетчатки
+42	retinal ganglion cells	ганглиозные клетки сетчатки
+43	crystalline lens	хрусталик
+44	lens capsule	капсула хрусталика
+45	lens cortex	кора хрусталика
+46	lens nucleus	ядро хрусталика
+47	ciliary zonule	ресничный поясок
+48	zonular fibres	волокна ресничного пояска
+49	anterior chamber of eye	передняя камера глаза
+50	posterior chamber of eye	задняя камера глаза
+51	hyaloid fossa	стекловидная ямка
+52	hyaloid membrane	стекловидная мембрана
+53	ciliary canaliculus	ресничный каналец
+54	optical axis	оптическая ось
+55	medial rectus muscle	медиальная прямая мышца
+56	lateral rectus muscle	латеральная прямая мышца
+57	superior oblique muscle	верхняя косая мышца
+58	inferior oblique muscle	нижняя косая мышца
+59	levator palpebrae superioris muscle	мышца, поднимающая верхнее веко
+60	trochlea of superior oblique muscle	блок верхней косой мышцы
+61	fascia of eyeball	фасция глазного яблока
+62	accessory organs of eye	вспомогательные органы глаза
+63	lower eyelid	нижнее веко
+64	palpebral fissure	глазная щель
+65	medial angle of eye	медиальный угол глаза
+66	lateral angle of eye	латеральный угол глаза
+67	inferior tarsal plate	нижняя хрящевая пластинка века
+68	conjunctiva	конъюнктива
+69	palpebral conjunctiva	конъюнктива век
+70	bulbar conjunctiva	конъюнктива глазного яблока
+71	superior conjunctival fornix	верхний свод конъюнктивы
+72	inferior conjunctival fornix	нижний свод конъюнктивы
+73	excretory ducts of lacrimal gland	выводные протоки слёзной железы
+74	lacrimal canaliculus	слёзный каналец
+75	vestibulocochlear organ	орган слуха и равновесия
+76	external ear	наружное ухо
+77	concha of auricle	раковина ушной раковины
+78	external acoustic meatus	наружный слуховой проход
+79	tympanic membrane	барабанная перепонка
+80	flaccid part of tympanic membrane	ненатянутая часть барабанной перепонки
+81	fibrocartilaginous ring	фиброзно-хрящевое кольцо
+82	middle ear	среднее ухо
+83	tympanic cavity	барабанная полость
+84	tegmental wall	покрышечная стенка
+85	jugular wall	яремная стенка
+86	membranous wall	перепончатая стенка
+87	labyrinthine wall	лабиринтная стенка
+88	mastoid wall	сосцевидная стенка
+89	carotid wall	сонная стенка
+90	auditory ossicles	слуховые косточки
+91	malleus	молоточек
+92	head of malleus	головка молоточка
+93	incus	наковальня
+94	body of incus	тело наковальни
+95	stapes	стремечко
+96	head of stapes	головка стремечка
+97	tensor tympani muscle	мышца, напрягающая барабанную перепонку
+98	auditory tube	слуховая труба
+99	tympanic opening of auditory tube	барабанное отверстие слуховой трубы
+100	mastoid air cells	сосцевидные ячейки
+101	internal ear	внутреннее ухо
+102	bony labyrinth	костный лабиринт
+103	membranous labyrinth	перепончатый лабиринт
+104	vestibule of labyrinth	преддверие лабиринта
+105	semicircular canals	полукружные каналы
+106	lateral semicircular canal	латеральный полукружный канал
+107	bony ampulla	костная ампула
+108	modiolus of cochlea	стержень улитки
+109	spiral canal of cochlea	спиральный канал улитки
+110	cochlear duct	улитковый проток
+111	apex of cochlea	верхушка улитки
+112	macula of utricle	пятно маточки
+113	macula of saccule	пятно мешочка
+114	ampullary crest	ампулярный гребешок
+115	spiral organ; organ of Corti	спиральный орган; кортиев орган
+116	basilar membrane	базилярная мембрана
+117	hair cells	волосковые клетки
+118	inner hair cells	внутренние волосковые клетки
+119	outer hair cells	наружные волосковые клетки
+120	supporting cells	поддерживающие клетки
+121	spiral ganglion of cochlea	спиральный узел улитки
+122	cochlear part of vestibulocochlear nerve	улитковая часть преддверно-улиткового нерва
+123	vestibular part of vestibulocochlear nerve	преддверная часть преддверно-улиткового нерва
+124	anterior ampullary nerve	передний ампулярный нерв
+125	internal acoustic opening	внутреннее слуховое отверстие
+126	vestibular aqueduct	водопровод преддверия
+127	cochlear aqueduct	водопровод улитки
+128	epitympanic recess	надбарабанное углубление
+129	integumentary system	общий покров
+130	dermis	дерма
+131	hypodermis	подкожный слой
+132	stratum corneum	роговой слой
+133	stratum lucidum	блестящий слой
+134	stratum granulosum	зернистый слой
+135	stratum spinosum	шиповатый слой
+136	stratum basale	базальный слой
+137	dermal papillae	сосочки дермы
+138	epidermal ridges	эпидермальные выросты
+139	papillary layer of dermis	сосочковый слой дермы
+140	reticular layer of dermis	сетчатый слой дермы
+141	subcutaneous tissue	подкожная клетчатка
+142	skin pores	поры кожи
+143	skin ridges	гребешки кожи
+144	cutaneous pigment	кожный пигмент
+145	hair shaft	стержень волоса
+146	hair root	корень волоса
+147	hair bulb	луковица волоса
+148	hair follicle	волосяной фолликул
+149	hair papilla	волосяной сосочек
+150	hair matrix	матрица волоса
+151	hair cortex	корковое вещество волоса
+152	hair cuticle	кутикула волоса
+153	hair medulla	мозговое вещество волоса
+154	arrector pili muscle	мышца, поднимающая волос
+155	eyebrows	брови
+156	body of nail	тело ногтя
+157	free margin of nail	свободный край ногтя
+158	concealed margin of nail	скрытый край ногтя
+159	nail matrix	матрица ногтя
+160	nail bed	ногтевое ложе
+161	nail groove	ногтевая борозда
+162	proximal nail fold	проксимальный ногтевой валик
+163	lateral nail folds	боковые ногтевые валики
+164	skin glands	железы кожи
+165	sweat gland	потовая железа
+166	eccrine sweat gland	эккринная потовая железа
+167	apocrine sweat gland	апокринная потовая железа
+168	ceruminous gland	серная железа
+169	secretory portion of gland	секреторный отдел железы
+170	glandular duct	проток железы
+171	opening of glandular duct	отверстие протока железы
+172	sebum	кожное сало
+173	cerumen	ушная сера
+174	areolar glands	железы околососкового кружка
+175	cutaneous receptors	рецепторы кожи
+176	tactile corpuscle	осязательное тельце
+177	lamellated corpuscle	пластинчатое тельце
+178	bulboid corpuscle	колбовидное тельце
+179	tactile corpuscle	тактильное тельце
+180	nerve corpuscle	нервное тельце
+181	free nerve endings	свободные нервные окончания
+182	thermoreceptors	терморецепторы
+183	nociceptors	ноцицепторы
+184	mechanoreceptors	механорецепторы
+185	cutaneous nerve plexus	нервное сплетение кожи
+186	cutaneous nerves	кожные нервы
+187	blood vessels of skin	кровеносные сосуды кожи
+188	vascular plexus of dermis	сосудистое сплетение дермы
+189	Meissner tactile corpuscle	осязательное тельце Мейснера
+190	melanocyte	меланоцит
+191	keratinocyte	кератиноцит
+192	Langerhans cell	клетка Лангерганса
+193	Merkel cell	клетка Меркеля
+194	melanin	меланин
+195	keratin	кератин
+196	collagen	коллаген
+197	fibroblast	фибробласт
+198	fibrocyte	фиброцит
+199	macrophage	макрофаг
+200	cutaneous arteriole	кожная артериола
+201	cutaneous venule	кожная венула
+202	blood capillaries	кровеносные капилляры
+203	arteriovenous anastomoses	артериовенозные анастомозы
+204	subpapillary plexus	подсосочковое сплетение
+205	subcutaneous plexus	подкожное сплетение
+206	lymphatic vessels of skin	лимфатические сосуды кожи
+207	lymphatic capillaries	лимфатические капилляры
+208	sweating	потоотделение
+209	keratinisation	ороговение
+210	radiography	рентгенография
+211	radiograph	рентгенограмма
+212	radiology	радиология
+213	computed tomography	компьютерная томография
+214	magnetic resonance imaging	магнитно-резонансная томография
+215	ultrasonography	ультрасонография
+216	echography	эхография
+217	angiography	ангиография
+218	fluoroscopy	рентгеноскопия
+219	scintigraphy	сцинтиграфия
+220	positron emission tomography	позитронно-эмиссионная томография
+221	bone densitometry	костная денситометрия
+222	endoscopy	эндоскопия
+223	laparoscopy	лапароскопия
+224	bronchoscopy	бронхоскопия
+225	gastroscopy	гастроскопия
+226	colonoscopy	колоноскопия
+227	arthroscopy	артроскопия
+228	electrocardiography	электрокардиография
+229	echocardiography	эхокардиография
+230	sagittal section	сагиттальный срез
+231	coronal section	корональный срез
+232	transverse section	поперечный срез
+233	axial section	аксиальный срез
+234	oblique section	косой срез
+235	multiplanar reconstruction	многоплоскостная реконструкция
+236	three-dimensional reconstruction	трёхмерная реконструкция
+237	anatomical image	анатомическое изображение
+238	radiopaque structure	рентгеноконтрастная структура
+239	radiolucent structure	рентгенопрозрачная структура
+240	opacity	затемнение
+241	radiological contrast agent	рентгеноконтрастное вещество
+242	parenchyma	паренхима
+243	stroma	строма
+244	normal position	нормальное расположение
+245	situs inversus	обратное расположение органов
+246	ectopia	эктопия
+247	dystopia	дистопия
+248	agenesis	агенезия
+249	aplasia	аплазия
+250	hypoplasia	гипоплазия
+251	hyperplasia	гиперплазия
+252	hypertrophy	гипертрофия
+253	stenosis	стеноз
+254	obstruction	обструкция
+255	dilatation	расширение
+256	rupture	разрыв
+257	perforation	перфорация
+258	excision	иссечение
+259	resection	резекция
+260	extirpation	экстирпация
+261	anastomosis	анастомоз
+262	haemostasis	гемостаз
+263	ligation	перевязка
+264	transplantation	трансплантация
+265	implantation	имплантация
+266	biopsy	биопсия
+267	puncture	пункция
+268	catheterisation	катетеризация
+269	drainage	дренирование
+270	debridement	удаление нежизнеспособных тканей
+271	lesion	повреждение
+272	oedema	отёк
+273	haemorrhage	кровотечение
+274	thrombosis	тромбоз
+275	embolism	эмболия
+276	ischaemia	ишемия
+277	necrosis	некроз
+278	infarction	инфаркт
+279	fibrosis	фиброз
+280	sclerosis	склероз
+281	atresia	атрезия
+282	fistula	свищ
+283	cyst	киста
+284	percussion	перкуссия
+285	auscultation	аускультация
+286	inspection	осмотр
+287	measurement	измерение
+288	diameter	диаметр
+289	length	длина
+290	width	ширина
+291	height	высота
+292	circumference	длина окружности
+293	volume	объём
+294	coat; layer	оболочка; слой
+295	lobule	долька
+296	segment	сегмент
+297	portion	часть
+298	branches	ветви
+299	protuberance	выступ
+300	aperture	отверстие
+301	orifice	устье
+302	orifice	отверстие
+303	tendon	сухожилие
+304	synovial bursae	синовиальные сумки
+305	abnormal	аномальный
+306	congenital	врождённый
+307	acquired	приобретённый
+308	unilateral	односторонний
+309	bilateral	двусторонний
+310	ipsilateral	ипсилатеральный
+311	contralateral	контралатеральный
+312	symmetrical	симметричный
+313	asymmetrical	асимметричный
+314	local	местный
+315	diffuse	диффузный
+316	focal	очаговый
+317	multiple	множественный
+318	solitary	одиночный
+319	recurrent	рецидивирующий
+320	diagnostic	диагностический
+321	syndrome	синдром
+322	pathology	патология
+323	anatomical lesion	анатомическое повреждение
+324	complication	осложнение
+325	remission	ремиссия
+326	frontal squama	лобная чешуя
+327	lateral part of occipital bone	латеральная часть затылочной кости
+328	squamous part of temporal bone	чешуйчатая часть височной кости
+329	body of sphenoid bone	тело клиновидной кости
+330	greater wing of sphenoid bone	большое крыло клиновидной кости
+331	lesser wing of sphenoid bone	малое крыло клиновидной кости
+332	external cranial base	наружное основание черепа
+333	internal cranial base	внутреннее основание черепа
+334	hypophyseal fossa	гипофизарная ямка
+335	superior orbital fissure	верхняя глазничная щель
+336	foramen rotundum	круглое отверстие
+337	jugular foramen	яремное отверстие
+338	carotid canal	сонный канал
+339	hypoglossal canal	канал подъязычного нерва
+340	body of maxilla	тело верхней челюсти
+341	frontal process of maxilla	лобный отросток верхней челюсти
+342	palatine process of maxilla	нёбный отросток верхней челюсти
+343	ramus of mandible	ветвь нижней челюсти
+344	condylar process of mandible	мыщелковый отросток нижней челюсти
+345	coronoid process of mandible	венечный отросток нижней челюсти
+346	mandibular foramen	отверстие нижней челюсти
+347	perpendicular plate of ethmoid bone	перпендикулярная пластинка решётчатой кости
+348	cribriform plate of ethmoid bone	решётчатая пластинка решётчатой кости
+349	ethmoidal labyrinth	решётчатый лабиринт
+350	lateral wall of orbit	латеральная стенка глазницы
+351	piriform aperture	грушевидная апертура
+352	bony nasal septum	костная перегородка носа
+353	bony palate	костное нёбо
+354	vertebra prominens	выступающий позвонок
+355	superior vertebral notch	верхняя позвоночная вырезка
+356	inferior vertebral notch	нижняя позвоночная вырезка
+357	sternal end of clavicle	грудинный конец ключицы
+358	acromial end of clavicle	акромиальный конец ключицы
+359	conoid tubercle	конусовидный бугорок
+360	neck of scapula	шейка лопатки
+361	infraspinous fossa	подостная ямка
+362	subscapular fossa	подлопаточная ямка
+363	anatomical neck of humerus	анатомическая шейка плечевой кости
+364	greater tubercle of humerus	большой бугорок плечевой кости
+365	lesser tubercle of humerus	малый бугорок плечевой кости
+366	trochlea of humerus	блок плечевой кости
+367	trochlear notch of ulna	блоковидная вырезка локтевой кости
+368	radial notch of ulna	лучевая вырезка локтевой кости
+369	second metacarpal bone	вторая пястная кость
+370	third metacarpal bone	третья пястная кость
+371	fourth metacarpal bone	четвёртая пястная кость
+372	fifth metacarpal bone	пятая пястная кость
+373	tuberosity of distal phalanx	бугристость дистальной фаланги
+374	carpometacarpal joint	запястно-пястный сустав
+375	ilium	подвздошная кость
+376	ischium	седалищная кость
+377	pubis	лобковая кость
+378	iliac fossa	подвздошная ямка
+379	ischial spine	седалищная ость
+380	inferior ramus of pubis	нижняя ветвь лобковой кости
+381	fovea of femoral head	ямка головки бедренной кости
+382	intertrochanteric line	межвертельная линия
+383	medial condyle of femur	медиальный мыщелок бедренной кости
+384	lateral condyle of femur	латеральный мыщелок бедренной кости
+385	tibial tuberosity	бугристость большеберцовой кости
+386	head of fibula	головка малоберцовой кости
+387	bones of foot	кости стопы
+388	tarsus	предплюсна
+389	head of talus	головка таранной кости
+390	neck of talus	шейка таранной кости
+391	body of talus	тело таранной кости
+392	trochlea of talus	блок таранной кости
+393	first metatarsal bone	первая плюсневая кость
+394	second metatarsal bone	вторая плюсневая кость
+395	third metatarsal bone	третья плюсневая кость
+396	fourth metatarsal bone	четвёртая плюсневая кость
+397	fifth metatarsal bone	пятая плюсневая кость
+398	proximal phalanx of toe	проксимальная фаланга пальца стопы
+399	distal phalanx of toe	дистальная фаланга пальца стопы
+400	jugular notch	яремная вырезка
+401	costal arch	рёберная дуга
+402	compact bone	компактное вещество кости
+403	spongy bone	губчатое вещество кости
+404	medullary cavity	костномозговая полость
+405	bone lamella	костная пластинка
+406	osteon	остеон
+407	central canal of osteon	центральный канал остеона
+408	bone trabecula	костная трабекула
+409	cortical substance	корковое вещество
+410	trabecular substance	трабекулярное вещество
+411	nutrient canal	питательный канал
+412	nutrient artery	питательная артерия
+413	epiphyseal cartilage	эпифизарный хрящ
+414	epiphyseal line	эпифизарная линия
+415	ossification	окостенение
+416	intramembranous ossification	внутримембранное окостенение
+417	endochondral ossification	эндохондральное окостенение
+418	ossification centre	центр окостенения
+419	serrate suture	зубчатый шов
+420	anterior fontanelle	передний родничок
+421	sphenoidal fontanelle	клиновидный родничок
+422	mastoid fontanelle	сосцевидный родничок
+423	synchondrotic cartilage	хрящ синхондроза
+424	bone fracture	перелом кости
+425	bone fissure	трещина кости
+426	bony callus	костная мозоль
+427	osteoporosis	остеопороз
+428	osteomalacia	остеомаляция
+429	osteomyelitis	остеомиелит
+430	osteonecrosis	остеонекроз
+431	periostitis	периостит
+432	exostosis	экзостоз
+433	facial muscles	мышцы лица
+434	transverse part of nasalis muscle	поперечная часть носовой мышцы
+435	depressor septi nasi muscle	мышца, опускающая перегородку носа
+436	levator anguli oris muscle	мышца, поднимающая угол рта
+437	levator labii superioris alaeque nasi muscle	мышца, поднимающая верхнюю губу и крыло носа
+438	anterior auricular muscle	передняя ушная мышца
+439	depressor supercilii muscle	мышца, опускающая бровь
+440	superficial part of masseter muscle	поверхностная часть жевательной мышцы
+441	deep part of masseter muscle	глубокая часть жевательной мышцы
+442	tendon of temporalis muscle	сухожилие височной мышцы
+443	masseteric fascia	жевательная фасция
+444	sternal head of sternocleidomastoid muscle	грудинная головка грудино-ключично-сосцевидной мышцы
+445	anterior belly of digastric muscle	переднее брюшко двубрюшной мышцы
+446	superior belly of omohyoid muscle	верхнее брюшко лопаточно-подъязычной мышцы
+447	obliquus capitis inferior muscle	нижняя косая мышца головы
+448	semispinalis capitis muscle	полуостистая мышца головы
+449	semispinalis cervicis muscle	полуостистая мышца шеи
+450	iliocostalis cervicis muscle	подвздошно-рёберная мышца шеи
+451	longissimus cervicis muscle	длиннейшая мышца шеи
+452	spinalis capitis muscle	остистая мышца головы
+453	spinalis cervicis muscle	остистая мышца шеи
+454	iliocostalis thoracis muscle	подвздошно-рёберная мышца груди
+455	spinalis thoracis muscle	остистая мышца груди
+456	thoracolumbar fascia	грудопоясничная фасция
+457	aponeurosis of latissimus dorsi muscle	апоневроз широчайшей мышцы спины
+458	triangle of auscultation	аускультационный треугольник
+459	lumbar triangle	поясничный треугольник
+460	nuchal fascia	выйная фасция
+461	posterior median raphe	задний срединный шов
+462	paravertebral sulcus	околопозвоночная борозда
+463	paravertebral muscles	околопозвоночные мышцы

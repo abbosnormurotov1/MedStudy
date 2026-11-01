@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.medstudy.app.OnlineDictionaryTest" tests="20" skipped="0" failures="0" errors="0" timestamp="2026-10-29T17:39:24" hostname="59f879db6c79" time="188.258">
+  <properties/>
+  <testcase name="finalLargeBatchRetainsAllProvidedMeaningsAndSearchDirections" classname="com.medstudy.app.OnlineDictionaryTest" time="19.848"/>
+  <testcase name="expandedCatalogPreservesBookEvidenceAndAuthorCorrections" classname="com.medstudy.app.OnlineDictionaryTest" time="0.207"/>
+  <testcase name="largeBatchPreservesDifferentMeaningsAndAllNewTranslations" classname="com.medstudy.app.OnlineDictionaryTest" time="22.289"/>
+  <testcase name="sensoryAndVisceralBatchSupportsAllSearchDirections" classname="com.medstudy.app.OnlineDictionaryTest" time="14.011"/>
+  <testcase name="fourthRussianBatchKeepsHemorrhageSensesAndPriorCorrections" classname="com.medstudy.app.OnlineDictionaryTest" time="13.762"/>
+  <testcase name="russianAuthorGlossesRemainSearchableWithoutReplacingUzbekOrEnglish" classname="com.medstudy.app.OnlineDictionaryTest" time="21.365"/>
+  <testcase name="videoSeekingClampsAtBothEndsAndBookmarkIsAccountSpecific" classname="com.medstudy.app.OnlineDictionaryTest" time="0.022"/>
+  <testcase name="homographsKeepTheirGrammarAndSourceSpecificMeanings" classname="com.medstudy.app.OnlineDictionaryTest" time="0.549"/>
+  <testcase name="thirdBatchKeepsEveryAuthorGlossAndForeignLanguageComparison" classname="com.medstudy.app.OnlineDictionaryTest" time="11.523"/>
+  <testcase name="partialTranslationsRequireAccurateScopeAndAuthor" classname="com.medstudy.app.OnlineDictionaryTest" time="0.411"/>
+  <testcase name="secondBatchUsesAuthorGlossesAndSupportsMultilingualReverseSearch" classname="com.medstudy.app.OnlineDictionaryTest" time="13.278"/>
+  <testcase name="fifthRussianBatchCorrectsSplitWordsAndKeepsOtherLanguages" classname="com.medstudy.app.OnlineDictionaryTest" time="15.428"/>
+  <testcase name="malformedBookDataFailsRatherThanShowingInventedFallbackGlosses" classname="com.medstudy.app.OnlineDictionaryTest" time="0.045"/>
+  <testcase name="originalBookEvidenceIsRetainedWhileAuthorGlossesTakePrecedence" classname="com.medstudy.app.OnlineDictionaryTest" time="0.198"/>
+  <testcase name="newestArthrologyGlossesTakePrecedenceAndRemainSearchable" classname="com.medstudy.app.OnlineDictionaryTest" time="2.506"/>
+  <testcase name="thirdRussianBatchPreservesDistinctSensesAndRemovesHiddenCharacters" classname="com.medstudy.app.OnlineDictionaryTest" time="25.619"/>
+  <testcase name="phrasesMatchCaseWhitespaceAndUzbekApostrophes" classname="com.medstudy.app.OnlineDictionaryTest" time="0.168"/>
+  <testcase name="secondRussianBatchKeepsEditsAndNowHasReviewedUzbek" classname="com.medstudy.app.OnlineDictionaryTest" time="14.172"/>
+  <testcase name="everySuppliedTermHasExactUzbekGlossAndWorksInBothDirections" classname="com.medstudy.app.OnlineDictionaryTest" time="12.586"/>
+  <testcase name="russianOverridesRejectCorruptedGlossesAndWrongLanguageProvenance" classname="com.medstudy.app.OnlineDictionaryTest" time="0.269"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

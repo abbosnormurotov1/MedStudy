@@ -1,0 +1,402 @@
+[
+  {
+    "latin": "arthrologia",
+    "uz": "Bo‘g‘imlar haqidagi fan"
+  },
+  {
+    "latin": "articulatio fibrosa",
+    "uz": "Fibroz birikma"
+  },
+  {
+    "latin": "articulatio cartilaginea",
+    "uz": "Tog‘ayli birikma"
+  },
+  {
+    "latin": "articulatio synovialis",
+    "uz": "Sinovial bo‘g‘im"
+  },
+  {
+    "latin": "synarthrosis",
+    "uz": "Harakatsiz birikma"
+  },
+  {
+    "latin": "amphiarthrosis",
+    "uz": "Kam harakatlanuvchi birikma"
+  },
+  {
+    "latin": "diarthrosis",
+    "uz": "Erkin harakatlanuvchi bo‘g‘im"
+  },
+  {
+    "latin": "sutura",
+    "uz": "Chokli birikma"
+  },
+  {
+    "latin": "syndesmosis",
+    "uz": "Fibroz boylam orqali birikish"
+  },
+  {
+    "latin": "synchondrosis",
+    "uz": "Tog‘ay orqali birikish"
+  },
+  {
+    "latin": "symphysis",
+    "uz": "Tolali tog‘ay orqali birikish"
+  },
+  {
+    "latin": "synostosis",
+    "uz": "Suyaklanib birikish"
+  },
+  {
+    "latin": "articulatio simplex",
+    "uz": "Oddiy bo‘g‘im"
+  },
+  {
+    "latin": "articulatio composita",
+    "uz": "Murakkab bo‘g‘im"
+  },
+  {
+    "latin": "articulatio complexa",
+    "uz": "Bo‘shlig‘ida disk yoki menisk bo‘lgan bo‘g‘im"
+  },
+  {
+    "latin": "facies articularis",
+    "uz": "Bo‘g‘im yuzasi"
+  },
+  {
+    "latin": "cartilago articularis",
+    "uz": "Bo‘g‘im tog‘ayi"
+  },
+  {
+    "latin": "capsula articularis",
+    "uz": "Bo‘g‘im kapsulasi"
+  },
+  {
+    "latin": "membrana fibrosa",
+    "uz": "Kapsulaning fibroz qavati"
+  },
+  {
+    "latin": "membrana synovialis",
+    "uz": "Sinovial qavat"
+  },
+  {
+    "latin": "cavitas articularis",
+    "uz": "Bo‘g‘im bo‘shlig‘i"
+  },
+  {
+    "latin": "synovia",
+    "uz": "Sinovial suyuqlik"
+  },
+  {
+    "latin": "ligamentum articulare",
+    "uz": "Bo‘g‘im boylami"
+  },
+  {
+    "latin": "discus articularis",
+    "uz": "Bo‘g‘im diski"
+  },
+  {
+    "latin": "meniscus articularis",
+    "uz": "Bo‘g‘im meniski"
+  },
+  {
+    "latin": "labrum articulare",
+    "uz": "Bo‘g‘im labi"
+  },
+  {
+    "latin": "bursa synovialis",
+    "uz": "Sinovial xaltacha"
+  },
+  {
+    "latin": "vagina synovialis tendinis",
+    "uz": "Payning sinovial qini"
+  },
+  {
+    "latin": "plica synovialis",
+    "uz": "Sinovial parda burmasi"
+  },
+  {
+    "latin": "corpus adiposum intraarticulare",
+    "uz": "Bo‘g‘im ichidagi yog‘ tanachasi"
+  },
+  {
+    "latin": "articulatio plana",
+    "uz": "Yassi bo‘g‘im"
+  },
+  {
+    "latin": "articulatio spheroidea",
+    "uz": "Sharsimon bo‘g‘im"
+  },
+  {
+    "latin": "articulatio cotylica",
+    "uz": "Kosachasimon bo‘g‘im"
+  },
+  {
+    "latin": "articulatio ellipsoidea",
+    "uz": "Ellipssimon bo‘g‘im"
+  },
+  {
+    "latin": "articulatio condylaris",
+    "uz": "Do‘ngliksimon bo‘g‘im"
+  },
+  {
+    "latin": "articulatio sellaris",
+    "uz": "Egarsimon bo‘g‘im"
+  },
+  {
+    "latin": "ginglymus",
+    "uz": "Bloksimon bo‘g‘im"
+  },
+  {
+    "latin": "articulatio trochoidea",
+    "uz": "Aylanuvchi, silindrsimon bo‘g‘im"
+  },
+  {
+    "latin": "articulatio bicondylaris",
+    "uz": "Ikki do‘nglikli bo‘g‘im"
+  },
+  {
+    "latin": "articulatio uniaxialis",
+    "uz": "Bir o‘qli bo‘g‘im"
+  },
+  {
+    "latin": "articulatio biaxialis",
+    "uz": "Ikki o‘qli bo‘g‘im"
+  },
+  {
+    "latin": "articulatio multiaxialis",
+    "uz": "Ko‘p o‘qli bo‘g‘im"
+  },
+  {
+    "latin": "articulatio ellipsoidea radiocarpalis",
+    "uz": "Bilakuzukning ellipssimon bo‘g‘imi"
+  },
+  {
+    "latin": "articulatio humeri",
+    "uz": "Yelka bo‘g‘imi"
+  },
+  {
+    "latin": "articulatio coxae",
+    "uz": "Chanoq-son bo‘g‘imi"
+  },
+  {
+    "latin": "articulatio atlantooccipitalis",
+    "uz": "Atlas va ensa suyagi orasidagi bo‘g‘im"
+  },
+  {
+    "latin": "articulatio atlantoaxialis",
+    "uz": "Atlas va o‘q umurtqasi orasidagi bo‘g‘im"
+  },
+  {
+    "latin": "articulatio zygapophysialis",
+    "uz": "Umurtqalarning bo‘g‘im o‘simtalari orasidagi bo‘g‘im"
+  },
+  {
+    "latin": "articulatio uncovertebralis",
+    "uz": "Unkovertebral bo‘g‘im"
+  },
+  {
+    "latin": "symphysis intervertebralis",
+    "uz": "Umurtqalararo tog‘ayli birikma"
+  },
+  {
+    "latin": "articulatio costovertebralis",
+    "uz": "Qovurg‘a va umurtqa orasidagi bo‘g‘im"
+  },
+  {
+    "latin": "articulatio costotransversaria",
+    "uz": "Qovurg‘a-ko‘ndalang o‘simta bo‘g‘imi"
+  },
+  {
+    "latin": "articulatio sternocostalis",
+    "uz": "To‘sh-qovurg‘a bo‘g‘imi"
+  },
+  {
+    "latin": "articulatio costochondralis",
+    "uz": "Qovurg‘a-tog‘ay birikmasi"
+  },
+  {
+    "latin": "articulatio manubriosternalis",
+    "uz": "To‘sh dastasi va tanasi orasidagi birikma"
+  },
+  {
+    "latin": "articulatio xiphisternalis",
+    "uz": "To‘sh tanasi va xanjarsimon o‘simta birikmasi"
+  },
+  {
+    "latin": "ligamentum longitudinale anterius",
+    "uz": "Oldingi uzunasiga boylam"
+  },
+  {
+    "latin": "ligamentum longitudinale posterius",
+    "uz": "Orqa uzunasiga boylam"
+  },
+  {
+    "latin": "ligamenta flava",
+    "uz": "Sariq boylamlar"
+  },
+  {
+    "latin": "ligamentum supraspinale",
+    "uz": "Tikanli o‘simtalar usti boylami"
+  },
+  {
+    "latin": "articulatio acromioclavicularis",
+    "uz": "Akromion-o‘mrov bo‘g‘imi"
+  },
+  {
+    "latin": "articulatio sternoclavicularis",
+    "uz": "To‘sh-o‘mrov bo‘g‘imi"
+  },
+  {
+    "latin": "articulatio cubiti",
+    "uz": "Tirsak bo‘g‘imi"
+  },
+  {
+    "latin": "articulatio radioulnaris proximalis",
+    "uz": "Proksimal bilak-tirsak bo‘g‘imi"
+  },
+  {
+    "latin": "articulatio radioulnaris distalis",
+    "uz": "Distal bilak-tirsak bo‘g‘imi"
+  },
+  {
+    "latin": "articulatio radiocarpalis",
+    "uz": "Bilakuzuk bo‘g‘imi"
+  },
+  {
+    "latin": "articulationes intercarpales",
+    "uz": "Bilakuzuk suyaklariaro bo‘g‘imlar"
+  },
+  {
+    "latin": "articulationes carpometacarpales",
+    "uz": "Bilakuzuk-kaft bo‘g‘imlari"
+  },
+  {
+    "latin": "articulationes metacarpophalangeae",
+    "uz": "Kaft-barmoq bo‘g‘imlari"
+  },
+  {
+    "latin": "articulationes interphalangeae manus",
+    "uz": "Qo‘l barmoqlari falangalararo bo‘g‘imlari"
+  },
+  {
+    "latin": "articulatio genus",
+    "uz": "Tizza bo‘g‘imi"
+  },
+  {
+    "latin": "articulatio tibiofibularis proximalis",
+    "uz": "Proksimal katta-kichik boldir bo‘g‘imi"
+  },
+  {
+    "latin": "syndesmosis tibiofibularis",
+    "uz": "Distal katta-kichik boldir fibroz birikmasi"
+  },
+  {
+    "latin": "articulatio talocruralis",
+    "uz": "Boldir-oshik bo‘g‘imi"
+  },
+  {
+    "latin": "articulatio subtalaris",
+    "uz": "Oshiq-tovon bo‘g‘imi"
+  },
+  {
+    "latin": "articulatio talocalcaneonavicularis",
+    "uz": "Oshiq-tovon-qayiqsimon bo‘g‘im"
+  },
+  {
+    "latin": "articulatio calcaneocuboidea",
+    "uz": "Tovon-kubsimon bo‘g‘im"
+  },
+  {
+    "latin": "articulationes tarsometatarsales",
+    "uz": "Tarsal-kaft bo‘g‘imlari"
+  },
+  {
+    "latin": "articulationes metatarsophalangeae",
+    "uz": "Oyoq kafti-barmoq bo‘g‘imlari"
+  },
+  {
+    "latin": "articulationes interphalangeae pedis",
+    "uz": "Oyoq barmoqlari falangalararo bo‘g‘imlari"
+  },
+  {
+    "latin": "ligamentum collaterale tibiale",
+    "uz": "Tizzaning ichki yon boylami"
+  },
+  {
+    "latin": "ligamentum collaterale fibulare",
+    "uz": "Tizzaning tashqi yon boylami"
+  },
+  {
+    "latin": "ligamentum cruciatum anterius",
+    "uz": "Oldingi xochsimon boylam"
+  },
+  {
+    "latin": "ligamentum cruciatum posterius",
+    "uz": "Orqa xochsimon boylam"
+  },
+  {
+    "latin": "ligamentum patellae",
+    "uz": "Tizza qopqog‘i boylami"
+  },
+  {
+    "latin": "ligamentum deltoideum",
+    "uz": "To‘piqning deltasimon boylami"
+  },
+  {
+    "latin": "ligamentum talofibulare anterius",
+    "uz": "Oldingi oshiq-kichik boldir boylami"
+  },
+  {
+    "latin": "ligamentum calcaneofibulare",
+    "uz": "Tovon-kichik boldir boylami"
+  },
+  {
+    "latin": "ligamentum talofibulare posterius",
+    "uz": "Orqa oshiq-kichik boldir boylami"
+  },
+  {
+    "latin": "ligamentum inguinale",
+    "uz": "Chov boylami"
+  },
+  {
+    "latin": "ligamentum sacrospinale",
+    "uz": "Dumg‘aza-o‘tirg‘ich o‘simtasi boylami"
+  },
+  {
+    "latin": "ligamentum sacrotuberale",
+    "uz": "Dumg‘aza-o‘tirg‘ich do‘mbog‘i boylami"
+  },
+  {
+    "latin": "ligamentum coracoclaviculare",
+    "uz": "Tumshuqsimon-o‘mrov boylami"
+  },
+  {
+    "latin": "ligamentum coracoacromiale",
+    "uz": "Tumshuqsimon-akromial boylam"
+  },
+  {
+    "latin": "ligamentum transversum humeri",
+    "uz": "Yelkaning ko‘ndalang boylami"
+  },
+  {
+    "latin": "stabilitas articularis",
+    "uz": "Bo‘g‘im barqarorligi"
+  },
+  {
+    "latin": "laxitas articularis",
+    "uz": "Bo‘g‘im bo‘shashganligi"
+  },
+  {
+    "latin": "luxatio",
+    "uz": "Chiqish"
+  },
+  {
+    "latin": "subluxatio",
+    "uz": "Qisman chiqish"
+  },
+  {
+    "latin": "distorsio",
+    "uz": "Bo‘g‘im boylamlarining cho‘zilishi yoki shikastlanishi"
+  }
+]

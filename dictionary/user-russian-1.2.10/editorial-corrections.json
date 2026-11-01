@@ -1,0 +1,14 @@
+[
+  {
+    "latin": "bursa tendinis calcanei",
+    "previousRu": "Сумка сухожилия пяточной мышцы",
+    "ru": "Сумка пяточного сухожилия",
+    "reason": "Editorial repair of two malformed Russian glosses identified in the previous import."
+  },
+  {
+    "latin": "bursa retrocalcanea",
+    "previousRu": "Забуферная пяточная сумка",
+    "ru": "Сумка пяточного сухожилия; ретрокальканеальная сумка",
+    "reason": "Editorial repair of two malformed Russian glosses identified in the previous import."
+  }
+]

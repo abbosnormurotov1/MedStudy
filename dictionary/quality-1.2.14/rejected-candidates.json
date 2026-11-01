@@ -1,0 +1,888 @@
+[
+  {
+    "language": "ru",
+    "reason": "source/OCR ambiguity; not accepted",
+    "candidate": {
+      "id": "ta2:247",
+      "latin": "regio presternalis",
+      "before": "западный регион",
+      "after": "Подгрудинная область",
+      "source": {
+        "page": 4,
+        "ta98": "A01.2.03.002",
+        "latin": "Regio presternalis",
+        "ru": "Подгрудинная область",
+        "en": "Presternal region"
+      }
+    }
+  },
+  {
+    "language": "ru",
+    "reason": "source/OCR ambiguity; not accepted",
+    "candidate": {
+      "id": "ta2:551",
+      "latin": "septum sinuum frontalium",
+      "before": "септом лобных синусов",
+      "after": "Перегородка лобной пазухи",
+      "source": {
+        "page": 12,
+        "ta98": "A02.1.03.031",
+        "latin": "Septum sinuum frontalium",
+        "ru": "Перегородка лобной пазухи",
+        "en": "Septum of frontal sinuses"
+      }
+    }
+  },
+  {
+    "language": "ru",
+    "reason": "source/OCR ambiguity; not accepted",
+    "candidate": {
+      "id": "ta2:1005",
+      "latin": "curvaturae secundariae",
+      "before": "вторичные кривизны",
+      "after": "Вторичный изгиб",
+      "source": {
+        "page": 19,
+        "ta98": "A02.2.00.005",
+        "latin": "Curvaturae secundariae",
+        "ru": "Вторичный изгиб",
+        "en": "Secondary curvatures"
+      }
+    }
+  },
+  {
+    "language": "ru",
+    "reason": "source/OCR ambiguity; not accepted",
+    "candidate": {
+      "id": "user:cavitas peritonealis",
+      "latin": "cavitas peritonealis",
+      "before": "полость брюшины",
+      "after": "Брюшинная полость; полость",
+      "source": {
+        "page": 94,
+        "ta98": "A10.1.02.001",
+        "latin": "Cavitas peritonealis",
+        "ru": "Брюшинная полость; полость",
+        "en": "| Peritoneal cavity"
+      }
+    }
+  },
+  {
+    "language": "ru",
+    "reason": "source/OCR ambiguity; not accepted",
+    "candidate": {
+      "id": "ta2:5291",
+      "latin": "nodi retropylorici",
+      "before": "ретропилорические узлы",
+      "after": "(Позадипилорический узел)",
+      "source": {
+        "page": 134,
+        "ta98": "A13.3.03.022",
+        "latin": "(Nodi retropylorici)",
+        "ru": "(Позадипилорический узел)",
+        "en": "(Retropyloric nodes)"
+      }
+    }
+  },
+  {
+    "language": "ru",
+    "reason": "source/OCR ambiguity; not accepted",
+    "candidate": {
+      "id": "ta2:6290",
+      "latin": "nervus canalis pterygoidei",
+      "before": "нерв птеригоидного канала",
+      "after": "Нерв крыловидного канала Парасимпатический",
+      "source": {
+        "page": 187,
+        "ta98": "A14.3.02.007",
+        "latin": "N. canalis pterygoidei",
+        "ru": "Нерв крыловидного канала Парасимпатический",
+        "en": "Nerve of pterygoid canal"
+      }
+    }
+  },
+  {
+    "language": "uz",
+    "reason": "source ambiguity, morphology, or existing correct equivalent retained",
+    "candidate": {
+      "id": "ta2:3608",
+      "latin": "ductus epididymidis",
+      "before": "moyak ortig‘ining nayi",
+      "after": "moyak ortig‘i yo‘li",
+      "reason": "exact-author-russian",
+      "source": {
+        "en": "duct of epididymus",
+        "uz": "moyak ortig‘i yo‘li",
+        "uzCyrillic": "мояк ортиғи йўли",
+        "ru": "проток придатка яичка",
+        "page": 27
+      }
+    }
+  },
+  {
+    "language": "uz",
+    "reason": "source ambiguity, morphology, or existing correct equivalent retained",
+    "candidate": {
+      "id": "user:pili vellus",
+      "latin": "pili vellus",
+      "before": "",
+      "after": "tuklar",
+      "reason": "exact-author-russian",
+      "source": {
+        "en": "lanugo hairs",
+        "uz": "tuklar",
+        "uzCyrillic": "туклар",
+        "ru": "пушковые волосы",
+        "page": 36
+      }
+    }
+  },
+  {
+    "language": "uz",
+    "reason": "source ambiguity, morphology, or existing correct equivalent retained",
+    "candidate": {
+      "id": "ta2:1158",
+      "latin": "incisura scapulae",
+      "before": "kurak o‘yma",
+      "after": "yurak kamgagi",
+      "reason": "exact-author-russian",
+      "source": {
+        "en": "incisura of scapula",
+        "uz": "yurak kamgagi",
+        "uzCyrillic": "юрак камгаги",
+        "ru": "вырезка лопатки",
+        "page": 39
+      }
+    }
+  },
+  {
+    "language": "uz",
+    "reason": "source ambiguity, morphology, or existing correct equivalent retained",
+    "candidate": {
+      "id": "ta2:388",
+      "latin": "medulla ossis",
+      "before": "suyak ko‘migi",
+      "after": "ilik",
+      "reason": "exact-english",
+      "source": {
+        "en": "bone marrow",
+        "uz": "ilik",
+        "uzCyrillic": "илик",
+        "ru": "костный мозг",
+        "page": 47
+      }
+    }
+  },
+  {
+    "language": "uz",
+    "reason": "source ambiguity, morphology, or existing correct equivalent retained",
+    "candidate": {
+      "id": "ta2:1976",
+      "latin": "musculus skeletalis",
+      "before": "skeletal mushak",
+      "after": "skelet mushaklari",
+      "reason": "exact-english",
+      "source": {
+        "en": "skeletal muscle",
+        "uz": "skelet mushaklari",
+        "uzCyrillic": "скелет мушаклари",
+        "ru": "скелетные мышца",
+        "page": 51
+      }
+    }
+  },
+  {
+    "language": "uz",
+    "reason": "source ambiguity, morphology, or existing correct equivalent retained",
+    "candidate": {
+      "id": "user:protuberantia occipitalis interna",
+      "latin": "protuberantia occipitalis interna",
+      "before": "Ichki ensa do‘ngligi",
+      "after": "ichki ensa bo‘rtig‘i",
+      "reason": "exact-english",
+      "source": {
+        "en": "internal occipital protuberance",
+        "uz": "ichki ensa bo‘rtig‘i",
+        "uzCyrillic": "ички энса бўртиғи",
+        "ru": "внутренний затылочный выступ",
+        "page": 66
+      }
+    }
+  },
+  {
+    "language": "uz",
+    "reason": "source ambiguity, morphology, or existing correct equivalent retained",
+    "candidate": {
+      "id": "user:protuberantia mentalis",
+      "latin": "protuberantia mentalis",
+      "before": "Iyak do‘ngligi",
+      "after": "engak bo‘rtig‘i",
+      "reason": "exact-english",
+      "source": {
+        "en": "mental protuberance",
+        "uz": "engak bo‘rtig‘i",
+        "uzCyrillic": "энгак бўртиғи",
+        "ru": "подбородочный выступ",
+        "page": 66
+      }
+    }
+  },
+  {
+    "language": "uz",
+    "reason": "source ambiguity, morphology, or existing correct equivalent retained",
+    "candidate": {
+      "id": "user:basis cranii",
+      "latin": "basis cranii",
+      "before": "Kalla asosi",
+      "after": "kalla asosi sohasi",
+      "reason": "exact-author-russian",
+      "source": {
+        "en": "basilar region",
+        "uz": "kalla asosi sohasi",
+        "uzCyrillic": "калла асоси соҳаси",
+        "ru": "основание черепа",
+        "page": 68
+      }
+    }
+  },
+  {
+    "language": "uz",
+    "reason": "source ambiguity, morphology, or existing correct equivalent retained",
+    "candidate": {
+      "id": "ta2:252",
+      "latin": "regio mammaria",
+      "before": "sut bezi sohasi",
+      "after": "sut bez sohasi",
+      "reason": "exact-english",
+      "source": {
+        "en": "mammary region",
+        "uz": "sut bez sohasi",
+        "uzCyrillic": "сут без соҳаси",
+        "ru": "область молочной железы",
+        "page": 68
+      }
+    }
+  },
+  {
+    "language": "uz",
+    "reason": "source ambiguity, morphology, or existing correct equivalent retained",
+    "candidate": {
+      "id": "user:regio orbitalis",
+      "latin": "regio orbitalis",
+      "before": "",
+      "after": "ko‘z sohasi",
+      "reason": "exact-author-russian",
+      "source": {
+        "en": "ocular region",
+        "uz": "ko‘z sohasi",
+        "uzCyrillic": "кўз соҳаси",
+        "ru": "глазничная область",
+        "page": 68
+      }
+    }
+  },
+  {
+    "language": "uz",
+    "reason": "source ambiguity, morphology, or existing correct equivalent retained",
+    "candidate": {
+      "id": "user:regio glutealis",
+      "latin": "regio glutealis",
+      "before": "",
+      "after": "dumba sohasi — s —",
+      "reason": "exact-author-russian",
+      "source": {
+        "en": "rump",
+        "uz": "dumba sohasi — s —",
+        "uzCyrillic": "думба соҳаси — S —",
+        "ru": "ягодичная область",
+        "page": 71
+      }
+    }
+  },
+  {
+    "language": "uz",
+    "reason": "source ambiguity, morphology, or existing correct equivalent retained",
+    "candidate": {
+      "id": "ta2:1432",
+      "latin": "corpus fibulae",
+      "before": "kichik boldir suyagining tanasi",
+      "after": "kichik boldir suyagi tanasi",
+      "reason": "exact-author-russian",
+      "source": {
+        "en": "shaft of fibula",
+        "uz": "kichik boldir suyagi tanasi",
+        "uzCyrillic": "кичик болдир суяги танаси",
+        "ru": "тело малоберцовой кости",
+        "page": 73
+      }
+    }
+  },
+  {
+    "language": "uz",
+    "reason": "source ambiguity, morphology, or existing correct equivalent retained",
+    "candidate": {
+      "id": "ta2:1189",
+      "latin": "corpus humeri",
+      "before": "yelka suyagining tanasi",
+      "after": "elka suyagi tanasi",
+      "reason": "exact-author-russian",
+      "source": {
+        "en": "shaft of humerus",
+        "uz": "elka suyagi tanasi",
+        "uzCyrillic": "елка суяги танаси",
+        "ru": "тело плечевой кости",
+        "page": 73
+      }
+    }
+  },
+  {
+    "language": "uz",
+    "reason": "source ambiguity, morphology, or existing correct equivalent retained",
+    "candidate": {
+      "id": "ta2:1412",
+      "latin": "corpus tibiae",
+      "before": "katta boldir suyagining tanasi",
+      "after": "katta boldir suyagi tanasi",
+      "reason": "exact-author-russian",
+      "source": {
+        "en": "shaft of tibia",
+        "uz": "katta boldir suyagi tanasi",
+        "uzCyrillic": "катта болдир суяги танаси",
+        "ru": "тело большеберцовой кости",
+        "page": 74
+      }
+    }
+  },
+  {
+    "language": "uz",
+    "reason": "source ambiguity, morphology, or existing correct equivalent retained",
+    "candidate": {
+      "id": "ta2:1237",
+      "latin": "corpus ulnae",
+      "before": "tirsak suyagining tanasi",
+      "after": "tirsak suyagi tanasi",
+      "reason": "exact-author-russian",
+      "source": {
+        "en": "shaft of ulna",
+        "uz": "tirsak suyagi tanasi",
+        "uzCyrillic": "тирсак суяги танаси",
+        "ru": "тело локтевой кости",
+        "page": 74
+      }
+    }
+  },
+  {
+    "language": "uz",
+    "reason": "source ambiguity, morphology, or existing correct equivalent retained",
+    "candidate": {
+      "id": "ta2:2697",
+      "latin": "vagina femoralis",
+      "before": "son qini",
+      "after": "son fastsiyasi",
+      "reason": "exact-english",
+      "source": {
+        "en": "femoral sheath",
+        "uz": "son fastsiyasi",
+        "uzCyrillic": "сон фасцияси",
+        "ru": "бедренная фасция",
+        "page": 74
+      }
+    }
+  },
+  {
+    "language": "uz",
+    "reason": "source ambiguity, morphology, or existing correct equivalent retained",
+    "candidate": {
+      "id": "user:spina mentalis",
+      "latin": "spina mentalis",
+      "before": "Iyak o‘tkir o‘sig‘i",
+      "after": "engak qirrasi",
+      "reason": "exact-english",
+      "source": {
+        "en": "mental spine",
+        "uz": "engak qirrasi",
+        "uzCyrillic": "энгак қирраси",
+        "ru": "подбородочная ость",
+        "page": 78
+      }
+    }
+  },
+  {
+    "language": "uz",
+    "reason": "source ambiguity, morphology, or existing correct equivalent retained",
+    "candidate": {
+      "id": "ta2:5779",
+      "latin": "sulcus hypothalamicus",
+      "before": "gipotalamus egati",
+      "after": "gipotalamik egat",
+      "reason": "exact-english",
+      "source": {
+        "en": "hypothalamic sulcus",
+        "uz": "gipotalamik egat",
+        "uzCyrillic": "гипоталамик эгат",
+        "ru": "гипоталамическая борозда",
+        "page": 78
+      }
+    }
+  },
+  {
+    "language": "uz",
+    "reason": "source ambiguity, morphology, or existing correct equivalent retained",
+    "candidate": {
+      "id": "ta2:905",
+      "latin": "dentes anteriores",
+      "before": "oldingi tishlar",
+      "after": "old tishlar (kurak, yon kesuvchi va qoziq tishlar)",
+      "reason": "exact-english",
+      "source": {
+        "en": "anterior teeth",
+        "uz": "old tishlar (kurak, yon kesuvchi va qoziq tishlar)",
+        "uzCyrillic": "олд тишлар (курак, ён кесувчи ва қозиқ тишлар)",
+        "ru": "передные зубы",
+        "page": 81
+      }
+    }
+  },
+  {
+    "language": "uz",
+    "reason": "source ambiguity, morphology, or existing correct equivalent retained",
+    "candidate": {
+      "id": "ta2:908",
+      "latin": "dentes posteriores",
+      "before": "orqa tishlar",
+      "after": "chaynov tishlari (molyarlar va premolyarlar)",
+      "reason": "exact-english",
+      "source": {
+        "en": "posterior teeth",
+        "uz": "chaynov tishlari (molyarlar va premolyarlar)",
+        "uzCyrillic": "чайнов тишлари (молярлар ва премолярлар)",
+        "ru": "жевательные зубы",
+        "page": 83
+      }
+    }
+  },
+  {
+    "language": "uz",
+    "reason": "source ambiguity, morphology, or existing correct equivalent retained",
+    "candidate": {
+      "id": "user:vas sanguineum",
+      "latin": "vas sanguineum",
+      "before": "Qon tomiri",
+      "after": "qon tomir",
+      "reason": "exact-english",
+      "source": {
+        "en": "blood vessel",
+        "uz": "qon tomir",
+        "uzCyrillic": "қон томир",
+        "ru": "кровеносный сосуд",
+        "page": 90
+      }
+    }
+  },
+  {
+    "language": "uz",
+    "reason": "definition, ambiguous scope, source error, or unresolved OCR; not accepted",
+    "candidate": {
+      "id": "user:delirium",
+      "latin": "delirium",
+      "before": "",
+      "afterCyrillic": "ВАСВАСА",
+      "source": {
+        "page": 38,
+        "excerpt": "шнинг бузил и ши; майда қадам ташлаб юриш. БРЕД - DELIRIUM - ВАСВАСА - фикрлаш ва мулоқаза юритиш қобилиятининг бузилиши натижасида ғайр"
+      }
+    }
+  },
+  {
+    "language": "uz",
+    "reason": "definition, ambiguous scope, source error, or unresolved OCR; not accepted",
+    "candidate": {
+      "id": "user:varix",
+      "latin": "varix",
+      "before": "",
+      "afterCyrillic": "ВЕНАЛАРНИНГ ВАРИКОЗ КЕНГАЙ ИШ И",
+      "source": {
+        "page": 42,
+        "excerpt": "ЛАРИНИНГ ЯЛЛИҒЛАНИШИ. ВАРИКОЗНОЕ РАСШИРЕНИЕ ВЕН - VARIX - ВЕНАЛАРНИНГ ВАРИКОЗ КЕНГАЙ ИШ И — оёқлар юза веналарининг, шунингдек, уруғ тизимчаси, туғри ичак "
+      }
+    }
+  },
+  {
+    "language": "uz",
+    "reason": "definition, ambiguous scope, source error, or unresolved OCR; not accepted",
+    "candidate": {
+      "id": "ta2:3904",
+      "latin": "venae",
+      "before": "venalar",
+      "afterCyrillic": "ВЕНА(-ЛАР)",
+      "source": {
+        "page": 44,
+        "excerpt": " CILIARIS - КИПРИКСИМОН ТАНА ЧАМБАРАГИ. ВЕН(-Ы) - VENAE - ВЕНА(-ЛАР) - аъзо ва туқималардан веноз қонни олиб юракнинг унг булмачасига ол"
+      }
+    }
+  },
+  {
+    "language": "uz",
+    "reason": "definition, ambiguous scope, source error, or unresolved OCR; not accepted",
+    "candidate": {
+      "id": "user:diverticulum",
+      "latin": "diverticulum",
+      "before": "",
+      "afterCyrillic": "БУРТМА",
+      "source": {
+        "page": 55,
+        "excerpt": "TRA — БУРТМАЛАР (йуғон ичакка хос). ВЫПЯЧИВАНИЕ - DIVERTICULUM - БУРТМА. ВЫРЕЗКА (выемка) - INCISURA - КЕСИК, УЙМА. ВЫСКАБЛИВАНИЕ - ABRA"
+      }
+    }
+  },
+  {
+    "language": "uz",
+    "reason": "definition, ambiguous scope, source error, or unresolved OCR; not accepted",
+    "candidate": {
+      "id": "user:laryngeus",
+      "latin": "laryngeus",
+      "before": "",
+      "afterCyrillic": "ҚИҚИЛДОҚҚА ТЕГИШЛИ",
+      "source": {
+        "page": 86,
+        "excerpt": "ори булими, товуш қосил қилувчи аъзо. ГОРТАННЫЙ - LARYNGEUS - ҚИҚИЛДОҚҚА ТЕГИШЛИ. ГОСПИТАЛИЗАЦИЯ - HOSPITALISATIO — стационар услубда текшириш ва"
+      }
+    }
+  },
+  {
+    "language": "uz",
+    "reason": "definition, ambiguous scope, source error, or unresolved OCR; not accepted",
+    "candidate": {
+      "id": "user:granulum",
+      "latin": "granulum",
+      "before": "",
+      "afterCyrillic": "ГРАНУЛА(-ЛАР)",
+      "source": {
+        "page": 86,
+        "excerpt": "- LIMITANS - ЧЕГАРАЛОВЧИ, ЧЕГАРАДОШ. ГРАНУЛ(-Ы) - GRANULUM - ГРАНУЛА(-ЛАР) - куп қужайраларнинг цитоплазмасида буладиган бироз қаттиқ, юмалоқс"
+      }
+    }
+  },
+  {
+    "language": "uz",
+    "reason": "definition, ambiguous scope, source error, or unresolved OCR; not accepted",
+    "candidate": {
+      "id": "user:dementia",
+      "latin": "dementia",
+      "before": "",
+      "afterCyrillic": "ЗЕҚННИНГ ПАСАЙИШЙ",
+      "source": {
+        "page": 95,
+        "excerpt": "ш и синдромларидан бири. ДЕМЕНЦИЯ (дементность) — DEMENTIA — ЗЕҚННИНГ ПАСАЙИШЙ — бош миянинг органик касаллиги натижасида келиб чиққан ақлнинг п"
+      }
+    }
+  },
+  {
+    "language": "uz",
+    "reason": "definition, ambiguous scope, source error, or unresolved OCR; not accepted",
+    "candidate": {
+      "id": "user:dysuria",
+      "latin": "dysuria",
+      "before": "",
+      "afterCyrillic": "ҚОВУКДДН СИЙДИК ЧИҚИШИНИНГ ҚИИИНЛАШУВИ",
+      "source": {
+        "page": 99,
+        "excerpt": "уяк системаси ривожланишининг бузилиши. ДИЗУРИЯ - DYSURIA - ҚОВУКДДН СИЙДИК ЧИҚИШИНИНГ ҚИИИНЛАШУВИ - қовуқдан сийдик чиқишининг қийинлашуви натижасида сийишнинг издан"
+      }
+    }
+  },
+  {
+    "language": "uz",
+    "reason": "definition, ambiguous scope, source error, or unresolved OCR; not accepted",
+    "candidate": {
+      "id": "ta2:1993",
+      "latin": "dilatator",
+      "before": "dilator mushak",
+      "afterCyrillic": "КЕНГАЙТИРУВЧИ",
+      "source": {
+        "page": 100,
+        "excerpt": "ДИЛАТАТОР - DILATATOR - КЕНГАЙТИРУВЧИ — торайган табиий найлар тешигини кенгайтириш учун мулжалланган а"
+      }
+    }
+  },
+  {
+    "language": "uz",
+    "reason": "definition, ambiguous scope, source error, or unresolved OCR; not accepted",
+    "candidate": {
+      "id": "ta2:1997",
+      "latin": "insertio",
+      "before": "birikish joyi",
+      "afterCyrillic": "БИРИКИШ",
+      "source": {
+        "page": 120,
+        "excerpt": "ган ёт нарсалар ёки уларнинг қисмлари. ИНСЕРЦИЯ - INSERTIO - БИРИКИШ - бирикадиган жой, мае., мушак, пайларнинг суякка бирикадиган ери. "
+      }
+    }
+  },
+  {
+    "language": "uz",
+    "reason": "definition, ambiguous scope, source error, or unresolved OCR; not accepted",
+    "candidate": {
+      "id": "user:cardiologia",
+      "latin": "cardiologia",
+      "before": "",
+      "afterCyrillic": "ЮРАК КАСАЛЛИКЛАРИ ҚАҚИДАГИ ТАЪЛИМОТ",
+      "source": {
+        "page": 128,
+        "excerpt": "ия қилиб, кесиб, юракни озод қилиш. КАРДИОЛОГИЯ - CARDIOLOGIA - ЮРАК КАСАЛЛИКЛАРИ ҚАҚИДАГИ ТАЪЛИМОТ. КАРДИОПАТИЯ - CARDIOPATHIA - умуман, юрак касаллиги; бу термин "
+      }
+    }
+  },
+  {
+    "language": "uz",
+    "reason": "definition, ambiguous scope, source error, or unresolved OCR; not accepted",
+    "candidate": {
+      "id": "ta2:2374",
+      "latin": "cremaster",
+      "before": "kremaster",
+      "afterCyrillic": "ЁРҒОҚНИ КУТАРУВЧИ (ТУТИБТУРУВЧИ) МУШАК",
+      "source": {
+        "page": 142,
+        "excerpt": " кенг тарқалган усимлик полисахариди. КРЕМАСТЕР - CREMASTER - ЁРҒОҚНИ КУТАРУВЧИ (ТУТИБТУРУВЧИ) МУШАК. КРЕСТЕЦ - SACRUM - ДУМҒАЗА - умуртқа поғонасининг булими, чаноқ"
+      }
+    }
+  },
+  {
+    "language": "uz",
+    "reason": "definition, ambiguous scope, source error, or unresolved OCR; not accepted",
+    "candidate": {
+      "id": "user:palma manus",
+      "latin": "palma manus",
+      "before": "Qo‘l kafti",
+      "afterCyrillic": "КАФТ",
+      "source": {
+        "page": 147,
+        "excerpt": "и. ЛАДОННЫЙ - PALMARIS - КАФТГА ТЕгишли. ЛАДОНЬ - PALMA MANUS - КАФТ - панжанинг билак-панжа буғими билан бармоқлар оралиғининг ички том"
+      }
+    }
+  },
+  {
+    "language": "uz",
+    "reason": "definition, ambiguous scope, source error, or unresolved OCR; not accepted",
+    "candidate": {
+      "id": "user:metastasis",
+      "latin": "metastasis",
+      "before": "",
+      "afterCyrillic": "СУРИЛИШ",
+      "source": {
+        "page": 167,
+        "excerpt": "мансублигининг узгаришига олиб келади. МЕТАСТАЗ - METASTASIS - СУРИЛИШ; 1) Касаллик қузғатувчининг усма хужайраларининг бошланғич учокд"
+      }
+    }
+  },
+  {
+    "language": "uz",
+    "reason": "definition, ambiguous scope, source error, or unresolved OCR; not accepted",
+    "candidate": {
+      "id": "user:myoma",
+      "latin": "myoma",
+      "before": "",
+      "afterCyrillic": "МУШАК ТУҚИМАСИДАН ТАШ КИЛ ТОП ГАН ХАВФСИЗ УСМА",
+      "source": {
+        "page": 173,
+        "excerpt": "МИОМА - MYOMA - МУШАК ТУҚИМАСИДАН ТАШ КИЛ ТОП ГАН ХАВФСИЗ УСМА. МИОМЕТРИЙ - MYOMETRIUM - БАЧАДОН ДЕВОРИНИНГ МУШАК КДВАТИ. МИОМА"
+      }
+    }
+  },
+  {
+    "language": "uz",
+    "reason": "definition, ambiguous scope, source error, or unresolved OCR; not accepted",
+    "candidate": {
+      "id": "ta2:412",
+      "latin": "pericranium",
+      "before": "perikranium",
+      "afterCyrillic": "КАЛЛА СУЯКЛАРИНИ СИРТДАН ҚОПЛАГАН ПАРДА",
+      "source": {
+        "page": 182,
+        "excerpt": "ER - ҒУДДА, БУРТИҚ. НАРУЖНАЯ НАДКОСТНИЦА ЧЕРЕПА - PERICRANIUM - КАЛЛА СУЯКЛАРИНИ СИРТДАН ҚОПЛАГАН ПАРДА. НАРУЖНЫЕ ПОЛОВЫЕ ОРГАНЫ ЖЕНЩИНЫ - PUDENTUM FEMINIUM - АЁЛЛАРНИН"
+      }
+    }
+  },
+  {
+    "language": "uz",
+    "reason": "definition, ambiguous scope, source error, or unresolved OCR; not accepted",
+    "candidate": {
+      "id": "user:nephroptosis",
+      "latin": "nephroptosis",
+      "before": "",
+      "afterCyrillic": "БУЙ РАК ТУШИШИ",
+      "source": {
+        "page": 200,
+        "excerpt": "чаноқ уқи буйлаб пастга силжиши. ОПУЩЕНИЕ ПОЧКИ - NEPHROPTOSIS — БУЙ РАК ТУШИШИ — патологик қолат, гемо ва уродинамика бузилиши билан бирга буйра"
+      }
+    }
+  },
+  {
+    "language": "uz",
+    "reason": "definition, ambiguous scope, source error, or unresolved OCR; not accepted",
+    "candidate": {
+      "id": "user:stratum",
+      "latin": "stratum",
+      "before": "",
+      "afterCyrillic": "ҚАВАТ, КДТЛАМ",
+      "source": {
+        "page": 223,
+        "excerpt": "анади (протеолитик ферментлар таъсирида). ПЛАСТ - STRATUM - ҚАВАТ, КДТЛАМ. ПЛАСТИКА — бирор аъзонинг шакли ва функциясини ёки одам танасид"
+      }
+    }
+  },
+  {
+    "language": "uz",
+    "reason": "definition, ambiguous scope, source error, or unresolved OCR; not accepted",
+    "candidate": {
+      "id": "user:occlusio",
+      "latin": "occlusio",
+      "before": "",
+      "afterCyrillic": "ТИШЛАРНИНГ ЖИПСЛАШИШИ",
+      "source": {
+        "page": 237,
+        "excerpt": "АН, ЖИПС БОЕЛАНГАН, М УСТАХ КАМ ЛАН ГАН. ПРИКУС - OCCLUSIO - ТИШЛАРНИНГ ЖИПСЛАШИШИ - юқори ва пастки жағ тишлари зич ва тулиқ бир-бирига текканида тиш"
+      }
+    }
+  },
+  {
+    "language": "uz",
+    "reason": "definition, ambiguous scope, source error, or unresolved OCR; not accepted",
+    "candidate": {
+      "id": "user:sepsis",
+      "latin": "sepsis",
+      "before": "",
+      "afterCyrillic": "ҚОНДА МИКРОБЛАРНИНГ БОРЛИГИ",
+      "source": {
+        "page": 260,
+        "excerpt": "ТИШ, мае., плацентами қул билан ажратиш. СЕПСИС - SEPSIS - ҚОНДА МИКРОБЛАРНИНГ БОРЛИГИ — умумий юқумли касаллик — одатда организмда мақаллий инфекцион ж"
+      }
+    }
+  },
+  {
+    "language": "uz",
+    "reason": "definition, ambiguous scope, source error, or unresolved OCR; not accepted",
+    "candidate": {
+      "id": "user:serotherapia",
+      "latin": "serotherapia",
+      "before": "",
+      "afterCyrillic": "ЗАРДОБ БИЛАН ДДВОЛАШ",
+      "source": {
+        "page": 261,
+        "excerpt": "касалликларининг олдини олиш усули. СЕРОТЕРАПИЯ - SEROTHERAPIA - ЗАРДОБ БИЛАН ДДВОЛАШ - касалликлар (асосан юкумли касалликлар)ни иммун зардоблар ёрдамид"
+      }
+    }
+  },
+  {
+    "language": "uz",
+    "reason": "definition, ambiguous scope, source error, or unresolved OCR; not accepted",
+    "candidate": {
+      "id": "user:synergismus",
+      "latin": "synergismus",
+      "before": "",
+      "afterCyrillic": "БИРГАЛИК",
+      "source": {
+        "page": 263,
+        "excerpt": "ик босқич (шакл)лари белгиланади. СИНЕРГИЗМ - фр. SYNERGISMUS - БИРГАЛИК — 1) аъзо ва тизимларнинг биргаликда ва бир хилда ишлаши; 2) дори"
+      }
+    }
+  },
+  {
+    "language": "uz",
+    "reason": "definition, ambiguous scope, source error, or unresolved OCR; not accepted",
+    "candidate": {
+      "id": "user:scarlatina",
+      "latin": "scarlatina",
+      "before": "",
+      "afterCyrillic": "ҚИЗИЛЧА",
+      "source": {
+        "page": 265,
+        "excerpt": " СКАЛПЕЛ Ь — кичкина хирургик пичоқ. СКАРЛАТИНА - SCARLATINA - ҚИЗИЛЧА — умумий интоксикация, ангина, майда тошмалар тошиши билан ифодал"
+      }
+    }
+  },
+  {
+    "language": "uz",
+    "reason": "definition, ambiguous scope, source error, or unresolved OCR; not accepted",
+    "candidate": {
+      "id": "ta2:1516",
+      "latin": "junctura",
+      "before": "bo‘g‘im",
+      "afterCyrillic": "АЛОКА, ҚУШИЛИШ, БИРЛАШУ В",
+      "source": {
+        "page": 271,
+        "excerpt": "имини ишлаб чиқадиган фан. СОЧЛЕНЕНИЕ, СОЕДИНЕНИЕ JUNCTURA-АЛОКА, ҚУШИЛИШ, БИРЛАШУ В. СОШНИК - ДИМОҒ СУЯГИ - бурун бушлиғи уртасидаги деворнинг пастк"
+      }
+    }
+  },
+  {
+    "language": "uz",
+    "reason": "definition, ambiguous scope, source error, or unresolved OCR; not accepted",
+    "candidate": {
+      "id": "ta2:4",
+      "latin": "medianus",
+      "before": "o‘rta chiziqdagi",
+      "afterCyrillic": "УРТАЛИКДАГИ",
+      "source": {
+        "page": 273,
+        "excerpt": "ИЕ(Я) - SYMPHYSIS - БИТИШМА, БИРИКМА. СРЕДИННЫЙ - MEDIANUS - УРТАЛИКДАГИ — 1) урталикка (марказга) яқин туру вч и; 2) ички томондаги. СРЕД"
+      }
+    }
+  },
+  {
+    "language": "uz",
+    "reason": "definition, ambiguous scope, source error, or unresolved OCR; not accepted",
+    "candidate": {
+      "id": "user:trauma",
+      "latin": "trauma",
+      "before": "",
+      "afterCyrillic": "ЖАРОХДТ",
+      "source": {
+        "page": 286,
+        "excerpt": "и. ТРАКТ ЗРИТЕЛЬНЫЙ - КУ'РУВ НЕРВИ ЙУЛИ. ТРАВМА - TRAUMA - ЖАРОХДТ - шикаст, ташқи таъсирлар натижасида туқималар ва аъзолар яхлитлиги"
+      }
+    }
+  },
+  {
+    "language": "uz",
+    "reason": "definition, ambiguous scope, source error, or unresolved OCR; not accepted",
+    "candidate": {
+      "id": "user:cauda",
+      "latin": "cauda",
+      "before": "Dum",
+      "afterCyrillic": "ДУМ, ҚУЙРУҚ",
+      "source": {
+        "page": 303,
+        "excerpt": " хос айрим хислатларининг кучайиб бориши. ХВОСТ - CAUDA - ДУМ, ҚУЙРУҚ. ХВОСТАТЫЙ - CAUDATUS - ҚУЙРУҚЛИ, ДУМЛИ. ХВОСТОВОЙ - CAUDALIS - "
+      }
+    }
+  },
+  {
+    "language": "uz",
+    "reason": "definition, ambiguous scope, source error, or unresolved OCR; not accepted",
+    "candidate": {
+      "id": "user:laparotomia",
+      "latin": "laparotomia",
+      "before": "",
+      "afterCyrillic": "КОРИН ДЕВОРИНИ КЕСИБ ОЛИШ",
+      "source": {
+        "page": 310,
+        "excerpt": "МОҚ СУЯКЛАРНИНГ БИТТАСИ (фаланга). ЧРЕВОСЕЧЕНИЕ - LAPAROTOMIA - КОРИН ДЕВОРИНИ КЕСИБ ОЛИШ. ЧУВСТВО - SENSUS - СЕЗГИ, СЕЗИШ. JAG‘L dagi e o‘rta v JAG‘ TEGI"
+      }
+    }
+  },
+  {
+    "language": "uz",
+    "reason": "definition, ambiguous scope, source error, or unresolved OCR; not accepted",
+    "candidate": {
+      "id": "user:enuresis",
+      "latin": "enuresis",
+      "before": "",
+      "afterCyrillic": "СИЙДИК ТУТОЛМАСЛИК",
+      "source": {
+        "page": 323,
+        "excerpt": "ости бези) энтодермадан пайдо буладилар. ЭНУРЕЗ - ENURESIS - СИЙДИК ТУТОЛМАСЛИК — айниқса, тунда, ута қузғалувчан болаларда кузатилади. ЭНЦЕФАЛИТ"
+      }
+    }
+  }
+]
