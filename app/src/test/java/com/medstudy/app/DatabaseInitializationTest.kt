@@ -25,7 +25,7 @@ class DatabaseInitializationTest {
         initializeDatabase(database)
         val second = database.medicalDao().observeResources().first()
         assertEquals(11, database.medicalDao().getSubjectCount())
-        assertEquals(10, first.size)
+        assertEquals(9, first.size)
         assertEquals(first, second)
     }
 
@@ -36,8 +36,8 @@ class DatabaseInitializationTest {
         dao.insertMaterial(MedicalMaterialEntity(topicId = topic, titleUz = "Mening materialim", titleRu = "", titleEn = "", contentUz = "Shaxsiy material", contentRu = "", contentEn = ""))
         initializeDatabase(database)
         val rows = dao.observeResources().first()
-        assertEquals(3, rows.count { it.subjectId == 42 })
+        assertEquals(2, rows.count { it.subjectId == 42 })
         assertTrue(rows.any { it.titleUz == "Mening materialim" && it.contentUz == "Shaxsiy material" })
-        assertEquals(11, rows.size)
+        assertEquals(10, rows.size)
     }
 }

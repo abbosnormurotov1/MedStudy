@@ -1,4 +1,6 @@
-# MedStudy 1.4.0
+# MedStudy 1.4.1
+
+Anatomiya → Umumiy tushunchalar: «Odam organizmi» PDF qo'llanmasi (UZ/RU/EN) — interfeys tiliga qarab o'sha tildagi fayl ochiladi; shu PDF bo'yicha 33 savollik uch tilli test. Eski video va PDF olib tashlandi. Batafsil: RELEASE_1_4_1.md.
 
 Testlar (quiz): mavzular bo‘yicha mashq va imtihon rejimi, uch tilda. Testlar R2 dagi `quizzes/catalog.json` dan yuklanadi va internetsiz ishlash uchun saqlanadi; format va yuklash — hosting/README_UZ.md. Batafsil: RELEASE_1_4_0.md.
 
@@ -10,6 +12,6 @@ Bu yordamchining tibbiy-semantik tekshiruvi, mustaqil ekspert sertifikatsiyasi e
 
 Faol katalog: app/src/main/assets/dictionary/catalog-v4.json (lug‘at sxemasi4). Bor tillar aniq ko‘rsatiladi; bo‘sh tarjima qidiruvda qatnashmaydi. Uch tildagi ikki yo‘nalishli qidiruv va EN solishtirish saqlangan. PDF/video, yuklamalar, profil, kutubxona, navigatsiya va sozlamalar o‘zgarmagan.
 
-Build: JDK17, SDK35, Gradle8.9; ./gradlew :app:assembleDebug :app:testDebugUnitTest :app:lintDebug. Paket com.medstudy.app, versionName1.4.0, versionCode30; DBschema3 va avvalgi signer saqlanadi.
+Build: JDK17, SDK35, Gradle8.9; ./gradlew :app:assembleDebug :app:testDebugUnitTest :app:lintDebug. Paket com.medstudy.app, versionName1.4.1, versionCode31; DBschema3 va avvalgi signer saqlanadi.
 
 Source ZIP foydalanuvchi bergan kitob va ilovani yangilash uchun signing kalitini saqlaydi; shaxsiy foydalanish uchun. Versiya ruxsati: docs/VERSION_POLICY.md.

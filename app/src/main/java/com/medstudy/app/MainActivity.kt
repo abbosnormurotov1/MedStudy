@@ -106,6 +106,7 @@ private fun StudyShell(database: MedStudyDatabase, language: String, changeLangu
     LaunchedEffect(Unit) {
         val settings = context.getSharedPreferences("medstudy_settings", android.content.Context.MODE_PRIVATE)
         if (settings.getBoolean("study_reminders", false)) StudyReminderScheduler.schedule(context)
+        kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) { LessonDownloads.pruneRetired(context) }
     }
     val dao = remember(database) { database.medicalDao() }
     val allSubjects by remember(dao) { dao.getAllSubjects() }.collectAsStateWithLifecycle(emptyList())

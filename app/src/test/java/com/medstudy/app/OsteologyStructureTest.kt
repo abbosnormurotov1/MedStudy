@@ -33,8 +33,8 @@ class OsteologyStructureTest {
             assertEquals(listOf("Общие сведения", "Шейные позвонки", "Грудные позвонки", "Поясничные позвонки", "Крестец и копчик"), children.map { it.titleRu })
             assertEquals(listOf("General concepts", "Cervical vertebrae", "Thoracic vertebrae", "Lumbar vertebrae", "Sacrum and coccyx"), children.map { it.titleEn })
             val bundled = dao.observeResources().first().filter { it.subjectId == anatomyId }
-            assertEquals(2, bundled.size)
-            assertEquals(setOf("PDF", "VIDEO"), bundled.map { it.materialType }.toSet())
+            assertEquals(1, bundled.size)
+            assertEquals(listOf("Odam organizmi — PDF", "Организм человека — PDF", "The human body — PDF"), bundled.single().let { listOf(it.titleUz, it.titleRu, it.titleEn) })
             assertTrue(bundled.all { it.topicId == children.first().id && it.assetPath.isNotBlank() })
             dao.insertMaterial(MedicalMaterialEntity(topicId = children.first().id, titleUz = "Yangi manba", titleRu = "", titleEn = "", contentUz = "Muallif joylagan manba", contentRu = "", contentEn = ""))
             initializeDatabase(db)

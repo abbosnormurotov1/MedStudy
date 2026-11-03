@@ -67,18 +67,20 @@ fun MediaLessonScreen(resource: ResourceItem, language: String, accountId: Strin
     fun tr(uz: String, ru: String, en: String) = localized(language, uz, ru, en)
     val title = tr(resource.titleUz, resource.titleRu, resource.titleEn).ifBlank { resource.titleUz }
     val description = tr(resource.contentUz, resource.contentRu, resource.contentEn).ifBlank { resource.contentUz }
-    if (lessonFileSpecs.none { it.path == resource.assetPath }) {
+    // The catalog lesson stays the same; its file follows the interface language.
+    val file = lessonPath(resource.assetPath, language)
+    if (lessonFileSpecs.none { it.path == file }) {
         Box(modifier.fillMaxSize().padding(24.dp), contentAlignment = Alignment.Center) {
             Text(tr("Manba hozir mavjud emas. Keyinroq qayta urinib ko‘ring.", "Материал сейчас недоступен. Повторите позже.", "This resource is unavailable. Please try again later."))
         }
         return
     }
     val work = rememberLessonWork()
-    val downloaded = LessonDownloads.available(context, resource.assetPath) != null
+    val downloaded = LessonDownloads.available(context, file) != null
     var viewing by rememberSaveable(resource.assetPath) { mutableStateOf(downloaded) }
-    val videoUri = remember(resource.assetPath, downloaded) {
-        LessonDownloads.available(context, resource.assetPath)?.let { android.net.Uri.fromFile(it).toString() }
-            ?: if (BuildConfig.MEDIA_BASE_URL.isNotBlank()) lessonUrl(resource.assetPath) else ""
+    val videoUri = remember(file, downloaded) {
+        LessonDownloads.available(context, file)?.let { android.net.Uri.fromFile(it).toString() }
+            ?: if (BuildConfig.MEDIA_BASE_URL.isNotBlank()) lessonUrl(file) else ""
     }
     var showDetails by rememberSaveable(resource.assetPath) { mutableStateOf(false) }
     Column(modifier.fillMaxSize().padding(horizontal = 16.dp, vertical = 12.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
@@ -89,7 +91,7 @@ fun MediaLessonScreen(resource: ResourceItem, language: String, accountId: Strin
         AnimatedVisibility(!viewing || showDetails) {
             Column(Modifier.heightIn(max = 160.dp).verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                 Text(description, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                LessonDownloadControls(resource.assetPath, language, work, downloaded)
+                LessonDownloadControls(file, language, work, downloaded)
             }
         }
         Box(Modifier.weight(1f).fillMaxWidth()) {
@@ -98,8 +100,8 @@ fun MediaLessonScreen(resource: ResourceItem, language: String, accountId: Strin
                 Button(onClick = { viewing = true }, enabled = downloaded || BuildConfig.MEDIA_BASE_URL.isNotBlank()) { Text(if (downloaded) tr("Ochish", "Открыть", "Open") else tr("Onlayn ko‘rish", "Смотреть онлайн", "View online")) }
                 if (!downloaded && BuildConfig.MEDIA_BASE_URL.isBlank()) Text(tr("Manba hozir mavjud emas. Keyinroq qayta urinib ko‘ring.", "Материал сейчас недоступен. Повторите позже.", "This resource is unavailable. Please try again later."))
             } else when (resource.materialType) {
-                "PDF" -> PdfLessonViewer(resource.assetPath, language, progress, pdfEngine)
-                "VIDEO" -> VideoLessonViewer(resource.assetPath, videoUri, language, progress)
+                "PDF" -> PdfLessonViewer(file, language, progress, pdfEngine)
+                "VIDEO" -> VideoLessonViewer(file, videoUri, language, progress)
                 else -> Text(tr("Fayl turi qo‘llab-quvvatlanmaydi", "Тип файла не поддерживается", "Unsupported file type"))
             }
         }

@@ -46,7 +46,8 @@ class QuizTest {
             assertTrue(quiz.subjectUz in subjects.map { it.uz })
             assertTrue(quiz.questions.size >= 10)
         }
-        assertEquals(spineTitle.uz, quizzes.single { it.id == "anatomy-vertebral-column" }.topicUz)
+        assertEquals(spineSections.first().uz, quizzes.single { it.id == "anatomy-human-body-intro" }.topicUz)
+        assertEquals(1, quizzes.size)
     }
 
     @Test fun invalidContentIsRejected() {
@@ -74,7 +75,7 @@ class QuizTest {
         quiz.questions.forEach { assertEquals(it.options.indices.toSet(), optionOrder(it, 99).toSet()) }
         val answers = mapOf("q01" to setOf(2), "q09" to setOf(0, 1, 2), "q02" to emptySet())
         assertEquals(answers - "q02", decodeAnswers(encodeAnswers(answers)).filterValues { it.isNotEmpty() })
-        val picked = quiz.questions.associate { it.id to it.correct } + ("q01" to setOf(0))
+        val picked = quiz.questions.associate { it.id to it.correct } + ("q01" to setOf(0, 1, 2, 3))
         assertEquals(QuizScore(quiz.questions.size - 1, quiz.questions.size), scoreQuiz(quiz.questions, picked))
     }
 

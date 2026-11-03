@@ -60,6 +60,15 @@ object LessonDownloads {
         if (removed && path.endsWith(".pdf")) File(context.cacheDir, "preview-${lessonFileSpec(path).sha256}.pdf").delete()
         return removed
     }
+    /** Frees space held by lessons no longer in the catalog (offline copies and PDF previews). */
+    fun pruneRetired(context: Context) {
+        val current = lessonFileSpecs.map { it.sha256 }.toSet()
+        // Only finished files: an in-flight ".part" belongs to a running download.
+        directory(context).listFiles()?.filter { it.isFile && it.extension in setOf("pdf", "mp4") && it.nameWithoutExtension !in current }
+            ?.forEach { it.delete() }
+        context.cacheDir.listFiles { f -> f.name.startsWith("preview-") && f.name.removePrefix("preview-").removeSuffix(".pdf") !in current }
+            ?.forEach { it.delete() }
+    }
 }
 
 class LessonIntegrityException : IOException("Incomplete or damaged lesson")
