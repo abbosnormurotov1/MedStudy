@@ -163,15 +163,19 @@ private fun PdfLessonViewer(path: String, language: String, progress: MediaProgr
         // Bars are hidden, so only insets of bars swiped in transiently apply; no gap is kept for the cutout.
         Surface(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.systemBars).testTag("pdf_fullscreen")) {
             Column(Modifier.fillMaxSize()) {
+                // The reader bar stays dark in either app theme, framing the white pages.
+                Surface(color = ReaderBar, contentColor = Color.White, modifier = Modifier.testTag("pdf_toolbar")) {
                 Box(Modifier.fillMaxWidth().heightIn(min = 56.dp).padding(horizontal = 4.dp)) {
                     IconButton(onClick = close, modifier = Modifier.align(Alignment.CenterStart)) {
                         Icon(Icons.AutoMirrored.Outlined.ArrowBack, tr("Chiqish", "Выйти", "Exit"))
                     }
                     TextButton(onClick = { pageInput = visiblePage.toString(); jump = true }, enabled = count > 0,
+                        colors = ButtonDefaults.textButtonColors(contentColor = ReaderAccent, disabledContentColor = ReaderAccent.copy(alpha = .6f)),
                         modifier = Modifier.align(Alignment.Center).testTag("pdf_page_counter")) {
-                        Text(if (count > 0) "$visiblePage / $count" else "PDF", style = MaterialTheme.typography.titleMedium)
+                        Text(if (count > 0) "$visiblePage / $count" else "PDF", style = MaterialTheme.typography.titleLarge)
                     }
                     Box(Modifier.align(Alignment.CenterEnd)) { PdfDownloadAction(path, language) }
+                }
                 }
                 BoxWithConstraints(Modifier.weight(1f).fillMaxWidth().background(Color(0xFFE4E9E7))) {
                     val pageWidth = maxWidth * zoom
@@ -223,6 +227,9 @@ private fun PdfLessonViewer(path: String, language: String, progress: MediaProgr
     }
 }
 
+private val ReaderBar = Color(0xFF14232D)
+private val ReaderAccent = Color(0xFF6ED9CB)
+
 /** Download state as a single toolbar icon: download, progress (tap to cancel), or downloaded. */
 @Composable
 private fun PdfDownloadAction(path: String, language: String) {
@@ -235,12 +242,12 @@ private fun PdfDownloadAction(path: String, language: String) {
     var startError by remember { mutableStateOf(false) }
     when {
         downloaded -> IconButton(onClick = {}, enabled = false) {
-            Icon(Icons.Outlined.DownloadDone, tr("Yuklangan", "Загружено", "Downloaded"), tint = MaterialTheme.colorScheme.primary)
+            Icon(Icons.Outlined.DownloadDone, tr("Yuklangan", "Загружено", "Downloaded"), tint = ReaderAccent)
         }
         busy -> IconButton(onClick = { LessonDownloads.cancel(context, path) }) {
             val bytes = state?.progress?.getLong("bytes", 0L) ?: 0L
             CircularProgressIndicator(progress = { (bytes.toFloat() / lessonFileSpec(path).bytes).coerceIn(0f, 1f) },
-                modifier = Modifier.size(24.dp).semantics { stateDescription = tr("Yuklanmoqda", "Загрузка", "Downloading") }, strokeWidth = 3.dp)
+                modifier = Modifier.size(24.dp).semantics { stateDescription = tr("Yuklanmoqda", "Загрузка", "Downloading") }, color = ReaderAccent, strokeWidth = 3.dp)
         }
         else -> IconButton(onClick = {
             startError = false

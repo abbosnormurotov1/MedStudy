@@ -14,6 +14,8 @@
 
 1.4.5 — PDF sahifalari qorong‘i mavzuda ham oq.
 
-Joriy yangilanish: versionName `1.4.5`, versionCode `35`.
+1.4.6 — PDF o‘quvchining yuqori paneli har doim to‘q rangda.
+
+Joriy yangilanish: versionName `1.4.6`, versionCode `36`.
 
 Lug‘at belgisi haqiqiy faol atamalar sonidan olinadi: 6900 dan kam — `5000+`; 6900–7000 — `7000`; 7000 dan ko‘p — `7000+`. Foydalanuvchi shartlaridagi 7000–7100 oralig‘i ikki bandga tushadi; 7000 dan ortiq uchun aniq `7000+` bandi ustun olindi. Joriy 8318 atama uchun `7000+` ko‘rsatiladi. Bo‘sh qidiruvda jami son chiqarilmaydi.
