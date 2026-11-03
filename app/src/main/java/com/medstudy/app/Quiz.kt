@@ -17,7 +17,9 @@ data class QuizQuestion(val id: String, val type: QuestionType, val text: TopicT
     fun isCorrect(selected: Set<Int>) = selected == correct
 }
 
-data class Quiz(val id: String, val subjectUz: String, val topicUz: String, val title: TopicTitle, val questions: List<QuizQuestion>)
+/** A quiz is a question bank; each attempt shows [perAttempt] of its questions. */
+data class Quiz(val id: String, val subjectUz: String, val topicUz: String, val title: TopicTitle, val questions: List<QuizQuestion>,
+    val perAttempt: Int = questions.size)
 
 fun TopicTitle.text(language: String) = localized(language, uz, ru, en).ifBlank { uz }
 
@@ -66,7 +68,9 @@ fun parseQuizCatalog(payload: String): List<Quiz> {
                 if (row.has("explanation")) text(row, "explanation") else null, row.optString("source", "").trim())
         }
         require(parsed.map { it.id }.toSet().size == parsed.size) { "Duplicate question id in $id" }
-        Quiz(id, quiz.getString("subject").trim(), quiz.optString("topic", "").trim(), text(quiz, "title"), parsed)
+        val perAttempt = quiz.optInt("perAttempt", parsed.size)
+        require(perAttempt in 1..parsed.size) { "perAttempt out of range in $id" }
+        Quiz(id, quiz.getString("subject").trim(), quiz.optString("topic", "").trim(), text(quiz, "title"), parsed, perAttempt)
     }
     require(result.map { it.id }.toSet().size == result.size) { "Duplicate quiz id" }
     return result
@@ -75,6 +79,14 @@ fun parseQuizCatalog(payload: String): List<Quiz> {
 /** Deterministic shuffles from one saved seed, so rotation/process death restore the same order. */
 fun quizOrder(quiz: Quiz, seed: Long, only: Set<String> = emptySet()): List<QuizQuestion> =
     quiz.questions.filter { only.isEmpty() || it.id in only }.shuffled(Random(seed))
+
+/** Picks one attempt: unseen questions first, then earlier mistakes, then the rest, so repeated attempts cover the bank. */
+fun pickAttempt(quiz: Quiz, seed: Long, seen: Set<String>, wrong: Set<String>): List<String> {
+    val random = Random(seed)
+    val (fresh, met) = quiz.questions.partition { it.id !in seen }
+    val (missed, known) = met.partition { it.id in wrong }
+    return (fresh.shuffled(random) + missed.shuffled(random) + known.shuffled(random)).take(quiz.perAttempt).map { it.id }
+}
 
 fun optionOrder(question: QuizQuestion, seed: Long): List<Int> =
     if (question.type == QuestionType.TRUE_FALSE) question.options.indices.toList()
@@ -95,9 +107,15 @@ class QuizStore(context: Context, accountId: String?) {
     private val prefs = context.getSharedPreferences("medstudy_quiz_${accountId ?: "guest"}", Context.MODE_PRIVATE)
     fun best(quizId: String): Int? = prefs.getInt("best_$quizId", -1).takeIf { it >= 0 }
     fun attempts(quizId: String) = prefs.getInt("attempts_$quizId", 0)
-    fun record(quizId: String, score: QuizScore) {
+    fun seen(quizId: String): Set<String> = prefs.getStringSet("seen_$quizId", emptySet())?.toSet().orEmpty()
+    fun wrong(quizId: String): Set<String> = prefs.getStringSet("wrong_$quizId", emptySet())?.toSet().orEmpty()
+    /** [results] maps each answered question id to whether it was right; a later right answer clears a mistake. */
+    fun record(quizId: String, score: QuizScore, results: Map<String, Boolean> = emptyMap()) {
         prefs.edit().putInt("best_$quizId", maxOf(best(quizId) ?: 0, score.percent))
-            .putInt("attempts_$quizId", attempts(quizId) + 1).apply()
+            .putInt("attempts_$quizId", attempts(quizId) + 1)
+            .putStringSet("seen_$quizId", seen(quizId) + results.keys)
+            .putStringSet("wrong_$quizId", wrong(quizId) - results.filterValues { it }.keys + results.filterValues { !it }.keys)
+            .apply()
     }
 }
 

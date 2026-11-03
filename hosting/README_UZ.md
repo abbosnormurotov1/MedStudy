@@ -41,7 +41,7 @@ Bir dars bir nechta tilda bo'lsa, `BundledLessons.kt` dagi `files` xaritasi har 
 
 `quizzes/catalog.json` — barcha testlar bitta faylda, R2 bucket ildizidan `quizzes/catalog.json` manzilida. Ilova uni ochilganda yuklab, internetsiz ishlash uchun saqlab qo'yadi. Noto'g'ri fayl yuklansa ilova eski nusxani o'chirmaydi.
 
-Har bir matn (`text`, `options`, `explanation`, `title`) `uz`, `ru`, `en` uchala tilda bo'lishi shart. Savol turlari: `single` (bitta javob, `correct: [i]`), `multiple` (bir nechta, `correct: [i, j]`), `truefalse` (`answer: true/false`). `subject` — fanning o'zbekcha nomi, `topic` — mavzuning o'zbekcha nomi (bo'sh bo'lsa, fan sahifasida chiqadi). Yuklashdan oldin `./gradlew :app:testDebugUnitTest --tests com.medstudy.app.QuizTest` faylni tekshiradi.
+Har bir matn (`text`, `options`, `explanation`, `title`) `uz`, `ru`, `en` uchala tilda bo'lishi shart. Savol turlari: `single` (bitta javob, `correct: [i]`), `multiple` (bir nechta, `correct: [i, j]`), `truefalse` (`answer: true/false`). Ixtiyoriy `perAttempt` — bir urinishda nechta savol beriladi (bo‘lmasa — hammasi); ilova avval ko‘rilmagan, keyin xato qilingan savollarni tanlaydi. `subject` — fanning o'zbekcha nomi, `topic` — mavzuning o'zbekcha nomi (bo'sh bo'lsa, fan sahifasida chiqadi). Yuklashdan oldin `./gradlew :app:testDebugUnitTest --tests com.medstudy.app.QuizTest` faylni tekshiradi.
 
 Yuklash (bir marta `npx wrangler login` dan keyin):
 

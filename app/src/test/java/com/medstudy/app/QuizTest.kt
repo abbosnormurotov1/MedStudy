@@ -44,7 +44,10 @@ class QuizTest {
         assertTrue(quizzes.isNotEmpty())
         quizzes.forEach { quiz ->
             assertTrue(quiz.subjectUz in subjects.map { it.uz })
-            assertTrue(quiz.questions.size >= 10)
+            // Banks stay separate per PDF and are large enough for several fresh 30-question attempts.
+            assertTrue(quiz.questions.size >= 100)
+            assertEquals(30, quiz.perAttempt)
+            assertEquals(quiz.questions.size, quiz.questions.map { it.text.uz }.toSet().size)
         }
         assertEquals(anatomyIntroTitle.uz, quizzes.single { it.id == "anatomy-human-body-intro" }.topicUz)
         assertEquals(spineSections.first().uz, quizzes.single { it.id == "anatomy-osteology-general" }.topicUz)
@@ -78,6 +81,46 @@ class QuizTest {
         assertEquals(answers - "q02", decodeAnswers(encodeAnswers(answers)).filterValues { it.isNotEmpty() })
         val picked = quiz.questions.associate { it.id to it.correct } + ("q01" to setOf(0, 1, 2, 3))
         assertEquals(QuizScore(quiz.questions.size - 1, quiz.questions.size), scoreQuiz(quiz.questions, picked))
+    }
+
+    @Test fun attemptsShowNewQuestionsFirstThenMistakes() {
+        val quiz = parseQuizCatalog(hosted).first()
+        val all = quiz.questions.map { it.id }
+        val first = pickAttempt(quiz, 1, emptySet(), emptySet())
+        assertEquals(30, first.size); assertEquals(30, first.toSet().size)
+        // After one attempt, the next one is drawn from questions not yet seen.
+        val second = pickAttempt(quiz, 2, first.toSet(), emptySet())
+        assertTrue(second.none { it in first })
+        // Once every question was seen, earlier mistakes come back first.
+        val mistakes = all.take(5).toSet()
+        val later = pickAttempt(quiz, 3, all.toSet(), mistakes)
+        assertEquals(mistakes, later.take(5).toSet())
+        assertEquals(first, pickAttempt(quiz, 1, emptySet(), emptySet()))
+        val small = parseQuizCatalog(catalog("$single,$truth")).single()
+        assertEquals(2, small.perAttempt)
+        val limited = parseQuizCatalog(catalog("$single,$truth").replace("\"title\":", "\"perAttempt\":1,\"title\":")).single()
+        assertEquals(1, pickAttempt(limited, 5, emptySet(), emptySet()).size)
+        try { parseQuizCatalog(catalog(single).replace("\"title\":", "\"perAttempt\":3,\"title\":")); fail() } catch (_: IllegalArgumentException) { }
+    }
+
+    @Test fun seenAndMistakesAreRecordedPerQuestion() {
+        val store = QuizStore(context, "coverage")
+        store.record("t", QuizScore(1, 2), mapOf("a" to true, "b" to false))
+        assertEquals(setOf("a", "b"), store.seen("t")); assertEquals(setOf("b"), store.wrong("t"))
+        store.record("t", QuizScore(2, 2), mapOf("b" to true, "c" to false))
+        assertEquals(setOf("a", "b", "c"), store.seen("t")); assertEquals(setOf("c"), store.wrong("t"))
+    }
+
+    @Test fun introShowsBankSizeAndCoverage() {
+        val quiz = parseQuizCatalog(hosted).first()
+        val store = QuizStore(context, "intro-coverage")
+        store.record(quiz.id, QuizScore(0, 2), mapOf("q01" to false, "q02" to false))
+        compose.setContent { MedStudyTheme("LIGHT") { QuizScreen(quiz, "UZ", store) {} } }
+        compose.onNodeWithText("${quiz.questions.size} ta savol · har urinishda 30 ta", substring = true).assertExists()
+        compose.onNodeWithTag("quiz_coverage").assertTextContains("2 / ${quiz.questions.size}", substring = true)
+        compose.onNodeWithText("30 daqiqa", substring = true).assertExists()
+        compose.onNodeWithText("Mashq rejimi").performClick()
+        compose.onNodeWithTag("quiz_progress").assertTextEquals("Savol 1 / 30")
     }
 
     @Test fun resultsAreKeptPerAccount() {
