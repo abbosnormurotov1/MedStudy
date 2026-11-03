@@ -6,6 +6,7 @@ import com.medstudy.app.studyResources
 import com.medstudy.app.spineTitle
 import com.medstudy.app.spineSections
 import com.medstudy.app.introductoryLessons
+import com.medstudy.app.retiredLessonPaths
 
 /** Atomic bootstrap; preserve existing content and resolve actual database IDs. */
 suspend fun initializeDatabase(database: MedStudyDatabase) {
@@ -30,6 +31,7 @@ suspend fun initializeDatabase(database: MedStudyDatabase) {
             }
         }
         val generalId = requireNotNull(dao.findChildTopicId(spineId, spineSections.first().uz))
+        dao.deleteMaterialsByAssetPath(retiredLessonPaths)
         introductoryLessons.forEach { lesson ->
             if (dao.findBundledMaterialId(generalId, lesson.assetPath) == null) {
                 dao.insertMaterial(MedicalMaterialEntity(topicId = generalId,

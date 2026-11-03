@@ -75,9 +75,9 @@ class LessonTransferTest {
     }
 
     @Test fun catalogUrlsRequireHttpsAndRejectUnknownPaths() {
-        assertEquals("https://media.example/lessons/anatomy_intro.pdf", lessonUrl("lessons/anatomy_intro.pdf", "https://media.example/"))
+        assertEquals("https://media.example/lessons/human_body_uz.pdf", lessonUrl("lessons/human_body_uz.pdf", "https://media.example/"))
         for (base in listOf("http://media.example", "https://user:password@media.example", "https://media.example?token=x")) {
-            try { lessonUrl("lessons/anatomy_intro.pdf", base); fail("Unsafe base accepted") } catch (_: IllegalArgumentException) { }
+            try { lessonUrl("lessons/human_body_uz.pdf", base); fail("Unsafe base accepted") } catch (_: IllegalArgumentException) { }
         }
         try { lessonUrl("../private", "https://media.example"); fail("Unknown path accepted") } catch (_: NoSuchElementException) { }
     }

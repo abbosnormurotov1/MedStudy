@@ -15,12 +15,12 @@ import org.robolectric.annotation.GraphicsMode
 class BundledMediaTest {
     private val context = ApplicationProvider.getApplicationContext<Context>()
 
-    @Test fun suppliedPdfHasTwelveRenderablePages() {
+    @Test fun suppliedPdfHasSixteenRenderablePages() {
         val file = installTestPdf(context)
         val digest = java.security.MessageDigest.getInstance("SHA-256").digest(file.readBytes()).joinToString("") { "%02x".format(it) }
-        assertEquals("165e87ed86624373528353f6b1f8c3c594bdbc895cd08a6896910a24faac7e51", digest)
-        assertEquals(12, HostPdfEngine.pageCount(file))
-        for (index in listOf(0, 11)) {
+        assertEquals("0c601064a97b58bb4cd804b2cfca03e0a5be363cf98d6a0f0ab49d34ac8f35c5", digest)
+        assertEquals(16, HostPdfEngine.pageCount(file))
+        for (index in listOf(0, 15)) {
             val bitmap = HostPdfEngine.renderPage(file, index, 600)
             try {
                 assertEquals(600, bitmap.width)
@@ -36,23 +36,46 @@ class BundledMediaTest {
 
     @Test fun mediaBytesAreNotPackagedInTheApplication() {
         assertFalse(context.assets.list("lessons").orEmpty().any { it.endsWith(".mp4") || it.endsWith(".pdf") })
-        assertEquals(77752728L, lessonFileSpec("lessons/anatomy_intro.mp4").bytes)
+        assertEquals(287204L, lessonFileSpec("lessons/human_body_uz.pdf").bytes)
+        assertTrue(lessonFileSpecs.none { it.path in retiredLessonPaths })
     }
 
     @Test fun mediaPositionsPersistAndAreIsolatedBetweenAccounts() {
-        val path = "lessons/anatomy_intro.mp4"
+        val path = "lessons/test.mp4"
         MediaProgressStore(context, "student-one").savePosition(path, 245000L)
-        MediaProgressStore(context, "student-one").savePage("lessons/anatomy_intro.pdf", 7)
+        MediaProgressStore(context, "student-one").savePage("lessons/human_body_uz.pdf", 7)
         assertEquals(245000L, MediaProgressStore(context, "student-one").position(path))
-        assertEquals(7, MediaProgressStore(context, "student-one").page("lessons/anatomy_intro.pdf"))
+        assertEquals(7, MediaProgressStore(context, "student-one").page("lessons/human_body_uz.pdf"))
         assertEquals(0L, MediaProgressStore(context, "student-two").position(path))
-        assertEquals(0, MediaProgressStore(context, null).page("lessons/anatomy_intro.pdf"))
+        assertEquals(0, MediaProgressStore(context, null).page("lessons/human_body_uz.pdf"))
+    }
+
+    @Test fun lessonFileFollowsTheInterfaceLanguage() {
+        val lesson = "lessons/human_body.pdf"
+        assertEquals("lessons/human_body_uz.pdf", lessonPath(lesson, "UZ"))
+        assertEquals("lessons/human_body_ru.pdf", lessonPath(lesson, "RU"))
+        assertEquals("lessons/human_body_en.pdf", lessonPath(lesson, "EN"))
+        assertEquals("lessons/human_body_uz.pdf", lessonPath(lesson, "DE"))
+        assertEquals("lessons/other.pdf", lessonPath("lessons/other.pdf", "RU"))
+        introductoryLessons.forEach { l -> assertEquals(setOf("UZ", "RU", "EN"), l.files.keys); l.files.values.forEach { lessonFileSpec(it) } }
+    }
+
+    @Test fun upgradeFreesRetiredOfflineLessons() {
+        val dir = LessonDownloads.directory(context)
+        val kept = installTestPdf(context)
+        val oldVideo = java.io.File(dir, "ae60d9be1b66e78c530bc1705a000844f5b382b1adf7c8f56b66c4ad2fef85c9.mp4").apply { writeText("old") }
+        val inFlight = java.io.File(dir, "lesson-0c601064a97b-1.part").apply { writeText("partial") }
+        val oldPreview = java.io.File(context.cacheDir, "preview-165e87ed86624373528353f6b1f8c3c594bdbc895cd08a6896910a24faac7e51.pdf").apply { writeText("old") }
+        LessonDownloads.pruneRetired(context)
+        assertTrue(kept.isFile); assertTrue(inFlight.isFile)
+        assertFalse(oldVideo.exists()); assertFalse(oldPreview.exists())
+        inFlight.delete()
     }
 }
 
-fun installTestPdf(context: Context): java.io.File {
-    val file = LessonDownloads.target(context, "lessons/anatomy_intro.pdf")
-    requireNotNull(BundledMediaTest::class.java.classLoader?.getResourceAsStream("lessons/anatomy_intro.pdf")).use { input ->
+fun installTestPdf(context: Context, path: String = "lessons/human_body_uz.pdf"): java.io.File {
+    val file = LessonDownloads.target(context, path)
+    requireNotNull(BundledMediaTest::class.java.classLoader?.getResourceAsStream(path)).use { input ->
         file.outputStream().use { input.copyTo(it) }
     }
     return file

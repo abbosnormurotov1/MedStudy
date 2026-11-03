@@ -1,6 +1,8 @@
 package com.medstudy.app
 
 import android.content.Context
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.test.*
 import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.test.core.app.ApplicationProvider
@@ -17,9 +19,9 @@ import org.robolectric.annotation.Config
 class DownloadsFlowTest {
     @get:Rule val compose = createComposeRule()
     private val resource = ResourceItem(id = 10, topicId = 3, subjectId = 1,
-        titleUz = "Anatomiyaga kirish — PDF", titleRu = "Введение в анатомию — PDF", titleEn = "Introduction to anatomy — PDF",
+        titleUz = "Odam organizmi — PDF", titleRu = "Организм человека — PDF", titleEn = "The human body — PDF",
         contentUz = "", contentRu = "", contentEn = "", subjectUz = "Anatomiya", subjectRu = "Анатомия", subjectEn = "Anatomy",
-        materialType = "PDF", assetPath = "lessons/anatomy_intro.pdf")
+        materialType = "PDF", assetPath = "lessons/human_body.pdf")
 
     @Test fun downloadedLessonOpensOfflineAndRequiresConfirmationToDelete() {
         val context = ApplicationProvider.getApplicationContext<Context>()
@@ -27,18 +29,33 @@ class DownloadsFlowTest {
         installTestPdf(context)
         var opened = false
         compose.setContent { MedStudyTheme("LIGHT") { DownloadsScreen(listOf(resource), "UZ") { opened = true } } }
-        compose.onNodeWithText("Anatomiyaga kirish — PDF").assertExists()
+        compose.onNodeWithText("Odam organizmi — PDF").assertExists()
         compose.onNodeWithText("Ochish").performClick()
         compose.runOnIdle { assertTrue(opened) }
         compose.onNodeWithText("O‘chirish").performClick()
         compose.onNodeWithText("Yuklangan fayl o‘chirilsinmi?").assertExists()
-        compose.runOnIdle { assertNotNull(LessonDownloads.available(context, resource.assetPath)) }
+        compose.runOnIdle { assertNotNull(LessonDownloads.available(context, lessonPath(resource.assetPath, "UZ"))) }
         compose.onNodeWithText("Bekor qilish").performClick()
-        compose.runOnIdle { assertNotNull(LessonDownloads.available(context, resource.assetPath)) }
+        compose.runOnIdle { assertNotNull(LessonDownloads.available(context, lessonPath(resource.assetPath, "UZ"))) }
         compose.onNodeWithText("O‘chirish").performClick()
         compose.onAllNodesWithText("O‘chirish").onLast().performClick()
         compose.onNodeWithText("Hozircha yuklangan fayl yo‘q").assertExists()
         compose.onNodeWithText("Kerakli darsni ochib, «Yuklab olish»ni bosing. U shu yerda paydo bo‘ladi.").assertExists()
-        compose.runOnIdle { assertNull(LessonDownloads.available(context, resource.assetPath)) }
+        compose.runOnIdle { assertNull(LessonDownloads.available(context, lessonPath(resource.assetPath, "UZ"))) }
+    }
+
+    @Test fun downloadsFollowTheInterfaceLanguage() {
+        val context = ApplicationProvider.getApplicationContext<Context>()
+        androidx.work.testing.WorkManagerTestInitHelper.initializeTestWorkManager(context, androidx.work.Configuration.Builder().setExecutor(androidx.work.testing.SynchronousExecutor()).build())
+        listOf("UZ", "RU", "EN").forEach { LessonDownloads.delete(context, lessonPath(resource.assetPath, it)) }
+        installTestPdf(context, "lessons/human_body_ru.pdf")
+        var language by androidx.compose.runtime.mutableStateOf("RU")
+        compose.setContent { MedStudyTheme("LIGHT") { DownloadsScreen(listOf(resource), language) { } } }
+        compose.onNodeWithText("Организм человека — PDF").assertExists()
+        compose.runOnIdle { language = "UZ" }
+        compose.onNodeWithText("Hozircha yuklangan fayl yo‘q").assertExists()
+        compose.runOnIdle { language = "EN" }
+        compose.onNodeWithText("No downloads yet").assertExists()
+        LessonDownloads.delete(context, "lessons/human_body_ru.pdf")
     }
 }

@@ -58,7 +58,7 @@ class GuestFlowTest {
         compose.waitUntil(15_000) { compose.onAllNodesWithText("Bugun nimani o‘rganamiz?").fetchSemanticsNodes().isNotEmpty() }
         compose.onNodeWithTag("resource_list").performScrollToNode(hasText("Testlar"))
         compose.onNodeWithText("Testlar").performClick()
-        compose.onNodeWithText("Umurtqa pog‘onasi — namuna test").performClick()
+        compose.onNodeWithText("Odam organizmi — test").performClick()
         compose.onNodeWithText("Mashq rejimi").performClick()
         compose.onNodeWithTag("nav_home").assertDoesNotExist()
         compose.onNodeWithContentDescription("Orqaga").performClick()
@@ -73,7 +73,9 @@ class GuestFlowTest {
         compose.waitUntil(15_000) { compose.onAllNodesWithText("Osteologiya").fetchSemanticsNodes().isNotEmpty() }
         compose.onNodeWithText("Osteologiya").performClick()
         compose.onNodeWithText("Umurtqa pog‘onasi anatomiyasi").performClick()
-        compose.onNodeWithText("Umurtqa pog‘onasi — namuna test", substring = true).assertExists()
+        compose.onNodeWithText("Umumiy tushunchalar").performClick()
+        compose.onNodeWithText("Odam organizmi — test", substring = true).assertExists()
+        compose.onNodeWithText("Odam organizmi — PDF").assertExists()
         QuizCatalog.cacheFile(context).delete()
     }
     @Test fun spineSectionsFollowTheSelectedLanguageAndBackNavigation() {
@@ -165,7 +167,7 @@ class GuestFlowTest {
         compose.onNodeWithTag("nav_home").assertTextEquals("Bosh sahifa")
         compose.onNodeWithTag("resource_list").performScrollToIndex(5)
         compose.onNodeWithText("O‘quv materiallari").assertDoesNotExist()
-        compose.onNodeWithText("Anatomiyaga kirish — PDF").assertDoesNotExist()
+        compose.onNodeWithText("Odam organizmi — PDF").assertDoesNotExist()
         val order=listOf("Profil","Kutubxona","Bosh sahifa","Yuklanganlar","Sozlamalar").map { compose.onNodeWithContentDescription(it).fetchSemanticsNode().boundsInRoot.center.x }
         assertTrue(order.zipWithNext().all { (a,b)->a<b })
         compose.onNodeWithContentDescription("Profil").performClick()

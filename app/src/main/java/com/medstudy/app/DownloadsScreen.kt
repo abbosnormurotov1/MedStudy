@@ -63,18 +63,20 @@ fun DownloadsScreen(resources: List<ResourceItem>, language: String, modifier: M
     var delete by remember { mutableStateOf<ResourceItem?>(null) }
     var deleteError by remember { mutableStateOf(false) }
     fun tr(uz: String, ru: String, en: String) = localized(language, uz, ru, en)
-    val downloadable = resources.filter { r -> lessonFileSpecs.any { it.path == r.assetPath } }
+    // Each catalog lesson is shown with its file for the current interface language.
+    fun file(r: ResourceItem) = lessonPath(r.assetPath, language)
+    val downloadable = resources.filter { r -> lessonFileSpecs.any { it.path == file(r) } }
     // Read on each WorkManager update and after a deletion; partials never appear as completed.
-    val downloaded = remember(work, refresh, downloadable) { downloadable.filter { LessonDownloads.available(context, it.assetPath) != null } }
-    val inQueue = downloadable.filter { r -> work.lessonWork(r.assetPath)?.state?.let { !it.isFinished } == true }
+    val downloaded = remember(work, refresh, downloadable, language) { downloadable.filter { LessonDownloads.available(context, file(it)) != null } }
+    val inQueue = downloadable.filter { r -> work.lessonWork(file(r))?.state?.let { !it.isFinished } == true }
     val failed = downloadable.filter { r ->
-        work.lessonWork(r.assetPath)?.state == WorkInfo.State.FAILED
+        work.lessonWork(file(r))?.state == WorkInfo.State.FAILED
     }
     val visible = (downloaded + inQueue + failed).distinctBy { it.id }
     LazyColumn(modifier.fillMaxSize(), contentPadding = PaddingValues(20.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
         item {
             Text(tr("Yuklanganlar", "Загрузки", "Downloads"), style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold)
-            Text(tr("${downloaded.size} fayl · ${lessonSize(downloaded.sumOf { lessonFileSpec(it.assetPath).bytes })}", "Файлов: ${downloaded.size} · ${lessonSize(downloaded.sumOf { lessonFileSpec(it.assetPath).bytes })}", "${downloaded.size} files · ${lessonSize(downloaded.sumOf { lessonFileSpec(it.assetPath).bytes })}"))
+            Text(tr("${downloaded.size} fayl · ${lessonSize(downloaded.sumOf { lessonFileSpec(file(it)).bytes })}", "Файлов: ${downloaded.size} · ${lessonSize(downloaded.sumOf { lessonFileSpec(file(it)).bytes })}", "${downloaded.size} files · ${lessonSize(downloaded.sumOf { lessonFileSpec(file(it)).bytes })}"))
             Text(tr("Bu qurilmaga yuklangan darslar internetsiz ochiladi.", "Загруженные на это устройство уроки доступны без интернета.", "Lessons downloaded to this device are available offline."), style = MaterialTheme.typography.bodySmall)
         }
         if (visible.isEmpty()) item {
@@ -87,7 +89,7 @@ fun DownloadsScreen(resources: List<ResourceItem>, language: String, modifier: M
                 Column(Modifier.fillMaxWidth().padding(18.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
                     Text(localized(language, r.titleUz, r.titleRu, r.titleEn).ifBlank { r.titleUz }, fontWeight = FontWeight.SemiBold)
                     val local = r in downloaded
-                    LessonDownloadControls(r.assetPath, language, work, local)
+                    LessonDownloadControls(file(r), language, work, local)
                     if (local) Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                         Button(onClick = { open(r) }) { Text(tr("Ochish", "Открыть", "Open")) }
                         TextButton(onClick = { delete = r }, colors = ButtonDefaults.textButtonColors(contentColor = MaterialTheme.colorScheme.error)) { Text(tr("O‘chirish", "Удалить", "Delete")) }
@@ -99,6 +101,6 @@ fun DownloadsScreen(resources: List<ResourceItem>, language: String, modifier: M
     delete?.let { r -> AlertDialog(onDismissRequest = { delete = null },
         title = { Text(tr("Yuklangan fayl o‘chirilsinmi?", "Удалить загруженный файл?", "Delete downloaded file?")) },
         text = { Text(tr("Keyin uni yana yuklab olishingiz mumkin.", "Позже файл можно скачать снова.", "You can download it again later.")) },
-        confirmButton = { TextButton(onClick = { deleteError = !LessonDownloads.delete(context, r.assetPath); refresh++; delete = null }) { Text(tr("O‘chirish", "Удалить", "Delete")) } },
+        confirmButton = { TextButton(onClick = { deleteError = !LessonDownloads.delete(context, file(r)); refresh++; delete = null }) { Text(tr("O‘chirish", "Удалить", "Delete")) } },
         dismissButton = { TextButton(onClick = { delete = null }) { Text(tr("Bekor qilish", "Отмена", "Cancel")) } }) }
 }

@@ -27,19 +27,20 @@ class MediaLessonFlowTest {
         context.getSharedPreferences("medstudy_media_pdf-test", Context.MODE_PRIVATE).edit().clear().commit()
         installTestPdf(context)
         val tester = StateRestorationTester(compose)
-        val resource = ResourceItem(id = 10, topicId = 3, subjectId = 1, titleUz = "Anatomiyaga kirish — PDF",
-            titleRu = "Введение в анатомию — PDF", titleEn = "Introduction to anatomy — PDF",
-            contentUz = "12 betli PDF konspekt", contentRu = "", contentEn = "",
+        val resource = ResourceItem(id = 10, topicId = 3, subjectId = 1, titleUz = "Odam organizmi — PDF",
+            titleRu = "Организм человека — PDF", titleEn = "The human body — PDF",
+            contentUz = "16 betli PDF qo‘llanma", contentRu = "", contentEn = "",
             subjectUz = "Anatomiya", subjectRu = "Анатомия", subjectEn = "Anatomy",
-            materialType = "PDF", assetPath = "lessons/anatomy_intro.pdf")
+            materialType = "PDF", assetPath = "lessons/human_body.pdf")
+        val file = lessonPath(resource.assetPath, "UZ")
         tester.setContent { MedStudyTheme("LIGHT") {
             MediaLessonScreen(resource, "UZ", "pdf-test", false, Modifier.fillMaxSize(), pdfEngine = HostPdfEngine) { }
         } }
         compose.waitUntil(20_000) { compose.onAllNodesWithContentDescription("PDF: 1-bet").fetchSemanticsNodes().isNotEmpty() }
         compose.onNodeWithTag("pdf_fullscreen").assertExists()
-        compose.onNodeWithTag("pdf_page_counter").assertTextEquals("1 / 12")
+        compose.onNodeWithTag("pdf_page_counter").assertTextEquals("1 / 16")
         compose.onNodeWithText("Betga o'tish").performClick()
-        compose.onNodeWithText("1–12").performTextReplacement("2")
+        compose.onNodeWithText("1–16").performTextReplacement("2")
         compose.onNodeWithText("Ochish").performClick()
         compose.waitUntil(15_000) { compose.onAllNodesWithContentDescription("PDF: 2-bet").fetchSemanticsNodes().isNotEmpty() }
         compose.onNodeWithText("Tungi rejim").performClick()
@@ -47,7 +48,7 @@ class MediaLessonFlowTest {
         compose.waitUntil(15_000) { compose.onAllNodesWithContentDescription("PDF: 1-bet").fetchSemanticsNodes().isNotEmpty() }
         compose.onNodeWithContentDescription("Keyingi bet").assertDoesNotExist()
         compose.onNodeWithTag("pdf_continuous_list").performTouchInput { swipeUp(durationMillis = 1200) }
-        compose.waitUntil(15_000) { val saved = MediaProgressStore(context, "pdf-test"); saved.page(resource.assetPath) > 0 || saved.pdfOffset(resource.assetPath) > 0 }
+        compose.waitUntil(15_000) { val saved = MediaProgressStore(context, "pdf-test"); saved.page(file) > 0 || saved.pdfOffset(file) > 0 }
         compose.onNodeWithTag("pdf_continuous_list").performScrollToIndex(1)
         compose.waitUntil(15_000) { compose.onAllNodesWithContentDescription("PDF: 2-bet").fetchSemanticsNodes().isNotEmpty() }
         compose.onNodeWithContentDescription("Kattalashtirish").performClick()
@@ -59,9 +60,9 @@ class MediaLessonFlowTest {
         compose.onNodeWithTag("pdf_fullscreen").assertExists()
         tester.emulateSavedInstanceStateRestore()
         compose.waitUntil(20_000) { compose.onAllNodesWithContentDescription("PDF: 2-bet").fetchSemanticsNodes().isNotEmpty() }
-        compose.onNodeWithTag("pdf_page_counter").assertTextEquals("2 / 12")
+        compose.onNodeWithTag("pdf_page_counter").assertTextEquals("2 / 16")
         compose.onNodeWithText("150%").assertExists()
         compose.onNodeWithTag("pdf_fullscreen").assertExists()
-        compose.runOnIdle { assertEquals(1, MediaProgressStore(context, "pdf-test").page(resource.assetPath)) }
+        compose.runOnIdle { assertEquals(1, MediaProgressStore(context, "pdf-test").page(file)) }
     }
 }

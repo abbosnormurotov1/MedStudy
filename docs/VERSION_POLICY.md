@@ -4,6 +4,8 @@
 
 2026-11-03 kuni foydalanuvchi o‘zgarishlar bo‘yicha “nima qilish kerak bo‘lsa qil” deb ruxsat berdi; quiz tizimi uchun 1.4.0 chiqarildi.
 
-Joriy yangilanish: versionName `1.4.0`, versionCode `30`.
+1.4.1 — foydalanuvchi so'ragan tuzatish (PDF/video almashtirildi, yangi test).
+
+Joriy yangilanish: versionName `1.4.1`, versionCode `31`.
 
 Lug‘at belgisi haqiqiy faol atamalar sonidan olinadi: 6900 dan kam — `5000+`; 6900–7000 — `7000`; 7000 dan ko‘p — `7000+`. Foydalanuvchi shartlaridagi 7000–7100 oralig‘i ikki bandga tushadi; 7000 dan ortiq uchun aniq `7000+` bandi ustun olindi. Joriy 8318 atama uchun `7000+` ko‘rsatiladi. Bo‘sh qidiruvda jami son chiqarilmaydi.

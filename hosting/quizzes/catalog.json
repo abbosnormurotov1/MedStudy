@@ -2,275 +2,1241 @@
   "schema": 1,
   "quizzes": [
     {
-      "id": "anatomy-vertebral-column",
+      "id": "anatomy-human-body-intro",
       "subject": "Anatomiya",
-      "topic": "Umurtqa pog‘onasi anatomiyasi",
+      "topic": "Umumiy tushunchalar",
       "title": {
-        "uz": "Umurtqa pog‘onasi — namuna test",
-        "ru": "Позвоночный столб — пробный тест",
-        "en": "Vertebral column — sample quiz"
+        "uz": "Odam organizmi — test",
+        "ru": "Организм человека — тест",
+        "en": "The human body — quiz"
       },
       "questions": [
         {
           "id": "q01",
           "type": "single",
           "text": {
-            "uz": "Odam umurtqa pog‘onasi odatda nechta umurtqadan iborat?",
-            "ru": "Из скольких позвонков обычно состоит позвоночный столб человека?",
-            "en": "How many vertebrae does the human vertebral column usually contain?"
+            "uz": "Embrion davri qancha davom etadi?",
+            "ru": "Сколько длится зародышевый (эмбриональный) период?",
+            "en": "How long does the embryonic period last?"
           },
           "options": [
-            { "uz": "24", "ru": "24", "en": "24" },
-            { "uz": "26", "ru": "26", "en": "26" },
-            { "uz": "33–34", "ru": "33–34", "en": "33–34" },
-            { "uz": "40", "ru": "40", "en": "40" }
+            {
+              "uz": "3-oydan tug‘ilishgacha",
+              "ru": "С 3-го месяца до рождения",
+              "en": "From the 3rd month until birth"
+            },
+            {
+              "uz": "Pusht taraqqiyotining dastlabki ikki oyi",
+              "ru": "Первые два месяца внутриутробного развития",
+              "en": "The first two months of intrauterine development"
+            },
+            {
+              "uz": "Dastlabki olti oy",
+              "ru": "Первые шесть месяцев",
+              "en": "The first six months"
+            },
+            {
+              "uz": "Butun homiladorlik davri",
+              "ru": "Вся беременность",
+              "en": "The whole pregnancy"
+            }
           ],
-          "correct": [2],
+          "correct": [
+            1
+          ],
           "explanation": {
-            "uz": "7 ta bo‘yin, 12 ta ko‘krak, 5 ta bel, 5 ta dumg‘aza (bitta dumg‘aza suyagiga qo‘shilgan) va 4–5 ta dum umurtqasi.",
-            "ru": "7 шейных, 12 грудных, 5 поясничных, 5 крестцовых (срастаются в крестец) и 4–5 копчиковых позвонков.",
-            "en": "7 cervical, 12 thoracic, 5 lumbar, 5 sacral (fused into the sacrum) and 4–5 coccygeal vertebrae."
-          }
+            "uz": "Embrion davri — dastlabki 2 oy: barcha asosiy a’zo va to‘qimalarning kurtaklari hosil bo‘ladi.",
+            "ru": "Зародышевый период — первые 2 месяца: образуются зачатки всех основных органов и тканей.",
+            "en": "The embryonic period is the first 2 months: the primordia of all main organs and tissues form."
+          },
+          "source": "PDF 2/16"
         },
         {
           "id": "q02",
           "type": "single",
           "text": {
-            "uz": "Nechta bo‘yin umurtqasi (vertebrae cervicales) bor?",
-            "ru": "Сколько шейных позвонков (vertebrae cervicales)?",
-            "en": "How many cervical vertebrae (vertebrae cervicales) are there?"
+            "uz": "Homila (fetal) davrida nima sodir bo‘ladi?",
+            "ru": "Что происходит в плодный (фетальный) период?",
+            "en": "What happens during the fetal period?"
           },
           "options": [
-            { "uz": "5", "ru": "5", "en": "5" },
-            { "uz": "7", "ru": "7", "en": "7" },
-            { "uz": "8", "ru": "8", "en": "8" },
-            { "uz": "12", "ru": "12", "en": "12" }
+            {
+              "uz": "A’zolarning kurtaklari hosil bo‘ladi",
+              "ru": "Образуются зачатки органов",
+              "en": "Organ primordia are formed"
+            },
+            {
+              "uz": "Shakllangan a’zolar o‘sadi va takomillashadi",
+              "ru": "Сформированные органы растут и совершенствуются",
+              "en": "The already formed organs grow and mature"
+            },
+            {
+              "uz": "Sut tishlari chiqadi",
+              "ru": "Прорезываются молочные зубы",
+              "en": "Milk teeth erupt"
+            },
+            {
+              "uz": "Jinsiy yetilish boshlanadi",
+              "ru": "Начинается половое созревание",
+              "en": "Sexual maturation begins"
+            }
           ],
-          "correct": [1],
+          "correct": [
+            1
+          ],
           "explanation": {
-            "uz": "Bo‘yin umurtqalari 7 ta (C1–C7). 8 ta — bo‘yin orqa miya nervlari juftlari soni.",
-            "ru": "Шейных позвонков 7 (C1–C7). Число 8 — это количество пар шейных спинномозговых нервов.",
-            "en": "There are 7 cervical vertebrae (C1–C7). Eight is the number of cervical spinal nerve pairs."
-          }
+            "uz": "Homila davri 3-oydan tug‘ilishgacha davom etadi; bu davrda shakllangan a’zolar o‘sadi va takomillashadi.",
+            "ru": "Плодный период длится с 3-го месяца до рождения; сформированные органы растут и совершенствуются.",
+            "en": "The fetal period lasts from the 3rd month until birth; formed organs grow and mature."
+          },
+          "source": "PDF 2/16"
         },
         {
           "id": "q03",
           "type": "single",
           "text": {
-            "uz": "Qaysi umurtqaning tanasi (corpus vertebrae) yo‘q?",
-            "ru": "У какого позвонка нет тела (corpus vertebrae)?",
-            "en": "Which vertebra has no body (corpus vertebrae)?"
+            "uz": "1965-yilgi tasnif bo‘yicha yangi tug‘ilgan chaqaloq davri qancha davom etadi?",
+            "ru": "Сколько длится период новорождённости по классификации 1965 года?",
+            "en": "How long is the neonatal period according to the 1965 classification?"
           },
           "options": [
-            { "uz": "Atlant (C1)", "ru": "Атлант (C1)", "en": "Atlas (C1)" },
-            { "uz": "O‘q umurtqa (C2)", "ru": "Осевой позвонок (C2)", "en": "Axis (C2)" },
-            { "uz": "VII bo‘yin umurtqasi (C7)", "ru": "VII шейный позвонок (C7)", "en": "Seventh cervical vertebra (C7)" },
-            { "uz": "I bel umurtqasi (L1)", "ru": "I поясничный позвонок (L1)", "en": "First lumbar vertebra (L1)" }
+            {
+              "uz": "1–10 kun",
+              "ru": "1–10 дней",
+              "en": "1–10 days"
+            },
+            {
+              "uz": "10 kundan 1 yoshgacha",
+              "ru": "От 10 дней до 1 года",
+              "en": "10 days to 1 year"
+            },
+            {
+              "uz": "1–3 yosh",
+              "ru": "1–3 года",
+              "en": "1–3 years"
+            },
+            {
+              "uz": "1 oy",
+              "ru": "1 месяц",
+              "en": "1 month"
+            }
           ],
-          "correct": [0],
+          "correct": [
+            0
+          ],
           "explanation": {
-            "uz": "Atlantda tana yo‘q: u oldingi va orqa ravoqlar hamda ikkita yon massadan (massae laterales) iborat.",
-            "ru": "У атланта нет тела: он состоит из передней и задней дуг и двух латеральных масс (massae laterales).",
-            "en": "The atlas has no body: it consists of anterior and posterior arches and two lateral masses (massae laterales)."
-          }
+            "uz": "Yangi tug‘ilgan chaqaloq davri — 1–10 kun, emizikli davr — 10 kundan 1 yoshgacha.",
+            "ru": "Период новорождённости — 1–10 дней, грудной возраст — от 10 дней до 1 года.",
+            "en": "Neonatal period: 1–10 days; infancy: 10 days to 1 year."
+          },
+          "source": "PDF 2/16"
         },
         {
           "id": "q04",
           "type": "single",
           "text": {
-            "uz": "Tish (dens) qaysi umurtqaga tegishli?",
-            "ru": "Какому позвонку принадлежит зуб (dens)?",
-            "en": "Which vertebra has the dens?"
+            "uz": "Erta bolalik davrining yosh chegarasi qanday?",
+            "ru": "Каковы возрастные границы раннего детства?",
+            "en": "What is the age range of early childhood?"
           },
           "options": [
-            { "uz": "Atlant (C1)", "ru": "Атлант (C1)", "en": "Atlas (C1)" },
-            { "uz": "O‘q umurtqa (C2)", "ru": "Осевой позвонок (C2)", "en": "Axis (C2)" },
-            { "uz": "Turtib chiqqan umurtqa (C7)", "ru": "Выступающий позвонок (C7)", "en": "Vertebra prominens (C7)" },
-            { "uz": "Dumg‘aza suyagi", "ru": "Крестец", "en": "Sacrum" }
+            {
+              "uz": "1–3 yosh",
+              "ru": "1–3 года",
+              "en": "1–3 years"
+            },
+            {
+              "uz": "4–7 yosh",
+              "ru": "4–7 лет",
+              "en": "4–7 years"
+            },
+            {
+              "uz": "8–12 yosh",
+              "ru": "8–12 лет",
+              "en": "8–12 years"
+            },
+            {
+              "uz": "10 kundan 1 yoshgacha",
+              "ru": "От 10 дней до 1 года",
+              "en": "10 days to 1 year"
+            }
           ],
-          "correct": [1],
+          "correct": [
+            0
+          ],
           "explanation": {
-            "uz": "O‘q umurtqa (axis) tanasidan yuqoriga tish chiqadi; atlant boshi bilan birga shu tish atrofida aylanadi.",
-            "ru": "От тела осевого позвонка (axis) вверх отходит зуб; вокруг него вращается атлант вместе с головой.",
-            "en": "The dens projects upward from the body of the axis; the atlas and head rotate around it."
-          }
+            "uz": "Erta bolalik — 1–3 yosh; bolalikning I davri — 4–7 yosh.",
+            "ru": "Раннее детство — 1–3 года; первое детство — 4–7 лет.",
+            "en": "Early childhood is 1–3 years; first childhood is 4–7 years."
+          },
+          "source": "PDF 2/16"
         },
         {
           "id": "q05",
           "type": "single",
           "text": {
-            "uz": "Ko‘ndalang o‘siq teshigi (foramen transversarium) qaysi umurtqalarga xos?",
-            "ru": "Для каких позвонков характерно отверстие поперечного отростка (foramen transversarium)?",
-            "en": "Which vertebrae are characterised by a foramen transversarium?"
+            "uz": "Qanday chaqaloq yetilgan (to‘liq muddatli) hisoblanadi?",
+            "ru": "Какой новорождённый считается доношенным?",
+            "en": "Which newborn is considered full-term (mature)?"
           },
           "options": [
-            { "uz": "Bo‘yin umurtqalari", "ru": "Шейные позвонки", "en": "Cervical vertebrae" },
-            { "uz": "Ko‘krak umurtqalari", "ru": "Грудные позвонки", "en": "Thoracic vertebrae" },
-            { "uz": "Bel umurtqalari", "ru": "Поясничные позвонки", "en": "Lumbar vertebrae" },
-            { "uz": "Dum umurtqalari", "ru": "Копчиковые позвонки", "en": "Coccygeal vertebrae" }
+            {
+              "uz": "Tana og‘irligi 2500 g dan ko‘p va bo‘yi 45 sm dan uzun",
+              "ru": "Масса тела более 2500 г и длина тела более 45 см",
+              "en": "Body weight over 2500 g and body length over 45 cm"
+            },
+            {
+              "uz": "Tana og‘irligi 2000 g dan ko‘p",
+              "ru": "Масса тела более 2000 г",
+              "en": "Body weight over 2000 g"
+            },
+            {
+              "uz": "Bo‘yi 40 sm dan uzun",
+              "ru": "Длина тела более 40 см",
+              "en": "Body length over 40 cm"
+            },
+            {
+              "uz": "Tana og‘irligi 2500 g dan kam",
+              "ru": "Масса тела менее 2500 г",
+              "en": "Body weight below 2500 g"
+            }
           ],
-          "correct": [0],
+          "correct": [
+            0
+          ],
           "explanation": {
-            "uz": "Bu teshik faqat bo‘yin umurtqalarida bo‘ladi; C6 dan C1 gacha undan umurtqa arteriyasi (a. vertebralis) o‘tadi.",
-            "ru": "Это отверстие есть только у шейных позвонков; через отверстия C6–C1 проходит позвоночная артерия (a. vertebralis).",
-            "en": "Only cervical vertebrae have it; the vertebral artery (a. vertebralis) passes through the foramina of C6 to C1."
-          }
+            "uz": "Og‘irligi 2500 g dan kam chaqaloq yetilmagan hisoblanadi.",
+            "ru": "При массе тела менее 2500 г ребёнок считается недоношенным.",
+            "en": "A newborn weighing less than 2500 g is considered premature."
+          },
+          "source": "PDF 3/16"
         },
         {
           "id": "q06",
           "type": "single",
           "text": {
-            "uz": "Tanasida qovurg‘a chuqurchalari (foveae costales) bo‘lgan umurtqalar qaysilar?",
-            "ru": "У каких позвонков на телах есть рёберные ямки (foveae costales)?",
-            "en": "Which vertebrae have costal facets (foveae costales) on their bodies?"
+            "uz": "Bir yoshga kelib bolaning tana og‘irligi va bo‘yi qanday o‘zgaradi?",
+            "ru": "Как изменяются масса и длина тела ребёнка к году?",
+            "en": "How do a child's body weight and length change by one year of age?"
           },
           "options": [
-            { "uz": "Bo‘yin umurtqalari", "ru": "Шейные позвонки", "en": "Cervical vertebrae" },
-            { "uz": "Ko‘krak umurtqalari", "ru": "Грудные позвонки", "en": "Thoracic vertebrae" },
-            { "uz": "Bel umurtqalari", "ru": "Поясничные позвонки", "en": "Lumbar vertebrae" },
-            { "uz": "Dumg‘aza umurtqalari", "ru": "Крестцовые позвонки", "en": "Sacral vertebrae" }
+            {
+              "uz": "Og‘irligi 2 marta, bo‘yi 1,2 marta ortadi",
+              "ru": "Масса — в 2 раза, длина — в 1,2 раза",
+              "en": "Weight ×2, length ×1.2"
+            },
+            {
+              "uz": "Og‘irligi taxminan 3 marta, bo‘yi 1,5 marta ortadi",
+              "ru": "Масса — примерно в 3 раза, длина — в 1,5 раза",
+              "en": "Weight about ×3, length ×1.5"
+            },
+            {
+              "uz": "Og‘irligi 4 marta, bo‘yi 2 marta ortadi",
+              "ru": "Масса — в 4 раза, длина — в 2 раза",
+              "en": "Weight ×4, length ×2"
+            },
+            {
+              "uz": "Og‘irligi 1,5 marta, bo‘yi 3 marta ortadi",
+              "ru": "Масса — в 1,5 раза, длина — в 3 раза",
+              "en": "Weight ×1.5, length ×3"
+            }
           ],
-          "correct": [1],
+          "correct": [
+            1
+          ],
           "explanation": {
-            "uz": "Ko‘krak umurtqalari qovurg‘a boshchalari bilan bo‘g‘im hosil qiladi, shuning uchun tanasida qovurg‘a chuqurchalari bor.",
-            "ru": "Грудные позвонки сочленяются с головками рёбер, поэтому на их телах есть рёберные ямки.",
-            "en": "Thoracic vertebrae articulate with the heads of the ribs, so their bodies carry costal facets."
-          }
+            "uz": "Emizikli davrda bola juda tez o‘sadi: og‘irligi taxminan 3 marta, bo‘yi 1,5 marta ortadi.",
+            "ru": "В грудном возрасте ребёнок растёт очень быстро: масса увеличивается примерно в 3 раза, длина — в 1,5 раза.",
+            "en": "During infancy growth is very rapid: weight triples and length increases 1.5-fold."
+          },
+          "source": "PDF 3/16"
         },
         {
           "id": "q07",
-          "type": "single",
-          "text": {
-            "uz": "Turtib chiqqan umurtqa (vertebra prominens) — bu:",
-            "ru": "Выступающий позвонок (vertebra prominens) — это:",
-            "en": "The vertebra prominens is:"
-          },
-          "options": [
-            { "uz": "I bo‘yin umurtqasi", "ru": "I шейный позвонок", "en": "The first cervical vertebra" },
-            { "uz": "VII bo‘yin umurtqasi", "ru": "VII шейный позвонок", "en": "The seventh cervical vertebra" },
-            { "uz": "XII ko‘krak umurtqasi", "ru": "XII грудной позвонок", "en": "The twelfth thoracic vertebra" },
-            { "uz": "V bel umurtqasi", "ru": "V поясничный позвонок", "en": "The fifth lumbar vertebra" }
-          ],
-          "correct": [1],
-          "explanation": {
-            "uz": "C7 ning qirrali o‘sig‘i uzun va ikkiga ayrilmagan; uni teri ostida oson paypaslash mumkin — umurtqalarni sanashda mo‘ljal.",
-            "ru": "Остистый отросток C7 длинный и не раздвоен; он легко прощупывается под кожей — ориентир для счёта позвонков.",
-            "en": "C7 has a long, non-bifid spinous process that is easily palpable — a landmark for counting vertebrae."
-          }
-        },
-        {
-          "id": "q08",
           "type": "truefalse",
           "text": {
-            "uz": "Bel umurtqalarining tanasi umurtqa pog‘onasidagi eng massiv (yirik) tanalardir.",
-            "ru": "Тела поясничных позвонков — самые массивные в позвоночном столбе.",
-            "en": "Lumbar vertebrae have the most massive bodies in the vertebral column."
+            "uz": "Erta bolalik davrida barcha 20 ta sut tishi chiqib bo‘ladi.",
+            "ru": "В раннем детстве прорезываются все 20 молочных зубов.",
+            "en": "All 20 deciduous teeth erupt during early childhood."
           },
           "answer": true,
           "explanation": {
-            "uz": "Bel umurtqalari tananing eng katta og‘irligini ko‘taradi, shuning uchun tanalari eng yirik.",
-            "ru": "Поясничные позвонки несут наибольшую нагрузку, поэтому их тела самые крупные.",
-            "en": "Lumbar vertebrae bear the greatest load, so their bodies are the largest."
-          }
+            "uz": "Sut tishlari taxminan 6 oylikdan chiqa boshlaydi va erta bolalik davrida hammasi (20 ta) chiqib bo‘ladi.",
+            "ru": "Молочные зубы начинают прорезываться примерно с 6 месяцев; в раннем детстве прорезываются все 20.",
+            "en": "Milk teeth start erupting at about 6 months; all 20 have erupted by the end of early childhood."
+          },
+          "source": "PDF 3/16"
+        },
+        {
+          "id": "q08",
+          "type": "single",
+          "text": {
+            "uz": "6 yoshdan boshlab qaysi doimiy tishlar birinchi bo‘lib chiqadi?",
+            "ru": "Какие постоянные зубы прорезываются первыми с 6 лет?",
+            "en": "Which permanent teeth erupt first, from the age of 6?"
+          },
+          "options": [
+            {
+              "uz": "Birinchi katta oziq tish va pastki jag‘ning medial kurak tishi",
+              "ru": "Первый моляр и медиальный резец нижней челюсти",
+              "en": "The first molar and the lower medial (central) incisor"
+            },
+            {
+              "uz": "Qoziq tishlar",
+              "ru": "Клыки",
+              "en": "The canines"
+            },
+            {
+              "uz": "Yuqori jag‘ning lateral kurak tishlari",
+              "ru": "Латеральные резцы верхней челюсти",
+              "en": "The upper lateral incisors"
+            },
+            {
+              "uz": "Aql tishlari",
+              "ru": "Зубы мудрости",
+              "en": "The wisdom teeth"
+            }
+          ],
+          "correct": [
+            0
+          ],
+          "explanation": {
+            "uz": "Bolalikning I davrida, 6 yoshdan birinchi katta oziq tish va pastki medial kurak tish chiqadi.",
+            "ru": "В первом детстве, с 6 лет, прорезываются первый моляр и медиальный резец нижней челюсти.",
+            "en": "In first childhood, from age 6, the first molar and lower central incisor erupt."
+          },
+          "source": "PDF 3/16"
         },
         {
           "id": "q09",
-          "type": "multiple",
+          "type": "single",
           "text": {
-            "uz": "Odatiy (tipik) umurtqaning qismlarini belgilang:",
-            "ru": "Отметьте части типичного позвонка:",
-            "en": "Select the parts of a typical vertebra:"
+            "uz": "Nima uchun bolalikning II davrida qiz bolalar bo‘yga tezroq o‘sadi?",
+            "ru": "Почему во втором детстве девочки растут в длину быстрее мальчиков?",
+            "en": "Why do girls grow taller faster than boys in second childhood?"
           },
           "options": [
-            { "uz": "Umurtqa tanasi (corpus vertebrae)", "ru": "Тело позвонка (corpus vertebrae)", "en": "Vertebral body (corpus vertebrae)" },
-            { "uz": "Umurtqa ravog‘i (arcus vertebrae)", "ru": "Дуга позвонка (arcus vertebrae)", "en": "Vertebral arch (arcus vertebrae)" },
-            { "uz": "Qirrali o‘siq (processus spinosus)", "ru": "Остистый отросток (processus spinosus)", "en": "Spinous process (processus spinosus)" },
-            { "uz": "Tish (dens)", "ru": "Зуб (dens)", "en": "Dens" }
+            {
+              "uz": "Ularda jinsiy yetilish o‘rtacha ikki yil oldinroq boshlanadi",
+              "ru": "Половое созревание у них начинается в среднем на два года раньше",
+              "en": "Their sexual maturation begins on average two years earlier"
+            },
+            {
+              "uz": "Ularning suyaklari kaltaroq bo‘ladi",
+              "ru": "Их кости короче",
+              "en": "Their bones are shorter"
+            },
+            {
+              "uz": "Ularda akseleratsiya bo‘lmaydi",
+              "ru": "У них нет акселерации",
+              "en": "They show no acceleration"
+            },
+            {
+              "uz": "Ularda sut tishlari kechroq tushadi",
+              "ru": "У них позже выпадают молочные зубы",
+              "en": "Their milk teeth fall out later"
+            }
           ],
-          "correct": [0, 1, 2],
+          "correct": [
+            0
+          ],
           "explanation": {
-            "uz": "Tipik umurtqada tana, ravoq va ravoqdan chiqadigan 7 ta o‘siq bor. Tish faqat o‘q umurtqada (C2) uchraydi.",
-            "ru": "Типичный позвонок имеет тело, дугу и 7 отростков на дуге. Зуб есть только у осевого позвонка (C2).",
-            "en": "A typical vertebra has a body, an arch and seven processes on the arch. The dens is found only on the axis (C2)."
-          }
+            "uz": "Qizlarda jinsiy yetilish o‘g‘il bolalarga nisbatan o‘rtacha 2 yil oldin boshlanadi.",
+            "ru": "У девочек половое созревание начинается в среднем на 2 года раньше, чем у мальчиков.",
+            "en": "In girls, sexual maturation starts about 2 years earlier than in boys."
+          },
+          "source": "PDF 3/16"
         },
         {
           "id": "q10",
           "type": "single",
           "text": {
-            "uz": "Bel sohasidagi fiziologik egrilik qanday ataladi?",
-            "ru": "Как называется физиологический изгиб в поясничном отделе?",
-            "en": "What is the physiological curvature of the lumbar region called?"
+            "uz": "Akseleratsiya nima?",
+            "ru": "Что такое акселерация?",
+            "en": "What is acceleration?"
           },
           "options": [
-            { "uz": "Lordoz", "ru": "Лордоз", "en": "Lordosis" },
-            { "uz": "Kifoz", "ru": "Кифоз", "en": "Kyphosis" },
-            { "uz": "Skolioz", "ru": "Сколиоз", "en": "Scoliosis" },
-            { "uz": "Bel sohasida egrilik yo‘q", "ru": "В поясничном отделе изгиба нет", "en": "There is no lumbar curvature" }
+            {
+              "uz": "Bolalar va o‘smirlar jismoniy va fiziologik taraqqiyotining tezlashishi",
+              "ru": "Ускорение физического и физиологического развития детей и подростков",
+              "en": "The speeding up of physical and physiological development of children and adolescents"
+            },
+            {
+              "uz": "Keksalikda o‘sishning sekinlashuvi",
+              "ru": "Замедление роста в пожилом возрасте",
+              "en": "Slowing of growth in old age"
+            },
+            {
+              "uz": "Homila davrining qisqarishi",
+              "ru": "Укорочение плодного периода",
+              "en": "Shortening of the fetal period"
+            },
+            {
+              "uz": "Tana proporsiyalarining o‘zgarmasligi",
+              "ru": "Неизменность пропорций тела",
+              "en": "Unchanged body proportions"
+            }
           ],
-          "correct": [0],
+          "correct": [
+            0
+          ],
           "explanation": {
-            "uz": "Bo‘yin va bel lordozi oldinga, ko‘krak va dumg‘aza kifozi orqaga qavariq. Skolioz — yon tomonga patologik qiyshayish.",
-            "ru": "Шейный и поясничный лордозы обращены выпуклостью вперёд, грудной и крестцовый кифозы — назад. Сколиоз — патологическое боковое искривление.",
-            "en": "Cervical and lumbar lordoses are convex anteriorly; thoracic and sacral kyphoses are convex posteriorly. Scoliosis is a pathological lateral curve."
-          }
+            "uz": "Lotincha acceleratio — tezlashish. Oxirgi 100 yilda kuzatiladi.",
+            "ru": "Лат. acceleratio — ускорение. Наблюдается за последние 100 лет.",
+            "en": "Latin acceleratio — speeding up; observed over the past 100 years."
+          },
+          "source": "PDF 4/16"
         },
         {
           "id": "q11",
-          "type": "single",
+          "type": "truefalse",
           "text": {
-            "uz": "Dumg‘aza suyagi (os sacrum) nechta umurtqaning qo‘shilishidan hosil bo‘ladi?",
-            "ru": "Слиянием скольких позвонков образуется крестец (os sacrum)?",
-            "en": "How many vertebrae fuse to form the sacrum (os sacrum)?"
+            "uz": "Akseleratsiya ayollarda erkaklarga nisbatan kuchliroq ifodalangan.",
+            "ru": "Акселерация у женщин выражена сильнее, чем у мужчин.",
+            "en": "Acceleration is more pronounced in females than in males."
           },
-          "options": [
-            { "uz": "3", "ru": "3", "en": "3" },
-            { "uz": "4", "ru": "4", "en": "4" },
-            { "uz": "5", "ru": "5", "en": "5" },
-            { "uz": "7", "ru": "7", "en": "7" }
-          ],
-          "correct": [2],
+          "answer": false,
           "explanation": {
-            "uz": "5 ta dumg‘aza umurtqasi voyaga yetish davrida bitta suyakka qo‘shilib ketadi.",
-            "ru": "5 крестцовых позвонков срастаются в одну кость к взрослому возрасту.",
-            "en": "Five sacral vertebrae fuse into a single bone by adulthood."
-          }
+            "uz": "Aksincha: erkaklarda akseleratsiya ayollarga nisbatan kuchliroq ifodalangan.",
+            "ru": "Наоборот: у мужчин акселерация выражена сильнее, чем у женщин.",
+            "en": "The opposite: acceleration is more pronounced in males."
+          },
+          "source": "PDF 4/16"
         },
         {
           "id": "q12",
-          "type": "truefalse",
+          "type": "single",
           "text": {
-            "uz": "Umurtqalararo teshik (foramen intervertebrale) qo‘shni umurtqalarning kemtiklaridan hosil bo‘ladi va undan orqa miya nervlari chiqadi.",
-            "ru": "Межпозвоночное отверстие (foramen intervertebrale) образовано вырезками соседних позвонков, через него выходят спинномозговые нервы.",
-            "en": "The intervertebral foramen (foramen intervertebrale) is formed by the notches of adjacent vertebrae and transmits spinal nerves."
+            "uz": "Sagittal sath tanani qanday qismlarga ajratadi?",
+            "ru": "На какие части делит тело сагиттальная плоскость?",
+            "en": "Into which parts does the sagittal plane divide the body?"
           },
-          "answer": true,
+          "options": [
+            {
+              "uz": "O‘ng va chap qismlarga",
+              "ru": "На правую и левую части",
+              "en": "Right and left parts"
+            },
+            {
+              "uz": "Oldingi va orqa qismlarga",
+              "ru": "На переднюю и заднюю части",
+              "en": "Anterior and posterior parts"
+            },
+            {
+              "uz": "Yuqori va pastki qismlarga",
+              "ru": "На верхнюю и нижнюю части",
+              "en": "Superior and inferior parts"
+            },
+            {
+              "uz": "Ichki va tashqi qismlarga",
+              "ru": "На внутреннюю и наружную части",
+              "en": "Internal and external parts"
+            }
+          ],
+          "correct": [
+            0
+          ],
           "explanation": {
-            "uz": "Yuqoridagi umurtqaning pastki va pastdagi umurtqaning yuqori kemtigi birgalikda umurtqalararo teshikni hosil qiladi.",
-            "ru": "Нижняя вырезка вышележащего и верхняя вырезка нижележащего позвонка вместе образуют межпозвоночное отверстие.",
-            "en": "The inferior notch of the upper vertebra and the superior notch of the lower one together form the foramen."
-          }
+            "uz": "Sagittal sath oldindan orqaga o‘tadi (yunoncha sagitta — o‘q).",
+            "ru": "Сагиттальная плоскость проходит спереди назад (греч. sagitta — стрела).",
+            "en": "The sagittal plane runs front to back (Greek sagitta — arrow)."
+          },
+          "source": "PDF 5/16"
         },
         {
           "id": "q13",
           "type": "single",
           "text": {
-            "uz": "Umurtqa kanalida (canalis vertebralis) nima joylashgan?",
-            "ru": "Что располагается в позвоночном канале (canalis vertebralis)?",
-            "en": "What lies in the vertebral canal (canalis vertebralis)?"
+            "uz": "Frontal sath tanani qanday qismlarga ajratadi?",
+            "ru": "На какие части делит тело фронтальная плоскость?",
+            "en": "Into which parts does the frontal plane divide the body?"
           },
           "options": [
-            { "uz": "Orqa miya (medulla spinalis)", "ru": "Спинной мозг (medulla spinalis)", "en": "Spinal cord (medulla spinalis)" },
-            { "uz": "Qizilo‘ngach", "ru": "Пищевод", "en": "Oesophagus" },
-            { "uz": "Aorta", "ru": "Аорта", "en": "Aorta" },
-            { "uz": "Umurtqa arteriyasi", "ru": "Позвоночная артерия", "en": "Vertebral artery" }
+            {
+              "uz": "O‘ng va chap qismlarga",
+              "ru": "На правую и левую части",
+              "en": "Right and left parts"
+            },
+            {
+              "uz": "Oldingi va orqa qismlarga",
+              "ru": "На переднюю и заднюю части",
+              "en": "Anterior and posterior parts"
+            },
+            {
+              "uz": "Yuqori va pastki qismlarga",
+              "ru": "На верхнюю и нижнюю части",
+              "en": "Superior and inferior parts"
+            },
+            {
+              "uz": "Ikki simmetrik yarmga",
+              "ru": "На две симметричные половины",
+              "en": "Two symmetrical halves"
+            }
           ],
-          "correct": [0],
+          "correct": [
+            1
+          ],
           "explanation": {
-            "uz": "Umurtqa teshiklari birgalikda umurtqa kanalini hosil qiladi; unda orqa miya pardalari bilan joylashadi.",
-            "ru": "Позвоночные отверстия вместе образуют позвоночный канал, в котором лежит спинной мозг с оболочками.",
-            "en": "The vertebral foramina together form the vertebral canal, which contains the spinal cord and its meninges."
-          }
+            "uz": "Frontal sath peshonaga parallel o‘tadi (lotincha frons — peshona).",
+            "ru": "Фронтальная плоскость параллельна лбу (лат. frons — лоб).",
+            "en": "The frontal plane is parallel to the forehead (Latin frons — forehead)."
+          },
+          "source": "PDF 5/16"
+        },
+        {
+          "id": "q14",
+          "type": "single",
+          "text": {
+            "uz": "Qaysi sath yagona hisoblanadi (faqat bitta bo‘ladi)?",
+            "ru": "Какая плоскость является единственной?",
+            "en": "Which plane is single (there is only one)?"
+          },
+          "options": [
+            {
+              "uz": "O‘rta (median) sath",
+              "ru": "Срединная (медианная) плоскость",
+              "en": "The median plane"
+            },
+            {
+              "uz": "Frontal sath",
+              "ru": "Фронтальная плоскость",
+              "en": "The frontal plane"
+            },
+            {
+              "uz": "Gorizontal sath",
+              "ru": "Горизонтальная плоскость",
+              "en": "The horizontal plane"
+            },
+            {
+              "uz": "Har qanday sagittal sath",
+              "ru": "Любая сагиттальная плоскость",
+              "en": "Any sagittal plane"
+            }
+          ],
+          "correct": [
+            0
+          ],
+          "explanation": {
+            "uz": "Boshqa sathlarni istalgan nuqtadan o‘tkazish mumkin; median sath esa tananing aynan o‘rtasidan o‘tadi va tanani ikki simmetrik yarmga ajratadi.",
+            "ru": "Остальные плоскости можно провести через любую точку; срединная проходит точно посередине и делит тело на две симметричные половины.",
+            "en": "Other planes can pass through any point; the median plane runs exactly through the midline, dividing the body into two symmetrical halves."
+          },
+          "source": "PDF 5/16"
+        },
+        {
+          "id": "q15",
+          "type": "single",
+          "text": {
+            "uz": "Anatomik holatda kaftlar qayerga qaragan bo‘ladi?",
+            "ru": "Куда обращены ладони в анатомическом положении?",
+            "en": "Where do the palms face in the anatomical position?"
+          },
+          "options": [
+            {
+              "uz": "Oldinga",
+              "ru": "Вперёд",
+              "en": "Forward"
+            },
+            {
+              "uz": "Orqaga",
+              "ru": "Назад",
+              "en": "Backward"
+            },
+            {
+              "uz": "Tanaga (medial)",
+              "ru": "К туловищу (медиально)",
+              "en": "Towards the body (medially)"
+            },
+            {
+              "uz": "Pastga",
+              "ru": "Вниз",
+              "en": "Downward"
+            }
+          ],
+          "correct": [
+            0
+          ],
+          "explanation": {
+            "uz": "Anatomik holat: odam tik turgan, yuzi oldinga, qo‘llari tana yonida tushirilgan, kaftlari oldinga qaragan, oyoqlari birga.",
+            "ru": "Анатомическое положение: человек стоит прямо, лицо вперёд, руки опущены, ладони обращены вперёд, стопы сомкнуты.",
+            "en": "Anatomical position: upright, face forward, arms at the sides, palms facing forward, feet together."
+          },
+          "source": "PDF 4/16"
+        },
+        {
+          "id": "q16",
+          "type": "single",
+          "text": {
+            "uz": "«Medialis» atamasi nimani bildiradi?",
+            "ru": "Что означает термин «medialis»?",
+            "en": "What does the term “medialis” mean?"
+          },
+          "options": [
+            {
+              "uz": "O‘rta (median) sathga yaqin joylashgan",
+              "ru": "Расположенный ближе к срединной плоскости",
+              "en": "Closer to the median plane"
+            },
+            {
+              "uz": "Bo‘shliq yoki a’zo ichida joylashgan",
+              "ru": "Расположенный внутри полости или органа",
+              "en": "Inside a cavity or organ"
+            },
+            {
+              "uz": "Tana yuzasidan chuqurda joylashgan",
+              "ru": "Лежащий глубже от поверхности тела",
+              "en": "Farther from the body surface"
+            },
+            {
+              "uz": "Tanaga yaqin qism",
+              "ru": "Часть ближе к туловищу",
+              "en": "Closer to the trunk"
+            }
+          ],
+          "correct": [
+            0
+          ],
+          "explanation": {
+            "uz": "Lateralis — o‘rta sathdan uzoqroq, yon tomonda joylashgan.",
+            "ru": "Lateralis — дальше от срединной плоскости, сбоку.",
+            "en": "Lateralis means farther from the median plane, towards the side."
+          },
+          "source": "PDF 6/16"
+        },
+        {
+          "id": "q17",
+          "type": "truefalse",
+          "text": {
+            "uz": "«Medialis» va «internus» atamalari bir xil ma’noni bildiradi.",
+            "ru": "Термины «medialis» и «internus» являются синонимами.",
+            "en": "“Medialis” and “internus” mean the same thing."
+          },
+          "answer": false,
+          "explanation": {
+            "uz": "Medialis — o‘rta sathga nisbatan joylashuv; internus — bo‘shliq yoki a’zo devoriga nisbatan ichkarida joylashuv.",
+            "ru": "Medialis — положение относительно срединной плоскости; internus — положение внутри полости или стенки органа.",
+            "en": "Medialis refers to the median plane; internus refers to the inside of a cavity or organ wall."
+          },
+          "source": "PDF 7/16"
+        },
+        {
+          "id": "q18",
+          "type": "single",
+          "text": {
+            "uz": "«Proximalis» atamasi qo‘l-oyoqqa nisbatan nimani bildiradi?",
+            "ru": "Что означает термин «proximalis» для конечностей?",
+            "en": "What does “proximalis” mean for a limb?"
+          },
+          "options": [
+            {
+              "uz": "Tanaga yaqin qismi",
+              "ru": "Часть ближе к туловищу",
+              "en": "The part closer to the trunk"
+            },
+            {
+              "uz": "Tanadan uzoq qismi",
+              "ru": "Часть дальше от туловища",
+              "en": "The part farther from the trunk"
+            },
+            {
+              "uz": "Yuzaga yaqin qismi",
+              "ru": "Часть ближе к поверхности",
+              "en": "The part closer to the surface"
+            },
+            {
+              "uz": "Yon tomondagi qismi",
+              "ru": "Боковая часть",
+              "en": "The lateral part"
+            }
+          ],
+          "correct": [
+            0
+          ],
+          "explanation": {
+            "uz": "Proximalis / distalis asosan qo‘l-oyoq, tomir va nervlar uchun ishlatiladi.",
+            "ru": "Proximalis / distalis применяют главным образом к конечностям, сосудам и нервам.",
+            "en": "Proximalis / distalis are used mainly for limbs, vessels and nerves."
+          },
+          "source": "PDF 6/16"
+        },
+        {
+          "id": "q19",
+          "type": "single",
+          "text": {
+            "uz": "Kurak chizig‘i (linea scapularis) qayerdan o‘tadi?",
+            "ru": "Где проходит лопаточная линия (linea scapularis)?",
+            "en": "Where does the scapular line (linea scapularis) run?"
+          },
+          "options": [
+            {
+              "uz": "Kurak suyagining pastki burchagidan",
+              "ru": "Через нижний угол лопатки",
+              "en": "Through the inferior angle of the scapula"
+            },
+            {
+              "uz": "O‘mrov suyagining o‘rtasidan",
+              "ru": "Через середину ключицы",
+              "en": "Through the midpoint of the clavicle"
+            },
+            {
+              "uz": "Umurtqalarning qirrali o‘simtalari bo‘ylab",
+              "ru": "По остистым отросткам позвонков",
+              "en": "Along the spinous processes"
+            },
+            {
+              "uz": "Qo‘ltiq chuqurchasining o‘rtasidan",
+              "ru": "Через середину подмышечной ямки",
+              "en": "Through the middle of the axillary fossa"
+            }
+          ],
+          "correct": [
+            0
+          ],
+          "explanation": {
+            "uz": "O‘mrov o‘rta chizig‘i — o‘mrovning o‘rtasidan; orqa o‘rta chiziq — qirrali o‘simtalar bo‘ylab.",
+            "ru": "Среднеключичная линия — через середину ключицы; задняя срединная — по остистым отросткам.",
+            "en": "The midclavicular line runs through the clavicle midpoint; the posterior median line along the spinous processes."
+          },
+          "source": "PDF 7/16"
+        },
+        {
+          "id": "q20",
+          "type": "single",
+          "text": {
+            "uz": "Orqa o‘rta chiziq (linea mediana posterior) qayerdan o‘tadi?",
+            "ru": "Где проходит задняя срединная линия (linea mediana posterior)?",
+            "en": "Where does the posterior median line run?"
+          },
+          "options": [
+            {
+              "uz": "Umurtqalarning qirrali o‘simtalari bo‘ylab",
+              "ru": "По остистым отросткам позвонков",
+              "en": "Along the spinous processes of the vertebrae"
+            },
+            {
+              "uz": "Umurtqalarning ko‘ndalang o‘simtalari cheti bo‘ylab",
+              "ru": "По концам поперечных отростков позвонков",
+              "en": "Along the tips of the transverse processes"
+            },
+            {
+              "uz": "Kurak suyagining pastki burchagidan",
+              "ru": "Через нижний угол лопатки",
+              "en": "Through the inferior angle of the scapula"
+            },
+            {
+              "uz": "To‘sh suyagining chetidan",
+              "ru": "По краю грудины",
+              "en": "Along the margin of the sternum"
+            }
+          ],
+          "correct": [
+            0
+          ],
+          "explanation": {
+            "uz": "Ko‘ndalang o‘simtalar cheti bo‘ylab umurtqa yoni chizig‘i (linea paravertebralis) o‘tadi.",
+            "ru": "По концам поперечных отростков проходит околопозвоночная линия (linea paravertebralis).",
+            "en": "The paravertebral line runs along the tips of the transverse processes."
+          },
+          "source": "PDF 8/16"
+        },
+        {
+          "id": "q21",
+          "type": "single",
+          "text": {
+            "uz": "Organizmning tuzilish darajalari to‘g‘ri tartibda berilgan javobni tanlang.",
+            "ru": "Выберите правильный порядок уровней организации организма.",
+            "en": "Choose the correct order of the body's levels of organization."
+          },
+          "options": [
+            {
+              "uz": "Hujayra → to‘qima → a’zo → a’zolar tizimi → organizm",
+              "ru": "Клетка → ткань → орган → система органов → организм",
+              "en": "Cell → tissue → organ → organ system → organism"
+            },
+            {
+              "uz": "To‘qima → hujayra → a’zo → organizm → a’zolar tizimi",
+              "ru": "Ткань → клетка → орган → организм → система органов",
+              "en": "Tissue → cell → organ → organism → organ system"
+            },
+            {
+              "uz": "Hujayra → a’zo → to‘qima → a’zolar tizimi → organizm",
+              "ru": "Клетка → орган → ткань → система органов → организм",
+              "en": "Cell → organ → tissue → organ system → organism"
+            },
+            {
+              "uz": "A’zo → to‘qima → hujayra → organizm → a’zolar tizimi",
+              "ru": "Орган → ткань → клетка → организм → система органов",
+              "en": "Organ → tissue → cell → organism → organ system"
+            }
+          ],
+          "correct": [
+            0
+          ],
+          "explanation": {
+            "uz": "Hujayra — organizmning elementar tuzilmaviy va funksional birligi.",
+            "ru": "Клетка — элементарная структурная и функциональная единица организма.",
+            "en": "The cell is the elementary structural and functional unit of the organism."
+          },
+          "source": "PDF 9/16"
+        },
+        {
+          "id": "q22",
+          "type": "single",
+          "text": {
+            "uz": "Organizmda necha xil asosiy to‘qima farqlanadi?",
+            "ru": "Сколько основных типов тканей различают в организме?",
+            "en": "How many basic tissue types are distinguished in the body?"
+          },
+          "options": [
+            {
+              "uz": "2",
+              "ru": "2",
+              "en": "2"
+            },
+            {
+              "uz": "3",
+              "ru": "3",
+              "en": "3"
+            },
+            {
+              "uz": "4",
+              "ru": "4",
+              "en": "4"
+            },
+            {
+              "uz": "6",
+              "ru": "6",
+              "en": "6"
+            }
+          ],
+          "correct": [
+            2
+          ],
+          "explanation": {
+            "uz": "Epiteliy, biriktiruvchi (ichki muhit to‘qimalari), mushak va nerv to‘qimasi.",
+            "ru": "Эпителиальная, соединительная (ткани внутренней среды), мышечная и нервная.",
+            "en": "Epithelial, connective (internal environment), muscle and nervous tissue."
+          },
+          "source": "PDF 10/16"
+        },
+        {
+          "id": "q23",
+          "type": "truefalse",
+          "text": {
+            "uz": "Epiteliy to‘qimada qon tomirlar bo‘lmaydi.",
+            "ru": "В эпителиальной ткани нет кровеносных сосудов.",
+            "en": "Epithelial tissue contains no blood vessels."
+          },
+          "answer": true,
+          "explanation": {
+            "uz": "Epiteliy ostidagi biriktiruvchi to‘qimadan diffuziya yo‘li bilan oziqlanadi.",
+            "ru": "Эпителий питается путём диффузии из подлежащей соединительной ткани.",
+            "en": "Epithelium is nourished by diffusion from the underlying connective tissue."
+          },
+          "source": "PDF 11/16"
+        },
+        {
+          "id": "q24",
+          "type": "single",
+          "text": {
+            "uz": "Muguzlanuvchi ko‘p qavatli epiteliy qayerda uchraydi?",
+            "ru": "Где встречается многослойный ороговевающий эпителий?",
+            "en": "Where is stratified keratinized epithelium found?"
+          },
+          "options": [
+            {
+              "uz": "Teri epidermisida",
+              "ru": "В эпидермисе кожи",
+              "en": "In the epidermis of the skin"
+            },
+            {
+              "uz": "Og‘iz bo‘shlig‘ida",
+              "ru": "В полости рта",
+              "en": "In the oral cavity"
+            },
+            {
+              "uz": "Siydik yo‘llarida",
+              "ru": "В мочевыводящих путях",
+              "en": "In the urinary tract"
+            },
+            {
+              "uz": "Qizilo‘ngachda",
+              "ru": "В пищеводе",
+              "en": "In the esophagus"
+            }
+          ],
+          "correct": [
+            0
+          ],
+          "explanation": {
+            "uz": "Og‘iz va qizilo‘ngachda — muguzlanmaydigan, siydik yo‘llarida — o‘zgaruvchan epiteliy.",
+            "ru": "В полости рта и пищеводе — неороговевающий, в мочевыводящих путях — переходный эпителий.",
+            "en": "Oral cavity and esophagus: non-keratinized; urinary tract: transitional epithelium."
+          },
+          "source": "PDF 11/16"
+        },
+        {
+          "id": "q25",
+          "type": "multiple",
+          "text": {
+            "uz": "Tog‘ayning qaysi turlari farqlanadi?",
+            "ru": "Какие виды хряща различают?",
+            "en": "Which types of cartilage are distinguished?"
+          },
+          "options": [
+            {
+              "uz": "Gialin tog‘ay",
+              "ru": "Гиалиновый хрящ",
+              "en": "Hyaline cartilage"
+            },
+            {
+              "uz": "Elastik tog‘ay",
+              "ru": "Эластический хрящ",
+              "en": "Elastic cartilage"
+            },
+            {
+              "uz": "Kollagen tolali (tolali) tog‘ay",
+              "ru": "Волокнистый (коллагеново-волокнистый) хрящ",
+              "en": "Fibrous cartilage (fibrocartilage)"
+            },
+            {
+              "uz": "Retikulyar tog‘ay",
+              "ru": "Ретикулярный хрящ",
+              "en": "Reticular cartilage"
+            }
+          ],
+          "correct": [
+            0,
+            1,
+            2
+          ],
+          "explanation": {
+            "uz": "Tog‘ayning uch turi bor. Retikulyar — tog‘ay emas, maxsus xossali biriktiruvchi to‘qima.",
+            "ru": "Различают три вида хряща. Ретикулярная — это не хрящ, а соединительная ткань со специальными свойствами.",
+            "en": "There are three types of cartilage. Reticular tissue is a special connective tissue, not cartilage."
+          },
+          "source": "PDF 12/16"
+        },
+        {
+          "id": "q26",
+          "type": "single",
+          "text": {
+            "uz": "Eng mustahkam tog‘ay qaysi va u qayerda uchraydi?",
+            "ru": "Какой хрящ наиболее прочный и где он встречается?",
+            "en": "Which cartilage is the strongest, and where is it found?"
+          },
+          "options": [
+            {
+              "uz": "Tolali tog‘ay — umurtqalararo disklarning fibroz halqasi, meniskler",
+              "ru": "Волокнистый — фиброзное кольцо межпозвоночных дисков, мениски",
+              "en": "Fibrocartilage — annulus fibrosus of intervertebral discs, menisci"
+            },
+            {
+              "uz": "Gialin tog‘ay — bo‘g‘im tog‘aylari",
+              "ru": "Гиалиновый — суставные хрящи",
+              "en": "Hyaline — articular cartilages"
+            },
+            {
+              "uz": "Elastik tog‘ay — quloq suprasi",
+              "ru": "Эластический — ушная раковина",
+              "en": "Elastic — auricle"
+            },
+            {
+              "uz": "Gialin tog‘ay — nafas yo‘llari",
+              "ru": "Гиалиновый — дыхательные пути",
+              "en": "Hyaline — airways"
+            }
+          ],
+          "correct": [
+            0
+          ],
+          "explanation": {
+            "uz": "Tolali tog‘ayning asosiy moddasida kollagen tolalar ko‘p.",
+            "ru": "В основном веществе волокнистого хряща много коллагеновых волокон.",
+            "en": "Fibrocartilage has many collagen fibers in its ground substance."
+          },
+          "source": "PDF 12/16"
+        },
+        {
+          "id": "q27",
+          "type": "single",
+          "text": {
+            "uz": "Hiqildoq usti tog‘ayi va quloq suprasi tog‘ayi qaysi turga kiradi?",
+            "ru": "К какому виду относятся надгортанный хрящ и хрящ ушной раковины?",
+            "en": "What type are the epiglottic cartilage and the cartilage of the auricle?"
+          },
+          "options": [
+            {
+              "uz": "Elastik tog‘ay",
+              "ru": "Эластический хрящ",
+              "en": "Elastic cartilage"
+            },
+            {
+              "uz": "Gialin tog‘ay",
+              "ru": "Гиалиновый хрящ",
+              "en": "Hyaline cartilage"
+            },
+            {
+              "uz": "Tolali tog‘ay",
+              "ru": "Волокнистый хрящ",
+              "en": "Fibrocartilage"
+            },
+            {
+              "uz": "Suyak to‘qima",
+              "ru": "Костная ткань",
+              "en": "Bone tissue"
+            }
+          ],
+          "correct": [
+            0
+          ],
+          "explanation": {
+            "uz": "Elastik tog‘ayda ko‘p sonli elastik tolalar bor: sariq rangda va egiluvchan.",
+            "ru": "Эластический хрящ содержит много эластических волокон: желтоватый и гибкий.",
+            "en": "Elastic cartilage contains many elastic fibers; it is yellowish and flexible."
+          },
+          "source": "PDF 12/16"
+        },
+        {
+          "id": "q28",
+          "type": "single",
+          "text": {
+            "uz": "Organizmdagi eng qattiq va pishiq to‘qima qaysi?",
+            "ru": "Какая ткань самая твёрдая и прочная в организме?",
+            "en": "Which is the hardest and strongest tissue of the body?"
+          },
+          "options": [
+            {
+              "uz": "Suyak to‘qima",
+              "ru": "Костная ткань",
+              "en": "Bone tissue"
+            },
+            {
+              "uz": "Gialin tog‘ay",
+              "ru": "Гиалиновый хрящ",
+              "en": "Hyaline cartilage"
+            },
+            {
+              "uz": "Zich shakllangan biriktiruvchi to‘qima",
+              "ru": "Плотная оформленная соединительная ткань",
+              "en": "Dense regular connective tissue"
+            },
+            {
+              "uz": "Skelet mushagi",
+              "ru": "Скелетная мышца",
+              "en": "Skeletal muscle"
+            }
+          ],
+          "correct": [
+            0
+          ],
+          "explanation": {
+            "uz": "Suyak to‘qima osteotsitlardan va kalsiy fosfatlari bilan ohaklangan hujayralararo moddadan iborat.",
+            "ru": "Костная ткань состоит из остеоцитов и обызвествлённого межклеточного вещества с фосфатами кальция.",
+            "en": "Bone consists of osteocytes in a calcified matrix containing calcium phosphates."
+          },
+          "source": "PDF 12/16"
+        },
+        {
+          "id": "q29",
+          "type": "single",
+          "text": {
+            "uz": "Silliq mushak to‘qima qanday boshqariladi?",
+            "ru": "Как регулируется гладкая мышечная ткань?",
+            "en": "How is smooth muscle tissue controlled?"
+          },
+          "options": [
+            {
+              "uz": "Ixtiyorsiz; avtonom (vegetativ) nerv tizimi",
+              "ru": "Непроизвольно; автономная (вегетативная) нервная система",
+              "en": "Involuntarily; autonomic nervous system"
+            },
+            {
+              "uz": "Ixtiyoriy; somatik nerv tizimi",
+              "ru": "Произвольно; соматическая нервная система",
+              "en": "Voluntarily; somatic nervous system"
+            },
+            {
+              "uz": "Faqat gormonlar orqali",
+              "ru": "Только гормонами",
+              "en": "Only by hormones"
+            },
+            {
+              "uz": "Avtomatiyaga ega, nervsiz",
+              "ru": "Обладает автоматией, без нервов",
+              "en": "By automaticity, without nerves"
+            }
+          ],
+          "correct": [
+            0
+          ],
+          "explanation": {
+            "uz": "Skelet mushagi — ixtiyoriy (somatik nerv tizimi); yurak mushagi — ixtiyorsiz, avtomatiyaga ega.",
+            "ru": "Скелетная мышца — произвольная (соматическая НС); сердечная — непроизвольная, обладает автоматией.",
+            "en": "Skeletal muscle is voluntary (somatic NS); cardiac muscle is involuntary with automaticity."
+          },
+          "source": "PDF 12/16"
+        },
+        {
+          "id": "q30",
+          "type": "single",
+          "text": {
+            "uz": "Kardiomiotsitlar bir-biri bilan nima orqali birlashgan?",
+            "ru": "Чем соединены кардиомиоциты?",
+            "en": "What joins cardiomyocytes to one another?"
+          },
+          "options": [
+            {
+              "uz": "Oraliq disklar orqali",
+              "ru": "Вставочными дисками",
+              "en": "Intercalated discs"
+            },
+            {
+              "uz": "Bazal membrana orqali",
+              "ru": "Базальной мембраной",
+              "en": "A basement membrane"
+            },
+            {
+              "uz": "Miyelin qobiq orqali",
+              "ru": "Миелиновой оболочкой",
+              "en": "A myelin sheath"
+            },
+            {
+              "uz": "Sinapslar orqali",
+              "ru": "Синапсами",
+              "en": "Synapses"
+            }
+          ],
+          "correct": [
+            0
+          ],
+          "explanation": {
+            "uz": "Yurak ko‘ndalang-targ‘il mushak to‘qimasi miokardni hosil qiladi.",
+            "ru": "Сердечная поперечнополосатая мышечная ткань образует миокард.",
+            "en": "Cardiac striated muscle tissue forms the myocardium."
+          },
+          "source": "PDF 13/16"
+        },
+        {
+          "id": "q31",
+          "type": "single",
+          "text": {
+            "uz": "Akson bo‘ylab nerv impulsi qaysi yo‘nalishda o‘tadi?",
+            "ru": "В каком направлении проводится нервный импульс по аксону?",
+            "en": "In which direction does a nerve impulse travel along the axon?"
+          },
+          "options": [
+            {
+              "uz": "Hujayra tanasidan ishchi a’zolarga yoki boshqa neyronlarga",
+              "ru": "От тела клетки к рабочим органам или другим нейронам",
+              "en": "From the cell body to working organs or other neurons"
+            },
+            {
+              "uz": "Ta’sirotni qabul qilib, hujayra tanasiga",
+              "ru": "От рецепторов к телу клетки",
+              "en": "From the stimulus to the cell body"
+            },
+            {
+              "uz": "Neyrogliyadan neyronga",
+              "ru": "От нейроглии к нейрону",
+              "en": "From neuroglia to the neuron"
+            },
+            {
+              "uz": "Ikki yo‘nalishda bir xil",
+              "ru": "В обоих направлениях одинаково",
+              "en": "Equally in both directions"
+            }
+          ],
+          "correct": [
+            0
+          ],
+          "explanation": {
+            "uz": "Dendritlar ta’sirotni qabul qilib, uni hujayra tanasiga o‘tkazadi.",
+            "ru": "Дендриты воспринимают раздражение и проводят его к телу клетки.",
+            "en": "Dendrites receive stimuli and conduct them to the cell body."
+          },
+          "source": "PDF 13/16"
+        },
+        {
+          "id": "q32",
+          "type": "single",
+          "text": {
+            "uz": "Tayanch-harakat apparatining faol qismi nima?",
+            "ru": "Что является активной частью опорно-двигательного аппарата?",
+            "en": "What is the active part of the musculoskeletal system?"
+          },
+          "options": [
+            {
+              "uz": "Skelet mushaklari",
+              "ru": "Скелетные мышцы",
+              "en": "Skeletal muscles"
+            },
+            {
+              "uz": "Suyaklar",
+              "ru": "Кости",
+              "en": "Bones"
+            },
+            {
+              "uz": "Suyaklarning birlashmalari",
+              "ru": "Соединения костей",
+              "en": "Joints of bones"
+            },
+            {
+              "uz": "Tog‘aylar",
+              "ru": "Хрящи",
+              "en": "Cartilages"
+            }
+          ],
+          "correct": [
+            0
+          ],
+          "explanation": {
+            "uz": "Passiv qismi — suyaklar va ularning birlashmalari; faol qismi — skelet mushaklari.",
+            "ru": "Пассивная часть — кости и их соединения; активная — скелетные мышцы.",
+            "en": "Passive part: bones and joints; active part: skeletal muscles."
+          },
+          "source": "PDF 15/16"
+        },
+        {
+          "id": "q33",
+          "type": "multiple",
+          "text": {
+            "uz": "Siydik-tanosil apparatiga qaysi a’zolar birlashtiriladi?",
+            "ru": "Какие органы объединяют в мочеполовой аппарат?",
+            "en": "Which organs are combined into the urogenital apparatus?"
+          },
+          "options": [
+            {
+              "uz": "Siydik ajratish a’zolari",
+              "ru": "Мочевые органы",
+              "en": "Urinary organs"
+            },
+            {
+              "uz": "Jinsiy a’zolar",
+              "ru": "Половые органы",
+              "en": "Genital organs"
+            },
+            {
+              "uz": "Ichki sekretsiya bezlari",
+              "ru": "Железы внутренней секреции",
+              "en": "Endocrine glands"
+            },
+            {
+              "uz": "Hazm a’zolari",
+              "ru": "Органы пищеварения",
+              "en": "Digestive organs"
+            }
+          ],
+          "correct": [
+            0,
+            1
+          ],
+          "explanation": {
+            "uz": "Vazifasi turlicha bo‘lsa-da, embrional rivojlanishi va joylashuvi bog‘liq bo‘lgani uchun ular apparatus urogenitalis ga birlashtiriladi.",
+            "ru": "Хотя функции различны, их эмбриональное развитие и положение связаны, поэтому их объединяют в apparatus urogenitalis.",
+            "en": "Despite different functions, their development and position are related, so they form the apparatus urogenitalis."
+          },
+          "source": "PDF 15/16"
         }
       ]
     }

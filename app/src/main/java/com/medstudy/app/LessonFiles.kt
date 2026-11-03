@@ -13,7 +13,7 @@ import kotlinx.coroutines.sync.withLock
 object LessonFiles {
     private val pdfMutex = Mutex()
     suspend fun pdfFile(context: Context, assetPath: String): File = pdfMutex.withLock {
-        require(introductoryLessons.any { it.assetPath == assetPath && it.type == "PDF" })
+        require(assetPath.endsWith(".pdf") && lessonFileSpecs.any { it.path == assetPath })
         LessonDownloads.available(context, assetPath)?.let { return@withLock it }
         val spec = lessonFileSpec(assetPath)
         val target = File(context.cacheDir, "preview-${spec.sha256}.pdf")
