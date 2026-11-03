@@ -1239,6 +1239,1317 @@
           "source": "PDF 15/16"
         }
       ]
+    },
+    {
+      "id": "anatomy-osteology-general",
+      "subject": "Anatomiya",
+      "topic": "Umumiy tushunchalar",
+      "title": {
+        "uz": "Osteologiya — test",
+        "ru": "Остеология — тест",
+        "en": "Osteology — quiz"
+      },
+      "questions": [
+        {
+          "id": "q01",
+          "type": "single",
+          "text": {
+            "uz": "Anatomiyaning suyaklar birikmalarini o‘rganuvchi bo‘limi qanday ataladi?",
+            "ru": "Как называется раздел анатомии, изучающий соединения костей?",
+            "en": "What is the branch of anatomy that studies bone connections called?"
+          },
+          "options": [
+            {
+              "uz": "Artrologiya",
+              "ru": "Артрология",
+              "en": "Arthrology"
+            },
+            {
+              "uz": "Osteologiya",
+              "ru": "Остеология",
+              "en": "Osteology"
+            },
+            {
+              "uz": "Miologiya",
+              "ru": "Миология",
+              "en": "Myology"
+            },
+            {
+              "uz": "Sitologiya",
+              "ru": "Цитология",
+              "en": "Cytology"
+            }
+          ],
+          "correct": [
+            0
+          ],
+          "explanation": {
+            "uz": "Osteologiya — suyaklar, artrologiya — suyak birikmalari, miologiya — mushaklar haqidagi ta’limot.",
+            "ru": "Остеология — учение о костях, артрология — о соединениях костей, миология — о мышцах.",
+            "en": "Osteology studies bones, arthrology bone connections, myology muscles."
+          },
+          "source": "PDF §1"
+        },
+        {
+          "id": "q02",
+          "type": "single",
+          "text": {
+            "uz": "Tayanch-harakat apparatining nofaol (passiv) qismiga nima kiradi?",
+            "ru": "Что относится к пассивной части опорно-двигательного аппарата?",
+            "en": "What forms the passive part of the musculoskeletal system?"
+          },
+          "options": [
+            {
+              "uz": "Suyaklar va ularning o‘zaro birikmalari",
+              "ru": "Кости и их соединения",
+              "en": "Bones and their connections"
+            },
+            {
+              "uz": "Skelet mushaklari",
+              "ru": "Скелетные мышцы",
+              "en": "Skeletal muscles"
+            },
+            {
+              "uz": "Paylar va fassiyalar",
+              "ru": "Сухожилия и фасции",
+              "en": "Tendons and fasciae"
+            },
+            {
+              "uz": "Nervlar",
+              "ru": "Нервы",
+              "en": "Nerves"
+            }
+          ],
+          "correct": [
+            0
+          ],
+          "explanation": {
+            "uz": "Faol qism — skelet mushaklari: ular qisqarib, suyaklarni harakatga keltiradi; suyaklar richaglarni hosil qiladi.",
+            "ru": "Активная часть — скелетные мышцы: сокращаясь, они приводят в движение кости, образующие рычаги.",
+            "en": "The active part is skeletal muscle, which moves the bones acting as levers."
+          },
+          "source": "PDF §1"
+        },
+        {
+          "id": "q03",
+          "type": "single",
+          "text": {
+            "uz": "Odam skeletida nechta suyak bor?",
+            "ru": "Сколько костей в скелете человека?",
+            "en": "How many bones are in the human skeleton?"
+          },
+          "options": [
+            {
+              "uz": "200 dan ortiq (shundan 85 tasi juft)",
+              "ru": "Более 200 (из них 85 парных)",
+              "en": "More than 200 (85 of them paired)"
+            },
+            {
+              "uz": "Taxminan 150",
+              "ru": "Около 150",
+              "en": "About 150"
+            },
+            {
+              "uz": "Aniq 100",
+              "ru": "Ровно 100",
+              "en": "Exactly 100"
+            },
+            {
+              "uz": "300 dan ortiq",
+              "ru": "Более 300",
+              "en": "More than 300"
+            }
+          ],
+          "correct": [
+            0
+          ],
+          "explanation": {
+            "uz": "Kattalar skeletining massasi 5–6 kg.",
+            "ru": "Масса скелета взрослого — 5–6 кг.",
+            "en": "The adult skeleton weighs 5–6 kg."
+          },
+          "source": "PDF §2"
+        },
+        {
+          "id": "q04",
+          "type": "single",
+          "text": {
+            "uz": "Skelet massasi gavda massasining qancha qismini tashkil qiladi?",
+            "ru": "Какую долю массы тела составляет скелет?",
+            "en": "What proportion of body mass does the skeleton make up?"
+          },
+          "options": [
+            {
+              "uz": "Erkaklarda taxminan 10 %, ayollarda 8,5 %",
+              "ru": "Около 10 % у мужчин, 8,5 % у женщин",
+              "en": "About 10 % in men, 8.5 % in women"
+            },
+            {
+              "uz": "Erkaklarda 25 %, ayollarda 20 %",
+              "ru": "25 % у мужчин, 20 % у женщин",
+              "en": "25 % in men, 20 % in women"
+            },
+            {
+              "uz": "Hammada 5 %",
+              "ru": "У всех 5 %",
+              "en": "5 % in everyone"
+            },
+            {
+              "uz": "Erkaklarda 8,5 %, ayollarda 10 %",
+              "ru": "8,5 % у мужчин, 10 % у женщин",
+              "en": "8.5 % in men, 10 % in women"
+            }
+          ],
+          "correct": [
+            0
+          ],
+          "explanation": {
+            "uz": "Bu ko‘rsatkich osteologiya bo‘limining jadvalida keltirilgan.",
+            "ru": "Эти значения приведены в таблице раздела «Скелет».",
+            "en": "These values are given in the skeleton table."
+          },
+          "source": "PDF §2"
+        },
+        {
+          "id": "q05",
+          "type": "multiple",
+          "text": {
+            "uz": "Skeletning tog‘ay qismiga (pars cartilaginea) qaysilar kiradi?",
+            "ru": "Что входит в хрящевую часть скелета (pars cartilaginea)?",
+            "en": "What belongs to the cartilaginous part of the skeleton (pars cartilaginea)?"
+          },
+          "options": [
+            {
+              "uz": "Bo‘g‘im tog‘aylari",
+              "ru": "Суставные хрящи",
+              "en": "Articular cartilages"
+            },
+            {
+              "uz": "Epifizar tog‘aylar",
+              "ru": "Эпифизарные хрящи",
+              "en": "Epiphyseal cartilages"
+            },
+            {
+              "uz": "Qovurg‘a tog‘aylari",
+              "ru": "Рёберные хрящи",
+              "en": "Costal cartilages"
+            },
+            {
+              "uz": "Hiqildoq usti tog‘ayi",
+              "ru": "Надгортанный хрящ",
+              "en": "The epiglottic cartilage"
+            }
+          ],
+          "correct": [
+            0,
+            1,
+            2
+          ],
+          "explanation": {
+            "uz": "Skeletning asosiy qismi — suyak qismi (pars ossea).",
+            "ru": "Основная часть скелета — костная (pars ossea).",
+            "en": "The main part of the skeleton is the bony part (pars ossea)."
+          },
+          "source": "PDF §2"
+        },
+        {
+          "id": "q06",
+          "type": "single",
+          "text": {
+            "uz": "O‘q skeletiga (skeleton axiale) qaysi suyaklar kiradi?",
+            "ru": "Что относится к осевому скелету (skeleton axiale)?",
+            "en": "What belongs to the axial skeleton (skeleton axiale)?"
+          },
+          "options": [
+            {
+              "uz": "Kalla, umurtqa pog‘onasi va ko‘krak qafasi suyaklari",
+              "ru": "Череп, позвоночный столб и кости грудной клетки",
+              "en": "The skull, vertebral column and bones of the thorax"
+            },
+            {
+              "uz": "Qo‘l va oyoq suyaklari",
+              "ru": "Кости верхних и нижних конечностей",
+              "en": "The bones of the upper and lower limbs"
+            },
+            {
+              "uz": "Yelka va chanoq kamarlari",
+              "ru": "Пояса верхней и нижней конечностей",
+              "en": "The pectoral and pelvic girdles"
+            },
+            {
+              "uz": "Faqat umurtqa pog‘onasi",
+              "ru": "Только позвоночный столб",
+              "en": "Only the vertebral column"
+            }
+          ],
+          "correct": [
+            0
+          ],
+          "explanation": {
+            "uz": "Qo‘shimcha skelet (skeleton appendiculare) — qo‘l va oyoq suyaklari: kamar va erkin qism.",
+            "ru": "Добавочный скелет (skeleton appendiculare) — кости конечностей: пояс и свободная часть.",
+            "en": "The appendicular skeleton is the limbs: a girdle and a free part."
+          },
+          "source": "PDF §2.1"
+        },
+        {
+          "id": "q07",
+          "type": "single",
+          "text": {
+            "uz": "Yelka kamari (cingulum membri superioris) qaysi suyaklardan iborat?",
+            "ru": "Какие кости образуют пояс верхней конечности (cingulum membri superioris)?",
+            "en": "Which bones form the pectoral girdle (cingulum membri superioris)?"
+          },
+          "options": [
+            {
+              "uz": "O‘mrov va kurak suyaklari",
+              "ru": "Ключица и лопатка",
+              "en": "Clavicle and scapula"
+            },
+            {
+              "uz": "Yelka va tirsak suyaklari",
+              "ru": "Плечевая и локтевая кости",
+              "en": "Humerus and ulna"
+            },
+            {
+              "uz": "Chanoq suyagi",
+              "ru": "Тазовая кость",
+              "en": "The hip bone"
+            },
+            {
+              "uz": "To‘sh suyagi va qovurg‘alar",
+              "ru": "Грудина и рёбра",
+              "en": "Sternum and ribs"
+            }
+          ],
+          "correct": [
+            0
+          ],
+          "explanation": {
+            "uz": "Chanoq kamarini chanoq suyagi (os coxae) hosil qiladi.",
+            "ru": "Пояс нижней конечности образует тазовая кость (os coxae).",
+            "en": "The pelvic girdle is formed by the hip bone (os coxae)."
+          },
+          "source": "PDF §2.2"
+        },
+        {
+          "id": "q08",
+          "type": "single",
+          "text": {
+            "uz": "Organizmdagi kalsiyning deyarli hammasi qayerda joylashgan?",
+            "ru": "Где находится почти весь кальций организма?",
+            "en": "Where is almost all of the body's calcium found?"
+          },
+          "options": [
+            {
+              "uz": "Suyaklarda",
+              "ru": "В костях",
+              "en": "In the bones"
+            },
+            {
+              "uz": "Qonda",
+              "ru": "В крови",
+              "en": "In the blood"
+            },
+            {
+              "uz": "Mushaklarda",
+              "ru": "В мышцах",
+              "en": "In the muscles"
+            },
+            {
+              "uz": "Jigarda",
+              "ru": "В печени",
+              "en": "In the liver"
+            }
+          ],
+          "correct": [
+            0
+          ],
+          "explanation": {
+            "uz": "Bu skeletning biologik (modda almashinuvi) vazifasi.",
+            "ru": "Это биологическая (обменная) функция скелета.",
+            "en": "This is the biological (metabolic) function of the skeleton."
+          },
+          "source": "PDF §2.3"
+        },
+        {
+          "id": "q09",
+          "type": "single",
+          "text": {
+            "uz": "Quritilgan suyakning tarkibi qanday?",
+            "ru": "Каков состав высушенной кости?",
+            "en": "What is the composition of dried bone?"
+          },
+          "options": [
+            {
+              "uz": "1/3 organik, 2/3 noorganik moddalar",
+              "ru": "1/3 органические, 2/3 неорганические вещества",
+              "en": "1/3 organic, 2/3 inorganic substances"
+            },
+            {
+              "uz": "2/3 organik, 1/3 noorganik moddalar",
+              "ru": "2/3 органические, 1/3 неорганические вещества",
+              "en": "2/3 organic, 1/3 inorganic substances"
+            },
+            {
+              "uz": "Teng yarmi",
+              "ru": "Поровну",
+              "en": "Half and half"
+            },
+            {
+              "uz": "Faqat noorganik tuzlar",
+              "ru": "Только неорганические соли",
+              "en": "Inorganic salts only"
+            }
+          ],
+          "correct": [
+            0
+          ],
+          "explanation": {
+            "uz": "Organik moddalar (ossein) elastiklik, noorganik tuzlar (kalsiy fosfatlari) qattiqlik beradi.",
+            "ru": "Органические вещества (оссеин) придают эластичность, неорганические соли (фосфаты кальция) — твёрдость.",
+            "en": "Organic matter (ossein) gives elasticity; inorganic salts (calcium phosphates) give hardness."
+          },
+          "source": "PDF §3"
+        },
+        {
+          "id": "q10",
+          "type": "single",
+          "text": {
+            "uz": "Suyak usti pardasining ichki osteogen qavatida qaysi hujayralar bor?",
+            "ru": "Какие клетки содержит внутренний остеогенный слой надкостницы?",
+            "en": "Which cells does the inner osteogenic layer of the periosteum contain?"
+          },
+          "options": [
+            {
+              "uz": "Osteoblastlar",
+              "ru": "Остеобласты",
+              "en": "Osteoblasts"
+            },
+            {
+              "uz": "Xondrotsitlar",
+              "ru": "Хондроциты",
+              "en": "Chondrocytes"
+            },
+            {
+              "uz": "Fibroblastlar",
+              "ru": "Фибробласты",
+              "en": "Fibroblasts"
+            },
+            {
+              "uz": "Adipotsitlar",
+              "ru": "Адипоциты",
+              "en": "Adipocytes"
+            }
+          ],
+          "correct": [
+            0
+          ],
+          "explanation": {
+            "uz": "Osteoblastlar suyakning eniga o‘sishida, qayta qurilishida va sinishdan keyin tiklanishida ishtirok etadi.",
+            "ru": "Остеобласты участвуют в росте кости в толщину, её перестройке и восстановлении после переломов.",
+            "en": "Osteoblasts take part in growth in thickness, remodelling and repair after fractures."
+          },
+          "source": "PDF §3.1"
+        },
+        {
+          "id": "q11",
+          "type": "truefalse",
+          "text": {
+            "uz": "Suyak usti pardasi suyakning bo‘g‘im yuzalarini ham qoplaydi.",
+            "ru": "Надкостница покрывает и суставные поверхности кости.",
+            "en": "The periosteum also covers the articular surfaces of a bone."
+          },
+          "answer": false,
+          "explanation": {
+            "uz": "Bo‘g‘im yuzalaridan tashqari; bo‘g‘im tog‘ayi chegarasida u tog‘ay usti pardasiga o‘tadi.",
+            "ru": "Кроме суставных поверхностей; на границе с суставным хрящом она переходит в надхрящницу.",
+            "en": "Except the articular surfaces; at the articular cartilage it passes into the perichondrium."
+          },
+          "source": "PDF §3.1"
+        },
+        {
+          "id": "q12",
+          "type": "single",
+          "text": {
+            "uz": "Suyakning ichki yuzasi va bo‘shliqlarini qaysi parda qoplaydi?",
+            "ru": "Какая оболочка выстилает внутреннюю поверхность кости и её полости?",
+            "en": "Which membrane lines the inner surface of a bone and its cavities?"
+          },
+          "options": [
+            {
+              "uz": "Endost (endosteum)",
+              "ru": "Эндост (endosteum)",
+              "en": "Endosteum"
+            },
+            {
+              "uz": "Periost (periosteum)",
+              "ru": "Надкостница (periosteum)",
+              "en": "Periosteum"
+            },
+            {
+              "uz": "Perixondriy",
+              "ru": "Надхрящница",
+              "en": "Perichondrium"
+            },
+            {
+              "uz": "Bazal membrana",
+              "ru": "Базальная мембрана",
+              "en": "Basement membrane"
+            }
+          ],
+          "correct": [
+            0
+          ],
+          "explanation": {
+            "uz": "Endost periostdan yupqaroq parda.",
+            "ru": "Эндост — более тонкая оболочка, чем надкостница.",
+            "en": "The endosteum is thinner than the periosteum."
+          },
+          "source": "PDF §3.1"
+        },
+        {
+          "id": "q13",
+          "type": "single",
+          "text": {
+            "uz": "G‘ovak moddaning trabekulalari qanday joylashadi?",
+            "ru": "Как располагаются трабекулы губчатого вещества?",
+            "en": "How are the trabeculae of spongy bone arranged?"
+          },
+          "options": [
+            {
+              "uz": "Bosim va cho‘zilish kuchlari yo‘nalishida — kuch chiziqlari bo‘ylab",
+              "ru": "По направлению сил сжатия и растяжения — по силовым линиям",
+              "en": "Along the lines of compressive and tensile force"
+            },
+            {
+              "uz": "Tartibsiz",
+              "ru": "Хаотично",
+              "en": "Randomly"
+            },
+            {
+              "uz": "Faqat ko‘ndalang",
+              "ru": "Только поперечно",
+              "en": "Only transversely"
+            },
+            {
+              "uz": "Faqat suyak yuzasiga parallel",
+              "ru": "Только параллельно поверхности кости",
+              "en": "Only parallel to the bone surface"
+            }
+          ],
+          "correct": [
+            0
+          ],
+          "explanation": {
+            "uz": "Shu tufayli suyak kam massa bilan katta mustahkamlikka ega.",
+            "ru": "Благодаря этому кость при небольшой массе очень прочна.",
+            "en": "This gives bone great strength with little mass."
+          },
+          "source": "PDF §3.2"
+        },
+        {
+          "id": "q14",
+          "type": "single",
+          "text": {
+            "uz": "Kattalarda qizil ilik qayerda joylashadi?",
+            "ru": "Где у взрослых находится красный костный мозг?",
+            "en": "Where is red bone marrow found in adults?"
+          },
+          "options": [
+            {
+              "uz": "Yassi suyaklar, umurtqa tanalari va naysimon suyaklar epifizlarining g‘ovak moddasida",
+              "ru": "В губчатом веществе плоских костей, тел позвонков и эпифизов трубчатых костей",
+              "en": "In the spongy bone of flat bones, vertebral bodies and epiphyses of tubular bones"
+            },
+            {
+              "uz": "Naysimon suyaklar diafizining ilik bo‘shlig‘ida",
+              "ru": "В костномозговой полости диафизов трубчатых костей",
+              "en": "In the medullary cavity of tubular bone diaphyses"
+            },
+            {
+              "uz": "Faqat kalla suyaklarida",
+              "ru": "Только в костях черепа",
+              "en": "Only in skull bones"
+            },
+            {
+              "uz": "Suyak usti pardasida",
+              "ru": "В надкостнице",
+              "en": "In the periosteum"
+            }
+          ],
+          "correct": [
+            0
+          ],
+          "explanation": {
+            "uz": "Diafizning ilik bo‘shlig‘ida kattalarda sariq ilik bo‘ladi; bolalarda qizil ilik barcha suyaklarda.",
+            "ru": "В костномозговой полости диафизов у взрослых — жёлтый мозг; у детей красный мозг во всех костях.",
+            "en": "Adults have yellow marrow in the diaphyseal cavity; children have red marrow in all bones."
+          },
+          "source": "PDF §3.3"
+        },
+        {
+          "id": "q15",
+          "type": "truefalse",
+          "text": {
+            "uz": "Katta qon yo‘qotishda sariq ilik qisman qizil ilikka aylanishi mumkin.",
+            "ru": "При большой кровопотере жёлтый костный мозг может частично превращаться в красный.",
+            "en": "After major blood loss, yellow marrow can partly turn into red marrow."
+          },
+          "answer": true,
+          "explanation": {
+            "uz": "Sariq ilik asosan yog‘ hujayralaridan iborat va zaxira vazifasini bajaradi.",
+            "ru": "Жёлтый костный мозг состоит в основном из жировых клеток и играет резервную роль.",
+            "en": "Yellow marrow consists mainly of fat cells and serves as a reserve."
+          },
+          "source": "PDF §3.3"
+        },
+        {
+          "id": "q16",
+          "type": "single",
+          "text": {
+            "uz": "Qaysi suyak uzun naysimon suyak hisoblanadi?",
+            "ru": "Какая кость относится к длинным трубчатым?",
+            "en": "Which bone is a long tubular bone?"
+          },
+          "options": [
+            {
+              "uz": "Son suyagi (femur)",
+              "ru": "Бедренная кость (femur)",
+              "en": "Femur"
+            },
+            {
+              "uz": "To‘sh suyagi",
+              "ru": "Грудина",
+              "en": "Sternum"
+            },
+            {
+              "uz": "Kurak suyagi",
+              "ru": "Лопатка",
+              "en": "Scapula"
+            },
+            {
+              "uz": "Qo‘l kafti usti suyagi",
+              "ru": "Кость запястья",
+              "en": "A carpal bone"
+            }
+          ],
+          "correct": [
+            0
+          ],
+          "explanation": {
+            "uz": "To‘sh suyagi — uzun g‘ovak, kurak — yassi, qo‘l kafti usti suyaklari — kalta g‘ovak suyaklar.",
+            "ru": "Грудина — длинная губчатая, лопатка — плоская, кости запястья — короткие губчатые.",
+            "en": "The sternum is a long spongy bone, the scapula flat, carpal bones short spongy."
+          },
+          "source": "PDF §4"
+        },
+        {
+          "id": "q17",
+          "type": "single",
+          "text": {
+            "uz": "Qaysi suyaklar sesamasimon suyaklarga kiradi?",
+            "ru": "Какие кости относятся к сесамовидным?",
+            "en": "Which are sesamoid bones?"
+          },
+          "options": [
+            {
+              "uz": "Tizza qopqog‘i va no‘xatsimon suyak",
+              "ru": "Надколенник и гороховидная кость",
+              "en": "The patella and the pisiform bone"
+            },
+            {
+              "uz": "Qovurg‘alar",
+              "ru": "Рёбра",
+              "en": "The ribs"
+            },
+            {
+              "uz": "Tepa va peshona suyaklari",
+              "ru": "Теменная и лобная кости",
+              "en": "The parietal and frontal bones"
+            },
+            {
+              "uz": "Umurtqalar",
+              "ru": "Позвонки",
+              "en": "The vertebrae"
+            }
+          ],
+          "correct": [
+            0
+          ],
+          "explanation": {
+            "uz": "Ular mushak paylari ichida joylashadi va mushaklarning kuch yelkasini oshiradi.",
+            "ru": "Они лежат в толще сухожилий и увеличивают плечо силы мышц.",
+            "en": "They lie within tendons and increase the lever arm of muscles."
+          },
+          "source": "PDF §4"
+        },
+        {
+          "id": "q18",
+          "type": "multiple",
+          "text": {
+            "uz": "Havo saqlovchi suyaklarni belgilang.",
+            "ru": "Отметьте воздухоносные кости.",
+            "en": "Select the pneumatized bones."
+          },
+          "options": [
+            {
+              "uz": "Peshona suyagi",
+              "ru": "Лобная кость",
+              "en": "Frontal bone"
+            },
+            {
+              "uz": "Ponasimon suyak",
+              "ru": "Клиновидная кость",
+              "en": "Sphenoid bone"
+            },
+            {
+              "uz": "G‘alvirsimon suyak",
+              "ru": "Решётчатая кость",
+              "en": "Ethmoid bone"
+            },
+            {
+              "uz": "Yuqori jag‘",
+              "ru": "Верхняя челюсть",
+              "en": "Maxilla"
+            },
+            {
+              "uz": "Tepa suyagi",
+              "ru": "Теменная кость",
+              "en": "Parietal bone"
+            }
+          ],
+          "correct": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "explanation": {
+            "uz": "Ularning shilliq parda bilan qoplangan havo bo‘shliqlari — burun yondosh bo‘shliqlari; kalla massasini yengillashtiradi.",
+            "ru": "Их воздухоносные полости — околоносовые пазухи; они облегчают массу черепа.",
+            "en": "Their air cavities are the paranasal sinuses; they lighten the skull."
+          },
+          "source": "PDF §4.4"
+        },
+        {
+          "id": "q19",
+          "type": "single",
+          "text": {
+            "uz": "Umurtqa shakli va tuzilishiga ko‘ra qaysi guruhga kiradi?",
+            "ru": "К какой группе костей относится позвонок?",
+            "en": "To which group of bones does a vertebra belong?"
+          },
+          "options": [
+            {
+              "uz": "Aralash suyaklar",
+              "ru": "Смешанные кости",
+              "en": "Irregular (mixed) bones"
+            },
+            {
+              "uz": "Naysimon suyaklar",
+              "ru": "Трубчатые кости",
+              "en": "Tubular bones"
+            },
+            {
+              "uz": "Havo saqlovchi suyaklar",
+              "ru": "Воздухоносные кости",
+              "en": "Pneumatized bones"
+            },
+            {
+              "uz": "Sesamasimon suyaklar",
+              "ru": "Сесамовидные кости",
+              "en": "Sesamoid bones"
+            }
+          ],
+          "correct": [
+            0
+          ],
+          "explanation": {
+            "uz": "Umurtqa tanasi g‘ovak suyaklarga, ravog‘i va o‘siqlari esa yassi suyaklarga o‘xshaydi.",
+            "ru": "Тело позвонка по строению губчатое, а дуга и отростки — плоские.",
+            "en": "The body is spongy in structure, the arch and processes flat."
+          },
+          "source": "PDF §4.4"
+        },
+        {
+          "id": "q20",
+          "type": "single",
+          "text": {
+            "uz": "Suyak bo‘yiga qaysi tuzilma hisobiga o‘sadi?",
+            "ru": "За счёт какого образования кость растёт в длину?",
+            "en": "Which structure allows a bone to grow in length?"
+          },
+          "options": [
+            {
+              "uz": "Epifizar tog‘ay",
+              "ru": "Эпифизарный хрящ",
+              "en": "The epiphyseal cartilage"
+            },
+            {
+              "uz": "Suyak usti pardasi",
+              "ru": "Надкостница",
+              "en": "The periosteum"
+            },
+            {
+              "uz": "Bo‘g‘im tog‘ayi",
+              "ru": "Суставной хрящ",
+              "en": "The articular cartilage"
+            },
+            {
+              "uz": "Sariq ilik",
+              "ru": "Жёлтый костный мозг",
+              "en": "Yellow marrow"
+            }
+          ],
+          "correct": [
+            0
+          ],
+          "explanation": {
+            "uz": "O‘sish tugagach, epifizar tog‘ay o‘rnida epifizar chiziq qoladi.",
+            "ru": "После окончания роста на месте эпифизарного хряща остаётся эпифизарная линия.",
+            "en": "When growth ends, the epiphyseal line remains in its place."
+          },
+          "source": "PDF §4.1"
+        },
+        {
+          "id": "q21",
+          "type": "single",
+          "text": {
+            "uz": "Metafiz nima?",
+            "ru": "Что такое метафиз?",
+            "en": "What is the metaphysis?"
+          },
+          "options": [
+            {
+              "uz": "Diafizning epifizga o‘tish joyi",
+              "ru": "Участок перехода диафиза в эпифиз",
+              "en": "The zone where the diaphysis passes into the epiphysis"
+            },
+            {
+              "uz": "Suyakning kengaygan uchi",
+              "ru": "Расширенный конец кости",
+              "en": "The expanded end of the bone"
+            },
+            {
+              "uz": "Suyakning o‘rta qismi, tanasi",
+              "ru": "Средняя часть, тело кости",
+              "en": "The shaft of the bone"
+            },
+            {
+              "uz": "Ilik bo‘shlig‘i",
+              "ru": "Костномозговая полость",
+              "en": "The medullary cavity"
+            }
+          ],
+          "correct": [
+            0
+          ],
+          "explanation": {
+            "uz": "Diafiz — tanasi, epifiz — kengaygan uchi, metafiz — ular orasidagi o‘tish qismi.",
+            "ru": "Диафиз — тело, эпифиз — расширенный конец, метафиз — переходный участок.",
+            "en": "Diaphysis: shaft; epiphysis: expanded end; metaphysis: transition zone."
+          },
+          "source": "PDF §4.1"
+        },
+        {
+          "id": "q22",
+          "type": "single",
+          "text": {
+            "uz": "Diploe nima?",
+            "ru": "Что такое диплоэ?",
+            "en": "What is the diploë?"
+          },
+          "options": [
+            {
+              "uz": "Kalla gumbazi suyaklarining ikki zich plastinkasi orasidagi g‘ovak modda",
+              "ru": "Губчатое вещество между двумя компактными пластинками костей свода черепа",
+              "en": "The spongy bone between the two compact tables of the cranial vault"
+            },
+            {
+              "uz": "Naysimon suyakning ilik bo‘shlig‘i",
+              "ru": "Костномозговая полость трубчатой кости",
+              "en": "The medullary cavity of a tubular bone"
+            },
+            {
+              "uz": "Burun yondosh bo‘shlig‘i",
+              "ru": "Околоносовая пазуха",
+              "en": "A paranasal sinus"
+            },
+            {
+              "uz": "Suyak usti pardasining tashqi qavati",
+              "ru": "Наружный слой надкостницы",
+              "en": "The outer layer of the periosteum"
+            }
+          ],
+          "correct": [
+            0
+          ],
+          "explanation": {
+            "uz": "Diploe qalinligida venalar o‘tadigan diploe kanallari bor.",
+            "ru": "В толще диплоэ проходят диплоические каналы с венами.",
+            "en": "Diploic canals carrying veins run through the diploë."
+          },
+          "source": "PDF §4.3"
+        },
+        {
+          "id": "q23",
+          "type": "single",
+          "text": {
+            "uz": "Kalla suyaklaridagi kontrforslar qanday vazifani bajaradi?",
+            "ru": "Какую функцию выполняют контрфорсы черепа?",
+            "en": "What do the buttresses of the skull do?"
+          },
+          "options": [
+            {
+              "uz": "Chaynash va zarbalarda mexanik kuchlarni susaytiradi",
+              "ru": "Ослабляют механические воздействия при жевании и ударах",
+              "en": "Dampen mechanical forces during chewing and impacts"
+            },
+            {
+              "uz": "Qon hujayralarini hosil qiladi",
+              "ru": "Образуют клетки крови",
+              "en": "Produce blood cells"
+            },
+            {
+              "uz": "Ovozni rezonanslaydi",
+              "ru": "Обеспечивают резонанс голоса",
+              "en": "Provide voice resonance"
+            },
+            {
+              "uz": "Mushaklar uchun teshik hosil qiladi",
+              "ru": "Образуют отверстия для мышц",
+              "en": "Form openings for muscles"
+            }
+          ],
+          "correct": [
+            0
+          ],
+          "explanation": {
+            "uz": "Kontrforslar — zich modda qalinlashgan tayanch ustunlar.",
+            "ru": "Контрфорсы — опорные столбы из утолщённого компактного вещества.",
+            "en": "Buttresses are supporting pillars of thickened compact bone."
+          },
+          "source": "PDF §4.3"
+        },
+        {
+          "id": "q24",
+          "type": "single",
+          "text": {
+            "uz": "Apofiz nima?",
+            "ru": "Что такое апофиз?",
+            "en": "What is an apophysis?"
+          },
+          "options": [
+            {
+              "uz": "Mushak, pay va boylamlar birikadigan suyak bo‘rtmasi",
+              "ru": "Костный выступ для прикрепления мышц, сухожилий и связок",
+              "en": "A bony projection for attachment of muscles, tendons and ligaments"
+            },
+            {
+              "uz": "Suyakning kengaygan uchi",
+              "ru": "Расширенный конец кости",
+              "en": "The expanded end of a bone"
+            },
+            {
+              "uz": "Tomir o‘tadigan teshik",
+              "ru": "Отверстие для сосуда",
+              "en": "An opening for a vessel"
+            },
+            {
+              "uz": "Suyakning ichki pardasi",
+              "ru": "Внутренняя оболочка кости",
+              "en": "The inner membrane of a bone"
+            }
+          ],
+          "correct": [
+            0
+          ],
+          "explanation": {
+            "uz": "Masalan: o‘siq (processus), do‘mboq (tuber), qirra (crista).",
+            "ru": "Например: отросток (processus), бугор (tuber), гребень (crista).",
+            "en": "For example: process, tuberosity, crest."
+          },
+          "source": "PDF §5"
+        },
+        {
+          "id": "q25",
+          "type": "single",
+          "text": {
+            "uz": "«Sulcus» atamasi nimani bildiradi?",
+            "ru": "Что означает термин «sulcus»?",
+            "en": "What does the term “sulcus” mean?"
+          },
+          "options": [
+            {
+              "uz": "Nerv yoki tomir yotadigan egatcha",
+              "ru": "Борозда, в которой лежит нерв или сосуд",
+              "en": "A groove occupied by a nerve or vessel"
+            },
+            {
+              "uz": "Suyak chekkasidagi o‘yma",
+              "ru": "Вырезка на краю кости",
+              "en": "A notch on the edge of a bone"
+            },
+            {
+              "uz": "Kichik bo‘rtma",
+              "ru": "Небольшое возвышение",
+              "en": "A small elevation"
+            },
+            {
+              "uz": "Uchi o‘tkir o‘siq",
+              "ru": "Заострённый выступ",
+              "en": "A sharp projection"
+            }
+          ],
+          "correct": [
+            0
+          ],
+          "explanation": {
+            "uz": "O‘yma — incisura, do‘mboqcha — tuberculum, o‘tkir o‘siq — spina.",
+            "ru": "Вырезка — incisura, бугорок — tuberculum, ость — spina.",
+            "en": "Notch: incisura; tubercle: tuberculum; spine: spina."
+          },
+          "source": "PDF §5"
+        },
+        {
+          "id": "q26",
+          "type": "single",
+          "text": {
+            "uz": "Haqiqiy umurtqalar nechta?",
+            "ru": "Сколько истинных позвонков?",
+            "en": "How many true vertebrae are there?"
+          },
+          "options": [
+            {
+              "uz": "24",
+              "ru": "24",
+              "en": "24"
+            },
+            {
+              "uz": "33–34",
+              "ru": "33–34",
+              "en": "33–34"
+            },
+            {
+              "uz": "12",
+              "ru": "12",
+              "en": "12"
+            },
+            {
+              "uz": "29",
+              "ru": "29",
+              "en": "29"
+            }
+          ],
+          "correct": [
+            0
+          ],
+          "explanation": {
+            "uz": "Haqiqiy: bo‘yin (7), ko‘krak (12) va bel (5). Soxta: dumg‘aza va dum umurtqalari — katta yoshda qo‘shilib ketadi.",
+            "ru": "Истинные: шейные (7), грудные (12), поясничные (5). Ложные: крестцовые и копчиковые — у взрослых срастаются.",
+            "en": "True: cervical (7), thoracic (12), lumbar (5). False: sacral and coccygeal, fused in adults."
+          },
+          "source": "PDF §6.1"
+        },
+        {
+          "id": "q27",
+          "type": "multiple",
+          "text": {
+            "uz": "Qaysi egriliklarning qavariq tomoni orqaga qaragan (kifoz)?",
+            "ru": "Какие изгибы обращены выпуклостью назад (кифозы)?",
+            "en": "Which curvatures are convex posteriorly (kyphoses)?"
+          },
+          "options": [
+            {
+              "uz": "Ko‘krak egriligi",
+              "ru": "Грудной изгиб",
+              "en": "Thoracic curvature"
+            },
+            {
+              "uz": "Dumg‘aza egriligi",
+              "ru": "Крестцовый изгиб",
+              "en": "Sacral curvature"
+            },
+            {
+              "uz": "Bo‘yin egriligi",
+              "ru": "Шейный изгиб",
+              "en": "Cervical curvature"
+            },
+            {
+              "uz": "Bel egriligi",
+              "ru": "Поясничный изгиб",
+              "en": "Lumbar curvature"
+            }
+          ],
+          "correct": [
+            0,
+            1
+          ],
+          "explanation": {
+            "uz": "Bo‘yin va bel egriliklari — lordoz (qavariq tomoni oldinga).",
+            "ru": "Шейный и поясничный изгибы — лордозы (выпуклостью вперёд).",
+            "en": "Cervical and lumbar curvatures are lordoses (convex anteriorly)."
+          },
+          "source": "PDF §6.2"
+        },
+        {
+          "id": "q28",
+          "type": "single",
+          "text": {
+            "uz": "Bel lordozi qachon shakllanadi?",
+            "ru": "Когда формируется поясничный лордоз?",
+            "en": "When does the lumbar lordosis form?"
+          },
+          "options": [
+            {
+              "uz": "Bola tik turish va yurishni o‘rganganda",
+              "ru": "Когда ребёнок учится стоять и ходить",
+              "en": "When the child learns to stand and walk"
+            },
+            {
+              "uz": "Bola boshini tuta boshlaganda",
+              "ru": "Когда ребёнок начинает держать голову",
+              "en": "When the child begins to hold up its head"
+            },
+            {
+              "uz": "Tug‘ilishdan oldin",
+              "ru": "До рождения",
+              "en": "Before birth"
+            },
+            {
+              "uz": "Balog‘at davrida",
+              "ru": "В подростковом возрасте",
+              "en": "During puberty"
+            }
+          ],
+          "correct": [
+            0
+          ],
+          "explanation": {
+            "uz": "Bo‘yin lordozi — bola boshini tuta boshlaganda. Yangi tug‘ilgan chaqaloqning umurtqa pog‘onasi deyarli to‘g‘ri.",
+            "ru": "Шейный лордоз — когда ребёнок начинает держать голову. У новорождённого позвоночник почти прямой.",
+            "en": "Cervical lordosis forms when the child holds up its head; the newborn's spine is almost straight."
+          },
+          "source": "PDF §6.2"
+        },
+        {
+          "id": "q29",
+          "type": "single",
+          "text": {
+            "uz": "Promontorium nima?",
+            "ru": "Что такое мыс (promontorium)?",
+            "en": "What is the promontory (promontorium)?"
+          },
+          "options": [
+            {
+              "uz": "V bel umurtqasi bilan dumg‘aza birikkan joyda oldinga turtib chiqqan do‘nglik",
+              "ru": "Выступ вперёд в месте соединения V поясничного позвонка с крестцом",
+              "en": "The forward projection at the junction of the fifth lumbar vertebra with the sacrum"
+            },
+            {
+              "uz": "VII bo‘yin umurtqasining qirrali o‘sig‘i",
+              "ru": "Остистый отросток VII шейного позвонка",
+              "en": "The spinous process of C7"
+            },
+            {
+              "uz": "Dumg‘azaning pastki tirqishi",
+              "ru": "Крестцовая щель",
+              "en": "The sacral hiatus"
+            },
+            {
+              "uz": "Atlantning oldingi ravog‘i",
+              "ru": "Передняя дуга атланта",
+              "en": "The anterior arch of the atlas"
+            }
+          ],
+          "correct": [
+            0
+          ],
+          "explanation": {
+            "uz": "Dumg‘azaning pastki qismida dumg‘aza tirqishi (hiatus sacralis) joylashgan.",
+            "ru": "В нижней части крестца находится крестцовая щель (hiatus sacralis).",
+            "en": "The sacral hiatus lies at the lower part of the sacrum."
+          },
+          "source": "PDF §6.2"
+        },
+        {
+          "id": "q30",
+          "type": "truefalse",
+          "text": {
+            "uz": "Umurtqa tanalari yuqoridan pastga tomon kattalashib boradi.",
+            "ru": "Тела позвонков увеличиваются сверху вниз.",
+            "en": "Vertebral bodies become larger from above downward."
+          },
+          "answer": true,
+          "explanation": {
+            "uz": "Chunki pastki umurtqalarga tushadigan yuklama ortadi.",
+            "ru": "Так как нагрузка на нижние позвонки возрастает.",
+            "en": "Because the load on the lower vertebrae increases."
+          },
+          "source": "PDF §7.1"
+        },
+        {
+          "id": "q31",
+          "type": "single",
+          "text": {
+            "uz": "Umurtqa ravog‘ining tanaga birikkan toraygan qismi qanday ataladi?",
+            "ru": "Как называется суженная часть дуги, соединяющаяся с телом позвонка?",
+            "en": "What is the narrowed part of the arch attached to the vertebral body called?"
+          },
+          "options": [
+            {
+              "uz": "Ravoq oyoqchasi (pediculus arcus vertebrae)",
+              "ru": "Ножка дуги (pediculus arcus vertebrae)",
+              "en": "The pedicle (pediculus arcus vertebrae)"
+            },
+            {
+              "uz": "Ravoq plastinkasi (lamina arcus vertebrae)",
+              "ru": "Пластинка дуги (lamina arcus vertebrae)",
+              "en": "The lamina (lamina arcus vertebrae)"
+            },
+            {
+              "uz": "Qirrali o‘siq",
+              "ru": "Остистый отросток",
+              "en": "The spinous process"
+            },
+            {
+              "uz": "Umurtqa o‘ymasi",
+              "ru": "Позвоночная вырезка",
+              "en": "The vertebral notch"
+            }
+          ],
+          "correct": [
+            0
+          ],
+          "explanation": {
+            "uz": "Orqa tomondagi kengaygan qismi — ravoq plastinkasi.",
+            "ru": "Более широкая задняя часть — пластинка дуги.",
+            "en": "The broader posterior part is the lamina."
+          },
+          "source": "PDF §7.2"
+        },
+        {
+          "id": "q32",
+          "type": "single",
+          "text": {
+            "uz": "Umurtqa ravog‘idan nechta o‘siq chiqadi?",
+            "ru": "Сколько отростков отходит от дуги позвонка?",
+            "en": "How many processes arise from the vertebral arch?"
+          },
+          "options": [
+            {
+              "uz": "7",
+              "ru": "7",
+              "en": "7"
+            },
+            {
+              "uz": "4",
+              "ru": "4",
+              "en": "4"
+            },
+            {
+              "uz": "5",
+              "ru": "5",
+              "en": "5"
+            },
+            {
+              "uz": "9",
+              "ru": "9",
+              "en": "9"
+            }
+          ],
+          "correct": [
+            0
+          ],
+          "explanation": {
+            "uz": "1 ta qirrali, 2 ta ko‘ndalang, 2 ta yuqori va 2 ta pastki bo‘g‘im o‘siqlari.",
+            "ru": "1 остистый, 2 поперечных, 2 верхних и 2 нижних суставных отростка.",
+            "en": "One spinous, two transverse, two superior and two inferior articular processes."
+          },
+          "source": "PDF §7.3"
+        },
+        {
+          "id": "q33",
+          "type": "single",
+          "text": {
+            "uz": "Umurtqaning qaysi o‘sig‘i toq (juft emas)?",
+            "ru": "Какой отросток позвонка непарный?",
+            "en": "Which process of a vertebra is unpaired?"
+          },
+          "options": [
+            {
+              "uz": "Qirrali o‘siq (processus spinosus)",
+              "ru": "Остистый отросток (processus spinosus)",
+              "en": "The spinous process"
+            },
+            {
+              "uz": "Ko‘ndalang o‘siq",
+              "ru": "Поперечный отросток",
+              "en": "The transverse process"
+            },
+            {
+              "uz": "Yuqori bo‘g‘im o‘sig‘i",
+              "ru": "Верхний суставной отросток",
+              "en": "The superior articular process"
+            },
+            {
+              "uz": "Pastki bo‘g‘im o‘sig‘i",
+              "ru": "Нижний суставной отросток",
+              "en": "The inferior articular process"
+            }
+          ],
+          "correct": [
+            0
+          ],
+          "explanation": {
+            "uz": "Qirrali o‘siq ravoqning o‘rtasidan orqaga yo‘nalgan.",
+            "ru": "Остистый отросток направлен назад от середины дуги.",
+            "en": "It is directed backward from the middle of the arch."
+          },
+          "source": "PDF §7.3"
+        },
+        {
+          "id": "q34",
+          "type": "single",
+          "text": {
+            "uz": "Umurtqalararo teshik qanday hosil bo‘ladi?",
+            "ru": "Как образуется межпозвоночное отверстие?",
+            "en": "How is the intervertebral foramen formed?"
+          },
+          "options": [
+            {
+              "uz": "Bir umurtqaning yuqori o‘ymasi va undan yuqoridagi umurtqaning pastki o‘ymasidan",
+              "ru": "Верхней вырезкой одного позвонка и нижней вырезкой вышележащего",
+              "en": "By the superior notch of one vertebra and the inferior notch of the vertebra above"
+            },
+            {
+              "uz": "Umurtqa tanasi va ravog‘idan",
+              "ru": "Телом и дугой позвонка",
+              "en": "By the body and arch of a vertebra"
+            },
+            {
+              "uz": "Ikki ko‘ndalang o‘siq orasidan",
+              "ru": "Между двумя поперечными отростками",
+              "en": "Between two transverse processes"
+            },
+            {
+              "uz": "Qirrali o‘siqlar orasidan",
+              "ru": "Между остистыми отростками",
+              "en": "Between the spinous processes"
+            }
+          ],
+          "correct": [
+            0
+          ],
+          "explanation": {
+            "uz": "Undan orqa miya nervi va qon tomirlari o‘tadi. Umurtqa tanasi va ravoq esa umurtqa teshigini chegaralaydi.",
+            "ru": "Через него проходят спинномозговой нерв и сосуды. Тело и дуга ограничивают позвоночное отверстие.",
+            "en": "The spinal nerve and vessels pass through it; the body and arch bound the vertebral foramen."
+          },
+          "source": "PDF §7.4"
+        }
+      ]
     }
   ]
 }

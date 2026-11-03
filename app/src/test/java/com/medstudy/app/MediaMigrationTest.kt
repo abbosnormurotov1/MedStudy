@@ -37,10 +37,10 @@ class MediaMigrationTest {
             assertEquals("TEXT", retained.materialType)
             assertEquals("", retained.assetPath)
             val files = first.filter { it.assetPath.isNotBlank() }
-            assertEquals(1, files.size)
+            assertEquals(2, files.size)
             val introId = requireNotNull(db.medicalDao().findTopicId(42, "Anatomiyaga kirish"))
-            assertTrue(files.all { it.topicId == introId })
-            assertEquals(listOf("lessons/human_body.pdf"), files.map { it.assetPath })
+            assertEquals(introId, files.single { it.assetPath == "lessons/human_body.pdf" }.topicId)
+            assertEquals(3, files.single { it.assetPath == "lessons/osteology.pdf" }.topicId)
             // A 1.4.0 install still holds the removed video/PDF rows; startup deletes them.
             db.medicalDao().insertMaterial(com.medstudy.app.data.MedicalMaterialEntity(topicId = 3, titleUz = "Umumiy tushunchalar — videodars", titleRu = "", titleEn = "",
                 contentUz = "", contentRu = "", contentEn = "", materialType = "VIDEO", assetPath = "lessons/anatomy_intro.mp4"))

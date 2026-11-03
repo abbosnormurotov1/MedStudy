@@ -77,6 +77,13 @@ class GuestFlowTest {
         val pdf = compose.onNodeWithText("Odam organizmi — PDF").fetchSemanticsNode().boundsInRoot.top
         val quiz = compose.onNodeWithText("Odam organizmi — test", substring = true).fetchSemanticsNode().boundsInRoot.top
         assertTrue("Quiz must follow the PDF", pdf < quiz)
+        compose.runOnUiThread { compose.activity.onBackPressedDispatcher.onBackPressed() }
+        compose.onNodeWithText("Osteologiya").performClick()
+        compose.onNodeWithText("Umurtqa pog‘onasi anatomiyasi").performClick()
+        compose.onNodeWithText("Umumiy tushunchalar").performClick()
+        val osteologyPdf = compose.onNodeWithText("Osteologiya — PDF").fetchSemanticsNode().boundsInRoot.top
+        val osteologyQuiz = compose.onNodeWithText("Osteologiya — test", substring = true).fetchSemanticsNode().boundsInRoot.top
+        assertTrue("Osteology quiz must follow its PDF", osteologyPdf < osteologyQuiz)
         QuizCatalog.cacheFile(context).delete()
     }
     @Test fun spineSectionsFollowTheSelectedLanguageAndBackNavigation() {

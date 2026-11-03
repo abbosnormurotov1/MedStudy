@@ -1,18 +1,28 @@
 package com.medstudy.app
 
+/** Where a catalog lesson is shown in the Anatomy tree. */
+enum class LessonSection { ANATOMY_INTRO, SPINE_GENERAL }
+
 /**
  * One catalog lesson per topic; [files] maps each interface language to its own hosted file,
  * so switching the language in Settings opens the matching edition automatically.
  */
 data class BundledLesson(val type: String, val assetPath: String, val title: TopicTitle, val description: TopicTitle,
-    val files: Map<String, String> = emptyMap())
+    val files: Map<String, String> = emptyMap(), val section: LessonSection = LessonSection.ANATOMY_INTRO)
 val introductoryLessons = listOf(
     BundledLesson("PDF", "lessons/human_body.pdf",
         TopicTitle("Odam organizmi — PDF", "Организм человека — PDF", "The human body — PDF"),
         TopicTitle("16 betli qo‘llanma: yosh davrlari, sathlar va anatomik atamalar, hujayra va to‘qimalar, a’zolar tizimi.",
             "Пособие на 16 страниц: возрастные периоды, плоскости и анатомические термины, клетки и ткани, системы органов.",
             "16-page guide: age periods, planes and anatomical terms, cells and tissues, organ systems."),
-        mapOf("UZ" to "lessons/human_body_uz.pdf", "RU" to "lessons/human_body_ru.pdf", "EN" to "lessons/human_body_en.pdf"))
+        mapOf("UZ" to "lessons/human_body_uz.pdf", "RU" to "lessons/human_body_ru.pdf", "EN" to "lessons/human_body_en.pdf")),
+    BundledLesson("PDF", "lessons/osteology.pdf",
+        TopicTitle("Osteologiya — PDF", "Остеология — PDF", "Osteology — PDF"),
+        TopicTitle("15 betli qo‘llanma: tayanch-harakat apparati, skelet, suyak tuzilishi va tasnifi, suyak yuzasidagi hosilalar, umurtqa pog‘onasi va umurtqa tuzilishi.",
+            "Пособие на 16 страниц: опорно-двигательный аппарат, скелет, строение и классификация костей, образования на поверхности костей, позвоночный столб и строение позвонка.",
+            "15-page guide: the musculoskeletal system, the skeleton, bone structure and classification, bone surface features, the vertebral column and vertebral structure."),
+        mapOf("UZ" to "lessons/osteology_uz.pdf", "RU" to "lessons/osteology_ru.pdf", "EN" to "lessons/osteology_en.pdf"),
+        LessonSection.SPINE_GENERAL)
 )
 
 /** Lessons removed from the catalog; their rows and offline copies are deleted on upgrade. */
@@ -26,6 +36,9 @@ data class LessonFileSpec(val path: String, val bytes: Long, val sha256: String)
 val lessonFileSpecs = listOf(
     LessonFileSpec("lessons/human_body_uz.pdf", 287204L, "0c601064a97b58bb4cd804b2cfca03e0a5be363cf98d6a0f0ab49d34ac8f35c5"),
     LessonFileSpec("lessons/human_body_ru.pdf", 310968L, "80f0a5e99b141cc33e52c17388028e635b0e8fead9f6f26d569b282b372f021a"),
-    LessonFileSpec("lessons/human_body_en.pdf", 285941L, "bd0e364434b5a21b4665136828a9d50c339af5bd00e7e0361a59bcf3ed356842")
+    LessonFileSpec("lessons/human_body_en.pdf", 285941L, "bd0e364434b5a21b4665136828a9d50c339af5bd00e7e0361a59bcf3ed356842"),
+    LessonFileSpec("lessons/osteology_uz.pdf", 603367L, "b586d2e23a592c7486ec8c1fb9226c555b2d92ad8f4293d644057058d2a6c77e"),
+    LessonFileSpec("lessons/osteology_ru.pdf", 614957L, "73da252a52a0a72167cfdc21436d92066773711c0f23ed7b56122fa93ec559ca"),
+    LessonFileSpec("lessons/osteology_en.pdf", 600574L, "cbd4d5fbe95f99dab400b50f6fe4bcce8c6720ce169b3ad8cea03ce2312f6dd9")
 )
 fun lessonFileSpec(path: String) = lessonFileSpecs.single { it.path == path }
