@@ -66,10 +66,14 @@ fun ProfileScreen(language: String, completedCount: Int, savedCount: Int, onExit
                         Text(tr("$completedCount o‘qilgan · $savedCount saqlangan", "Прочитано: $completedCount · Сохранено: $savedCount", "$completedCount read · $savedCount saved"))
                     }
                 }
+                if (user == null) {
+                    Button(onClick = { confirmExit = true }, modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp)) { Text(tr("Hisobga kirish", "Войти в аккаунт", "Sign in")) }
+                    Text(tr("Hisob bilan profilingiz bulutda saqlanadi.", "С аккаунтом профиль сохраняется в облаке.", "Sign in to keep your profile in the cloud."), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                }
                 ActionCard(tr("Profilni tahrirlash", "Редактировать профиль", "Edit profile"), tr("Avatar, ism, universitet va kurs", "Аватар, имя, университет и курс", "Avatar, name, university and year"), Icons.Outlined.PersonOutline) { section = "edit" }
                 ActionCard(tr("Saqlangan materiallar", "Сохранённые материалы", "Saved materials"), tr("$savedCount ta xatcho‘p", "Закладок: $savedCount", "$savedCount bookmarks"), Icons.Outlined.BookmarkBorder, onSaved)
                 ActionCard(tr("Yordam va ilova haqida", "Помощь и об приложении", "Help and about"), "MedStudy · ${BuildConfig.VERSION_NAME}", Icons.AutoMirrored.Outlined.HelpOutline) { section = "support" }
-                OutlinedButton(onClick = { confirmExit = true }, modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp)) { Text(if (user == null) tr("Hisobga kirish", "Войти в аккаунт", "Sign in") else tr("Tizimdan chiqish", "Выйти", "Sign out")) }
+                if (user != null) OutlinedButton(onClick = { confirmExit = true }, modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp), colors = ButtonDefaults.outlinedButtonColors(contentColor = MaterialTheme.colorScheme.error)) { Text(tr("Tizimdan chiqish", "Выйти", "Sign out")) }
             }
             "edit" -> ProfileEditor(language)
             "support" -> {

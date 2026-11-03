@@ -17,6 +17,12 @@ import java.util.concurrent.TimeUnit
 /** Only catalog-owned HTTPS paths are accepted. No storage/API secret is shipped to clients. */
 fun lessonUrl(path: String, base: String = BuildConfig.MEDIA_BASE_URL): String {
     lessonFileSpec(path)
+    return hostedUrl(path, base)
+}
+
+/** Public R2 object URL for an app-owned relative path; the base must be a plain HTTPS root. */
+fun hostedUrl(path: String, base: String = BuildConfig.MEDIA_BASE_URL): String {
+    require(path.isNotBlank() && !path.startsWith("/") && ".." !in path.split('/'))
     check(base.isNotBlank()) { "Media hosting is not configured" }
     val root = URL(base)
     require(root.protocol == "https" && root.host.isNotBlank() && root.userInfo == null && root.query == null && root.ref == null)

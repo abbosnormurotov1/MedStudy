@@ -29,4 +29,14 @@ Rasmiy manbalar:
 | lessons/anatomy_intro.pdf | 2327946 |
 | lessons/anatomy_intro.mp4 | 77752728 |
 
-Manba ZIP ichida ushbu fayllar bor, APK ichida bo'lmaydi. Test PDF nusxasi faqat `src/test/resources` ichida bo'lib, APKga kirmaydi.
+2026-11-03: R2 dagi nusxalar SHA-256 bo'yicha tekshirildi va mahalliy `hosting/lessons` nusxasi o'chirildi — asl nusxa endi faqat R2 da. Test PDF nusxasi faqat `src/test/resources` ichida bo'lib, APKga kirmaydi.
+
+## Testlar (quiz)
+
+`quizzes/catalog.json` — barcha testlar bitta faylda, R2 bucket ildizidan `quizzes/catalog.json` manzilida. Ilova uni ochilganda yuklab, internetsiz ishlash uchun saqlab qo'yadi. Noto'g'ri fayl yuklansa ilova eski nusxani o'chirmaydi.
+
+Har bir matn (`text`, `options`, `explanation`, `title`) `uz`, `ru`, `en` uchala tilda bo'lishi shart. Savol turlari: `single` (bitta javob, `correct: [i]`), `multiple` (bir nechta, `correct: [i, j]`), `truefalse` (`answer: true/false`). `subject` — fanning o'zbekcha nomi, `topic` — mavzuning o'zbekcha nomi (bo'sh bo'lsa, fan sahifasida chiqadi). Yuklashdan oldin `./gradlew :app:testDebugUnitTest --tests com.medstudy.app.QuizTest` faylni tekshiradi.
+
+Yuklash (bir marta `npx wrangler login` dan keyin):
+
+    npx wrangler r2 object put medstudy-lessons/quizzes/catalog.json --file hosting/quizzes/catalog.json --content-type "application/json; charset=utf-8" --remote

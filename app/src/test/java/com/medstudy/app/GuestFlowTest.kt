@@ -50,6 +50,32 @@ class GuestFlowTest {
             assertTrue(store.completed().isNotEmpty())
         }
     }
+    @Test fun quizzesOpenFromHomeAndFromTheirTopicOffline() {
+        val context = ApplicationProvider.getApplicationContext<Context>()
+        QuizCatalog.cacheFile(context).apply { parentFile?.mkdirs() }.writeText(java.io.File("../hosting/quizzes/catalog.json").readText())
+        compose.activityRule.scenario.recreate()
+        compose.onNodeWithText("Mehmon sifatida davom etish").performScrollTo().performClick()
+        compose.waitUntil(15_000) { compose.onAllNodesWithText("Bugun nimani o‘rganamiz?").fetchSemanticsNodes().isNotEmpty() }
+        compose.onNodeWithTag("resource_list").performScrollToNode(hasText("Testlar"))
+        compose.onNodeWithText("Testlar").performClick()
+        compose.onNodeWithText("Umurtqa pog‘onasi — namuna test").performClick()
+        compose.onNodeWithText("Mashq rejimi").performClick()
+        compose.onNodeWithTag("nav_home").assertDoesNotExist()
+        compose.onNodeWithContentDescription("Orqaga").performClick()
+        compose.onNodeWithText("Testdan chiqasizmi?").assertExists()
+        compose.onNodeWithText("Chiqish").performClick()
+        compose.onNodeWithText("Mashq rejimi").assertDoesNotExist()
+        compose.onNodeWithContentDescription("Orqaga").performClick()
+        compose.onNodeWithTag("resource_list").performScrollToNode(hasText("Barcha fanlar"))
+        compose.onNodeWithText("Barcha fanlar").performClick()
+        compose.onNodeWithTag("resource_list").performScrollToNode(hasText("Anatomiya"))
+        compose.onNodeWithText("Anatomiya").performClick()
+        compose.waitUntil(15_000) { compose.onAllNodesWithText("Osteologiya").fetchSemanticsNodes().isNotEmpty() }
+        compose.onNodeWithText("Osteologiya").performClick()
+        compose.onNodeWithText("Umurtqa pog‘onasi anatomiyasi").performClick()
+        compose.onNodeWithText("Umurtqa pog‘onasi — namuna test", substring = true).assertExists()
+        QuizCatalog.cacheFile(context).delete()
+    }
     @Test fun spineSectionsFollowTheSelectedLanguageAndBackNavigation() {
         compose.onNodeWithText("Mehmon sifatida davom etish").performScrollTo().performClick()
         compose.waitUntil(15_000) { compose.onAllNodesWithText("Bugun nimani o‘rganamiz?").fetchSemanticsNodes().isNotEmpty() }
@@ -136,7 +162,7 @@ class GuestFlowTest {
         compose.waitUntil(15_000) { compose.onAllNodesWithText("Bugun nimani o‘rganamiz?").fetchSemanticsNodes().isNotEmpty() }
         capturePreview("home")
         compose.onNodeWithTag("nav_home").assertIsSelected()
-        compose.onNodeWithText("Bosh sahifa").assertDoesNotExist()
+        compose.onNodeWithTag("nav_home").assertTextEquals("Bosh sahifa")
         compose.onNodeWithTag("resource_list").performScrollToIndex(5)
         compose.onNodeWithText("O‘quv materiallari").assertDoesNotExist()
         compose.onNodeWithText("Anatomiyaga kirish — PDF").assertDoesNotExist()
@@ -205,6 +231,8 @@ class MedStudyTestApplication : android.app.Application() {
         super.onCreate()
         // Robolectric does not run FirebaseInitProvider automatically.
         com.google.firebase.FirebaseApp.initializeApp(this)
+        // Robolectric keeps statics between tests but closes the previous app's SQLite connections.
+        com.medstudy.app.data.MedStudyDatabase::class.java.getDeclaredField("INSTANCE").apply { isAccessible = true }.set(null, null)
         try { androidx.work.WorkManager.getInstance(this) }
         catch (_: IllegalStateException) {
             androidx.work.WorkManager.initialize(this, androidx.work.Configuration.Builder().setMinimumLoggingLevel(android.util.Log.ERROR).build())

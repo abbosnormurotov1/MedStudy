@@ -1,0 +1,278 @@
+{
+  "schema": 1,
+  "quizzes": [
+    {
+      "id": "anatomy-vertebral-column",
+      "subject": "Anatomiya",
+      "topic": "Umurtqa pog‘onasi anatomiyasi",
+      "title": {
+        "uz": "Umurtqa pog‘onasi — namuna test",
+        "ru": "Позвоночный столб — пробный тест",
+        "en": "Vertebral column — sample quiz"
+      },
+      "questions": [
+        {
+          "id": "q01",
+          "type": "single",
+          "text": {
+            "uz": "Odam umurtqa pog‘onasi odatda nechta umurtqadan iborat?",
+            "ru": "Из скольких позвонков обычно состоит позвоночный столб человека?",
+            "en": "How many vertebrae does the human vertebral column usually contain?"
+          },
+          "options": [
+            { "uz": "24", "ru": "24", "en": "24" },
+            { "uz": "26", "ru": "26", "en": "26" },
+            { "uz": "33–34", "ru": "33–34", "en": "33–34" },
+            { "uz": "40", "ru": "40", "en": "40" }
+          ],
+          "correct": [2],
+          "explanation": {
+            "uz": "7 ta bo‘yin, 12 ta ko‘krak, 5 ta bel, 5 ta dumg‘aza (bitta dumg‘aza suyagiga qo‘shilgan) va 4–5 ta dum umurtqasi.",
+            "ru": "7 шейных, 12 грудных, 5 поясничных, 5 крестцовых (срастаются в крестец) и 4–5 копчиковых позвонков.",
+            "en": "7 cervical, 12 thoracic, 5 lumbar, 5 sacral (fused into the sacrum) and 4–5 coccygeal vertebrae."
+          }
+        },
+        {
+          "id": "q02",
+          "type": "single",
+          "text": {
+            "uz": "Nechta bo‘yin umurtqasi (vertebrae cervicales) bor?",
+            "ru": "Сколько шейных позвонков (vertebrae cervicales)?",
+            "en": "How many cervical vertebrae (vertebrae cervicales) are there?"
+          },
+          "options": [
+            { "uz": "5", "ru": "5", "en": "5" },
+            { "uz": "7", "ru": "7", "en": "7" },
+            { "uz": "8", "ru": "8", "en": "8" },
+            { "uz": "12", "ru": "12", "en": "12" }
+          ],
+          "correct": [1],
+          "explanation": {
+            "uz": "Bo‘yin umurtqalari 7 ta (C1–C7). 8 ta — bo‘yin orqa miya nervlari juftlari soni.",
+            "ru": "Шейных позвонков 7 (C1–C7). Число 8 — это количество пар шейных спинномозговых нервов.",
+            "en": "There are 7 cervical vertebrae (C1–C7). Eight is the number of cervical spinal nerve pairs."
+          }
+        },
+        {
+          "id": "q03",
+          "type": "single",
+          "text": {
+            "uz": "Qaysi umurtqaning tanasi (corpus vertebrae) yo‘q?",
+            "ru": "У какого позвонка нет тела (corpus vertebrae)?",
+            "en": "Which vertebra has no body (corpus vertebrae)?"
+          },
+          "options": [
+            { "uz": "Atlant (C1)", "ru": "Атлант (C1)", "en": "Atlas (C1)" },
+            { "uz": "O‘q umurtqa (C2)", "ru": "Осевой позвонок (C2)", "en": "Axis (C2)" },
+            { "uz": "VII bo‘yin umurtqasi (C7)", "ru": "VII шейный позвонок (C7)", "en": "Seventh cervical vertebra (C7)" },
+            { "uz": "I bel umurtqasi (L1)", "ru": "I поясничный позвонок (L1)", "en": "First lumbar vertebra (L1)" }
+          ],
+          "correct": [0],
+          "explanation": {
+            "uz": "Atlantda tana yo‘q: u oldingi va orqa ravoqlar hamda ikkita yon massadan (massae laterales) iborat.",
+            "ru": "У атланта нет тела: он состоит из передней и задней дуг и двух латеральных масс (massae laterales).",
+            "en": "The atlas has no body: it consists of anterior and posterior arches and two lateral masses (massae laterales)."
+          }
+        },
+        {
+          "id": "q04",
+          "type": "single",
+          "text": {
+            "uz": "Tish (dens) qaysi umurtqaga tegishli?",
+            "ru": "Какому позвонку принадлежит зуб (dens)?",
+            "en": "Which vertebra has the dens?"
+          },
+          "options": [
+            { "uz": "Atlant (C1)", "ru": "Атлант (C1)", "en": "Atlas (C1)" },
+            { "uz": "O‘q umurtqa (C2)", "ru": "Осевой позвонок (C2)", "en": "Axis (C2)" },
+            { "uz": "Turtib chiqqan umurtqa (C7)", "ru": "Выступающий позвонок (C7)", "en": "Vertebra prominens (C7)" },
+            { "uz": "Dumg‘aza suyagi", "ru": "Крестец", "en": "Sacrum" }
+          ],
+          "correct": [1],
+          "explanation": {
+            "uz": "O‘q umurtqa (axis) tanasidan yuqoriga tish chiqadi; atlant boshi bilan birga shu tish atrofida aylanadi.",
+            "ru": "От тела осевого позвонка (axis) вверх отходит зуб; вокруг него вращается атлант вместе с головой.",
+            "en": "The dens projects upward from the body of the axis; the atlas and head rotate around it."
+          }
+        },
+        {
+          "id": "q05",
+          "type": "single",
+          "text": {
+            "uz": "Ko‘ndalang o‘siq teshigi (foramen transversarium) qaysi umurtqalarga xos?",
+            "ru": "Для каких позвонков характерно отверстие поперечного отростка (foramen transversarium)?",
+            "en": "Which vertebrae are characterised by a foramen transversarium?"
+          },
+          "options": [
+            { "uz": "Bo‘yin umurtqalari", "ru": "Шейные позвонки", "en": "Cervical vertebrae" },
+            { "uz": "Ko‘krak umurtqalari", "ru": "Грудные позвонки", "en": "Thoracic vertebrae" },
+            { "uz": "Bel umurtqalari", "ru": "Поясничные позвонки", "en": "Lumbar vertebrae" },
+            { "uz": "Dum umurtqalari", "ru": "Копчиковые позвонки", "en": "Coccygeal vertebrae" }
+          ],
+          "correct": [0],
+          "explanation": {
+            "uz": "Bu teshik faqat bo‘yin umurtqalarida bo‘ladi; C6 dan C1 gacha undan umurtqa arteriyasi (a. vertebralis) o‘tadi.",
+            "ru": "Это отверстие есть только у шейных позвонков; через отверстия C6–C1 проходит позвоночная артерия (a. vertebralis).",
+            "en": "Only cervical vertebrae have it; the vertebral artery (a. vertebralis) passes through the foramina of C6 to C1."
+          }
+        },
+        {
+          "id": "q06",
+          "type": "single",
+          "text": {
+            "uz": "Tanasida qovurg‘a chuqurchalari (foveae costales) bo‘lgan umurtqalar qaysilar?",
+            "ru": "У каких позвонков на телах есть рёберные ямки (foveae costales)?",
+            "en": "Which vertebrae have costal facets (foveae costales) on their bodies?"
+          },
+          "options": [
+            { "uz": "Bo‘yin umurtqalari", "ru": "Шейные позвонки", "en": "Cervical vertebrae" },
+            { "uz": "Ko‘krak umurtqalari", "ru": "Грудные позвонки", "en": "Thoracic vertebrae" },
+            { "uz": "Bel umurtqalari", "ru": "Поясничные позвонки", "en": "Lumbar vertebrae" },
+            { "uz": "Dumg‘aza umurtqalari", "ru": "Крестцовые позвонки", "en": "Sacral vertebrae" }
+          ],
+          "correct": [1],
+          "explanation": {
+            "uz": "Ko‘krak umurtqalari qovurg‘a boshchalari bilan bo‘g‘im hosil qiladi, shuning uchun tanasida qovurg‘a chuqurchalari bor.",
+            "ru": "Грудные позвонки сочленяются с головками рёбер, поэтому на их телах есть рёберные ямки.",
+            "en": "Thoracic vertebrae articulate with the heads of the ribs, so their bodies carry costal facets."
+          }
+        },
+        {
+          "id": "q07",
+          "type": "single",
+          "text": {
+            "uz": "Turtib chiqqan umurtqa (vertebra prominens) — bu:",
+            "ru": "Выступающий позвонок (vertebra prominens) — это:",
+            "en": "The vertebra prominens is:"
+          },
+          "options": [
+            { "uz": "I bo‘yin umurtqasi", "ru": "I шейный позвонок", "en": "The first cervical vertebra" },
+            { "uz": "VII bo‘yin umurtqasi", "ru": "VII шейный позвонок", "en": "The seventh cervical vertebra" },
+            { "uz": "XII ko‘krak umurtqasi", "ru": "XII грудной позвонок", "en": "The twelfth thoracic vertebra" },
+            { "uz": "V bel umurtqasi", "ru": "V поясничный позвонок", "en": "The fifth lumbar vertebra" }
+          ],
+          "correct": [1],
+          "explanation": {
+            "uz": "C7 ning qirrali o‘sig‘i uzun va ikkiga ayrilmagan; uni teri ostida oson paypaslash mumkin — umurtqalarni sanashda mo‘ljal.",
+            "ru": "Остистый отросток C7 длинный и не раздвоен; он легко прощупывается под кожей — ориентир для счёта позвонков.",
+            "en": "C7 has a long, non-bifid spinous process that is easily palpable — a landmark for counting vertebrae."
+          }
+        },
+        {
+          "id": "q08",
+          "type": "truefalse",
+          "text": {
+            "uz": "Bel umurtqalarining tanasi umurtqa pog‘onasidagi eng massiv (yirik) tanalardir.",
+            "ru": "Тела поясничных позвонков — самые массивные в позвоночном столбе.",
+            "en": "Lumbar vertebrae have the most massive bodies in the vertebral column."
+          },
+          "answer": true,
+          "explanation": {
+            "uz": "Bel umurtqalari tananing eng katta og‘irligini ko‘taradi, shuning uchun tanalari eng yirik.",
+            "ru": "Поясничные позвонки несут наибольшую нагрузку, поэтому их тела самые крупные.",
+            "en": "Lumbar vertebrae bear the greatest load, so their bodies are the largest."
+          }
+        },
+        {
+          "id": "q09",
+          "type": "multiple",
+          "text": {
+            "uz": "Odatiy (tipik) umurtqaning qismlarini belgilang:",
+            "ru": "Отметьте части типичного позвонка:",
+            "en": "Select the parts of a typical vertebra:"
+          },
+          "options": [
+            { "uz": "Umurtqa tanasi (corpus vertebrae)", "ru": "Тело позвонка (corpus vertebrae)", "en": "Vertebral body (corpus vertebrae)" },
+            { "uz": "Umurtqa ravog‘i (arcus vertebrae)", "ru": "Дуга позвонка (arcus vertebrae)", "en": "Vertebral arch (arcus vertebrae)" },
+            { "uz": "Qirrali o‘siq (processus spinosus)", "ru": "Остистый отросток (processus spinosus)", "en": "Spinous process (processus spinosus)" },
+            { "uz": "Tish (dens)", "ru": "Зуб (dens)", "en": "Dens" }
+          ],
+          "correct": [0, 1, 2],
+          "explanation": {
+            "uz": "Tipik umurtqada tana, ravoq va ravoqdan chiqadigan 7 ta o‘siq bor. Tish faqat o‘q umurtqada (C2) uchraydi.",
+            "ru": "Типичный позвонок имеет тело, дугу и 7 отростков на дуге. Зуб есть только у осевого позвонка (C2).",
+            "en": "A typical vertebra has a body, an arch and seven processes on the arch. The dens is found only on the axis (C2)."
+          }
+        },
+        {
+          "id": "q10",
+          "type": "single",
+          "text": {
+            "uz": "Bel sohasidagi fiziologik egrilik qanday ataladi?",
+            "ru": "Как называется физиологический изгиб в поясничном отделе?",
+            "en": "What is the physiological curvature of the lumbar region called?"
+          },
+          "options": [
+            { "uz": "Lordoz", "ru": "Лордоз", "en": "Lordosis" },
+            { "uz": "Kifoz", "ru": "Кифоз", "en": "Kyphosis" },
+            { "uz": "Skolioz", "ru": "Сколиоз", "en": "Scoliosis" },
+            { "uz": "Bel sohasida egrilik yo‘q", "ru": "В поясничном отделе изгиба нет", "en": "There is no lumbar curvature" }
+          ],
+          "correct": [0],
+          "explanation": {
+            "uz": "Bo‘yin va bel lordozi oldinga, ko‘krak va dumg‘aza kifozi orqaga qavariq. Skolioz — yon tomonga patologik qiyshayish.",
+            "ru": "Шейный и поясничный лордозы обращены выпуклостью вперёд, грудной и крестцовый кифозы — назад. Сколиоз — патологическое боковое искривление.",
+            "en": "Cervical and lumbar lordoses are convex anteriorly; thoracic and sacral kyphoses are convex posteriorly. Scoliosis is a pathological lateral curve."
+          }
+        },
+        {
+          "id": "q11",
+          "type": "single",
+          "text": {
+            "uz": "Dumg‘aza suyagi (os sacrum) nechta umurtqaning qo‘shilishidan hosil bo‘ladi?",
+            "ru": "Слиянием скольких позвонков образуется крестец (os sacrum)?",
+            "en": "How many vertebrae fuse to form the sacrum (os sacrum)?"
+          },
+          "options": [
+            { "uz": "3", "ru": "3", "en": "3" },
+            { "uz": "4", "ru": "4", "en": "4" },
+            { "uz": "5", "ru": "5", "en": "5" },
+            { "uz": "7", "ru": "7", "en": "7" }
+          ],
+          "correct": [2],
+          "explanation": {
+            "uz": "5 ta dumg‘aza umurtqasi voyaga yetish davrida bitta suyakka qo‘shilib ketadi.",
+            "ru": "5 крестцовых позвонков срастаются в одну кость к взрослому возрасту.",
+            "en": "Five sacral vertebrae fuse into a single bone by adulthood."
+          }
+        },
+        {
+          "id": "q12",
+          "type": "truefalse",
+          "text": {
+            "uz": "Umurtqalararo teshik (foramen intervertebrale) qo‘shni umurtqalarning kemtiklaridan hosil bo‘ladi va undan orqa miya nervlari chiqadi.",
+            "ru": "Межпозвоночное отверстие (foramen intervertebrale) образовано вырезками соседних позвонков, через него выходят спинномозговые нервы.",
+            "en": "The intervertebral foramen (foramen intervertebrale) is formed by the notches of adjacent vertebrae and transmits spinal nerves."
+          },
+          "answer": true,
+          "explanation": {
+            "uz": "Yuqoridagi umurtqaning pastki va pastdagi umurtqaning yuqori kemtigi birgalikda umurtqalararo teshikni hosil qiladi.",
+            "ru": "Нижняя вырезка вышележащего и верхняя вырезка нижележащего позвонка вместе образуют межпозвоночное отверстие.",
+            "en": "The inferior notch of the upper vertebra and the superior notch of the lower one together form the foramen."
+          }
+        },
+        {
+          "id": "q13",
+          "type": "single",
+          "text": {
+            "uz": "Umurtqa kanalida (canalis vertebralis) nima joylashgan?",
+            "ru": "Что располагается в позвоночном канале (canalis vertebralis)?",
+            "en": "What lies in the vertebral canal (canalis vertebralis)?"
+          },
+          "options": [
+            { "uz": "Orqa miya (medulla spinalis)", "ru": "Спинной мозг (medulla spinalis)", "en": "Spinal cord (medulla spinalis)" },
+            { "uz": "Qizilo‘ngach", "ru": "Пищевод", "en": "Oesophagus" },
+            { "uz": "Aorta", "ru": "Аорта", "en": "Aorta" },
+            { "uz": "Umurtqa arteriyasi", "ru": "Позвоночная артерия", "en": "Vertebral artery" }
+          ],
+          "correct": [0],
+          "explanation": {
+            "uz": "Umurtqa teshiklari birgalikda umurtqa kanalini hosil qiladi; unda orqa miya pardalari bilan joylashadi.",
+            "ru": "Позвоночные отверстия вместе образуют позвоночный канал, в котором лежит спинной мозг с оболочками.",
+            "en": "The vertebral foramina together form the vertebral canal, which contains the spinal cord and its meninges."
+          }
+        }
+      ]
+    }
+  ]
+}
