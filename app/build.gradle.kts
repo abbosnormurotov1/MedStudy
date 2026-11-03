@@ -15,8 +15,8 @@ android {
         applicationId = "com.medstudy.app"
         minSdk = 24
         targetSdk = 35
-        versionCode = 34
-        versionName = "1.4.4"
+        versionCode = 35
+        versionName = "1.4.5"
         val mediaBase = providers.gradleProperty("medstudyMediaBaseUrl").orElse("").get().trimEnd('/')
         require(mediaBase.isEmpty() || (mediaBase.startsWith("https://") && !mediaBase.contains('"') && !mediaBase.contains('\\'))) { "HTTPS media base URL required" }
         buildConfigField("String", "MEDIA_BASE_URL", "\"$mediaBase\"")
