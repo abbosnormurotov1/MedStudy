@@ -1,6 +1,17 @@
 package com.medstudy.app
 
 import android.graphics.Bitmap
+import androidx.compose.foundation.gestures.awaitEachGesture
+import androidx.compose.foundation.gestures.awaitFirstDown
+import androidx.compose.foundation.gestures.calculateCentroid
+import androidx.compose.foundation.gestures.calculateZoom
+import androidx.compose.ui.input.pointer.PointerEventPass
+import androidx.compose.ui.graphics.luminance
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.stateDescription
+import androidx.compose.material.icons.automirrored.outlined.ArrowBack
+import androidx.compose.material.icons.outlined.Download
+import androidx.compose.material.icons.outlined.DownloadDone
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.material.icons.outlined.ExpandMore
 import androidx.compose.material.icons.outlined.ExpandLess
@@ -17,12 +28,6 @@ import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.outlined.NavigateBefore
-import androidx.compose.material.icons.automirrored.outlined.NavigateNext
-import androidx.compose.material.icons.outlined.Fullscreen
-import androidx.compose.material.icons.outlined.FullscreenExit
-import androidx.compose.material.icons.outlined.Add
-import androidx.compose.material.icons.outlined.Remove
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -61,7 +66,7 @@ import kotlin.math.roundToInt
 
 @Composable
 fun MediaLessonScreen(resource: ResourceItem, language: String, accountId: String?, completed: Boolean,
-    modifier: Modifier = Modifier, pdfEngine: LessonPdfEngine = AndroidLessonPdfEngine, finish: () -> Unit) {
+    modifier: Modifier = Modifier, pdfEngine: LessonPdfEngine = AndroidLessonPdfEngine, close: () -> Unit = {}, finish: () -> Unit) {
     val context = LocalContext.current
     val progress = remember(accountId) { MediaProgressStore(context, accountId) }
     fun tr(uz: String, ru: String, en: String) = localized(language, uz, ru, en)
@@ -73,6 +78,11 @@ fun MediaLessonScreen(resource: ResourceItem, language: String, accountId: Strin
         Box(modifier.fillMaxSize().padding(24.dp), contentAlignment = Alignment.Center) {
             Text(tr("Manba hozir mavjud emas. Keyinroq qayta urinib ko‘ring.", "Материал сейчас недоступен. Повторите позже.", "This resource is unavailable. Please try again later."))
         }
+        return
+    }
+    // A PDF opens straight into the fullscreen reader; reaching the last page marks it as read.
+    if (resource.materialType == "PDF") {
+        PdfLessonViewer(file, language, progress, pdfEngine, close) { if (!completed) finish() }
         return
     }
     val work = rememberLessonWork()
@@ -99,28 +109,25 @@ fun MediaLessonScreen(resource: ResourceItem, language: String, accountId: Strin
                 Text(tr("Onlayn ko‘ring yoki internetsiz foydalanish uchun yuklab oling.", "Смотрите онлайн или скачайте для доступа без интернета.", "View online or download for offline access."))
                 Button(onClick = { viewing = true }, enabled = downloaded || BuildConfig.MEDIA_BASE_URL.isNotBlank()) { Text(if (downloaded) tr("Ochish", "Открыть", "Open") else tr("Onlayn ko‘rish", "Смотреть онлайн", "View online")) }
                 if (!downloaded && BuildConfig.MEDIA_BASE_URL.isBlank()) Text(tr("Manba hozir mavjud emas. Keyinroq qayta urinib ko‘ring.", "Материал сейчас недоступен. Повторите позже.", "This resource is unavailable. Please try again later."))
-            } else when (resource.materialType) {
-                "PDF" -> PdfLessonViewer(file, language, progress, pdfEngine)
-                "VIDEO" -> VideoLessonViewer(file, videoUri, language, progress)
-                else -> Text(tr("Fayl turi qo‘llab-quvvatlanmaydi", "Тип файла не поддерживается", "Unsupported file type"))
-            }
+            } else if (resource.materialType == "VIDEO") VideoLessonViewer(file, videoUri, language, progress)
+            else Text(tr("Fayl turi qo‘llab-quvvatlanmaydi", "Тип файла не поддерживается", "Unsupported file type"))
         }
         Button(onClick = finish, enabled = !completed, modifier = Modifier.fillMaxWidth().heightIn(min = 50.dp)) {
-            Text(if (completed) tr("O‘zlashtirilgan", "Завершено", "Completed")
-                else if (resource.materialType == "VIDEO") tr("Ko‘rib bo‘ldim", "Просмотрено", "Mark as watched")
-                else tr("O‘qib bo‘ldim", "Прочитано", "Mark as read"))
+            Text(if (completed) tr("O‘zlashtirilgan", "Завершено", "Completed") else tr("Ko‘rib bo‘ldim", "Просмотрено", "Mark as watched"))
         }
     }
 }
 
-@OptIn(ExperimentalLayoutApi::class)
+/** Always-fullscreen reader: exit, page number (tap to jump) and download in one bar; pinch to zoom. */
 @Composable
-private fun PdfLessonViewer(path: String, language: String, progress: MediaProgressStore, engine: LessonPdfEngine) {
-    var fullscreen by rememberSaveable(path) { mutableStateOf(true) }
+private fun PdfLessonViewer(path: String, language: String, progress: MediaProgressStore, engine: LessonPdfEngine,
+    close: () -> Unit, reachedEnd: () -> Unit) {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
     val list = androidx.compose.foundation.lazy.rememberLazyListState(progress.page(path), progress.pdfOffset(path))
-    var night by rememberSaveable(path) { mutableStateOf(false) }
+    val horizontal = rememberScrollState()
+    // Night rendering follows the theme chosen in Settings.
+    val night = MaterialTheme.colorScheme.background.luminance() < .5f
     var zoom by rememberSaveable(path) { mutableFloatStateOf(1f) }
     var jump by remember { mutableStateOf(false) }
     var pageInput by remember { mutableStateOf("") }
@@ -128,6 +135,7 @@ private fun PdfLessonViewer(path: String, language: String, progress: MediaProgr
     var count by remember(path) { mutableIntStateOf(0) }
     var failed by remember(path) { mutableStateOf(false) }
     var retry by remember { mutableIntStateOf(0) }
+    val atEnd by rememberUpdatedState(reachedEnd)
     fun tr(uz: String, ru: String, en: String) = localized(language, uz, ru, en)
     LaunchedEffect(path, retry) {
         failed = false
@@ -143,46 +151,11 @@ private fun PdfLessonViewer(path: String, language: String, progress: MediaProgr
             progress.savePdfPosition(path, page, offset)
         }
     }
+    LaunchedEffect(file, count) {
+        if (file != null) snapshotFlow { list.layoutInfo.visibleItemsInfo.lastOrNull()?.index }.collect { if (it == count - 1) atEnd() }
+    }
     val visiblePage by remember { derivedStateOf { list.firstVisibleItemIndex + 1 } }
-    val reader: @Composable () -> Unit = {
-    Column(Modifier.fillMaxSize(), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-        FlowRow(Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(0.dp), horizontalArrangement = Arrangement.spacedBy(4.dp)) {
-            IconButton(onClick = { fullscreen = !fullscreen }) { Icon(if (fullscreen) Icons.Outlined.FullscreenExit else Icons.Outlined.Fullscreen, tr("To'liq ekran", "Полный экран", "Fullscreen")) }
-            Text(if (count > 0) "$visiblePage / $count" else "PDF", Modifier.padding(vertical = 14.dp).testTag("pdf_page_counter"), style = MaterialTheme.typography.labelLarge)
-            TextButton(onClick = { pageInput = (list.firstVisibleItemIndex + 1).toString(); jump = true }, enabled = count > 0) { Text(tr("Betga o'tish", "Перейти к странице", "Go to page")) }
-            FilterChip(night, onClick = { night = !night }, label = { Text(tr("Tungi rejim", "Ночной режим", "Night mode")) })
-        }
-        Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.Center) {
-            IconButton(onClick = { zoom = (zoom - .5f).coerceAtLeast(1f) }, enabled = zoom > 1f) { Icon(Icons.Outlined.Remove, tr("Kichraytirish", "Уменьшить", "Zoom out")) }
-            Text("${(zoom * 100).roundToInt()}%", Modifier.widthIn(min = 52.dp))
-            IconButton(onClick = { zoom = (zoom + .5f).coerceAtMost(3f) }, enabled = zoom < 3f) { Icon(Icons.Outlined.Add, tr("Kattalashtirish", "Увеличить", "Zoom in")) }
-        }
-        if (jump) AlertDialog(onDismissRequest = { jump = false }, title = { Text(tr("Bet raqami", "Номер страницы", "Page number")) },
-            text = { OutlinedTextField(pageInput, { pageInput = it.filter(Char::isDigit).take(6) }, label = { Text("1–$count") }, singleLine = true,
-                keyboardOptions = androidx.compose.foundation.text.KeyboardOptions(keyboardType = androidx.compose.ui.text.input.KeyboardType.Number)) },
-            confirmButton = { TextButton(enabled = (pageInput.toIntOrNull() ?: 0) in 1..count, onClick = { val target = pageInput.toInt() - 1; jump = false; scope.launch { list.scrollToItem(target) } }) { Text(tr("Ochish", "Открыть", "Open")) } },
-            dismissButton = { TextButton(onClick = { jump = false }) { Text(tr("Bekor qilish", "Отмена", "Cancel")) } })
-        BoxWithConstraints(Modifier.weight(1f).fillMaxWidth().background(if (night) Color(0xFF161818) else Color(0xFFE4E9E7))) {
-            val pageWidth = maxWidth * zoom
-            val pixels = with(LocalDensity.current) { maxWidth.toPx().roundToInt().coerceIn(800, 1440) }
-            when {
-                failed -> Column(Modifier.align(Alignment.Center)) {
-                    Text(tr("PDFni ochib bo‘lmadi", "Не удалось открыть PDF", "Could not open PDF"))
-                    TextButton(onClick = { retry++ }) { Text(tr("Qayta urinish", "Повторить", "Retry")) }
-                }
-                file == null -> CircularProgressIndicator(Modifier.align(Alignment.Center))
-                else -> Box(Modifier.fillMaxSize().horizontalScroll(rememberScrollState())) {
-                    androidx.compose.foundation.lazy.LazyColumn(state = list, modifier = Modifier.width(pageWidth).fillMaxHeight().testTag("pdf_continuous_list"), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                        items(count, key = { it }) { index ->
-                            ContinuousPdfPage(file!!, index, pixels, pageWidth, night, language, engine) { zoom = if (zoom < 1.5f) 2f else 1f }
-                        }
-                    }
-                }
-            }
-        }
-    }
-    }
-    if (fullscreen) Dialog(onDismissRequest = { fullscreen = false }, properties = DialogProperties(usePlatformDefaultWidth = false, decorFitsSystemWindows = false)) {
+    Dialog(onDismissRequest = close, properties = DialogProperties(usePlatformDefaultWidth = false, decorFitsSystemWindows = false)) {
         val view = androidx.compose.ui.platform.LocalView.current
         DisposableEffect(view) {
             val window = (view.parent as? androidx.compose.ui.window.DialogWindowProvider)?.window
@@ -193,9 +166,95 @@ private fun PdfLessonViewer(path: String, language: String, progress: MediaProgr
             onDispose { controller?.show(androidx.core.view.WindowInsetsCompat.Type.systemBars()) }
         }
         // Bars are hidden, so only insets of bars swiped in transiently apply; no gap is kept for the cutout.
-        Surface(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.systemBars).testTag("pdf_fullscreen")) { reader() }
-    } else reader()
+        Surface(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.systemBars).testTag("pdf_fullscreen")) {
+            Column(Modifier.fillMaxSize()) {
+                Box(Modifier.fillMaxWidth().heightIn(min = 56.dp).padding(horizontal = 4.dp)) {
+                    IconButton(onClick = close, modifier = Modifier.align(Alignment.CenterStart)) {
+                        Icon(Icons.AutoMirrored.Outlined.ArrowBack, tr("Chiqish", "Выйти", "Exit"))
+                    }
+                    TextButton(onClick = { pageInput = visiblePage.toString(); jump = true }, enabled = count > 0,
+                        modifier = Modifier.align(Alignment.Center).testTag("pdf_page_counter")) {
+                        Text(if (count > 0) "$visiblePage / $count" else "PDF", style = MaterialTheme.typography.titleMedium)
+                    }
+                    Box(Modifier.align(Alignment.CenterEnd)) { PdfDownloadAction(path, language) }
+                }
+                BoxWithConstraints(Modifier.weight(1f).fillMaxWidth().background(if (night) Color(0xFF161818) else Color(0xFFE4E9E7))) {
+                    val pageWidth = maxWidth * zoom
+                    val pixels = with(LocalDensity.current) { maxWidth.toPx().roundToInt().coerceIn(800, 1440) }
+                    when {
+                        failed -> Column(Modifier.align(Alignment.Center), horizontalAlignment = Alignment.CenterHorizontally) {
+                            Text(tr("PDFni ochib bo‘lmadi", "Не удалось открыть PDF", "Could not open PDF"))
+                            TextButton(onClick = { retry++ }) { Text(tr("Qayta urinish", "Повторить", "Retry")) }
+                        }
+                        file == null -> CircularProgressIndicator(Modifier.align(Alignment.Center))
+                        else -> Box(Modifier.fillMaxSize()
+                            .semantics { stateDescription = "${(zoom * 100).roundToInt()}%" }.testTag("pdf_zoom")
+                            .pointerInput(Unit) {
+                                // Two fingers zoom around their midpoint; one finger keeps scrolling the pages.
+                                awaitEachGesture {
+                                    awaitFirstDown(requireUnconsumed = false, pass = PointerEventPass.Initial)
+                                    do {
+                                        val event = awaitPointerEvent(PointerEventPass.Initial)
+                                        if (event.changes.count { it.pressed } >= 2) {
+                                            val next = (zoom * event.calculateZoom()).coerceIn(1f, 4f)
+                                            if (next != zoom) {
+                                                val factor = next / zoom
+                                                val centre = event.calculateCentroid()
+                                                zoom = next
+                                                horizontal.dispatchRawDelta((horizontal.value + centre.x) * (factor - 1f))
+                                                list.dispatchRawDelta((list.firstVisibleItemScrollOffset + centre.y) * (factor - 1f))
+                                            }
+                                            event.changes.forEach { it.consume() }
+                                        }
+                                    } while (event.changes.any { it.pressed })
+                                }
+                            }
+                            .horizontalScroll(horizontal)) {
+                            androidx.compose.foundation.lazy.LazyColumn(state = list, modifier = Modifier.width(pageWidth).fillMaxHeight().testTag("pdf_continuous_list"), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                                items(count, key = { it }) { index ->
+                                    ContinuousPdfPage(file!!, index, pixels, pageWidth, night, language, engine) { zoom = if (zoom < 1.5f) 2f else 1f }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+            if (jump) AlertDialog(onDismissRequest = { jump = false }, title = { Text(tr("Bet raqami", "Номер страницы", "Page number")) },
+                text = { OutlinedTextField(pageInput, { pageInput = it.filter(Char::isDigit).take(6) }, label = { Text("1–$count") }, singleLine = true,
+                    keyboardOptions = androidx.compose.foundation.text.KeyboardOptions(keyboardType = androidx.compose.ui.text.input.KeyboardType.Number)) },
+                confirmButton = { TextButton(enabled = (pageInput.toIntOrNull() ?: 0) in 1..count, onClick = { val target = pageInput.toInt() - 1; jump = false; scope.launch { list.scrollToItem(target) } }) { Text(tr("Ochish", "Открыть", "Open")) } },
+                dismissButton = { TextButton(onClick = { jump = false }) { Text(tr("Bekor qilish", "Отмена", "Cancel")) } })
+        }
+    }
+}
 
+/** Download state as a single toolbar icon: download, progress (tap to cancel), or downloaded. */
+@Composable
+private fun PdfDownloadAction(path: String, language: String) {
+    val context = LocalContext.current
+    val work = rememberLessonWork()
+    fun tr(uz: String, ru: String, en: String) = localized(language, uz, ru, en)
+    val state = work.lessonWork(path)
+    val busy = state?.state?.let { !it.isFinished } == true
+    val downloaded = remember(work, path) { LessonDownloads.available(context, path) != null }
+    var startError by remember { mutableStateOf(false) }
+    when {
+        downloaded -> IconButton(onClick = {}, enabled = false) {
+            Icon(Icons.Outlined.DownloadDone, tr("Yuklangan", "Загружено", "Downloaded"), tint = MaterialTheme.colorScheme.primary)
+        }
+        busy -> IconButton(onClick = { LessonDownloads.cancel(context, path) }) {
+            val bytes = state?.progress?.getLong("bytes", 0L) ?: 0L
+            CircularProgressIndicator(progress = { (bytes.toFloat() / lessonFileSpec(path).bytes).coerceIn(0f, 1f) },
+                modifier = Modifier.size(24.dp).semantics { stateDescription = tr("Yuklanmoqda", "Загрузка", "Downloading") }, strokeWidth = 3.dp)
+        }
+        else -> IconButton(onClick = {
+            startError = false
+            try { LessonDownloads.start(context, path) } catch (_: Exception) { startError = true }
+        }) {
+            Icon(Icons.Outlined.Download, tr("Yuklab olish", "Скачать", "Download"),
+                tint = if (startError || state?.state == androidx.work.WorkInfo.State.FAILED) MaterialTheme.colorScheme.error else LocalContentColor.current)
+        }
+    }
 }
 
 private val pdfPageRenderMutex = kotlinx.coroutines.sync.Mutex()
