@@ -1,6 +1,6 @@
-# MedStudy 1.4.4
+# MedStudy 1.4.5
 
-PDF o‘quvchi: dars bosilishi bilan to‘liq ekranda ochiladi; tepada chiqish, bet raqami (bosib bet tanlanadi) va yuklab olish belgisi; ikki barmoq bilan masshtab; tungi ko‘rinish Sozlamalardagi mavzuga qarab. Batafsil: RELEASE_1_4_4.md.
+PDF o‘quvchi: dars bosilishi bilan to‘liq ekranda ochiladi; tepada chiqish, bet raqami (bosib bet tanlanadi) va yuklab olish belgisi; ikki barmoq bilan masshtab; PDF sahifalari har doim oq (asl ranglarda). Batafsil: RELEASE_1_4_5.md.
 
 Osteologiya → Umurtqa pog‘onasi → Umumiy tushunchalar: «Osteologiya» PDF (UZ/RU/EN, tilga qarab) va undan keyin 34 savollik uch tilli test. Batafsil: RELEASE_1_4_3.md.
 
@@ -16,6 +16,6 @@ Bu yordamchining tibbiy-semantik tekshiruvi, mustaqil ekspert sertifikatsiyasi e
 
 Faol katalog: app/src/main/assets/dictionary/catalog-v4.json (lug‘at sxemasi4). Bor tillar aniq ko‘rsatiladi; bo‘sh tarjima qidiruvda qatnashmaydi. Uch tildagi ikki yo‘nalishli qidiruv va EN solishtirish saqlangan. PDF/video, yuklamalar, profil, kutubxona, navigatsiya va sozlamalar o‘zgarmagan.
 
-Build: JDK17, SDK35, Gradle8.9; ./gradlew :app:assembleDebug :app:testDebugUnitTest :app:lintDebug. Paket com.medstudy.app, versionName1.4.4, versionCode34; DBschema3 va avvalgi signer saqlanadi.
+Build: JDK17, SDK35, Gradle8.9; ./gradlew :app:assembleDebug :app:testDebugUnitTest :app:lintDebug. Paket com.medstudy.app, versionName1.4.5, versionCode35; DBschema3 va avvalgi signer saqlanadi.
 
 Source ZIP foydalanuvchi bergan kitob va ilovani yangilash uchun signing kalitini saqlaydi; shaxsiy foydalanish uchun. Versiya ruxsati: docs/VERSION_POLICY.md.

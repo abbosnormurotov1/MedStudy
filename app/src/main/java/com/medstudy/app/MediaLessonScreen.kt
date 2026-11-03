@@ -6,7 +6,6 @@ import androidx.compose.foundation.gestures.awaitFirstDown
 import androidx.compose.foundation.gestures.calculateCentroid
 import androidx.compose.foundation.gestures.calculateZoom
 import androidx.compose.ui.input.pointer.PointerEventPass
-import androidx.compose.ui.graphics.luminance
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.material.icons.automirrored.outlined.ArrowBack
@@ -19,8 +18,6 @@ import androidx.compose.ui.window.Dialog
 import androidx.compose.ui.window.DialogProperties
 import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.ui.input.pointer.pointerInput
-import androidx.compose.ui.graphics.ColorFilter
-import androidx.compose.ui.graphics.ColorMatrix
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.horizontalScroll
@@ -126,8 +123,6 @@ private fun PdfLessonViewer(path: String, language: String, progress: MediaProgr
     val scope = rememberCoroutineScope()
     val list = androidx.compose.foundation.lazy.rememberLazyListState(progress.page(path), progress.pdfOffset(path))
     val horizontal = rememberScrollState()
-    // Night rendering follows the theme chosen in Settings.
-    val night = MaterialTheme.colorScheme.background.luminance() < .5f
     var zoom by rememberSaveable(path) { mutableFloatStateOf(1f) }
     var jump by remember { mutableStateOf(false) }
     var pageInput by remember { mutableStateOf("") }
@@ -178,7 +173,7 @@ private fun PdfLessonViewer(path: String, language: String, progress: MediaProgr
                     }
                     Box(Modifier.align(Alignment.CenterEnd)) { PdfDownloadAction(path, language) }
                 }
-                BoxWithConstraints(Modifier.weight(1f).fillMaxWidth().background(if (night) Color(0xFF161818) else Color(0xFFE4E9E7))) {
+                BoxWithConstraints(Modifier.weight(1f).fillMaxWidth().background(Color(0xFFE4E9E7))) {
                     val pageWidth = maxWidth * zoom
                     val pixels = with(LocalDensity.current) { maxWidth.toPx().roundToInt().coerceIn(800, 1440) }
                     when {
@@ -212,7 +207,7 @@ private fun PdfLessonViewer(path: String, language: String, progress: MediaProgr
                             .horizontalScroll(horizontal)) {
                             androidx.compose.foundation.lazy.LazyColumn(state = list, modifier = Modifier.width(pageWidth).fillMaxHeight().testTag("pdf_continuous_list"), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                                 items(count, key = { it }) { index ->
-                                    ContinuousPdfPage(file!!, index, pixels, pageWidth, night, language, engine) { zoom = if (zoom < 1.5f) 2f else 1f }
+                                    ContinuousPdfPage(file!!, index, pixels, pageWidth, language, engine) { zoom = if (zoom < 1.5f) 2f else 1f }
                                 }
                             }
                         }
@@ -261,7 +256,7 @@ private val pdfPageRenderMutex = kotlinx.coroutines.sync.Mutex()
 
 /** Lazy page tiles retain the PDF's original page content and proportions; only nearby pages render. */
 @Composable
-private fun ContinuousPdfPage(file: File, index: Int, pixels: Int, pageWidth: androidx.compose.ui.unit.Dp, night: Boolean,
+private fun ContinuousPdfPage(file: File, index: Int, pixels: Int, pageWidth: androidx.compose.ui.unit.Dp,
     language: String, engine: LessonPdfEngine, doubleTap: () -> Unit) {
     var bitmap by remember(file, index, pixels) { mutableStateOf<Bitmap?>(null) }
     var failed by remember(file, index, pixels) { mutableStateOf(false) }
@@ -273,9 +268,8 @@ private fun ContinuousPdfPage(file: File, index: Int, pixels: Int, pageWidth: an
     }
     val image = bitmap
     val ratio = image?.let { it.width.toFloat() / it.height } ?: (1f / 1.4142f)
-    Box(Modifier.width(pageWidth).aspectRatio(ratio).background(if (night) Color.Black else Color.White)) {
+    Box(Modifier.width(pageWidth).aspectRatio(ratio).background(Color.White)) {
         if (image != null) Image(image.asImageBitmap(), localized(language, "PDF: ${index + 1}-bet", "PDF: страница ${index + 1}", "PDF: page ${index + 1}"),
-            colorFilter = if (night) ColorFilter.colorMatrix(ColorMatrix(floatArrayOf(-1f,0f,0f,0f,255f, 0f,-1f,0f,0f,255f, 0f,0f,-1f,0f,255f, 0f,0f,0f,1f,0f))) else null,
             modifier = Modifier.fillMaxSize().pointerInput(Unit) { detectTapGestures(onDoubleTap = { doubleTap() }) })
         else if (failed) TextButton(onClick = { retry++ }, modifier = Modifier.align(Alignment.Center)) { Text(localized(language, "Qayta urinish", "Повторить", "Retry")) }
         else CircularProgressIndicator(Modifier.align(Alignment.Center))
