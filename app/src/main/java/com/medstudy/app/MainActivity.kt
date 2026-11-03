@@ -201,7 +201,7 @@ private fun StudyShell(database: MedStudyDatabase, language: String, changeLangu
             if (reader == null) Box(Modifier.padding(padding).padding(24.dp)) { EmptyMessage(tr("Material topilmadi", "Материал не найден", "Resource not found"), tr("Orqaga qayting.", "Вернитесь назад.", "Please go back.")) }
             else key(reader.id) {
                 if (reader.materialType == "TEXT") ReaderScreen(reader, language, reader.id.toString() in completed, Modifier.padding(padding)) { completed = store.complete(reader.id) }
-                else MediaLessonScreen(reader, language, accountId, reader.id.toString() in completed, Modifier.padding(padding)) { completed = store.complete(reader.id) }
+                else MediaLessonScreen(reader, language, accountId, reader.id.toString() in completed, Modifier.padding(padding), close = { readerId = -1 }) { completed = store.complete(reader.id) }
             }
         } else if (quizId.isNotEmpty()) {
             if (quiz == null) Box(Modifier.padding(padding).padding(24.dp)) { EmptyMessage(tr("Test topilmadi", "Тест не найден", "Quiz not found"), tr("Orqaga qayting.", "Вернитесь назад.", "Please go back.")) }
