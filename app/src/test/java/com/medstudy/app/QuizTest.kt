@@ -46,7 +46,7 @@ class QuizTest {
             assertTrue(quiz.subjectUz in subjects.map { it.uz })
             assertTrue(quiz.questions.size >= 10)
         }
-        assertEquals(spineSections.first().uz, quizzes.single { it.id == "anatomy-human-body-intro" }.topicUz)
+        assertEquals(anatomyIntroTitle.uz, quizzes.single { it.id == "anatomy-human-body-intro" }.topicUz)
         assertEquals(1, quizzes.size)
     }
 

@@ -24,8 +24,11 @@ class OsteologyStructureTest {
             val dao = db.medicalDao()
             val anatomyId = requireNotNull(dao.getSubjectIdByUzTitle("Anatomiya"))
             val topics = dao.getTopicsBySubject(anatomyId).first()
-            val osteology = topics.single { it.parentId == null }
-            assertEquals("Osteologiya", osteology.titleUz)
+            val roots = topics.filter { it.parentId == null }
+            assertEquals(listOf("Anatomiyaga kirish", "Osteologiya"), roots.map { it.titleUz })
+            assertEquals(listOf("Введение в анатомию", "Introduction to anatomy"), roots.first().let { listOf(it.titleRu, it.titleEn) })
+            val intro = roots.first()
+            val osteology = roots.last()
             val spine = topics.single { it.parentId == osteology.id }
             assertEquals(listOf("Umurtqa pog‘onasi anatomiyasi", "Анатомия позвоночного столба", "Anatomy of the vertebral column"), listOf(spine.titleUz, spine.titleRu, spine.titleEn))
             val children = topics.filter { it.parentId == spine.id }
@@ -35,7 +38,7 @@ class OsteologyStructureTest {
             val bundled = dao.observeResources().first().filter { it.subjectId == anatomyId }
             assertEquals(1, bundled.size)
             assertEquals(listOf("Odam organizmi — PDF", "Организм человека — PDF", "The human body — PDF"), bundled.single().let { listOf(it.titleUz, it.titleRu, it.titleEn) })
-            assertTrue(bundled.all { it.topicId == children.first().id && it.assetPath.isNotBlank() })
+            assertTrue(bundled.all { it.topicId == intro.id && it.assetPath.isNotBlank() })
             dao.insertMaterial(MedicalMaterialEntity(topicId = children.first().id, titleUz = "Yangi manba", titleRu = "", titleEn = "", contentUz = "Muallif joylagan manba", contentRu = "", contentEn = ""))
             initializeDatabase(db)
             assertEquals(topics, dao.getTopicsBySubject(anatomyId).first())

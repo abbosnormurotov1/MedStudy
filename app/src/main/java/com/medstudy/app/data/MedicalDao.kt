@@ -91,6 +91,9 @@ interface MedicalDao {
     @Query("SELECT id FROM medical_materials WHERE topicId = :topicId AND assetPath = :assetPath LIMIT 1")
     suspend fun findBundledMaterialId(topicId: Int, assetPath: String): Int?
 
+    @Query("UPDATE medical_materials SET topicId = :topicId WHERE assetPath = :assetPath")
+    suspend fun moveMaterialByAssetPath(assetPath: String, topicId: Int): Int
+
     @Query("DELETE FROM medical_materials WHERE assetPath IN (:assetPaths)")
     suspend fun deleteMaterialsByAssetPath(assetPaths: List<String>): Int
 

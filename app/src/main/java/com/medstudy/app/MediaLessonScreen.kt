@@ -186,12 +186,14 @@ private fun PdfLessonViewer(path: String, language: String, progress: MediaProgr
         val view = androidx.compose.ui.platform.LocalView.current
         DisposableEffect(view) {
             val window = (view.parent as? androidx.compose.ui.window.DialogWindowProvider)?.window
+            window?.let { immersive(it) }
             val controller = window?.let { androidx.core.view.WindowCompat.getInsetsController(it, it.decorView) }
             controller?.systemBarsBehavior = androidx.core.view.WindowInsetsControllerCompat.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE
             controller?.hide(androidx.core.view.WindowInsetsCompat.Type.systemBars())
             onDispose { controller?.show(androidx.core.view.WindowInsetsCompat.Type.systemBars()) }
         }
-        Surface(Modifier.fillMaxSize().safeDrawingPadding().testTag("pdf_fullscreen")) { reader() }
+        // Bars are hidden, so only insets of bars swiped in transiently apply; no gap is kept for the cutout.
+        Surface(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.systemBars).testTag("pdf_fullscreen")) { reader() }
     } else reader()
 
 }
@@ -320,12 +322,13 @@ private fun VideoLessonViewer(path: String, uri: String, language: String, progr
             val dialogView = androidx.compose.ui.platform.LocalView.current
             DisposableEffect(dialogView) {
                 val window = (dialogView.parent as? androidx.compose.ui.window.DialogWindowProvider)?.window
+                window?.let { immersive(it) }
                 val controller = window?.let { androidx.core.view.WindowCompat.getInsetsController(it, it.decorView) }
                 controller?.systemBarsBehavior = androidx.core.view.WindowInsetsControllerCompat.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE
                 controller?.hide(androidx.core.view.WindowInsetsCompat.Type.systemBars())
                 onDispose { controller?.show(androidx.core.view.WindowInsetsCompat.Type.systemBars()) }
             }
-            Column(Modifier.fillMaxSize().background(Color.Black).safeDrawingPadding()) {
+            Column(Modifier.fillMaxSize().background(Color.Black).windowInsetsPadding(WindowInsets.systemBars)) {
                 TextButton(onClick = { fullscreen = false }, modifier = Modifier.align(Alignment.End)) { Text(tr("Yopish", "Закрыть", "Exit fullscreen"), color = Color.White) }
                 AndroidView(factory = { ctx -> PlayerView(ctx).apply { useController = true; setShowNextButton(false); setShowPreviousButton(false); setShowBuffering(PlayerView.SHOW_BUFFERING_WHEN_PLAYING); setBackgroundColor(android.graphics.Color.BLACK) } },
                     modifier = Modifier.fillMaxWidth().weight(1f).testTag("fullscreen_video_player"), update = { it.player = player }, onRelease = { it.player = null })
@@ -386,4 +389,17 @@ private fun VideoStudyControls(language: String, a: Long?, b: Long?, bookmark: L
         if(a != null) TextButton(onClick = clear) { Text(tr("Bekor", "Сброс", "Reset")) }
     }
     if(b != null) Text(tr("Tanlangan parcha takrorlanmoqda", "Выбранный фрагмент повторяется", "Repeating the selected segment"), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.primary)
+}
+
+/** Lets a fullscreen dialog cover the whole display, including the camera cutout strip at the top. */
+private fun immersive(window: android.view.Window) {
+    window.setLayout(android.view.ViewGroup.LayoutParams.MATCH_PARENT, android.view.ViewGroup.LayoutParams.MATCH_PARENT)
+    androidx.core.view.WindowCompat.setDecorFitsSystemWindows(window, false)
+    if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.P) {
+        window.attributes = window.attributes.apply {
+            layoutInDisplayCutoutMode = if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.R)
+                android.view.WindowManager.LayoutParams.LAYOUT_IN_DISPLAY_CUTOUT_MODE_ALWAYS
+            else android.view.WindowManager.LayoutParams.LAYOUT_IN_DISPLAY_CUTOUT_MODE_SHORT_EDGES
+        }
+    }
 }

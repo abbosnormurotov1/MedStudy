@@ -71,11 +71,12 @@ class GuestFlowTest {
         compose.onNodeWithTag("resource_list").performScrollToNode(hasText("Anatomiya"))
         compose.onNodeWithText("Anatomiya").performClick()
         compose.waitUntil(15_000) { compose.onAllNodesWithText("Osteologiya").fetchSemanticsNodes().isNotEmpty() }
-        compose.onNodeWithText("Osteologiya").performClick()
-        compose.onNodeWithText("Umurtqa pog‘onasi anatomiyasi").performClick()
-        compose.onNodeWithText("Umumiy tushunchalar").performClick()
-        compose.onNodeWithText("Odam organizmi — test", substring = true).assertExists()
-        compose.onNodeWithText("Odam organizmi — PDF").assertExists()
+        val sections = listOf("Anatomiyaga kirish", "Osteologiya").map { compose.onNodeWithText(it).fetchSemanticsNode().boundsInRoot.top }
+        assertTrue(sections[0] < sections[1])
+        compose.onNodeWithText("Anatomiyaga kirish").performClick()
+        val pdf = compose.onNodeWithText("Odam organizmi — PDF").fetchSemanticsNode().boundsInRoot.top
+        val quiz = compose.onNodeWithText("Odam organizmi — test", substring = true).fetchSemanticsNode().boundsInRoot.top
+        assertTrue("Quiz must follow the PDF", pdf < quiz)
         QuizCatalog.cacheFile(context).delete()
     }
     @Test fun spineSectionsFollowTheSelectedLanguageAndBackNavigation() {
