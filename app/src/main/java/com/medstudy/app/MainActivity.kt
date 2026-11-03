@@ -130,6 +130,12 @@ private fun StudyShell(database: MedStudyDatabase, language: String, changeLangu
     val bookLanguage = BookLanguage.from(bookLanguageCode)
     var topicId by rememberSaveable { mutableIntStateOf(-1) }
     var readerId by rememberSaveable { mutableIntStateOf(-1) }
+    var quizId by rememberSaveable { mutableStateOf("") }
+    var quizRunning by remember { mutableStateOf(false) }
+    var askQuizExit by remember { mutableStateOf(false) }
+    val quizCatalog = rememberQuizCatalog()
+    val quizStore = remember(accountId) { QuizStore(context, accountId) }
+    val quiz = quizCatalog.quizzes.find { it.id == quizId }
     var query by rememberSaveable(tab, section, subjectId, topicId) { mutableStateOf("") }
     val topics by remember(subjectId) { dao.getTopicsBySubject(subjectId) }.collectAsStateWithLifecycle(emptyList())
     val subject = allSubjects.find { it.id == subjectId }
@@ -137,21 +143,24 @@ private fun StudyShell(database: MedStudyDatabase, language: String, changeLangu
     val reader = resources.find { it.id == readerId }
     fun tr(uz: String, ru: String, en: String) = localized(language, uz, ru, en)
     fun open(item: ResourceItem) { readerId = item.id; store.open(item.id); lastRead = item.id }
-    fun back() { when { readerId != -1 -> readerId = -1; topicId != -1 -> topicId = currentTopic?.parentId ?: -1; bookLanguage != null -> bookLanguageCode = ""; subjectId != -1 -> subjectId = -1; section.isNotEmpty() -> section = ""; else -> tab = "home" } }
-    val canGoBack = readerId != -1 || subjectId != -1 || section.isNotEmpty() || tab != "home"
+    fun back() { when { readerId != -1 -> readerId = -1; quizId.isNotEmpty() -> if (quizRunning) askQuizExit = true else quizId = ""; topicId != -1 -> topicId = currentTopic?.parentId ?: -1; bookLanguage != null -> bookLanguageCode = ""; subjectId != -1 -> subjectId = -1; section.isNotEmpty() -> section = ""; else -> tab = "home" } }
+    val canGoBack = readerId != -1 || quizId.isNotEmpty() || subjectId != -1 || section.isNotEmpty() || tab != "home"
     BackHandler(canGoBack) { back() }
+    if (askQuizExit) QuizExitDialog(language, { askQuizExit = false }) { askQuizExit = false; quizRunning = false; quizId = "" }
     val title = when {
         readerId != -1 -> when (reader?.materialType) {
             "VIDEO" -> tr("Videodars", "Видеолекция", "Video lesson")
             "PDF" -> tr("PDF qo‘llanma", "PDF-конспект", "PDF notes")
             else -> tr("O‘qish", "Чтение", "Reader")
         }
+        quizId.isNotEmpty() -> tr("Test", "Тест", "Quiz")
         tab == "library" && subject != null && bookLanguage != null -> bookLanguage.title(language)
         currentTopic != null -> currentTopic.title(language)
         subject != null -> subject.title(language)
         section == "subjects" -> tr("Fanlar", "Предметы", "Subjects")
         section == "saved" -> tr("Saqlanganlar", "Закладки", "Saved resources")
         section == "latin" -> tr("Lotin lug‘ati", "Латинский словарь", "Latin dictionary")
+        section == "quiz" -> tr("Testlar", "Тесты", "Quizzes")
         tab == "library" -> tr("Kutubxona", "Библиотека", "Library")
         tab == "downloads" -> tr("Yuklanganlar", "Загрузки", "Downloads")
         tab == "settings" -> tr("Sozlamalar", "Настройки", "Settings")
@@ -160,20 +169,21 @@ private fun StudyShell(database: MedStudyDatabase, language: String, changeLangu
     }
     Scaffold(containerColor = MaterialTheme.colorScheme.background,
         topBar = { Box(Modifier.fillMaxWidth().background(MaterialTheme.colorScheme.background), contentAlignment = Alignment.Center) { TopAppBar(modifier = Modifier.widthIn(max = 840.dp), title = { Text(title, maxLines = 2, overflow = TextOverflow.Ellipsis, style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold) },
-            navigationIcon = { if (readerId != -1 || subjectId != -1 || section.isNotEmpty()) IconButton(onClick = { back() }) { Icon(Icons.AutoMirrored.Outlined.ArrowBack, tr("Orqaga", "Назад", "Back")) } },
+            navigationIcon = { if (readerId != -1 || quizId.isNotEmpty() || subjectId != -1 || section.isNotEmpty()) IconButton(onClick = { back() }) { Icon(Icons.AutoMirrored.Outlined.ArrowBack, tr("Orqaga", "Назад", "Back")) } },
             actions = { if (reader != null) IconButton(onClick = { saved = store.toggleSaved(reader.id) }) {
                 Icon(if (reader.id.toString() in saved) Icons.Outlined.BookmarkAdded else Icons.Outlined.BookmarkBorder, tr("Saqlash", "Сохранить", "Save"))
             } }, colors = TopAppBarDefaults.topAppBarColors(containerColor = MaterialTheme.colorScheme.background)) } },
-        bottomBar = { if (readerId == -1 && !WindowInsets.isImeVisible) Column(Modifier.fillMaxWidth().background(MaterialTheme.colorScheme.surface), horizontalAlignment = Alignment.CenterHorizontally) { HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant.copy(alpha = .5f)); NavigationBar(modifier = Modifier.widthIn(max = 680.dp),containerColor = MaterialTheme.colorScheme.surface, tonalElevation = 0.dp) {
+        bottomBar = { if (readerId == -1 && !quizRunning && !WindowInsets.isImeVisible) Column(Modifier.fillMaxWidth().background(MaterialTheme.colorScheme.surface), horizontalAlignment = Alignment.CenterHorizontally) { HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant.copy(alpha = .5f)); NavigationBar(modifier = Modifier.widthIn(max = 680.dp),containerColor = MaterialTheme.colorScheme.surface, tonalElevation = 0.dp) {
             listOf(
                 Triple("profile", Icons.Outlined.PersonOutline, tr("Profil", "Профиль", "Profile")),
                 Triple("library", Icons.AutoMirrored.Outlined.MenuBook, tr("Kutubxona", "Библиотека", "Library")),
                 Triple("home", Icons.Outlined.Home, tr("Bosh sahifa", "Главная", "Home")),
                 Triple("downloads", Icons.Outlined.Download, tr("Yuklanganlar", "Загрузки", "Downloads")),
                 Triple("settings", Icons.Outlined.Settings, tr("Sozlamalar", "Настройки", "Settings"))).forEach { (id, icon, label) ->
-                NavigationBarItem(modifier = Modifier.testTag("nav_$id").semantics { contentDescription = label }, selected = tab == id, onClick = { tab = id; section = ""; subjectId = -1; topicId = -1 }, icon = { if(id == "home") Surface(shape = androidx.compose.foundation.shape.CircleShape, color = if(tab == id) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.primaryContainer) {
-                    Icon(icon, null, Modifier.padding(7.dp).size(32.dp), tint = if(tab == id) MaterialTheme.colorScheme.onPrimary else MaterialTheme.colorScheme.primary)
-                } else Icon(icon, null, Modifier.size(30.dp)) }, label = null, alwaysShowLabel = false)
+                NavigationBarItem(modifier = Modifier.testTag("nav_$id").semantics { contentDescription = label }, selected = tab == id, onClick = { tab = id; section = ""; subjectId = -1; topicId = -1; quizId = "" },
+                    icon = { Icon(icon, null, Modifier.size(26.dp)) },
+                    label = { Text(label, maxLines = 1, overflow = TextOverflow.Ellipsis, style = MaterialTheme.typography.labelSmall) },
+                    alwaysShowLabel = true)
             }
         } } }
     ) { padding ->
@@ -192,6 +202,11 @@ private fun StudyShell(database: MedStudyDatabase, language: String, changeLangu
                 if (reader.materialType == "TEXT") ReaderScreen(reader, language, reader.id.toString() in completed, Modifier.padding(padding)) { completed = store.complete(reader.id) }
                 else MediaLessonScreen(reader, language, accountId, reader.id.toString() in completed, Modifier.padding(padding)) { completed = store.complete(reader.id) }
             }
+        } else if (quizId.isNotEmpty()) {
+            if (quiz == null) Box(Modifier.padding(padding).padding(24.dp)) { EmptyMessage(tr("Test topilmadi", "Тест не найден", "Quiz not found"), tr("Orqaga qayting.", "Вернитесь назад.", "Please go back.")) }
+            else QuizScreen(quiz, language, quizStore, Modifier.padding(padding), onRunningChange = { quizRunning = it }) { quizId = "" }
+        } else if (section == "quiz") {
+            QuizListScreen(quizCatalog, language, quizStore, { uz -> allSubjects.find { it.titleUz == uz }?.title(language) ?: uz }, Modifier.padding(padding)) { quizId = it.id }
         } else if (tab == "downloads") {
             DownloadsScreen(resources, language, Modifier.padding(padding), ::open)
         } else if (section == "latin") {
@@ -232,7 +247,9 @@ private fun StudyShell(database: MedStudyDatabase, language: String, changeLangu
                         item { SectionHeading(currentTopic?.title(language) ?: subject.title(language), tr("Mavzuni tanlang", "Выберите тему", "Choose a topic")) }
                         val children = topics.filter { it.parentId == if (topicId == -1) null else topicId }
                         val topicResources = resources.filter { it.topicId == topicId }
-                        if (children.isEmpty() && topicResources.isEmpty()) item {
+                        val topicQuizzes = quizCatalog.quizzes.filter { it.subjectUz == subject.titleUz && it.topicUz == (currentTopic?.titleUz ?: "") }
+                        items(topicQuizzes, key = { "quiz_${it.id}" }) { q -> QuizCard(q, language, quizStore) { quizId = q.id } }
+                        if (children.isEmpty() && topicResources.isEmpty() && topicQuizzes.isEmpty()) item {
                             EmptyMessage(tr("Manba hali joylanmagan", "Материал ещё не добавлен", "Resource not added yet"),
                                 tr("Bu bo‘lim uchun o‘quv manbasi keyinroq joylanadi.", "Учебный материал для этого раздела будет добавлен позже.", "Learning resources for this section will be added later."))
                         }
@@ -267,7 +284,12 @@ private fun StudyShell(database: MedStudyDatabase, language: String, changeLangu
                                 Icon(Icons.Outlined.School, null, tint = Color(0xFFBCEFE0), modifier = Modifier.size(32.dp))
                                 Text(tr("Tibbiyotni\nbirga o‘rganamiz", "Изучаем медицину\nвместе", "Learn medicine.\nBuild your future."), color = Color.White, fontWeight = FontWeight.Bold, style = MaterialTheme.typography.headlineMedium)
                                 Text(tr("Fanlar va o‘quv materiallarini kashf eting", "Откройте предметы и учебные материалы", "Explore subjects and study resources"), color = Color(0xFFD0F2E8))
-                                Row(verticalAlignment = Alignment.CenterVertically) { Text(tr("O‘rganishni boshlash", "Начать учиться", "Start learning"), color = Color.White, fontWeight = FontWeight.Bold); Icon(Icons.AutoMirrored.Outlined.NavigateNext, null, tint = Color.White) }
+                                Surface(shape = androidx.compose.foundation.shape.RoundedCornerShape(50), color = Color.White) {
+                                    Row(Modifier.heightIn(min = 48.dp).padding(horizontal = 20.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(4.dp)) {
+                                        Text(tr("O‘rganishni boshlash", "Начать учиться", "Start learning"), color = Color(0xFF07594F), fontWeight = FontWeight.Bold)
+                                        Icon(Icons.AutoMirrored.Outlined.NavigateNext, null, tint = Color(0xFF07594F))
+                                    }
+                                }
                             }
                         } }
                         item { Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
@@ -282,6 +304,8 @@ private fun StudyShell(database: MedStudyDatabase, language: String, changeLangu
                             StudyShortcut(tr("Barcha fanlar", "Все предметы", "All subjects"), tr("${allSubjects.size} ta fan", "${allSubjects.size} предметов", "${allSubjects.size} subjects"), Icons.Outlined.School, Modifier.weight(1f)) { section = "subjects" }
                             StudyShortcut(tr("Lotin tili lug‘ati", "Латинский словарь", "Latin dictionary"), tr("${dictionarySizeLabel(OnlineDictionary.CATALOG_SIZE)} so‘z va iboralar", "${dictionarySizeLabel(OnlineDictionary.CATALOG_SIZE)} слов и словосочетаний", "${dictionarySizeLabel(OnlineDictionary.CATALOG_SIZE)} words and phrases"), Icons.Outlined.Translate, Modifier.weight(1f)) { section = "latin" }
                         } }
+                        item { ActionCard(tr("Testlar", "Тесты", "Quizzes"), tr("Mavzular bo‘yicha savollar · Mashq va imtihon", "Вопросы по темам · Тренировка и экзамен", "Topic questions · Practice and exam"), Icons.Outlined.Quiz) { section = "quiz" } }
+                        item { ActionCard(tr("Yuklanganlar", "Загрузки", "Downloads"), tr("Internetsiz o‘qish uchun darslar", "Уроки для чтения без интернета", "Lessons for offline study"), Icons.Outlined.Download) { tab = "downloads"; section = ""; subjectId = -1; topicId = -1 } }
                     }
                 }
                 item { Spacer(Modifier.height(8.dp)) }
@@ -290,6 +314,15 @@ private fun StudyShell(database: MedStudyDatabase, language: String, changeLangu
         }
         }
     }
+}
+
+@Composable
+private fun QuizExitDialog(language: String, dismiss: () -> Unit, confirm: () -> Unit) {
+    AlertDialog(onDismissRequest = dismiss,
+        title = { Text(localized(language, "Testdan chiqasizmi?", "Выйти из теста?", "Leave the quiz?")) },
+        text = { Text(localized(language, "Joriy urinish saqlanmaydi.", "Текущая попытка не сохранится.", "This attempt will not be saved.")) },
+        confirmButton = { TextButton(onClick = confirm) { Text(localized(language, "Chiqish", "Выйти", "Leave")) } },
+        dismissButton = { TextButton(onClick = dismiss) { Text(localized(language, "Davom etish", "Продолжить", "Continue")) } })
 }
 
 @Composable

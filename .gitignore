@@ -13,3 +13,4 @@ dist/
 *.jks
 local.properties
 .gradle/
+.wrangler/

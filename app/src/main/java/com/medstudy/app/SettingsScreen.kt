@@ -81,7 +81,7 @@ fun SettingsScreen(language: String, changeLanguage: (String) -> Unit, theme: St
             }
             OutlinedButton(onClick = { android.app.TimePickerDialog(context, { _,h,m -> hour=h; minute=m
                 prefs.edit().putInt("reminder_hour",h).putInt("reminder_minute",m).apply(); StudyReminderScheduler.schedule(context,replace=true)
-            },hour,minute,true).show() }, modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp)) {
+            },hour,minute,true).show() }, modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp), enabled = enabled) {
                 Icon(Icons.Outlined.Schedule,null,Modifier.size(18.dp)); Spacer(Modifier.width(8.dp))
                 Text(tr("Eslatma vaqti", "Время напоминания", "Reminder time") + " · %02d:%02d".format(hour,minute))
             }
