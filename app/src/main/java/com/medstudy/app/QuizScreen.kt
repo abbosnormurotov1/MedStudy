@@ -87,8 +87,10 @@ internal fun QuizListScreen(state: QuizCatalogState, language: String, store: Qu
 internal fun QuizCard(quiz: Quiz, language: String, store: QuizStore, open: () -> Unit) {
     val best = store.best(quiz.id)
     val count = quiz.questions.size
+    val per = quiz.perAttempt
     ActionCard(quiz.title.text(language),
-        localized(language, "$count ta savol", "Вопросов: $count", "$count questions") + (best?.let {
+        (if (per < count) localized(language, "$count ta savol · har safar $per ta", "Вопросов: $count · по $per за раз", "$count questions · $per per attempt")
+        else localized(language, "$count ta savol", "Вопросов: $count", "$count questions")) + (best?.let {
             localized(language, " · Eng yaxshi: $it%", " · Лучший: $it%", " · Best: $it%") } ?: ""),
         Icons.Outlined.Quiz, open)
 }
@@ -112,12 +114,15 @@ internal fun QuizScreen(quiz: Quiz, language: String, store: QuizStore, modifier
     val answers = remember(answersText) { decodeAnswers(answersText) }
     fun finish() {
         phase = "result"; checked = false
-        store.record(quiz.id, scoreQuiz(questions, answers))
+        store.record(quiz.id, scoreQuiz(questions, answers), questions.associate { it.id to it.isCorrect(answers[it.id].orEmpty()) })
     }
     fun start(examMode: Boolean, subset: Set<String> = emptySet()) {
-        exam = examMode; seed = clock() xor quiz.id.hashCode().toLong(); only = subset.joinToString(",")
+        exam = examMode; seed = clock() xor quiz.id.hashCode().toLong()
+        // The chosen ids are saved, so rotation or process death restores the same attempt.
+        val picked = subset.ifEmpty { pickAttempt(quiz, seed, store.seen(quiz.id), store.wrong(quiz.id)).toSet() }
+        only = picked.joinToString(",")
         index = 0; answersText = ""; checked = false; phase = "run"
-        deadline = if (examMode) clock() + quizOrder(quiz, seed, subset).size * SECONDS_PER_EXAM_QUESTION * 1000L else 0L
+        deadline = if (examMode) clock() + picked.size * SECONDS_PER_EXAM_QUESTION * 1000L else 0L
     }
     LaunchedEffect(phase) { onRunningChange(phase == "run") }
     DisposableEffect(Unit) { onDispose { onRunningChange(false) } }
@@ -128,14 +133,24 @@ internal fun QuizScreen(quiz: Quiz, language: String, store: QuizStore, modifier
                 item { Text(quiz.title.text(language), style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold) }
                 item {
                     val best = store.best(quiz.id)
-                    Text(tr("${quiz.questions.size} ta savol", "Вопросов: ${quiz.questions.size}", "${quiz.questions.size} questions") +
-                        (best?.let { tr(" · Eng yaxshi natija: $it%", " · Лучший результат: $it%", " · Best score: $it%") } ?: ""),
-                        color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    val total = quiz.questions.size
+                    val seen = store.seen(quiz.id).count { id -> quiz.questions.any { it.id == id } }
+                    Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                        Text((if (quiz.perAttempt < total) tr("$total ta savol · har urinishda ${quiz.perAttempt} ta", "Вопросов: $total · по ${quiz.perAttempt} за попытку", "$total questions · ${quiz.perAttempt} per attempt")
+                            else tr("$total ta savol", "Вопросов: $total", "$total questions")) +
+                            (best?.let { tr(" · Eng yaxshi natija: $it%", " · Лучший результат: $it%", " · Best score: $it%") } ?: ""),
+                            color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        if (quiz.perAttempt < total) {
+                            Text(tr("Ko‘rib chiqilgan: $seen / $total · Har safar avval yangi savollar beriladi", "Пройдено: $seen / $total · Сначала даются новые вопросы", "Covered: $seen / $total · New questions come first"),
+                                style = MaterialTheme.typography.bodySmall, modifier = Modifier.testTag("quiz_coverage"))
+                            LinearProgressIndicator(progress = { seen.toFloat() / total }, modifier = Modifier.fillMaxWidth())
+                        }
+                    }
                 }
                 item { ActionCard(tr("Mashq rejimi", "Режим тренировки", "Practice mode"),
                     tr("Har javobdan keyin to‘g‘ri javob va izoh ko‘rsatiladi", "После каждого ответа — правильный ответ и пояснение", "See the right answer and explanation after each question"),
                     Icons.Outlined.School) { start(false) } }
-                item { val minutes = quiz.questions.size * SECONDS_PER_EXAM_QUESTION / 60
+                item { val minutes = quiz.perAttempt * SECONDS_PER_EXAM_QUESTION / 60
                     ActionCard(tr("Imtihon rejimi", "Режим экзамена", "Exam mode"),
                     tr("$minutes daqiqa · Natija va izohlar oxirida", "$minutes мин · Результат и пояснения в конце", "$minutes min · Score and explanations at the end"),
                     Icons.Outlined.Timer) { start(true) } }

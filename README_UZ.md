@@ -1,4 +1,6 @@
-# MedStudy 1.4.6
+# MedStudy 1.5.0
+
+Testlar savol banklariga aylandi: «Odam organizmi» va «Osteologiya» — har biri 106 savol (alohida), har urinishda 30 ta. Avval ko‘rilmagan, keyin xato qilingan savollar beriladi; ko‘rib chiqilganlar ulushi ko‘rsatiladi. Batafsil: RELEASE_1_5_0.md.
 
 PDF o‘quvchi: dars bosilishi bilan to‘liq ekranda ochiladi; tepada chiqish, bet raqami (bosib bet tanlanadi) va yuklab olish belgisi; ikki barmoq bilan masshtab; PDF sahifalari har doim oq (asl ranglarda), yuqori panel har doim to‘q rangda. Batafsil: RELEASE_1_4_6.md.
 
@@ -16,6 +18,6 @@ Bu yordamchining tibbiy-semantik tekshiruvi, mustaqil ekspert sertifikatsiyasi e
 
 Faol katalog: app/src/main/assets/dictionary/catalog-v4.json (lug‘at sxemasi4). Bor tillar aniq ko‘rsatiladi; bo‘sh tarjima qidiruvda qatnashmaydi. Uch tildagi ikki yo‘nalishli qidiruv va EN solishtirish saqlangan. PDF/video, yuklamalar, profil, kutubxona, navigatsiya va sozlamalar o‘zgarmagan.
 
-Build: JDK17, SDK35, Gradle8.9; ./gradlew :app:assembleDebug :app:testDebugUnitTest :app:lintDebug. Paket com.medstudy.app, versionName1.4.6, versionCode36; DBschema3 va avvalgi signer saqlanadi.
+Build: JDK17, SDK35, Gradle8.9; ./gradlew :app:assembleDebug :app:testDebugUnitTest :app:lintDebug. Paket com.medstudy.app, versionName1.5.0, versionCode37; DBschema3 va avvalgi signer saqlanadi.
 
 Source ZIP foydalanuvchi bergan kitob va ilovani yangilash uchun signing kalitini saqlaydi; shaxsiy foydalanish uchun. Versiya ruxsati: docs/VERSION_POLICY.md.
