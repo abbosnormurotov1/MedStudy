@@ -6,6 +6,7 @@ import com.medstudy.app.studyResources
 import com.medstudy.app.anatomyIntroTitle
 import com.medstudy.app.spineTitle
 import com.medstudy.app.spineSections
+import com.medstudy.app.LessonSection
 import com.medstudy.app.introductoryLessons
 import com.medstudy.app.retiredLessonPaths
 
@@ -36,12 +37,14 @@ suspend fun initializeDatabase(database: MedStudyDatabase) {
                     titleUz = title.uz, titleRu = title.ru, titleEn = title.en))
             }
         }
+        val generalId = requireNotNull(dao.findChildTopicId(spineId, spineSections.first().uz))
         dao.deleteMaterialsByAssetPath(retiredLessonPaths)
         introductoryLessons.forEach { lesson ->
-            // 1.4.1 placed the lesson under "Umumiy tushunchalar"; moving keeps its id, bookmarks and progress.
-            dao.moveMaterialByAssetPath(lesson.assetPath, introId)
-            if (dao.findBundledMaterialId(introId, lesson.assetPath) == null) {
-                dao.insertMaterial(MedicalMaterialEntity(topicId = introId,
+            val topicId = when (lesson.section) { LessonSection.ANATOMY_INTRO -> introId; LessonSection.SPINE_GENERAL -> generalId }
+            // A lesson that moved between sections keeps its id, so bookmarks and progress follow it.
+            dao.moveMaterialByAssetPath(lesson.assetPath, topicId)
+            if (dao.findBundledMaterialId(topicId, lesson.assetPath) == null) {
+                dao.insertMaterial(MedicalMaterialEntity(topicId = topicId,
                     titleUz = lesson.title.uz, titleRu = lesson.title.ru, titleEn = lesson.title.en,
                     contentUz = lesson.description.uz, contentRu = lesson.description.ru, contentEn = lesson.description.en,
                     materialType = lesson.type, assetPath = lesson.assetPath))

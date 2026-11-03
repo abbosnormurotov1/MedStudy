@@ -1,4 +1,6 @@
-# MedStudy 1.4.2
+# MedStudy 1.4.3
+
+Osteologiya → Umurtqa pog‘onasi → Umumiy tushunchalar: «Osteologiya» PDF (UZ/RU/EN, tilga qarab) va undan keyin 34 savollik uch tilli test. Batafsil: RELEASE_1_4_3.md.
 
 Anatomiya → «Anatomiyaga kirish» (Osteologiyadan oldin): «Odam organizmi» PDF qo'llanmasi (UZ/RU/EN) — interfeys tiliga qarab o'sha tildagi fayl ochiladi; shu PDF bo'yicha 33 savollik uch tilli test (PDFdan keyin). PDF to‘liq ekran rejimi butun ekranni egallaydi. Eski video va PDF olib tashlandi. Batafsil: RELEASE_1_4_2.md.
 
@@ -12,6 +14,6 @@ Bu yordamchining tibbiy-semantik tekshiruvi, mustaqil ekspert sertifikatsiyasi e
 
 Faol katalog: app/src/main/assets/dictionary/catalog-v4.json (lug‘at sxemasi4). Bor tillar aniq ko‘rsatiladi; bo‘sh tarjima qidiruvda qatnashmaydi. Uch tildagi ikki yo‘nalishli qidiruv va EN solishtirish saqlangan. PDF/video, yuklamalar, profil, kutubxona, navigatsiya va sozlamalar o‘zgarmagan.
 
-Build: JDK17, SDK35, Gradle8.9; ./gradlew :app:assembleDebug :app:testDebugUnitTest :app:lintDebug. Paket com.medstudy.app, versionName1.4.2, versionCode32; DBschema3 va avvalgi signer saqlanadi.
+Build: JDK17, SDK35, Gradle8.9; ./gradlew :app:assembleDebug :app:testDebugUnitTest :app:lintDebug. Paket com.medstudy.app, versionName1.4.3, versionCode33; DBschema3 va avvalgi signer saqlanadi.
 
 Source ZIP foydalanuvchi bergan kitob va ilovani yangilash uchun signing kalitini saqlaydi; shaxsiy foydalanish uchun. Versiya ruxsati: docs/VERSION_POLICY.md.

@@ -57,6 +57,8 @@ class BundledMediaTest {
         assertEquals("lessons/human_body_en.pdf", lessonPath(lesson, "EN"))
         assertEquals("lessons/human_body_uz.pdf", lessonPath(lesson, "DE"))
         assertEquals("lessons/other.pdf", lessonPath("lessons/other.pdf", "RU"))
+        assertEquals("lessons/osteology_ru.pdf", lessonPath("lessons/osteology.pdf", "RU"))
+        assertEquals("lessons/osteology_en.pdf", lessonPath("lessons/osteology.pdf", "EN"))
         introductoryLessons.forEach { l -> assertEquals(setOf("UZ", "RU", "EN"), l.files.keys); l.files.values.forEach { lessonFileSpec(it) } }
     }
 

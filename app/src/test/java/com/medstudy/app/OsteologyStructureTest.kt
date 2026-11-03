@@ -36,9 +36,13 @@ class OsteologyStructureTest {
             assertEquals(listOf("Общие сведения", "Шейные позвонки", "Грудные позвонки", "Поясничные позвонки", "Крестец и копчик"), children.map { it.titleRu })
             assertEquals(listOf("General concepts", "Cervical vertebrae", "Thoracic vertebrae", "Lumbar vertebrae", "Sacrum and coccyx"), children.map { it.titleEn })
             val bundled = dao.observeResources().first().filter { it.subjectId == anatomyId }
-            assertEquals(1, bundled.size)
-            assertEquals(listOf("Odam organizmi — PDF", "Организм человека — PDF", "The human body — PDF"), bundled.single().let { listOf(it.titleUz, it.titleRu, it.titleEn) })
-            assertTrue(bundled.all { it.topicId == intro.id && it.assetPath.isNotBlank() })
+            assertEquals(2, bundled.size)
+            val humanBody = bundled.single { it.assetPath == "lessons/human_body.pdf" }
+            val osteologyPdf = bundled.single { it.assetPath == "lessons/osteology.pdf" }
+            assertEquals(listOf("Odam organizmi — PDF", "Организм человека — PDF", "The human body — PDF"), listOf(humanBody.titleUz, humanBody.titleRu, humanBody.titleEn))
+            assertEquals(listOf("Osteologiya — PDF", "Остеология — PDF", "Osteology — PDF"), listOf(osteologyPdf.titleUz, osteologyPdf.titleRu, osteologyPdf.titleEn))
+            assertEquals(intro.id, humanBody.topicId)
+            assertEquals(children.first().id, osteologyPdf.topicId)
             dao.insertMaterial(MedicalMaterialEntity(topicId = children.first().id, titleUz = "Yangi manba", titleRu = "", titleEn = "", contentUz = "Muallif joylagan manba", contentRu = "", contentEn = ""))
             initializeDatabase(db)
             assertEquals(topics, dao.getTopicsBySubject(anatomyId).first())

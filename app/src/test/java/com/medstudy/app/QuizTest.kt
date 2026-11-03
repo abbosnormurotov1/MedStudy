@@ -47,7 +47,8 @@ class QuizTest {
             assertTrue(quiz.questions.size >= 10)
         }
         assertEquals(anatomyIntroTitle.uz, quizzes.single { it.id == "anatomy-human-body-intro" }.topicUz)
-        assertEquals(1, quizzes.size)
+        assertEquals(spineSections.first().uz, quizzes.single { it.id == "anatomy-osteology-general" }.topicUz)
+        assertEquals(2, quizzes.size)
     }
 
     @Test fun invalidContentIsRejected() {
