@@ -3,6 +3,7 @@ package com.medstudy.app.data
 import androidx.room.withTransaction
 import com.medstudy.app.subjects
 import com.medstudy.app.studyResources
+import com.medstudy.app.anatomyIntroTitle
 import com.medstudy.app.spineTitle
 import com.medstudy.app.spineSections
 import com.medstudy.app.introductoryLessons
@@ -17,6 +18,11 @@ suspend fun initializeDatabase(database: MedStudyDatabase) {
                 dao.insertSubject(SubjectEntity(titleUz = s.uz, titleRu = s.ru, titleEn = s.en))
         }
         val anatomyId = requireNotNull(dao.getSubjectIdByUzTitle("Anatomiya"))
+        // sortOrder -1 keeps the introduction above Osteology on existing installs too.
+        val introId = dao.findTopicId(anatomyId, anatomyIntroTitle.uz) ?: dao.insertTopic(
+            TopicEntity(subjectId = anatomyId, sortOrder = -1,
+                titleUz = anatomyIntroTitle.uz, titleRu = anatomyIntroTitle.ru, titleEn = anatomyIntroTitle.en)
+        ).toInt()
         val osteologyId = dao.findTopicId(anatomyId, "Osteologiya") ?: dao.insertTopic(
             TopicEntity(subjectId = anatomyId, titleUz = "Osteologiya", titleRu = "Остеология", titleEn = "Osteology")
         ).toInt()
@@ -30,11 +36,12 @@ suspend fun initializeDatabase(database: MedStudyDatabase) {
                     titleUz = title.uz, titleRu = title.ru, titleEn = title.en))
             }
         }
-        val generalId = requireNotNull(dao.findChildTopicId(spineId, spineSections.first().uz))
         dao.deleteMaterialsByAssetPath(retiredLessonPaths)
         introductoryLessons.forEach { lesson ->
-            if (dao.findBundledMaterialId(generalId, lesson.assetPath) == null) {
-                dao.insertMaterial(MedicalMaterialEntity(topicId = generalId,
+            // 1.4.1 placed the lesson under "Umumiy tushunchalar"; moving keeps its id, bookmarks and progress.
+            dao.moveMaterialByAssetPath(lesson.assetPath, introId)
+            if (dao.findBundledMaterialId(introId, lesson.assetPath) == null) {
+                dao.insertMaterial(MedicalMaterialEntity(topicId = introId,
                     titleUz = lesson.title.uz, titleRu = lesson.title.ru, titleEn = lesson.title.en,
                     contentUz = lesson.description.uz, contentRu = lesson.description.ru, contentEn = lesson.description.en,
                     materialType = lesson.type, assetPath = lesson.assetPath))

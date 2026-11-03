@@ -69,6 +69,8 @@ val subjects = listOf(
 
 /** Display order is the author's learning sequence, shared by all interface languages. */
 data class TopicTitle(val uz: String, val ru: String, val en: String)
+/** First Anatomy section, shown before Osteology: the introductory reading and its quiz. */
+val anatomyIntroTitle = TopicTitle("Anatomiyaga kirish", "Введение в анатомию", "Introduction to anatomy")
 val spineTitle = TopicTitle("Umurtqa pog‘onasi anatomiyasi", "Анатомия позвоночного столба", "Anatomy of the vertebral column")
 val spineSections = listOf(
     TopicTitle("Umumiy tushunchalar", "Общие сведения", "General concepts"),

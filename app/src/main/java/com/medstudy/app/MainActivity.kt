@@ -249,7 +249,6 @@ private fun StudyShell(database: MedStudyDatabase, language: String, changeLangu
                         val children = topics.filter { it.parentId == if (topicId == -1) null else topicId }
                         val topicResources = resources.filter { it.topicId == topicId }
                         val topicQuizzes = quizCatalog.quizzes.filter { it.subjectUz == subject.titleUz && it.topicUz == (currentTopic?.titleUz ?: "") }
-                        items(topicQuizzes, key = { "quiz_${it.id}" }) { q -> QuizCard(q, language, quizStore) { quizId = q.id } }
                         if (children.isEmpty() && topicResources.isEmpty() && topicQuizzes.isEmpty()) item {
                             EmptyMessage(tr("Manba hali joylanmagan", "Материал ещё не добавлен", "Resource not added yet"),
                                 tr("Bu bo‘lim uchun o‘quv manbasi keyinroq joylanadi.", "Учебный материал для этого раздела будет добавлен позже.", "Learning resources for this section will be added later."))
@@ -267,6 +266,8 @@ private fun StudyShell(database: MedStudyDatabase, language: String, changeLangu
                         items(topicResources, key = { "resource_${it.id}" }) { r ->
                             ResourceCard(r, language, r.id.toString() in saved, { saved = store.toggleSaved(r.id) }) { open(r) }
                         }
+                        // Read first, then test: a topic's quiz follows its materials.
+                        items(topicQuizzes, key = { "quiz_${it.id}" }) { q -> QuizCard(q, language, quizStore) { quizId = q.id } }
                     }
                     section == "subjects" || tab == "library" -> {
                         item { SearchBox(query, { query = it }, tr("Fan qidirish", "Поиск предметов", "Search subjects"), language) }
