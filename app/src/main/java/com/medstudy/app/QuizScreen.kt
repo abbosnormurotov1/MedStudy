@@ -233,7 +233,7 @@ internal fun QuizScreen(quiz: Quiz, language: String, store: QuizStore, modifier
 }
 
 @Composable
-private fun answerColors(right: Boolean): Pair<Color, Color> {
+internal fun answerColors(right: Boolean): Pair<Color, Color> {
     val dark = MaterialTheme.colorScheme.background.luminance() < .5f
     return if (right) { if (dark) Color(0xFF1E4630) to Color(0xFFB8F0C8) else Color(0xFFDDF4E4) to Color(0xFF1B5E37) }
     else MaterialTheme.colorScheme.errorContainer to MaterialTheme.colorScheme.onErrorContainer

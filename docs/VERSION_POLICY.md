@@ -22,6 +22,8 @@
 
 1.6.0 — lotin flesh-kartalari (2-bosqich, 1-qism).
 
-Joriy yangilanish: versionName `1.6.0`, versionCode `39`.
+1.7.0 — mini o‘yinlar (2-bosqich, 2-qism).
+
+Joriy yangilanish: versionName `1.7.0`, versionCode `40`.
 
 Lug‘at belgisi haqiqiy faol atamalar sonidan olinadi: 6900 dan kam — `5000+`; 6900–7000 — `7000`; 7000 dan ko‘p — `7000+`. Foydalanuvchi shartlaridagi 7000–7100 oralig‘i ikki bandga tushadi; 7000 dan ortiq uchun aniq `7000+` bandi ustun olindi. Joriy 8318 atama uchun `7000+` ko‘rsatiladi. Bo‘sh qidiruvda jami son chiqarilmaydi.
