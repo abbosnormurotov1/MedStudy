@@ -25,14 +25,15 @@ import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.delay
 
 internal data class QuizCatalogState(val quizzes: List<Quiz>, val loading: Boolean, val failed: Boolean, val retry: () -> Unit)
+internal data class HostedListState<T>(val items: List<T>, val loading: Boolean, val failed: Boolean, val retry: () -> Unit)
 
-/** Shows the offline copy at once, then refreshes from R2 whenever the network is available. */
+/** Shows the offline copy of a hosted list at once, then refreshes from R2 whenever the network is available. */
 @Composable
-internal fun rememberQuizCatalog(onlineOverride: Boolean? = null, cached: (() -> List<Quiz>?)? = null,
-    refresh: (suspend () -> List<Quiz>)? = null): QuizCatalogState {
+internal fun <T> rememberHostedList(catalog: HostedCatalog<List<T>>, onlineOverride: Boolean? = null, cached: (() -> List<T>?)? = null,
+    refresh: (suspend () -> List<T>)? = null): HostedListState<T> {
     val context = LocalContext.current
     val connected = onlineOverride ?: rememberInternetConnection(context)
-    var quizzes by remember { mutableStateOf(cached?.invoke() ?: QuizCatalog.cached(context).orEmpty()) }
+    var items by remember { mutableStateOf(cached?.invoke() ?: catalog.cached(context).orEmpty()) }
     var loading by remember { mutableStateOf(false) }
     var failed by remember { mutableStateOf(false) }
     var fresh by remember { mutableStateOf(false) }
@@ -40,13 +41,18 @@ internal fun rememberQuizCatalog(onlineOverride: Boolean? = null, cached: (() ->
     LaunchedEffect(connected, retry) {
         if (!connected || fresh) return@LaunchedEffect
         loading = true; failed = false
-        try { quizzes = refresh?.invoke() ?: QuizCatalog.refresh(context); fresh = true }
+        try { items = refresh?.invoke() ?: catalog.refresh(context); fresh = true }
         catch (e: CancellationException) { throw e }
         catch (_: Exception) { failed = true }
         finally { loading = false }
     }
-    return QuizCatalogState(quizzes, loading, failed || (!connected && quizzes.isEmpty())) { fresh = false; retry++ }
+    return HostedListState(items, loading, failed || (!connected && items.isEmpty())) { fresh = false; retry++ }
 }
+
+@Composable
+internal fun rememberQuizCatalog(onlineOverride: Boolean? = null, cached: (() -> List<Quiz>?)? = null,
+    refresh: (suspend () -> List<Quiz>)? = null): QuizCatalogState =
+    rememberHostedList(QuizCatalog, onlineOverride, cached, refresh).let { QuizCatalogState(it.items, it.loading, it.failed, it.retry) }
 
 @Composable
 internal fun QuizListScreen(state: QuizCatalogState, language: String, store: QuizStore, subjectTitle: (String) -> String,

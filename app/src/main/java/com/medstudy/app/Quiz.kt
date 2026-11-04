@@ -119,17 +119,16 @@ class QuizStore(context: Context, accountId: String?) {
     }
 }
 
-object QuizCatalog {
-    const val PATH = "quizzes/catalog.json"
-    private const val MAX_BYTES = 4_000_000
-    fun cacheFile(context: Context) = File(context.noBackupFilesDir, PATH)
-    fun cached(context: Context): List<Quiz>? = cacheFile(context).takeIf { it.isFile }?.let { file ->
-        try { parseQuizCatalog(file.readText()) } catch (_: Exception) { null }
+/** A JSON catalog hosted on R2, validated before it replaces the offline copy. */
+open class HostedCatalog<T>(val path: String, private val parse: (String) -> T, private val maxBytes: Int = 4_000_000) {
+    fun cacheFile(context: Context) = File(context.noBackupFilesDir, path)
+    fun cached(context: Context): T? = cacheFile(context).takeIf { it.isFile }?.let { file ->
+        try { parse(file.readText()) } catch (_: Exception) { null }
     }
     /** Downloads, validates, then atomically replaces the offline copy; a bad upload never erases a good cache. */
     suspend fun refresh(context: Context, base: String = BuildConfig.MEDIA_BASE_URL,
-        open: (URL) -> HttpURLConnection = { it.openConnection() as HttpURLConnection }): List<Quiz> = withContext(Dispatchers.IO) {
-        val connection = open(URL(hostedUrl(PATH, base)))
+        open: (URL) -> HttpURLConnection = { it.openConnection() as HttpURLConnection }): T = withContext(Dispatchers.IO) {
+        val connection = open(URL(hostedUrl(path, base)))
         try {
             connection.connectTimeout = 15_000
             connection.readTimeout = 20_000
@@ -137,20 +136,22 @@ object QuizCatalog {
             connection.setRequestProperty("Cache-Control", "no-cache")
             if (connection.responseCode != HttpURLConnection.HTTP_OK) throw IOException("HTTP ${connection.responseCode}")
             val bytes = connection.inputStream.use { input ->
-                val data = input.readNBytesCompat(MAX_BYTES + 1)
-                if (data.size > MAX_BYTES) throw IOException("Quiz catalog too large")
+                val data = input.readNBytesCompat(maxBytes + 1)
+                if (data.size > maxBytes) throw IOException("Catalog too large: $path")
                 data
             }
             val payload = bytes.toString(Charsets.UTF_8)
-            val quizzes = parseQuizCatalog(payload)
+            val parsed = parse(payload)
             val target = cacheFile(context).apply { parentFile?.mkdirs() }
-            val partial = File(target.parentFile, "catalog.json.part")
+            val partial = File(target.parentFile, target.name + ".part")
             partial.writeText(payload)
-            if (!partial.renameTo(target)) { target.delete(); if (!partial.renameTo(target)) throw IOException("Could not save quizzes") }
-            quizzes
+            if (!partial.renameTo(target)) { target.delete(); if (!partial.renameTo(target)) throw IOException("Could not save $path") }
+            parsed
         } finally { connection.disconnect() }
     }
 }
+
+object QuizCatalog : HostedCatalog<List<Quiz>>("quizzes/catalog.json", ::parseQuizCatalog)
 
 private fun java.io.InputStream.readNBytesCompat(limit: Int): ByteArray {
     val output = java.io.ByteArrayOutputStream()

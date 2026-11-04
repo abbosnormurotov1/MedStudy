@@ -29,7 +29,7 @@ import kotlinx.coroutines.withContext
 @OptIn(ExperimentalFoundationApi::class, ExperimentalLayoutApi::class)
 @Composable
 internal fun OnlineDictionaryScreen(language: String, modifier: Modifier = Modifier, onlineOverride: Boolean? = null,
-    load: (suspend () -> List<OnlineTerm>)? = null) {
+    load: (suspend () -> List<OnlineTerm>)? = null, openFlashcards: (() -> Unit)? = null) {
     val focus = LocalFocusManager.current
     val context=LocalContext.current
     val prefs=remember { context.getSharedPreferences("medstudy_settings", android.content.Context.MODE_PRIVATE) }
@@ -73,6 +73,9 @@ internal fun OnlineDictionaryScreen(language: String, modifier: Modifier = Modif
                     Column(Modifier.weight(1f), verticalArrangement=Arrangement.spacedBy(4.dp)) {
                         Text(tr("Tibbiy lotin tili", "Медицинская латынь", "Medical Latin"),style=MaterialTheme.typography.titleLarge)
                         Text(tr("${dictionarySizeLabel(OnlineDictionary.CATALOG_SIZE)} so‘z va iboralar · Onlayn", "${dictionarySizeLabel(OnlineDictionary.CATALOG_SIZE)} слов и словосочетаний · Онлайн", "${dictionarySizeLabel(OnlineDictionary.CATALOG_SIZE)} words and phrases · Online"),style=MaterialTheme.typography.bodySmall)
+                    }
+                    if(openFlashcards!=null) FilledTonalButton(onClick=openFlashcards,modifier=Modifier.testTag("dictionary_flashcards")) {
+                        Icon(Icons.Outlined.Style,null,Modifier.size(18.dp));Spacer(Modifier.width(6.dp));Text(tr("Kartalar","Карточки","Cards"))
                     }
                 }
             }

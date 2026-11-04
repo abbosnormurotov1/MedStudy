@@ -53,6 +53,7 @@ class GuestFlowTest {
     @Test fun quizzesOpenFromHomeAndFromTheirTopicOffline() {
         val context = ApplicationProvider.getApplicationContext<Context>()
         QuizCatalog.cacheFile(context).apply { parentFile?.mkdirs() }.writeText(java.io.File("../hosting/quizzes/catalog.json").readText())
+        DeckCatalog.cacheFile(context).apply { parentFile?.mkdirs() }.writeText(java.io.File("../hosting/flashcards/decks.json").readText())
         compose.activityRule.scenario.recreate()
         compose.onNodeWithText("Mehmon sifatida davom etish").performScrollTo().performClick()
         compose.waitUntil(15_000) { compose.onAllNodesWithText("Bugun nimani o‘rganamiz?").fetchSemanticsNodes().isNotEmpty() }
@@ -77,6 +78,8 @@ class GuestFlowTest {
         val pdf = compose.onNodeWithText("Odam organizmi — PDF").fetchSemanticsNode().boundsInRoot.top
         val quiz = compose.onNodeWithText("Odam organizmi — test", substring = true).fetchSemanticsNode().boundsInRoot.top
         assertTrue("Quiz must follow the PDF", pdf < quiz)
+        val deck = compose.onNodeWithText("Odam organizmi — atamalar").fetchSemanticsNode().boundsInRoot.top
+        assertTrue("Flashcards come after the quiz", quiz < deck)
         compose.runOnUiThread { compose.activity.onBackPressedDispatcher.onBackPressed() }
         compose.onNodeWithText("Osteologiya").performClick()
         compose.onNodeWithText("Umurtqa pog‘onasi anatomiyasi").performClick()
@@ -84,7 +87,25 @@ class GuestFlowTest {
         val osteologyPdf = compose.onNodeWithText("Osteologiya — PDF").fetchSemanticsNode().boundsInRoot.top
         val osteologyQuiz = compose.onNodeWithText("Osteologiya — test", substring = true).fetchSemanticsNode().boundsInRoot.top
         assertTrue("Osteology quiz must follow its PDF", osteologyPdf < osteologyQuiz)
+        compose.onNodeWithTag("resource_list").performScrollToNode(hasText("Osteologiya — atamalar"))
+        compose.onNodeWithText("Osteologiya — atamalar").performClick()
+        compose.onNodeWithText("Osteologiya — atamalar").assertExists()
+        compose.onNodeWithTag("flash_today").assertTextEquals("Bugun: 0 ta takrorlash, 10 ta yangi")
+        compose.onNodeWithTag("flash_start").performClick()
+        capturePreview("flash-front")
+        compose.onNodeWithTag("flash_flip").performClick()
+        compose.waitForIdle()
+        capturePreview("flash-back")
+        compose.onNodeWithContentDescription("Orqaga").performClick()
+        compose.onNodeWithContentDescription("Profil").performClick()
+        compose.onNodeWithContentDescription("Bosh sahifa").performClick()
+        compose.onNodeWithTag("resource_list").performScrollToNode(hasTestTag("home_flashcards"))
+        compose.onNodeWithTag("home_flashcards").performClick()
+        compose.onNodeWithTag("flash_streak").assertExists()
+        capturePreview("flash-list")
+        compose.onNodeWithText("Butun lug‘at").assertExists()
         QuizCatalog.cacheFile(context).delete()
+        DeckCatalog.cacheFile(context).delete()
     }
     @Test fun spineSectionsFollowTheSelectedLanguageAndBackNavigation() {
         compose.onNodeWithText("Mehmon sifatida davom etish").performScrollTo().performClick()
