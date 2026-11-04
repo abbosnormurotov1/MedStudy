@@ -295,19 +295,19 @@ private fun StudyShell(database: MedStudyDatabase, language: String, changeLangu
                             }
                         } }
                         item { Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                            Metric(allSubjects.size.toString(), tr("Fanlar", "Предметы", "Subjects"), Modifier.weight(1f)) { section = "subjects" }
+                            Metric(allSubjects.size.toString(), tr("Fanlar", "Предметы", "Subjects"), Modifier.weight(1f).testTag("home_subjects")) { section = "subjects" }
                             Metric(resources.count { it.id.toString() in completed }.toString(), tr("O‘qilgan", "Прочитано", "Read"), Modifier.weight(1f))
                             Metric(resources.count { it.id.toString() in saved }.toString(), tr("Saqlangan", "Сохранено", "Saved"), Modifier.weight(1f)) { section = "saved" }
                         } }
                         val last = resources.find { it.id == lastRead }
                         if (last != null) item { ActionCard(tr("O‘qishni davom ettirish", "Продолжить чтение", "Continue reading"), last.title(language), Icons.Outlined.History) { open(last) } }
                         item { Text(tr("O‘quv makoningiz", "Ваше обучение", "Your study space"), style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold) }
-                        item { Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                            StudyShortcut(tr("Barcha fanlar", "Все предметы", "All subjects"), tr("${allSubjects.size} ta fan", "${allSubjects.size} предметов", "${allSubjects.size} subjects"), Icons.Outlined.School, Modifier.weight(1f)) { section = "subjects" }
-                            StudyShortcut(tr("Lotin tili lug‘ati", "Латинский словарь", "Latin dictionary"), tr("${dictionarySizeLabel(OnlineDictionary.CATALOG_SIZE)} so‘z va iboralar", "${dictionarySizeLabel(OnlineDictionary.CATALOG_SIZE)} слов и словосочетаний", "${dictionarySizeLabel(OnlineDictionary.CATALOG_SIZE)} words and phrases"), Icons.Outlined.Translate, Modifier.weight(1f)) { section = "latin" }
+                        // Subjects are reached from the banner and the "Fanlar" metric; the dictionary gets the featured card.
+                        item { DictionaryFeature(language) { section = "latin" } }
+                        item { Row(Modifier.fillMaxWidth().height(IntrinsicSize.Max), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                            StudyShortcut(tr("Testlar", "Тесты", "Quizzes"), tr("Mashq va imtihon", "Тренировка и экзамен", "Practice and exam"), Icons.Outlined.Quiz, Modifier.weight(1f).fillMaxHeight()) { section = "quiz" }
+                            StudyShortcut(tr("Yuklanganlar", "Загрузки", "Downloads"), tr("Internetsiz o‘qish", "Без интернета", "Offline study"), Icons.Outlined.Download, Modifier.weight(1f).fillMaxHeight()) { tab = "downloads"; section = ""; subjectId = -1; topicId = -1 }
                         } }
-                        item { ActionCard(tr("Testlar", "Тесты", "Quizzes"), tr("Mavzular bo‘yicha savollar · Mashq va imtihon", "Вопросы по темам · Тренировка и экзамен", "Topic questions · Practice and exam"), Icons.Outlined.Quiz) { section = "quiz" } }
-                        item { ActionCard(tr("Yuklanganlar", "Загрузки", "Downloads"), tr("Internetsiz o‘qish uchun darslar", "Уроки для чтения без интернета", "Lessons for offline study"), Icons.Outlined.Download) { tab = "downloads"; section = ""; subjectId = -1; topicId = -1 } }
                     }
                 }
                 item { Spacer(Modifier.height(8.dp)) }
@@ -408,6 +408,36 @@ private fun ReaderScreen(resource: ResourceItem, language: String, completed: Bo
         Button(onClick = finish, enabled = !completed, modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp)) {
             Icon(Icons.Outlined.CheckCircleOutline, null); Spacer(Modifier.width(8.dp))
             Text(localized(language, if (completed) "O‘qilgan" else "O‘qib bo‘ldim", if (completed) "Прочитано" else "Отметить прочитанным", if (completed) "Completed" else "Mark as read"))
+        }
+    }
+}
+
+/** The Latin dictionary as the home page's featured, full-width card. */
+@Composable
+private fun DictionaryFeature(language: String, open: () -> Unit) {
+    fun tr(uz: String, ru: String, en: String) = localized(language, uz, ru, en)
+    val size = dictionarySizeLabel(OnlineDictionary.CATALOG_SIZE)
+    Surface(onClick = open, modifier = Modifier.fillMaxWidth().testTag("home_dictionary"), shape = MaterialTheme.shapes.large,
+        color = MaterialTheme.colorScheme.primaryContainer, contentColor = MaterialTheme.colorScheme.onPrimaryContainer) {
+        Column(Modifier.padding(22.dp).heightIn(min = 168.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
+            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(16.dp)) {
+                Surface(shape = MaterialTheme.shapes.medium, color = MaterialTheme.colorScheme.primary) {
+                    Icon(Icons.Outlined.Translate, null, Modifier.padding(14.dp).size(36.dp), tint = MaterialTheme.colorScheme.onPrimary)
+                }
+                Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                    Text(tr("Lotin tili lug‘ati", "Латинский словарь", "Latin dictionary"), style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold)
+                    Text(tr("$size so‘z va iboralar", "$size слов и словосочетаний", "$size words and phrases"), style = MaterialTheme.typography.titleMedium)
+                }
+            }
+            Text(tr("Anatomik atamalarni ikki tomonga qidiring: lotincha ↔ o‘zbekcha, ruscha, inglizcha",
+                "Ищите анатомические термины в обе стороны: латынь ↔ узбекский, русский, английский",
+                "Search anatomical terms both ways: Latin ↔ Uzbek, Russian, English"), style = MaterialTheme.typography.bodyMedium)
+            Surface(shape = androidx.compose.foundation.shape.RoundedCornerShape(50), color = MaterialTheme.colorScheme.primary) {
+                Row(Modifier.heightIn(min = 44.dp).padding(horizontal = 18.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(4.dp)) {
+                    Text(tr("Lug‘atni ochish", "Открыть словарь", "Open dictionary"), color = MaterialTheme.colorScheme.onPrimary, fontWeight = FontWeight.Bold)
+                    Icon(Icons.AutoMirrored.Outlined.NavigateNext, null, tint = MaterialTheme.colorScheme.onPrimary)
+                }
+            }
         }
     }
 }

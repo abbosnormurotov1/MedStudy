@@ -34,8 +34,8 @@ class GuestFlowTest {
         } catch (error: Throwable) {
                 throw error
         }
-        compose.onNodeWithTag("resource_list").performScrollToNode(hasText("Barcha fanlar"))
-        compose.onNodeWithText("Barcha fanlar").performClick()
+        compose.onNodeWithTag("resource_list").performScrollToNode(hasTestTag("home_subjects"))
+        compose.onNodeWithTag("home_subjects").performClick()
         compose.onNodeWithText("Biokimyo").performClick()
         compose.waitUntil(15_000) { compose.onAllNodes(hasText("Fermentlar va kataliz") and hasClickAction()).fetchSemanticsNodes().isNotEmpty() }
         compose.onNode(hasText("Fermentlar va kataliz") and hasClickAction()).performClick()
@@ -66,8 +66,8 @@ class GuestFlowTest {
         compose.onNodeWithText("Chiqish").performClick()
         compose.onNodeWithText("Mashq rejimi").assertDoesNotExist()
         compose.onNodeWithContentDescription("Orqaga").performClick()
-        compose.onNodeWithTag("resource_list").performScrollToNode(hasText("Barcha fanlar"))
-        compose.onNodeWithText("Barcha fanlar").performClick()
+        compose.onNodeWithTag("resource_list").performScrollToNode(hasTestTag("home_subjects"))
+        compose.onNodeWithTag("home_subjects").performClick()
         compose.onNodeWithTag("resource_list").performScrollToNode(hasText("Anatomiya"))
         compose.onNodeWithText("Anatomiya").performClick()
         compose.waitUntil(15_000) { compose.onAllNodesWithText("Osteologiya").fetchSemanticsNodes().isNotEmpty() }
@@ -101,8 +101,9 @@ class GuestFlowTest {
                 compose.onNodeWithText(languageName).performScrollTo().performClick()
                 compose.onNodeWithContentDescription(labels.home).performClick()
             }
-            compose.onNodeWithTag("resource_list").performScrollToNode(hasText(labels.all))
-            compose.onNodeWithText(labels.all).performClick()
+            compose.onNodeWithTag("resource_list").performScrollToNode(hasTestTag("home_subjects"))
+            compose.onNodeWithTag("home_subjects").performClick()
+            compose.onNodeWithText(labels.all).assertDoesNotExist()
             compose.onNodeWithTag("resource_list").performScrollToNode(hasText(labels.anatomy))
             compose.onNodeWithText(labels.anatomy).performClick()
             compose.waitUntil(15_000) { compose.onAllNodesWithText(labels.osteology).fetchSemanticsNodes().isNotEmpty() }
@@ -173,6 +174,13 @@ class GuestFlowTest {
         capturePreview("home")
         compose.onNodeWithTag("nav_home").assertIsSelected()
         compose.onNodeWithTag("nav_home").assertTextEquals("Bosh sahifa")
+        // One way into subjects (the "Fanlar" metric) and a featured dictionary card.
+        compose.onNodeWithTag("resource_list").performScrollToNode(hasTestTag("home_dictionary"))
+        compose.onNodeWithTag("home_dictionary").assertExists()
+        compose.onNodeWithText("Lug‘atni ochish").assertExists()
+        compose.onNodeWithText("Barcha fanlar").assertDoesNotExist()
+        capturePreview("home-study-space")
+        compose.onNodeWithTag("resource_list").performScrollToIndex(0)
         compose.onNodeWithTag("resource_list").performScrollToIndex(5)
         compose.onNodeWithText("O‘quv materiallari").assertDoesNotExist()
         compose.onNodeWithText("Odam organizmi — PDF").assertDoesNotExist()
@@ -195,8 +203,8 @@ class GuestFlowTest {
     @Test fun savedLessonsCanBeReopenedFromProfileAndRemovedFromTheCollection() {
         compose.onNodeWithText("Mehmon sifatida davom etish").performScrollTo().performClick()
         compose.waitUntil(15_000) { compose.onAllNodesWithText("Bugun nimani o‘rganamiz?").fetchSemanticsNodes().isNotEmpty() }
-        compose.onNodeWithTag("resource_list").performScrollToNode(hasText("Barcha fanlar"))
-        compose.onNodeWithText("Barcha fanlar").performClick()
+        compose.onNodeWithTag("resource_list").performScrollToNode(hasTestTag("home_subjects"))
+        compose.onNodeWithTag("home_subjects").performClick()
         compose.onNodeWithText("Biokimyo").performClick()
         compose.waitUntil(15_000) { compose.onAllNodes(hasText("Fermentlar va kataliz") and hasClickAction()).fetchSemanticsNodes().isNotEmpty() }
         compose.onNode(hasText("Fermentlar va kataliz") and hasClickAction()).performClick()
