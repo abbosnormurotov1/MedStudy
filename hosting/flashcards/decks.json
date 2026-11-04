@@ -1,0 +1,990 @@
+{
+  "schema": 1,
+  "decks": [
+    {
+      "id": "anatomy-intro-terms",
+      "subject": "Anatomiya",
+      "topic": "Anatomiyaga kirish",
+      "title": {
+        "uz": "Odam organizmi — atamalar",
+        "ru": "Организм человека — термины",
+        "en": "The human body — terms"
+      },
+      "newPerDay": 10,
+      "terms": [
+        {
+          "id": "t001",
+          "latin": "planum sagittale",
+          "uz": "sagittal sath",
+          "ru": "сагиттальная плоскость",
+          "en": "sagittal plane"
+        },
+        {
+          "id": "t002",
+          "latin": "planum medianum",
+          "uz": "o‘rta (median) sath",
+          "ru": "срединная (медианная) плоскость",
+          "en": "median plane"
+        },
+        {
+          "id": "t003",
+          "latin": "planum frontale",
+          "uz": "frontal sath",
+          "ru": "фронтальная плоскость",
+          "en": "frontal (coronal) plane"
+        },
+        {
+          "id": "t004",
+          "latin": "planum horizontale",
+          "uz": "gorizontal sath",
+          "ru": "горизонтальная плоскость",
+          "en": "horizontal (transverse) plane"
+        },
+        {
+          "id": "t005",
+          "latin": "superior",
+          "uz": "yuqori",
+          "ru": "верхний",
+          "en": "superior"
+        },
+        {
+          "id": "t006",
+          "latin": "inferior",
+          "uz": "pastki",
+          "ru": "нижний",
+          "en": "inferior"
+        },
+        {
+          "id": "t007",
+          "latin": "cranialis",
+          "uz": "kranial — bosh tomonga",
+          "ru": "краниальный — к голове",
+          "en": "cranial — towards the head"
+        },
+        {
+          "id": "t008",
+          "latin": "caudalis",
+          "uz": "kaudal — dum (pastki) tomonga",
+          "ru": "каудальный — к хвостовому концу",
+          "en": "caudal — towards the tail end"
+        },
+        {
+          "id": "t009",
+          "latin": "anterior",
+          "uz": "oldingi",
+          "ru": "передний",
+          "en": "anterior"
+        },
+        {
+          "id": "t010",
+          "latin": "ventralis",
+          "uz": "ventral (oldingi)",
+          "ru": "вентральный (передний)",
+          "en": "ventral (anterior)"
+        },
+        {
+          "id": "t011",
+          "latin": "posterior",
+          "uz": "orqa",
+          "ru": "задний",
+          "en": "posterior"
+        },
+        {
+          "id": "t012",
+          "latin": "dorsalis",
+          "uz": "dorsal (orqa)",
+          "ru": "дорсальный (задний)",
+          "en": "dorsal (posterior)"
+        },
+        {
+          "id": "t013",
+          "latin": "medialis",
+          "uz": "medial — o‘rta sathga yaqin",
+          "ru": "медиальный — ближе к срединной плоскости",
+          "en": "medial — closer to the median plane"
+        },
+        {
+          "id": "t014",
+          "latin": "lateralis",
+          "uz": "lateral — yon tomondagi",
+          "ru": "латеральный — боковой",
+          "en": "lateral — towards the side"
+        },
+        {
+          "id": "t015",
+          "latin": "intermedius",
+          "uz": "oraliqdagi",
+          "ru": "промежуточный",
+          "en": "intermediate"
+        },
+        {
+          "id": "t016",
+          "latin": "internus",
+          "uz": "ichki",
+          "ru": "внутренний",
+          "en": "internal"
+        },
+        {
+          "id": "t017",
+          "latin": "externus",
+          "uz": "tashqi",
+          "ru": "наружный",
+          "en": "external"
+        },
+        {
+          "id": "t018",
+          "latin": "profundus",
+          "uz": "chuqur",
+          "ru": "глубокий",
+          "en": "deep"
+        },
+        {
+          "id": "t019",
+          "latin": "superficialis",
+          "uz": "yuza",
+          "ru": "поверхностный",
+          "en": "superficial"
+        },
+        {
+          "id": "t020",
+          "latin": "proximalis",
+          "uz": "proksimal — tanaga yaqin",
+          "ru": "проксимальный — ближе к туловищу",
+          "en": "proximal — closer to the trunk"
+        },
+        {
+          "id": "t021",
+          "latin": "distalis",
+          "uz": "distal — tanadan uzoq",
+          "ru": "дистальный — дальше от туловища",
+          "en": "distal — farther from the trunk"
+        },
+        {
+          "id": "t022",
+          "latin": "dexter",
+          "uz": "o‘ng",
+          "ru": "правый",
+          "en": "right"
+        },
+        {
+          "id": "t023",
+          "latin": "sinister",
+          "uz": "chap",
+          "ru": "левый",
+          "en": "left"
+        },
+        {
+          "id": "t024",
+          "latin": "linea mediana anterior",
+          "uz": "oldingi o‘rta chiziq",
+          "ru": "передняя срединная линия",
+          "en": "anterior median line"
+        },
+        {
+          "id": "t025",
+          "latin": "linea sternalis",
+          "uz": "to‘sh chizig‘i",
+          "ru": "грудинная линия",
+          "en": "sternal line"
+        },
+        {
+          "id": "t026",
+          "latin": "linea parasternalis",
+          "uz": "to‘sh yoni chizig‘i",
+          "ru": "окологрудинная линия",
+          "en": "parasternal line"
+        },
+        {
+          "id": "t027",
+          "latin": "linea medioclavicularis",
+          "uz": "o‘mrov o‘rta chizig‘i",
+          "ru": "среднеключичная линия",
+          "en": "midclavicular line"
+        },
+        {
+          "id": "t028",
+          "latin": "linea axillaris anterior",
+          "uz": "qo‘ltiqning oldingi chizig‘i",
+          "ru": "передняя подмышечная линия",
+          "en": "anterior axillary line"
+        },
+        {
+          "id": "t029",
+          "latin": "linea axillaris media",
+          "uz": "qo‘ltiqning o‘rta chizig‘i",
+          "ru": "средняя подмышечная линия",
+          "en": "mid-axillary line"
+        },
+        {
+          "id": "t030",
+          "latin": "linea axillaris posterior",
+          "uz": "qo‘ltiqning orqa chizig‘i",
+          "ru": "задняя подмышечная линия",
+          "en": "posterior axillary line"
+        },
+        {
+          "id": "t031",
+          "latin": "linea scapularis",
+          "uz": "kurak chizig‘i",
+          "ru": "лопаточная линия",
+          "en": "scapular line"
+        },
+        {
+          "id": "t032",
+          "latin": "linea paravertebralis",
+          "uz": "umurtqa yoni chizig‘i",
+          "ru": "околопозвоночная линия",
+          "en": "paravertebral line"
+        },
+        {
+          "id": "t033",
+          "latin": "linea mediana posterior",
+          "uz": "orqa o‘rta chiziq",
+          "ru": "задняя срединная линия",
+          "en": "posterior median line"
+        },
+        {
+          "id": "t034",
+          "latin": "cellula",
+          "uz": "hujayra",
+          "ru": "клетка",
+          "en": "cell"
+        },
+        {
+          "id": "t035",
+          "latin": "textus",
+          "uz": "to‘qima",
+          "ru": "ткань",
+          "en": "tissue"
+        },
+        {
+          "id": "t036",
+          "latin": "textus epithelialis",
+          "uz": "epiteliy to‘qima",
+          "ru": "эпителиальная ткань",
+          "en": "epithelial tissue"
+        },
+        {
+          "id": "t037",
+          "latin": "textus muscularis",
+          "uz": "mushak to‘qima",
+          "ru": "мышечная ткань",
+          "en": "muscle tissue"
+        },
+        {
+          "id": "t038",
+          "latin": "textus nervosus",
+          "uz": "nerv to‘qima",
+          "ru": "нервная ткань",
+          "en": "nervous tissue"
+        },
+        {
+          "id": "t039",
+          "latin": "acceleratio",
+          "uz": "tezlashish (akseleratsiya)",
+          "ru": "ускорение (акселерация)",
+          "en": "speeding up (acceleration)"
+        },
+        {
+          "id": "t040",
+          "latin": "humor",
+          "uz": "suyuqlik",
+          "ru": "жидкость",
+          "en": "fluid"
+        },
+        {
+          "id": "t041",
+          "latin": "frons",
+          "uz": "peshona",
+          "ru": "лоб",
+          "en": "forehead"
+        },
+        {
+          "id": "t042",
+          "latin": "apparatus urogenitalis",
+          "uz": "siydik-tanosil apparati",
+          "ru": "мочеполовой аппарат",
+          "en": "urogenital apparatus"
+        }
+      ]
+    },
+    {
+      "id": "osteology-terms",
+      "subject": "Anatomiya",
+      "topic": "Umumiy tushunchalar",
+      "title": {
+        "uz": "Osteologiya — atamalar",
+        "ru": "Остеология — термины",
+        "en": "Osteology — terms"
+      },
+      "newPerDay": 10,
+      "terms": [
+        {
+          "id": "t001",
+          "latin": "os",
+          "uz": "suyak",
+          "ru": "кость",
+          "en": "bone"
+        },
+        {
+          "id": "t002",
+          "latin": "ossa",
+          "uz": "suyaklar",
+          "ru": "кости",
+          "en": "bones"
+        },
+        {
+          "id": "t003",
+          "latin": "skeleton axiale",
+          "uz": "o‘q skeleti",
+          "ru": "осевой скелет",
+          "en": "axial skeleton"
+        },
+        {
+          "id": "t004",
+          "latin": "skeleton appendiculare",
+          "uz": "qo‘shimcha skelet (qo‘l-oyoq skeleti)",
+          "ru": "добавочный скелет (скелет конечностей)",
+          "en": "appendicular skeleton"
+        },
+        {
+          "id": "t005",
+          "latin": "systema skeletale",
+          "uz": "skelet suyaklari tizimi",
+          "ru": "система скелета",
+          "en": "skeletal system"
+        },
+        {
+          "id": "t006",
+          "latin": "pars ossea",
+          "uz": "suyak qismi",
+          "ru": "костная часть",
+          "en": "bony part"
+        },
+        {
+          "id": "t007",
+          "latin": "pars cartilaginea",
+          "uz": "tog‘ay qismi",
+          "ru": "хрящевая часть",
+          "en": "cartilaginous part"
+        },
+        {
+          "id": "t008",
+          "latin": "cartilagines articulares",
+          "uz": "bo‘g‘im tog‘aylari",
+          "ru": "суставные хрящи",
+          "en": "articular cartilages"
+        },
+        {
+          "id": "t009",
+          "latin": "cartilagines costales",
+          "uz": "qovurg‘a tog‘aylari",
+          "ru": "рёберные хрящи",
+          "en": "costal cartilages"
+        },
+        {
+          "id": "t010",
+          "latin": "cranium",
+          "uz": "kalla",
+          "ru": "череп",
+          "en": "skull"
+        },
+        {
+          "id": "t011",
+          "latin": "ossa faciei",
+          "uz": "yuz suyaklari",
+          "ru": "кости лицевого черепа",
+          "en": "facial bones"
+        },
+        {
+          "id": "t012",
+          "latin": "columna vertebralis",
+          "uz": "umurtqa pog‘onasi",
+          "ru": "позвоночный столб",
+          "en": "vertebral column"
+        },
+        {
+          "id": "t013",
+          "latin": "costae",
+          "uz": "qovurg‘alar",
+          "ru": "рёбра",
+          "en": "ribs"
+        },
+        {
+          "id": "t014",
+          "latin": "sternum",
+          "uz": "to‘sh suyagi",
+          "ru": "грудина",
+          "en": "sternum"
+        },
+        {
+          "id": "t015",
+          "latin": "os sacrum",
+          "uz": "dumg‘aza suyagi",
+          "ru": "крестец",
+          "en": "sacrum"
+        },
+        {
+          "id": "t016",
+          "latin": "os coccygis",
+          "uz": "dum suyagi",
+          "ru": "копчик",
+          "en": "coccyx"
+        },
+        {
+          "id": "t017",
+          "latin": "clavicula",
+          "uz": "o‘mrov suyagi",
+          "ru": "ключица",
+          "en": "clavicle"
+        },
+        {
+          "id": "t018",
+          "latin": "scapula",
+          "uz": "kurak suyagi",
+          "ru": "лопатка",
+          "en": "scapula"
+        },
+        {
+          "id": "t019",
+          "latin": "humerus",
+          "uz": "yelka suyagi",
+          "ru": "плечевая кость",
+          "en": "humerus"
+        },
+        {
+          "id": "t020",
+          "latin": "ulna",
+          "uz": "tirsak suyagi",
+          "ru": "локтевая кость",
+          "en": "ulna"
+        },
+        {
+          "id": "t021",
+          "latin": "radius",
+          "uz": "bilak suyagi",
+          "ru": "лучевая кость",
+          "en": "radius"
+        },
+        {
+          "id": "t022",
+          "latin": "ossa carpi",
+          "uz": "qo‘l kafti usti suyaklari",
+          "ru": "кости запястья",
+          "en": "carpal bones"
+        },
+        {
+          "id": "t023",
+          "latin": "ossa metacarpi",
+          "uz": "qo‘l kafti suyaklari",
+          "ru": "пястные кости",
+          "en": "metacarpal bones"
+        },
+        {
+          "id": "t024",
+          "latin": "os coxae",
+          "uz": "chanoq suyagi",
+          "ru": "тазовая кость",
+          "en": "hip bone"
+        },
+        {
+          "id": "t025",
+          "latin": "os ilium",
+          "uz": "yonbosh suyagi",
+          "ru": "подвздошная кость",
+          "en": "ilium"
+        },
+        {
+          "id": "t026",
+          "latin": "os ischii",
+          "uz": "quymich suyagi",
+          "ru": "седалищная кость",
+          "en": "ischium"
+        },
+        {
+          "id": "t027",
+          "latin": "os pubis",
+          "uz": "qov suyagi",
+          "ru": "лобковая кость",
+          "en": "pubis"
+        },
+        {
+          "id": "t028",
+          "latin": "femur",
+          "uz": "son suyagi",
+          "ru": "бедренная кость",
+          "en": "femur"
+        },
+        {
+          "id": "t029",
+          "latin": "patella",
+          "uz": "tizza qopqog‘i",
+          "ru": "надколенник",
+          "en": "patella (kneecap)"
+        },
+        {
+          "id": "t030",
+          "latin": "tibia",
+          "uz": "katta boldir suyagi",
+          "ru": "большеберцовая кость",
+          "en": "tibia"
+        },
+        {
+          "id": "t031",
+          "latin": "fibula",
+          "uz": "kichik boldir suyagi",
+          "ru": "малоберцовая кость",
+          "en": "fibula"
+        },
+        {
+          "id": "t032",
+          "latin": "ossa tarsi",
+          "uz": "oyoq kafti usti suyaklari",
+          "ru": "кости предплюсны",
+          "en": "tarsal bones"
+        },
+        {
+          "id": "t033",
+          "latin": "ossa metatarsi",
+          "uz": "oyoq kafti suyaklari",
+          "ru": "плюсневые кости",
+          "en": "metatarsal bones"
+        },
+        {
+          "id": "t034",
+          "latin": "periosteum",
+          "uz": "suyak usti pardasi",
+          "ru": "надкостница",
+          "en": "periosteum"
+        },
+        {
+          "id": "t035",
+          "latin": "endosteum",
+          "uz": "endost — suyakning ichki pardasi",
+          "ru": "эндост",
+          "en": "endosteum"
+        },
+        {
+          "id": "t036",
+          "latin": "perichondrium",
+          "uz": "tog‘ay usti pardasi",
+          "ru": "надхрящница",
+          "en": "perichondrium"
+        },
+        {
+          "id": "t037",
+          "latin": "foramen nutricium",
+          "uz": "oziqlantiruvchi teshik",
+          "ru": "питательное отверстие",
+          "en": "nutrient foramen"
+        },
+        {
+          "id": "t038",
+          "latin": "substantia compacta",
+          "uz": "zich modda",
+          "ru": "компактное вещество",
+          "en": "compact bone"
+        },
+        {
+          "id": "t039",
+          "latin": "substantia spongiosa",
+          "uz": "g‘ovak modda",
+          "ru": "губчатое вещество",
+          "en": "spongy (trabecular) bone"
+        },
+        {
+          "id": "t040",
+          "latin": "cavitas medullaris",
+          "uz": "ilik bo‘shlig‘i",
+          "ru": "костномозговая полость",
+          "en": "medullary cavity"
+        },
+        {
+          "id": "t041",
+          "latin": "medulla ossium rubra",
+          "uz": "qizil ilik",
+          "ru": "красный костный мозг",
+          "en": "red bone marrow"
+        },
+        {
+          "id": "t042",
+          "latin": "medulla ossium flava",
+          "uz": "sariq ilik",
+          "ru": "жёлтый костный мозг",
+          "en": "yellow bone marrow"
+        },
+        {
+          "id": "t043",
+          "latin": "diaphysis",
+          "uz": "diafiz — suyak tanasi",
+          "ru": "диафиз — тело кости",
+          "en": "diaphysis — shaft of the bone"
+        },
+        {
+          "id": "t044",
+          "latin": "epiphysis",
+          "uz": "epifiz — suyakning kengaygan uchi",
+          "ru": "эпифиз — расширенный конец кости",
+          "en": "epiphysis — expanded end of the bone"
+        },
+        {
+          "id": "t045",
+          "latin": "metaphysis",
+          "uz": "metafiz — diafizning epifizga o‘tish joyi",
+          "ru": "метафиз — переход диафиза в эпифиз",
+          "en": "metaphysis — transition zone"
+        },
+        {
+          "id": "t046",
+          "latin": "cartilago epiphysialis",
+          "uz": "epifizar tog‘ay",
+          "ru": "эпифизарный хрящ",
+          "en": "epiphyseal cartilage"
+        },
+        {
+          "id": "t047",
+          "latin": "linea epiphysialis",
+          "uz": "epifizar chiziq",
+          "ru": "эпифизарная линия",
+          "en": "epiphyseal line"
+        },
+        {
+          "id": "t048",
+          "latin": "facies articularis",
+          "uz": "bo‘g‘im yuzasi",
+          "ru": "суставная поверхность",
+          "en": "articular surface"
+        },
+        {
+          "id": "t049",
+          "latin": "os longum",
+          "uz": "naysimon (uzun) suyak",
+          "ru": "трубчатая (длинная) кость",
+          "en": "long (tubular) bone"
+        },
+        {
+          "id": "t050",
+          "latin": "os breve",
+          "uz": "kalta suyak",
+          "ru": "короткая кость",
+          "en": "short bone"
+        },
+        {
+          "id": "t051",
+          "latin": "os planum",
+          "uz": "yassi suyak",
+          "ru": "плоская кость",
+          "en": "flat bone"
+        },
+        {
+          "id": "t052",
+          "latin": "os irregulare",
+          "uz": "aralash suyak",
+          "ru": "смешанная кость",
+          "en": "irregular bone"
+        },
+        {
+          "id": "t053",
+          "latin": "os pneumaticum",
+          "uz": "havo saqlovchi suyak",
+          "ru": "воздухоносная кость",
+          "en": "pneumatized bone"
+        },
+        {
+          "id": "t054",
+          "latin": "os sesamoideum",
+          "uz": "sesamasimon suyak",
+          "ru": "сесамовидная кость",
+          "en": "sesamoid bone"
+        },
+        {
+          "id": "t055",
+          "latin": "diploë",
+          "uz": "diploe — yassi suyakdagi g‘ovak modda",
+          "ru": "диплоэ",
+          "en": "diploë"
+        },
+        {
+          "id": "t056",
+          "latin": "lamina externa",
+          "uz": "tashqi zich plastinka",
+          "ru": "наружная пластинка",
+          "en": "external table"
+        },
+        {
+          "id": "t057",
+          "latin": "lamina interna",
+          "uz": "ichki zich plastinka",
+          "ru": "внутренняя пластинка",
+          "en": "internal table"
+        },
+        {
+          "id": "t058",
+          "latin": "apophysis",
+          "uz": "apofiz — suyak bo‘rtmasi",
+          "ru": "апофиз",
+          "en": "apophysis"
+        },
+        {
+          "id": "t059",
+          "latin": "processus",
+          "uz": "o‘siq",
+          "ru": "отросток",
+          "en": "process"
+        },
+        {
+          "id": "t060",
+          "latin": "tuber",
+          "uz": "do‘mboq",
+          "ru": "бугор",
+          "en": "tuberosity"
+        },
+        {
+          "id": "t061",
+          "latin": "tuberculum",
+          "uz": "do‘mboqcha",
+          "ru": "бугорок",
+          "en": "tubercle"
+        },
+        {
+          "id": "t062",
+          "latin": "crista",
+          "uz": "qirra",
+          "ru": "гребень",
+          "en": "crest"
+        },
+        {
+          "id": "t063",
+          "latin": "spina",
+          "uz": "o‘tkir o‘siq (tikan)",
+          "ru": "ость",
+          "en": "spine"
+        },
+        {
+          "id": "t064",
+          "latin": "linea aspera",
+          "uz": "g‘adir-budur chiziq",
+          "ru": "шероховатая линия",
+          "en": "rough line"
+        },
+        {
+          "id": "t065",
+          "latin": "margo",
+          "uz": "chekka",
+          "ru": "край",
+          "en": "border (margin)"
+        },
+        {
+          "id": "t066",
+          "latin": "facies",
+          "uz": "yuza",
+          "ru": "поверхность",
+          "en": "surface"
+        },
+        {
+          "id": "t067",
+          "latin": "sulcus",
+          "uz": "egatcha",
+          "ru": "борозда",
+          "en": "groove"
+        },
+        {
+          "id": "t068",
+          "latin": "fossa",
+          "uz": "chuqurcha",
+          "ru": "ямка",
+          "en": "fossa"
+        },
+        {
+          "id": "t069",
+          "latin": "fovea",
+          "uz": "kichik chuqurcha",
+          "ru": "ямочка",
+          "en": "fovea (small pit)"
+        },
+        {
+          "id": "t070",
+          "latin": "incisura",
+          "uz": "o‘yma",
+          "ru": "вырезка",
+          "en": "notch"
+        },
+        {
+          "id": "t071",
+          "latin": "foramen",
+          "uz": "teshik",
+          "ru": "отверстие",
+          "en": "foramen (opening)"
+        },
+        {
+          "id": "t072",
+          "latin": "canalis",
+          "uz": "kanal",
+          "ru": "канал",
+          "en": "canal"
+        },
+        {
+          "id": "t073",
+          "latin": "vertebra",
+          "uz": "umurtqa",
+          "ru": "позвонок",
+          "en": "vertebra"
+        },
+        {
+          "id": "t074",
+          "latin": "vertebrae cervicales",
+          "uz": "bo‘yin umurtqalari",
+          "ru": "шейные позвонки",
+          "en": "cervical vertebrae"
+        },
+        {
+          "id": "t075",
+          "latin": "vertebrae thoracicae",
+          "uz": "ko‘krak umurtqalari",
+          "ru": "грудные позвонки",
+          "en": "thoracic vertebrae"
+        },
+        {
+          "id": "t076",
+          "latin": "vertebrae lumbales",
+          "uz": "bel umurtqalari",
+          "ru": "поясничные позвонки",
+          "en": "lumbar vertebrae"
+        },
+        {
+          "id": "t077",
+          "latin": "corpus vertebrae",
+          "uz": "umurtqa tanasi",
+          "ru": "тело позвонка",
+          "en": "vertebral body"
+        },
+        {
+          "id": "t078",
+          "latin": "arcus vertebrae",
+          "uz": "umurtqa ravog‘i",
+          "ru": "дуга позвонка",
+          "en": "vertebral arch"
+        },
+        {
+          "id": "t079",
+          "latin": "pediculus arcus vertebrae",
+          "uz": "ravoq oyoqchasi",
+          "ru": "ножка дуги позвонка",
+          "en": "pedicle"
+        },
+        {
+          "id": "t080",
+          "latin": "lamina arcus vertebrae",
+          "uz": "ravoq plastinkasi",
+          "ru": "пластинка дуги позвонка",
+          "en": "lamina"
+        },
+        {
+          "id": "t081",
+          "latin": "foramen vertebrale",
+          "uz": "umurtqa teshigi",
+          "ru": "позвоночное отверстие",
+          "en": "vertebral foramen"
+        },
+        {
+          "id": "t082",
+          "latin": "canalis vertebralis",
+          "uz": "umurtqa kanali",
+          "ru": "позвоночный канал",
+          "en": "vertebral canal"
+        },
+        {
+          "id": "t083",
+          "latin": "processus spinosus",
+          "uz": "qirrali o‘siq",
+          "ru": "остистый отросток",
+          "en": "spinous process"
+        },
+        {
+          "id": "t084",
+          "latin": "processus transversus",
+          "uz": "ko‘ndalang o‘siq",
+          "ru": "поперечный отросток",
+          "en": "transverse process"
+        },
+        {
+          "id": "t085",
+          "latin": "processus articularis superior",
+          "uz": "yuqori bo‘g‘im o‘sig‘i",
+          "ru": "верхний суставной отросток",
+          "en": "superior articular process"
+        },
+        {
+          "id": "t086",
+          "latin": "processus articularis inferior",
+          "uz": "pastki bo‘g‘im o‘sig‘i",
+          "ru": "нижний суставной отросток",
+          "en": "inferior articular process"
+        },
+        {
+          "id": "t087",
+          "latin": "incisura vertebralis superior",
+          "uz": "yuqori umurtqa o‘ymasi",
+          "ru": "верхняя позвоночная вырезка",
+          "en": "superior vertebral notch"
+        },
+        {
+          "id": "t088",
+          "latin": "incisura vertebralis inferior",
+          "uz": "pastki umurtqa o‘ymasi",
+          "ru": "нижняя позвоночная вырезка",
+          "en": "inferior vertebral notch"
+        },
+        {
+          "id": "t089",
+          "latin": "foramen intervertebrale",
+          "uz": "umurtqalararo teshik",
+          "ru": "межпозвоночное отверстие",
+          "en": "intervertebral foramen"
+        },
+        {
+          "id": "t090",
+          "latin": "discus intervertebralis",
+          "uz": "umurtqalararo disk",
+          "ru": "межпозвоночный диск",
+          "en": "intervertebral disc"
+        },
+        {
+          "id": "t091",
+          "latin": "promontorium",
+          "uz": "promontorium — dumg‘aza do‘ngligi",
+          "ru": "мыс",
+          "en": "promontory"
+        },
+        {
+          "id": "t092",
+          "latin": "hiatus sacralis",
+          "uz": "dumg‘aza tirqishi",
+          "ru": "крестцовая щель",
+          "en": "sacral hiatus"
+        },
+        {
+          "id": "t093",
+          "latin": "atlas",
+          "uz": "atlant — I bo‘yin umurtqasi",
+          "ru": "атлант — I шейный позвонок",
+          "en": "atlas — first cervical vertebra"
+        },
+        {
+          "id": "t094",
+          "latin": "axis",
+          "uz": "o‘q umurtqa — II bo‘yin umurtqasi",
+          "ru": "осевой позвонок — II шейный",
+          "en": "axis — second cervical vertebra"
+        },
+        {
+          "id": "t095",
+          "latin": "vertebra prominens",
+          "uz": "turtib chiqqan umurtqa — VII bo‘yin umurtqasi",
+          "ru": "выступающий позвонок — VII шейный",
+          "en": "vertebra prominens — seventh cervical vertebra"
+        }
+      ]
+    }
+  ]
+}

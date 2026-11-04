@@ -46,3 +46,9 @@ Har bir matn (`text`, `options`, `explanation`, `title`) `uz`, `ru`, `en` uchala
 Yuklash (bir marta `npx wrangler login` dan keyin):
 
     npx wrangler r2 object put medstudy-lessons/quizzes/catalog.json --file hosting/quizzes/catalog.json --content-type "application/json; charset=utf-8" --remote
+
+## Flesh-kartalar
+
+`flashcards/decks.json` — mavzu deck'lari (R2 da `flashcards/decks.json`). Har bir atama: `id`, `latin`, `uz`, `ru`, `en` (uchala til shart). Deck: `id`, `subject`, `topic` (mavzuning o'zbekcha nomi — deck shu mavzuda PDF va testdan keyin chiqadi), `title`, `newPerDay` (kuniga yangi kartalar, standart 10). «Butun lug'at» deck'i ilova ichidagi lug'atdan yasaladi va bu faylga kirmaydi.
+
+    npx wrangler r2 object put medstudy-lessons/flashcards/decks.json --file hosting/flashcards/decks.json --content-type "application/json; charset=utf-8" --remote

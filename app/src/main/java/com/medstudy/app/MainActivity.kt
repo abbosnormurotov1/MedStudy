@@ -133,6 +133,10 @@ private fun StudyShell(database: MedStudyDatabase, language: String, changeLangu
     var readerId by rememberSaveable { mutableIntStateOf(-1) }
     var quizId by rememberSaveable { mutableStateOf("") }
     var quizRunning by remember { mutableStateOf(false) }
+    var flashDeckId by rememberSaveable { mutableStateOf("") }
+    var flashRunning by remember { mutableStateOf(false) }
+    val deckCatalog = rememberHostedList(DeckCatalog)
+    val flashStore = remember(accountId) { FlashStore(context, accountId) }
     var askQuizExit by remember { mutableStateOf(false) }
     val quizCatalog = rememberQuizCatalog()
     val quizStore = remember(accountId) { QuizStore(context, accountId) }
@@ -144,8 +148,8 @@ private fun StudyShell(database: MedStudyDatabase, language: String, changeLangu
     val reader = resources.find { it.id == readerId }
     fun tr(uz: String, ru: String, en: String) = localized(language, uz, ru, en)
     fun open(item: ResourceItem) { readerId = item.id; store.open(item.id); lastRead = item.id }
-    fun back() { when { readerId != -1 -> readerId = -1; quizId.isNotEmpty() -> if (quizRunning) askQuizExit = true else quizId = ""; topicId != -1 -> topicId = currentTopic?.parentId ?: -1; bookLanguage != null -> bookLanguageCode = ""; subjectId != -1 -> subjectId = -1; section.isNotEmpty() -> section = ""; else -> tab = "home" } }
-    val canGoBack = readerId != -1 || quizId.isNotEmpty() || subjectId != -1 || section.isNotEmpty() || tab != "home"
+    fun back() { when { readerId != -1 -> readerId = -1; quizId.isNotEmpty() -> if (quizRunning) askQuizExit = true else quizId = ""; flashDeckId.isNotEmpty() -> flashDeckId = ""; topicId != -1 -> topicId = currentTopic?.parentId ?: -1; bookLanguage != null -> bookLanguageCode = ""; subjectId != -1 -> subjectId = -1; section.isNotEmpty() -> section = ""; else -> tab = "home" } }
+    val canGoBack = readerId != -1 || quizId.isNotEmpty() || flashDeckId.isNotEmpty() || subjectId != -1 || section.isNotEmpty() || tab != "home"
     BackHandler(canGoBack) { back() }
     if (askQuizExit) QuizExitDialog(language, { askQuizExit = false }) { askQuizExit = false; quizRunning = false; quizId = "" }
     val title = when {
@@ -155,6 +159,7 @@ private fun StudyShell(database: MedStudyDatabase, language: String, changeLangu
             else -> tr("O‘qish", "Чтение", "Reader")
         }
         quizId.isNotEmpty() -> tr("Test", "Тест", "Quiz")
+        flashDeckId.isNotEmpty() || section == "flash" -> tr("Flesh-kartalar", "Карточки", "Flashcards")
         tab == "library" && subject != null && bookLanguage != null -> bookLanguage.title(language)
         currentTopic != null -> currentTopic.title(language)
         subject != null -> subject.title(language)
@@ -170,18 +175,18 @@ private fun StudyShell(database: MedStudyDatabase, language: String, changeLangu
     }
     Scaffold(containerColor = MaterialTheme.colorScheme.background,
         topBar = { Box(Modifier.fillMaxWidth().background(MaterialTheme.colorScheme.background), contentAlignment = Alignment.Center) { TopAppBar(modifier = Modifier.widthIn(max = 840.dp), title = { Text(title, maxLines = 2, overflow = TextOverflow.Ellipsis, style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold) },
-            navigationIcon = { if (readerId != -1 || quizId.isNotEmpty() || subjectId != -1 || section.isNotEmpty()) IconButton(onClick = { back() }) { Icon(Icons.AutoMirrored.Outlined.ArrowBack, tr("Orqaga", "Назад", "Back")) } },
+            navigationIcon = { if (readerId != -1 || quizId.isNotEmpty() || flashDeckId.isNotEmpty() || subjectId != -1 || section.isNotEmpty()) IconButton(onClick = { back() }) { Icon(Icons.AutoMirrored.Outlined.ArrowBack, tr("Orqaga", "Назад", "Back")) } },
             actions = { if (reader != null) IconButton(onClick = { saved = store.toggleSaved(reader.id) }) {
                 Icon(if (reader.id.toString() in saved) Icons.Outlined.BookmarkAdded else Icons.Outlined.BookmarkBorder, tr("Saqlash", "Сохранить", "Save"))
             } }, colors = TopAppBarDefaults.topAppBarColors(containerColor = MaterialTheme.colorScheme.background)) } },
-        bottomBar = { if (readerId == -1 && !quizRunning && !WindowInsets.isImeVisible) Column(Modifier.fillMaxWidth().background(MaterialTheme.colorScheme.surface), horizontalAlignment = Alignment.CenterHorizontally) { HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant.copy(alpha = .5f)); NavigationBar(modifier = Modifier.widthIn(max = 680.dp),containerColor = MaterialTheme.colorScheme.surface, tonalElevation = 0.dp) {
+        bottomBar = { if (readerId == -1 && !quizRunning && !flashRunning && !WindowInsets.isImeVisible) Column(Modifier.fillMaxWidth().background(MaterialTheme.colorScheme.surface), horizontalAlignment = Alignment.CenterHorizontally) { HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant.copy(alpha = .5f)); NavigationBar(modifier = Modifier.widthIn(max = 680.dp),containerColor = MaterialTheme.colorScheme.surface, tonalElevation = 0.dp) {
             listOf(
                 Triple("profile", Icons.Outlined.PersonOutline, tr("Profil", "Профиль", "Profile")),
                 Triple("library", Icons.AutoMirrored.Outlined.MenuBook, tr("Kutubxona", "Библиотека", "Library")),
                 Triple("home", Icons.Outlined.Home, tr("Bosh sahifa", "Главная", "Home")),
                 Triple("downloads", Icons.Outlined.Download, tr("Yuklanganlar", "Загрузки", "Downloads")),
                 Triple("settings", Icons.Outlined.Settings, tr("Sozlamalar", "Настройки", "Settings"))).forEach { (id, icon, label) ->
-                NavigationBarItem(modifier = Modifier.testTag("nav_$id").semantics { contentDescription = label }, selected = tab == id, onClick = { tab = id; section = ""; subjectId = -1; topicId = -1; quizId = "" },
+                NavigationBarItem(modifier = Modifier.testTag("nav_$id").semantics { contentDescription = label }, selected = tab == id, onClick = { tab = id; section = ""; subjectId = -1; topicId = -1; quizId = ""; flashDeckId = "" },
                     icon = { Icon(icon, null, Modifier.size(26.dp)) },
                     label = { Text(label, maxLines = 1, overflow = TextOverflow.Ellipsis, style = MaterialTheme.typography.labelSmall) },
                     alwaysShowLabel = true)
@@ -210,8 +215,12 @@ private fun StudyShell(database: MedStudyDatabase, language: String, changeLangu
             QuizListScreen(quizCatalog, language, quizStore, { uz -> allSubjects.find { it.titleUz == uz }?.title(language) ?: uz }, Modifier.padding(padding)) { quizId = it.id }
         } else if (tab == "downloads") {
             DownloadsScreen(resources, language, Modifier.padding(padding), ::open)
+        } else if (flashDeckId.isNotEmpty()) {
+            FlashcardDeckScreen(flashDeckId, deckCatalog.items, language, flashStore, Modifier.padding(padding), onRunningChange = { flashRunning = it }) { flashDeckId = "" }
+        } else if (section == "flash") {
+            FlashcardListScreen(deckCatalog, language, flashStore, { uz -> allSubjects.find { it.titleUz == uz }?.title(language) ?: uz }, Modifier.padding(padding)) { flashDeckId = it }
         } else if (section == "latin") {
-            OnlineDictionaryScreen(language, Modifier.padding(padding))
+            OnlineDictionaryScreen(language, Modifier.padding(padding), openFlashcards = { section = "flash" })
         } else if (tab == "settings") {
             SettingsScreen(language, changeLanguage, theme, changeTheme, Modifier.padding(padding))
         } else if (tab == "profile") {
@@ -268,6 +277,9 @@ private fun StudyShell(database: MedStudyDatabase, language: String, changeLangu
                         }
                         // Read first, then test: a topic's quiz follows its materials.
                         items(topicQuizzes, key = { "quiz_${it.id}" }) { q -> QuizCard(q, language, quizStore) { quizId = q.id } }
+                        // Then the topic's Latin terms as flashcards.
+                        val topicDecks = deckCatalog.items.filter { it.subjectUz == subject.titleUz && it.topicUz == (currentTopic?.titleUz ?: "") }
+                        items(topicDecks, key = { "deck_${it.id}" }) { d -> DeckCard(d, d.title.text(language), d.terms.size, language, flashStore, studyDay(System.currentTimeMillis())) { flashDeckId = d.id } }
                     }
                     section == "subjects" || tab == "library" -> {
                         item { SearchBox(query, { query = it }, tr("Fan qidirish", "Поиск предметов", "Search subjects"), language) }
@@ -303,7 +315,7 @@ private fun StudyShell(database: MedStudyDatabase, language: String, changeLangu
                         if (last != null) item { ActionCard(tr("O‘qishni davom ettirish", "Продолжить чтение", "Continue reading"), last.title(language), Icons.Outlined.History) { open(last) } }
                         item { Text(tr("O‘quv makoningiz", "Ваше обучение", "Your study space"), style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold) }
                         // Subjects are reached from the banner and the "Fanlar" metric; the dictionary gets the featured card.
-                        item { DictionaryFeature(language) { section = "latin" } }
+                        item { DictionaryFeature(language, openFlashcards = { section = "flash" }) { section = "latin" } }
                         item { Row(Modifier.fillMaxWidth().height(IntrinsicSize.Max), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                             StudyShortcut(tr("Testlar", "Тесты", "Quizzes"), tr("Mashq va imtihon", "Тренировка и экзамен", "Practice and exam"), Icons.Outlined.Quiz, Modifier.weight(1f).fillMaxHeight()) { section = "quiz" }
                             StudyShortcut(tr("Yuklanganlar", "Загрузки", "Downloads"), tr("Internetsiz o‘qish", "Без интернета", "Offline study"), Icons.Outlined.Download, Modifier.weight(1f).fillMaxHeight()) { tab = "downloads"; section = ""; subjectId = -1; topicId = -1 }
@@ -413,8 +425,9 @@ private fun ReaderScreen(resource: ResourceItem, language: String, completed: Bo
 }
 
 /** The Latin dictionary as the home page's featured, full-width card. */
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
-private fun DictionaryFeature(language: String, open: () -> Unit) {
+private fun DictionaryFeature(language: String, openFlashcards: () -> Unit, open: () -> Unit) {
     fun tr(uz: String, ru: String, en: String) = localized(language, uz, ru, en)
     val size = dictionarySizeLabel(OnlineDictionary.CATALOG_SIZE)
     Surface(onClick = open, modifier = Modifier.fillMaxWidth().testTag("home_dictionary"), shape = MaterialTheme.shapes.large,
@@ -432,10 +445,19 @@ private fun DictionaryFeature(language: String, open: () -> Unit) {
             Text(tr("Anatomik atamalarni ikki tomonga qidiring: lotincha ↔ o‘zbekcha, ruscha, inglizcha",
                 "Ищите анатомические термины в обе стороны: латынь ↔ узбекский, русский, английский",
                 "Search anatomical terms both ways: Latin ↔ Uzbek, Russian, English"), style = MaterialTheme.typography.bodyMedium)
-            Surface(shape = androidx.compose.foundation.shape.RoundedCornerShape(50), color = MaterialTheme.colorScheme.primary) {
-                Row(Modifier.heightIn(min = 44.dp).padding(horizontal = 18.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(4.dp)) {
-                    Text(tr("Lug‘atni ochish", "Открыть словарь", "Open dictionary"), color = MaterialTheme.colorScheme.onPrimary, fontWeight = FontWeight.Bold)
-                    Icon(Icons.AutoMirrored.Outlined.NavigateNext, null, tint = MaterialTheme.colorScheme.onPrimary)
+            FlowRow(horizontalArrangement = Arrangement.spacedBy(10.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                Surface(shape = androidx.compose.foundation.shape.RoundedCornerShape(50), color = MaterialTheme.colorScheme.primary) {
+                    Row(Modifier.heightIn(min = 44.dp).padding(horizontal = 18.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(4.dp)) {
+                        Text(tr("Lug‘atni ochish", "Открыть словарь", "Open dictionary"), color = MaterialTheme.colorScheme.onPrimary, fontWeight = FontWeight.Bold)
+                        Icon(Icons.AutoMirrored.Outlined.NavigateNext, null, tint = MaterialTheme.colorScheme.onPrimary)
+                    }
+                }
+                Surface(onClick = openFlashcards, shape = androidx.compose.foundation.shape.RoundedCornerShape(50), color = MaterialTheme.colorScheme.surface,
+                    contentColor = MaterialTheme.colorScheme.primary, modifier = Modifier.testTag("home_flashcards")) {
+                    Row(Modifier.heightIn(min = 44.dp).padding(horizontal = 18.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                        Icon(Icons.Outlined.Style, null, Modifier.size(20.dp))
+                        Text(tr("Flesh-kartalar", "Карточки", "Flashcards"), fontWeight = FontWeight.Bold)
+                    }
                 }
             }
         }
