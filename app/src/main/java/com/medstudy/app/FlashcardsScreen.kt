@@ -76,12 +76,11 @@ internal fun FlashcardListScreen(state: HostedListState<FlashDeck>, language: St
     }
 }
 
-/** One deck: intro with today's counts, a flip-card session, then a summary. */
+/** A topic deck, or the whole dictionary loaded in the background; shows progress or "not found" until ready. */
 @Composable
-internal fun FlashcardDeckScreen(deckId: String, topicDecks: List<FlashDeck>, language: String, store: FlashStore, modifier: Modifier = Modifier,
-    clock: () -> Long = System::currentTimeMillis, loadDictionary: (suspend () -> List<OnlineTerm>)? = null, onRunningChange: (Boolean) -> Unit = {}, onExit: () -> Unit) {
+internal fun withDeck(deckId: String, topicDecks: List<FlashDeck>, language: String, modifier: Modifier,
+    loadDictionary: (suspend () -> List<OnlineTerm>)?): FlashDeck? {
     val context = LocalContext.current
-    fun tr(uz: String, ru: String, en: String) = localized(language, uz, ru, en)
     var dictionary by remember { mutableStateOf<FlashDeck?>(null) }
     var failed by remember { mutableStateOf(false) }
     if (deckId == DICTIONARY_DECK_ID) LaunchedEffect(Unit) {
@@ -89,12 +88,18 @@ internal fun FlashcardDeckScreen(deckId: String, topicDecks: List<FlashDeck>, la
         catch (e: CancellationException) { throw e } catch (_: Exception) { failed = true }
     }
     val deck = if (deckId == DICTIONARY_DECK_ID) dictionary else topicDecks.find { it.id == deckId }
-    if (deck == null) {
-        Box(modifier.fillMaxSize().padding(24.dp), contentAlignment = Alignment.Center) {
-            if (failed || deckId != DICTIONARY_DECK_ID) Text(tr("Kartalar topilmadi", "Карточки не найдены", "Cards not found")) else CircularProgressIndicator()
-        }
-        return
+    if (deck == null) Box(modifier.fillMaxSize().padding(24.dp), contentAlignment = Alignment.Center) {
+        if (failed || deckId != DICTIONARY_DECK_ID) Text(localized(language, "Kartalar topilmadi", "Карточки не найдены", "Cards not found")) else CircularProgressIndicator()
     }
+    return deck
+}
+
+/** One deck: intro with today's counts, a flip-card session, then a summary. */
+@Composable
+internal fun FlashcardDeckScreen(deckId: String, topicDecks: List<FlashDeck>, language: String, store: FlashStore, modifier: Modifier = Modifier,
+    clock: () -> Long = System::currentTimeMillis, loadDictionary: (suspend () -> List<OnlineTerm>)? = null, onRunningChange: (Boolean) -> Unit = {}, onExit: () -> Unit) {
+    fun tr(uz: String, ru: String, en: String) = localized(language, uz, ru, en)
+    val deck = withDeck(deckId, topicDecks, language, modifier, loadDictionary) ?: return
     val today = studyDay(clock())
     var phase by rememberSaveable(deckId) { mutableStateOf("intro") }
     var reverse by rememberSaveable(deckId) { mutableStateOf(false) }

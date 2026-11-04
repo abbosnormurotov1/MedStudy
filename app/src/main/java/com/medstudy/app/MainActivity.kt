@@ -137,6 +137,9 @@ private fun StudyShell(database: MedStudyDatabase, language: String, changeLangu
     var flashRunning by remember { mutableStateOf(false) }
     val deckCatalog = rememberHostedList(DeckCatalog)
     val flashStore = remember(accountId) { FlashStore(context, accountId) }
+    var gameKey by rememberSaveable { mutableStateOf("") }  // "<game>:<deck id>" while a game is open
+    var gameRunning by remember { mutableStateOf(false) }
+    val gameStore = remember(accountId) { GameStore(context, accountId) }
     var askQuizExit by remember { mutableStateOf(false) }
     val quizCatalog = rememberQuizCatalog()
     val quizStore = remember(accountId) { QuizStore(context, accountId) }
@@ -148,8 +151,8 @@ private fun StudyShell(database: MedStudyDatabase, language: String, changeLangu
     val reader = resources.find { it.id == readerId }
     fun tr(uz: String, ru: String, en: String) = localized(language, uz, ru, en)
     fun open(item: ResourceItem) { readerId = item.id; store.open(item.id); lastRead = item.id }
-    fun back() { when { readerId != -1 -> readerId = -1; quizId.isNotEmpty() -> if (quizRunning) askQuizExit = true else quizId = ""; flashDeckId.isNotEmpty() -> flashDeckId = ""; topicId != -1 -> topicId = currentTopic?.parentId ?: -1; bookLanguage != null -> bookLanguageCode = ""; subjectId != -1 -> subjectId = -1; section.isNotEmpty() -> section = ""; else -> tab = "home" } }
-    val canGoBack = readerId != -1 || quizId.isNotEmpty() || flashDeckId.isNotEmpty() || subjectId != -1 || section.isNotEmpty() || tab != "home"
+    fun back() { when { readerId != -1 -> readerId = -1; quizId.isNotEmpty() -> if (quizRunning) askQuizExit = true else quizId = ""; flashDeckId.isNotEmpty() -> flashDeckId = ""; gameKey.isNotEmpty() -> gameKey = ""; topicId != -1 -> topicId = currentTopic?.parentId ?: -1; bookLanguage != null -> bookLanguageCode = ""; subjectId != -1 -> subjectId = -1; section.isNotEmpty() -> section = ""; else -> tab = "home" } }
+    val canGoBack = readerId != -1 || quizId.isNotEmpty() || flashDeckId.isNotEmpty() || gameKey.isNotEmpty() || subjectId != -1 || section.isNotEmpty() || tab != "home"
     BackHandler(canGoBack) { back() }
     if (askQuizExit) QuizExitDialog(language, { askQuizExit = false }) { askQuizExit = false; quizRunning = false; quizId = "" }
     val title = when {
@@ -160,6 +163,7 @@ private fun StudyShell(database: MedStudyDatabase, language: String, changeLangu
         }
         quizId.isNotEmpty() -> tr("Test", "Тест", "Quiz")
         flashDeckId.isNotEmpty() || section == "flash" -> tr("Flesh-kartalar", "Карточки", "Flashcards")
+        gameKey.isNotEmpty() || section == "games" -> tr("Mini o‘yinlar", "Мини-игры", "Mini games")
         tab == "library" && subject != null && bookLanguage != null -> bookLanguage.title(language)
         currentTopic != null -> currentTopic.title(language)
         subject != null -> subject.title(language)
@@ -175,18 +179,18 @@ private fun StudyShell(database: MedStudyDatabase, language: String, changeLangu
     }
     Scaffold(containerColor = MaterialTheme.colorScheme.background,
         topBar = { Box(Modifier.fillMaxWidth().background(MaterialTheme.colorScheme.background), contentAlignment = Alignment.Center) { TopAppBar(modifier = Modifier.widthIn(max = 840.dp), title = { Text(title, maxLines = 2, overflow = TextOverflow.Ellipsis, style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold) },
-            navigationIcon = { if (readerId != -1 || quizId.isNotEmpty() || flashDeckId.isNotEmpty() || subjectId != -1 || section.isNotEmpty()) IconButton(onClick = { back() }) { Icon(Icons.AutoMirrored.Outlined.ArrowBack, tr("Orqaga", "Назад", "Back")) } },
+            navigationIcon = { if (readerId != -1 || quizId.isNotEmpty() || flashDeckId.isNotEmpty() || gameKey.isNotEmpty() || subjectId != -1 || section.isNotEmpty()) IconButton(onClick = { back() }) { Icon(Icons.AutoMirrored.Outlined.ArrowBack, tr("Orqaga", "Назад", "Back")) } },
             actions = { if (reader != null) IconButton(onClick = { saved = store.toggleSaved(reader.id) }) {
                 Icon(if (reader.id.toString() in saved) Icons.Outlined.BookmarkAdded else Icons.Outlined.BookmarkBorder, tr("Saqlash", "Сохранить", "Save"))
             } }, colors = TopAppBarDefaults.topAppBarColors(containerColor = MaterialTheme.colorScheme.background)) } },
-        bottomBar = { if (readerId == -1 && !quizRunning && !flashRunning && !WindowInsets.isImeVisible) Column(Modifier.fillMaxWidth().background(MaterialTheme.colorScheme.surface), horizontalAlignment = Alignment.CenterHorizontally) { HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant.copy(alpha = .5f)); NavigationBar(modifier = Modifier.widthIn(max = 680.dp),containerColor = MaterialTheme.colorScheme.surface, tonalElevation = 0.dp) {
+        bottomBar = { if (readerId == -1 && !quizRunning && !flashRunning && !gameRunning && !WindowInsets.isImeVisible) Column(Modifier.fillMaxWidth().background(MaterialTheme.colorScheme.surface), horizontalAlignment = Alignment.CenterHorizontally) { HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant.copy(alpha = .5f)); NavigationBar(modifier = Modifier.widthIn(max = 680.dp),containerColor = MaterialTheme.colorScheme.surface, tonalElevation = 0.dp) {
             listOf(
                 Triple("profile", Icons.Outlined.PersonOutline, tr("Profil", "Профиль", "Profile")),
                 Triple("library", Icons.AutoMirrored.Outlined.MenuBook, tr("Kutubxona", "Библиотека", "Library")),
                 Triple("home", Icons.Outlined.Home, tr("Bosh sahifa", "Главная", "Home")),
                 Triple("downloads", Icons.Outlined.Download, tr("Yuklanganlar", "Загрузки", "Downloads")),
                 Triple("settings", Icons.Outlined.Settings, tr("Sozlamalar", "Настройки", "Settings"))).forEach { (id, icon, label) ->
-                NavigationBarItem(modifier = Modifier.testTag("nav_$id").semantics { contentDescription = label }, selected = tab == id, onClick = { tab = id; section = ""; subjectId = -1; topicId = -1; quizId = ""; flashDeckId = "" },
+                NavigationBarItem(modifier = Modifier.testTag("nav_$id").semantics { contentDescription = label }, selected = tab == id, onClick = { tab = id; section = ""; subjectId = -1; topicId = -1; quizId = ""; flashDeckId = ""; gameKey = "" },
                     icon = { Icon(icon, null, Modifier.size(26.dp)) },
                     label = { Text(label, maxLines = 1, overflow = TextOverflow.Ellipsis, style = MaterialTheme.typography.labelSmall) },
                     alwaysShowLabel = true)
@@ -217,6 +221,12 @@ private fun StudyShell(database: MedStudyDatabase, language: String, changeLangu
             DownloadsScreen(resources, language, Modifier.padding(padding), ::open)
         } else if (flashDeckId.isNotEmpty()) {
             FlashcardDeckScreen(flashDeckId, deckCatalog.items, language, flashStore, Modifier.padding(padding), onRunningChange = { flashRunning = it }) { flashDeckId = "" }
+        } else if (gameKey.isNotEmpty()) {
+            val game = MiniGame.entries.first { gameKey.startsWith(it.id + ":") }
+            key(gameKey) { MiniGameScreen(game, gameKey.substringAfter(':'), deckCatalog.items, language, gameStore, flashStore, Modifier.padding(padding),
+                onRunningChange = { gameRunning = it }) { gameKey = "" } }
+        } else if (section == "games") {
+            MiniGamesScreen(deckCatalog, language, gameStore, Modifier.padding(padding)) { game, deck -> gameKey = "${game.id}:$deck" }
         } else if (section == "flash") {
             FlashcardListScreen(deckCatalog, language, flashStore, { uz -> allSubjects.find { it.titleUz == uz }?.title(language) ?: uz }, Modifier.padding(padding)) { flashDeckId = it }
         } else if (section == "latin") {
@@ -318,8 +328,9 @@ private fun StudyShell(database: MedStudyDatabase, language: String, changeLangu
                         item { DictionaryFeature(language, openFlashcards = { section = "flash" }) { section = "latin" } }
                         item { Row(Modifier.fillMaxWidth().height(IntrinsicSize.Max), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                             StudyShortcut(tr("Testlar", "Тесты", "Quizzes"), tr("Mashq va imtihon", "Тренировка и экзамен", "Practice and exam"), Icons.Outlined.Quiz, Modifier.weight(1f).fillMaxHeight()) { section = "quiz" }
-                            StudyShortcut(tr("Yuklanganlar", "Загрузки", "Downloads"), tr("Internetsiz o‘qish", "Без интернета", "Offline study"), Icons.Outlined.Download, Modifier.weight(1f).fillMaxHeight()) { tab = "downloads"; section = ""; subjectId = -1; topicId = -1 }
+                            StudyShortcut(tr("Mini o‘yinlar", "Мини-игры", "Mini games"), tr("Juftlik, imlo, tezlik", "Пары, правописание, скорость", "Match, spell, speed"), Icons.Outlined.SportsEsports, Modifier.weight(1f).fillMaxHeight().testTag("home_games")) { section = "games" }
                         } }
+                        item { ActionCard(tr("Yuklanganlar", "Загрузки", "Downloads"), tr("Internetsiz o‘qish uchun darslar", "Уроки для чтения без интернета", "Lessons for offline study"), Icons.Outlined.Download) { tab = "downloads"; section = ""; subjectId = -1; topicId = -1 } }
                     }
                 }
                 item { Spacer(Modifier.height(8.dp)) }

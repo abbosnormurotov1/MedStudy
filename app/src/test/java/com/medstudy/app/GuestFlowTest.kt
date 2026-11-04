@@ -104,6 +104,17 @@ class GuestFlowTest {
         compose.onNodeWithTag("flash_streak").assertExists()
         capturePreview("flash-list")
         compose.onNodeWithText("Butun lug‘at").assertExists()
+        compose.onNodeWithContentDescription("Bosh sahifa").performClick()
+        compose.onNodeWithTag("resource_list").performScrollToNode(hasTestTag("home_games"))
+        compose.onNodeWithTag("home_games").performClick()
+        listOf("Juftlik", "Imlo", "Tezlik raundi").forEach { compose.onNodeWithText(it).assertExists() }
+        compose.onNodeWithText("Osteologiya — atamalar").performClick()
+        compose.onNodeWithTag("game_match").performClick()
+        compose.onNodeWithTag("match_game").assertExists()
+        compose.onNodeWithTag("nav_home").assertDoesNotExist()
+        capturePreview("game-match")
+        compose.onNodeWithContentDescription("Orqaga").performClick()
+        compose.onNodeWithTag("games_menu").assertExists()
         QuizCatalog.cacheFile(context).delete()
         DeckCatalog.cacheFile(context).delete()
     }

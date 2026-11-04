@@ -1,4 +1,6 @@
-# MedStudy 1.6.0
+# MedStudy 1.7.0
+
+Mini o‘yinlar (flesh-karta atamalari bilan, uch tilda): Juftlik (6 juft, vaqt va xatolar), Imlo (tarjimaga qarab lotincha yozish, maslahatlar bilan), Tezlik raundi (60 soniya). Rekordlar har deck uchun saqlanadi, o‘yin streak’ka qo‘shiladi. Bosh sahifada «Mini o‘yinlar». Batafsil: RELEASE_1_7_0.md.
 
 Lotin flesh-kartalari: «Odam organizmi — atamalar» (42), «Osteologiya — atamalar» (95) — mavzu sahifasida PDF va testdan keyin; «Butun lug‘at» deck’i (7000+). Leitner takrorlash (1–60 kun), kuniga 10 (lug‘at 20) yangi karta, ikki yo‘nalish, erkin mashq, kunlik streak. Batafsil: RELEASE_1_6_0.md.
 
@@ -22,6 +24,6 @@ Bu yordamchining tibbiy-semantik tekshiruvi, mustaqil ekspert sertifikatsiyasi e
 
 Faol katalog: app/src/main/assets/dictionary/catalog-v4.json (lug‘at sxemasi4). Bor tillar aniq ko‘rsatiladi; bo‘sh tarjima qidiruvda qatnashmaydi. Uch tildagi ikki yo‘nalishli qidiruv va EN solishtirish saqlangan. PDF/video, yuklamalar, profil, kutubxona, navigatsiya va sozlamalar o‘zgarmagan.
 
-Build: JDK17, SDK35, Gradle8.9; ./gradlew :app:assembleDebug :app:testDebugUnitTest :app:lintDebug. Paket com.medstudy.app, versionName1.6.0, versionCode39; DBschema3 va avvalgi signer saqlanadi.
+Build: JDK17, SDK35, Gradle8.9; ./gradlew :app:assembleDebug :app:testDebugUnitTest :app:lintDebug. Paket com.medstudy.app, versionName1.7.0, versionCode40; DBschema3 va avvalgi signer saqlanadi.
 
 Source ZIP foydalanuvchi bergan kitob va ilovani yangilash uchun signing kalitini saqlaydi; shaxsiy foydalanish uchun. Versiya ruxsati: docs/VERSION_POLICY.md.
