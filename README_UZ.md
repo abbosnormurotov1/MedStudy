@@ -1,4 +1,6 @@
-# MedStudy 1.7.0
+# MedStudy 1.8.0
+
+Patologik fiziologiya: eski namuna o‘chirildi; «Yurak qon tomir kasalliklari → Yurak patologiyasi → Yurak ishemik kasalliklari» bo‘limida «Yurak patologiyasi. Yurakning ishemik kasalligi» PDF (UZ/RU/EN, til sozlamasiga qarab) va undan keyin 262 savollik test (har urinishda 30 ta). Batafsil: RELEASE_1_8_0.md.
 
 Mini o‘yinlar (flesh-karta atamalari bilan, uch tilda): Juftlik (6 juft, vaqt va xatolar), Imlo (tarjimaga qarab lotincha yozish, maslahatlar bilan), Tezlik raundi (60 soniya). Rekordlar har deck uchun saqlanadi, o‘yin streak’ka qo‘shiladi. Bosh sahifada «Mini o‘yinlar». Batafsil: RELEASE_1_7_0.md.
 
@@ -24,6 +26,6 @@ Bu yordamchining tibbiy-semantik tekshiruvi, mustaqil ekspert sertifikatsiyasi e
 
 Faol katalog: app/src/main/assets/dictionary/catalog-v4.json (lug‘at sxemasi4). Bor tillar aniq ko‘rsatiladi; bo‘sh tarjima qidiruvda qatnashmaydi. Uch tildagi ikki yo‘nalishli qidiruv va EN solishtirish saqlangan. PDF/video, yuklamalar, profil, kutubxona, navigatsiya va sozlamalar o‘zgarmagan.
 
-Build: JDK17, SDK35, Gradle8.9; ./gradlew :app:assembleDebug :app:testDebugUnitTest :app:lintDebug. Paket com.medstudy.app, versionName1.7.0, versionCode40; DBschema3 va avvalgi signer saqlanadi.
+Build: JDK17, SDK35, Gradle8.9; ./gradlew :app:assembleDebug :app:testDebugUnitTest :app:lintDebug. Paket com.medstudy.app, versionName1.8.0, versionCode41; DBschema3 va avvalgi signer saqlanadi.
 
 Source ZIP foydalanuvchi bergan kitob va ilovani yangilash uchun signing kalitini saqlaydi; shaxsiy foydalanish uchun. Versiya ruxsati: docs/VERSION_POLICY.md.
