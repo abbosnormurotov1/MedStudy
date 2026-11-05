@@ -1,7 +1,7 @@
 package com.medstudy.app
 
-/** Where a catalog lesson is shown in the Anatomy tree. */
-enum class LessonSection { ANATOMY_INTRO, SPINE_GENERAL }
+/** Where a catalog lesson is shown: Anatomy sections or the Pathophysiology ischemic heart disease section. */
+enum class LessonSection { ANATOMY_INTRO, SPINE_GENERAL, ISCHEMIC_HEART }
 
 /**
  * One catalog lesson per topic; [files] maps each interface language to its own hosted file,
@@ -22,7 +22,14 @@ val introductoryLessons = listOf(
             "Пособие на 16 страниц: опорно-двигательный аппарат, скелет, строение и классификация костей, образования на поверхности костей, позвоночный столб и строение позвонка.",
             "15-page guide: the musculoskeletal system, the skeleton, bone structure and classification, bone surface features, the vertebral column and vertebral structure."),
         mapOf("UZ" to "lessons/osteology_uz.pdf", "RU" to "lessons/osteology_ru.pdf", "EN" to "lessons/osteology_en.pdf"),
-        LessonSection.SPINE_GENERAL)
+        LessonSection.SPINE_GENERAL),
+    BundledLesson("PDF", "lessons/cardiac_pathology.pdf",
+        TopicTitle("Yurak patologiyasi. Yurakning ishemik kasalligi — PDF", "Патология сердца. Ишемическая болезнь сердца — PDF", "Cardiac pathology. Ischemic heart disease — PDF"),
+        TopicTitle("Yurak xossalari, toj qon aylanishi, ateroskleroz, stenokardiya, miokard infarkti, aritmiyalar, yurak yetishmovchiligi, tug‘ma va klapan nuqsonlari.",
+            "Свойства сердца, коронарное кровообращение, атеросклероз, стенокардия, инфаркт миокарда, аритмии, сердечная недостаточность, врождённые и клапанные пороки.",
+            "Cardiac properties, coronary circulation, atherosclerosis, angina, myocardial infarction, arrhythmias, heart failure, congenital and valvular defects."),
+        mapOf("UZ" to "lessons/cardiac_pathology_uz.pdf", "RU" to "lessons/cardiac_pathology_ru.pdf", "EN" to "lessons/cardiac_pathology_en.pdf"),
+        LessonSection.ISCHEMIC_HEART)
 )
 
 /** Lessons removed from the catalog; their rows and offline copies are deleted on upgrade. */
@@ -39,6 +46,9 @@ val lessonFileSpecs = listOf(
     LessonFileSpec("lessons/human_body_en.pdf", 285941L, "bd0e364434b5a21b4665136828a9d50c339af5bd00e7e0361a59bcf3ed356842"),
     LessonFileSpec("lessons/osteology_uz.pdf", 603367L, "b586d2e23a592c7486ec8c1fb9226c555b2d92ad8f4293d644057058d2a6c77e"),
     LessonFileSpec("lessons/osteology_ru.pdf", 614957L, "73da252a52a0a72167cfdc21436d92066773711c0f23ed7b56122fa93ec559ca"),
-    LessonFileSpec("lessons/osteology_en.pdf", 600574L, "cbd4d5fbe95f99dab400b50f6fe4bcce8c6720ce169b3ad8cea03ce2312f6dd9")
+    LessonFileSpec("lessons/osteology_en.pdf", 600574L, "cbd4d5fbe95f99dab400b50f6fe4bcce8c6720ce169b3ad8cea03ce2312f6dd9"),
+    LessonFileSpec("lessons/cardiac_pathology_uz.pdf", 500226L, "5777ad6daa4684430e52938010f4fb7db1132a4b2c91da6ccf36039a0b5b0e16"),
+    LessonFileSpec("lessons/cardiac_pathology_ru.pdf", 520409L, "5a226005221d1a20f0434be9bd40bf9a5d579cd21c5e808a9a1fbab86d64a7d4"),
+    LessonFileSpec("lessons/cardiac_pathology_en.pdf", 498601L, "e1d3ab73494774873ca828e74c9734655ae8aaa2e8d4cc3b878e47687f276e61")
 )
 fun lessonFileSpec(path: String) = lessonFileSpecs.single { it.path == path }

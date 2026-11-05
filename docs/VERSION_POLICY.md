@@ -24,6 +24,8 @@
 
 1.7.0 — mini o‘yinlar (2-bosqich, 2-qism).
 
-Joriy yangilanish: versionName `1.7.0`, versionCode `40`.
+1.8.0 — Patologik fiziologiya: yurak patologiyasi PDF va testi.
+
+Joriy yangilanish: versionName `1.8.0`, versionCode `41`.
 
 Lug‘at belgisi haqiqiy faol atamalar sonidan olinadi: 6900 dan kam — `5000+`; 6900–7000 — `7000`; 7000 dan ko‘p — `7000+`. Foydalanuvchi shartlaridagi 7000–7100 oralig‘i ikki bandga tushadi; 7000 dan ortiq uchun aniq `7000+` bandi ustun olindi. Joriy 8318 atama uchun `7000+` ko‘rsatiladi. Bo‘sh qidiruvda jami son chiqarilmaydi.

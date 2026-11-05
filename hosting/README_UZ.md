@@ -32,6 +32,9 @@ Rasmiy manbalar:
 | lessons/osteology_uz.pdf | 603367 |
 | lessons/osteology_ru.pdf | 614957 |
 | lessons/osteology_en.pdf | 600574 |
+| lessons/cardiac_pathology_uz.pdf | 500226 |
+| lessons/cardiac_pathology_ru.pdf | 520409 |
+| lessons/cardiac_pathology_en.pdf | 498601 |
 
 Bir dars bir nechta tilda bo'lsa, `BundledLessons.kt` dagi `files` xaritasi har bir interfeys tiliga (UZ/RU/EN) o'z faylini bog'laydi; Sozlamalarda til o'zgarsa, dars o'sha tildagi faylni ochadi.
 

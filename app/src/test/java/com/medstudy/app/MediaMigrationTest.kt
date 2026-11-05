@@ -37,7 +37,8 @@ class MediaMigrationTest {
             assertEquals("TEXT", retained.materialType)
             assertEquals("", retained.assetPath)
             val files = first.filter { it.assetPath.isNotBlank() }
-            assertEquals(2, files.size)
+            assertEquals(3, files.size)
+            assertEquals(1, files.count { it.assetPath == "lessons/cardiac_pathology.pdf" })
             val introId = requireNotNull(db.medicalDao().findTopicId(42, "Anatomiyaga kirish"))
             assertEquals(introId, files.single { it.assetPath == "lessons/human_body.pdf" }.topicId)
             assertEquals(3, files.single { it.assetPath == "lessons/osteology.pdf" }.topicId)

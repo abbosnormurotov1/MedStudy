@@ -21,7 +21,6 @@ val studyResources = listOf(
     StudyResource("Hujayra membranasi", "Gistologiya", "Konspekt", "Membrananing tuzilishi, fosfolipid qavati va moddalarning membrana orqali tashilishi.", "📘"),
     StudyResource("Yurak sikli", "Normal fiziologiya", "Taqdimot", "Sistola va diastola bosqichlari, yurak klapanlari va sikl davomiyligiga kirish.", "🖼️"),
     StudyResource("Fermentlar va kataliz", "Biokimyo", "Konspekt", "Fermentlarning biologik katalizator sifatidagi roli va faollikka ta’sir qiluvchi omillar.", "📘"),
-    StudyResource("Yallig‘lanish: asosiy tushunchalar", "Patologik fiziologiya", "Konspekt", "Yallig‘lanishning sabablari, mahalliy belgilar va organizm javobining umumiy tavsifi.", "📘"),
     StudyResource("Antibiotiklardan oqilona foydalanish", "Farmakologiya", "Taqdimot", "Antimikrob preparatlarni o‘rganish uchun tasnif va xavfsiz qo‘llash tamoyillari.", "🖼️"),
     StudyResource("Bakteriya hujayrasining tuzilishi", "Mikrobiologiya", "Konspekt", "Prokariot hujayra qismlari va ularning mikrobiologiyadagi ahamiyati.", "📘"),
     StudyResource("Anamnez yig‘ish asoslari", "Ichki kasalliklar", "Konspekt", "Bemor shikoyatlari va kasallik tarixini tizimli ravishda qayd etish bo‘yicha o‘quv qo‘llanma.", "📘"),
@@ -71,6 +70,12 @@ val subjects = listOf(
 data class TopicTitle(val uz: String, val ru: String, val en: String)
 /** First Anatomy section, shown before Osteology: the introductory reading and its quiz. */
 val anatomyIntroTitle = TopicTitle("Anatomiyaga kirish", "Введение в анатомию", "Introduction to anatomy")
+/** Pathophysiology tree: Cardiovascular diseases → Cardiac pathology → Ischemic heart disease. */
+val cardiovascularTitle = TopicTitle("Yurak qon tomir kasalliklari", "Сердечно-сосудистые заболевания", "Cardiovascular diseases")
+val cardiacPathologyTitle = TopicTitle("Yurak patologiyasi", "Патология сердца", "Cardiac pathology")
+val ischemicHeartTitle = TopicTitle("Yurak ishemik kasalliklari", "Ишемическая болезнь сердца", "Ischemic heart disease")
+/** Former sample topics (subject to topic title); their rows are deleted on upgrade. */
+val retiredSampleTopics = listOf("Patologik fiziologiya" to "Yallig‘lanish: asosiy tushunchalar")
 val spineTitle = TopicTitle("Umurtqa pog‘onasi anatomiyasi", "Анатомия позвоночного столба", "Anatomy of the vertebral column")
 val spineSections = listOf(
     TopicTitle("Umumiy tushunchalar", "Общие сведения", "General concepts"),

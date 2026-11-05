@@ -9,6 +9,11 @@ import com.medstudy.app.spineSections
 import com.medstudy.app.LessonSection
 import com.medstudy.app.introductoryLessons
 import com.medstudy.app.retiredLessonPaths
+import com.medstudy.app.retiredSampleTopics
+import com.medstudy.app.cardiovascularTitle
+import com.medstudy.app.cardiacPathologyTitle
+import com.medstudy.app.ischemicHeartTitle
+import com.medstudy.app.TopicTitle
 
 /** Atomic bootstrap; preserve existing content and resolve actual database IDs. */
 suspend fun initializeDatabase(database: MedStudyDatabase) {
@@ -38,9 +43,21 @@ suspend fun initializeDatabase(database: MedStudyDatabase) {
             }
         }
         val generalId = requireNotNull(dao.findChildTopicId(spineId, spineSections.first().uz))
+        retiredSampleTopics.forEach { (subject, title) ->
+            val subjectId = dao.getSubjectIdByUzTitle(subject) ?: return@forEach
+            dao.deleteMaterialsOfTopic(subjectId, title)
+            dao.deleteTopic(subjectId, title)
+        }
+        val pathophysiologyId = requireNotNull(dao.getSubjectIdByUzTitle("Patologik fiziologiya"))
+        suspend fun child(parentId: Int?, title: TopicTitle): Int =
+            (if (parentId == null) dao.findTopicId(pathophysiologyId, title.uz) else dao.findChildTopicId(parentId, title.uz))
+                ?: dao.insertTopic(TopicEntity(subjectId = pathophysiologyId, parentId = parentId,
+                    titleUz = title.uz, titleRu = title.ru, titleEn = title.en)).toInt()
+        val ischemicId = child(child(child(null, cardiovascularTitle), cardiacPathologyTitle), ischemicHeartTitle)
         dao.deleteMaterialsByAssetPath(retiredLessonPaths)
         introductoryLessons.forEach { lesson ->
-            val topicId = when (lesson.section) { LessonSection.ANATOMY_INTRO -> introId; LessonSection.SPINE_GENERAL -> generalId }
+            val topicId = when (lesson.section) { LessonSection.ANATOMY_INTRO -> introId; LessonSection.SPINE_GENERAL -> generalId
+                LessonSection.ISCHEMIC_HEART -> ischemicId }
             // A lesson that moved between sections keeps its id, so bookmarks and progress follow it.
             dao.moveMaterialByAssetPath(lesson.assetPath, topicId)
             if (dao.findBundledMaterialId(topicId, lesson.assetPath) == null) {

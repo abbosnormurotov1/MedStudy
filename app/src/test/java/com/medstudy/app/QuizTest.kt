@@ -51,7 +51,8 @@ class QuizTest {
         }
         assertEquals(anatomyIntroTitle.uz, quizzes.single { it.id == "anatomy-human-body-intro" }.topicUz)
         assertEquals(spineSections.first().uz, quizzes.single { it.id == "anatomy-osteology-general" }.topicUz)
-        assertEquals(2, quizzes.size)
+        assertEquals(ischemicHeartTitle.uz, quizzes.single { it.id == "pathophysiology-ischemic-heart" }.topicUz)
+        assertEquals(3, quizzes.size)
     }
 
     @Test fun invalidContentIsRejected() {

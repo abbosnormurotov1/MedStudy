@@ -97,4 +97,10 @@ interface MedicalDao {
     @Query("DELETE FROM medical_materials WHERE assetPath IN (:assetPaths)")
     suspend fun deleteMaterialsByAssetPath(assetPaths: List<String>): Int
 
+    @Query("DELETE FROM medical_materials WHERE topicId IN (SELECT id FROM topics WHERE subjectId = :subjectId AND titleUz = :title AND parentId IS NULL)")
+    suspend fun deleteMaterialsOfTopic(subjectId: Int, title: String): Int
+
+    @Query("DELETE FROM topics WHERE subjectId = :subjectId AND titleUz = :title AND parentId IS NULL")
+    suspend fun deleteTopic(subjectId: Int, title: String): Int
+
 }
