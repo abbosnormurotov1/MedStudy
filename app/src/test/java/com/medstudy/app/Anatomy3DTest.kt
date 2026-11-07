@@ -1,0 +1,202 @@
+package com.medstudy.app
+
+import android.content.Context
+import androidx.compose.foundation.layout.Column
+import androidx.compose.material3.Button
+import androidx.compose.material3.Text
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.test.*
+import androidx.compose.ui.test.junit4.createComposeRule
+import androidx.test.core.app.ApplicationProvider
+import kotlinx.coroutines.runBlocking
+import org.junit.Assert.*
+import org.junit.Rule
+import org.junit.Test
+import org.junit.runner.RunWith
+import org.robolectric.RobolectricTestRunner
+import org.robolectric.annotation.Config
+import java.io.ByteArrayOutputStream
+import java.io.IOException
+import java.net.HttpURLConnection
+import java.net.URL
+import java.nio.ByteBuffer
+import java.nio.ByteOrder
+import java.security.MessageDigest
+import java.util.zip.DeflaterOutputStream
+
+@RunWith(RobolectricTestRunner::class)
+@Config(sdk = [28], qualifiers = "w411dp-h891dp-mdpi")
+class Anatomy3DTest {
+    @get:Rule val compose = createComposeRule()
+    private val context get() = ApplicationProvider.getApplicationContext<Context>()
+    private val hosted = java.io.File("../hosting/atlas3d/catalog.json").readText()
+
+    /** A model with two triangle parts and a left/right pin pair sharing one Latin name. */
+    private fun catalog(sha: String = "0".repeat(64), bytes: Long = 100) = """{"schema":1,"models":[{"id":"demo","subject":"Anatomiya","topic":"Umumiy tushunchalar",
+        "title":{"uz":"Demo","ru":"Демо","en":"Demo"},"file":"atlas3d/demo.msm","bytes":$bytes,"sha256":"$sha","credit":"BodyParts3D, CC BY 4.0",
+        "parts":[{"id":"a","latin":"Femur","name":{"uz":"Son suyagi","ru":"Бедренная кость","en":"Femur"},"color":"#E9DFC9"},
+                 {"id":"b","latin":"Tibia","name":{"uz":"Katta boldir suyagi","ru":"Большеберцовая кость","en":"Tibia"}}],
+        "pins":[{"id":"t_l","latin":"Processus transversus","name":{"uz":"Ko‘ndalang o‘siq","ru":"Поперечный отросток","en":"Transverse process"},"x":1,"y":0,"z":0},
+                {"id":"t_r","latin":"Processus transversus","name":{"uz":"Ko‘ndalang o‘siq","ru":"Поперечный отросток","en":"Transverse process"},"x":-1,"y":0,"z":0}]}]}"""
+
+    private fun meshBytes(parts: Int = 2): ByteArray {
+        val body = ByteBuffer.allocate(4 + parts * (4 + 4 + 4 + 24 + 9 * 2 + 9 + 1 + 6)).order(ByteOrder.LITTLE_ENDIAN)
+        body.putInt(parts)
+        repeat(parts) { p ->
+            body.putInt(1); body.putInt(3); body.putInt(1)
+            floatArrayOf(p.toFloat(), 0f, 0f, 1f / 65535, 1f / 65535, 1f / 65535).forEach { body.putFloat(it) }
+            shortArrayOf(0, 0, 0, -1, 0, 0, 0, -1, 0).forEach { body.putShort(it) }
+            byteArrayOf(0, 0, 127, 0, 0, 127, 0, 0, 127).forEach { body.put(it) }
+            body.put(0)  // nine normal bytes are padded to an even length
+            shortArrayOf(0, 1, 2).forEach { body.putShort(it) }
+        }
+        val out = ByteArrayOutputStream().apply { write("MSZ1".toByteArray()) }
+        DeflaterOutputStream(out).use { it.write(body.array(), 0, body.position()) }
+        return out.toByteArray()
+    }
+
+    @Test fun hostedCatalogIsTrilingualAndAttachedToExistingTopics() {
+        val models = parseAnatomyCatalog(hosted)
+        assertEquals(listOf("spine-column", "vertebra-cervical", "vertebra-thoracic", "vertebra-lumbar", "heart-coronary", "skeleton"), models.map { it.id })
+        val topics = spineSections.map { it.uz } + ischemicHeartTitle.uz
+        models.forEach { m ->
+            assertTrue(m.subjectUz in subjects.map { it.uz })
+            assertTrue("${m.id}: ${m.topicUz}", m.topicUz in topics)
+            assertTrue(m.credit.contains("BodyParts3D") && m.credit.contains("CC BY 4.0"))
+            assertTrue(m.bytes in 1..12_000_000)
+        }
+        val lumbar = models.single { it.id == "vertebra-lumbar" }
+        assertEquals("Bel umurtqasi", lumbar.topicUz)
+        assertEquals(7, lumbar.pins.distinctBy { it.latin }.size)
+        val heart = models.single { it.id == "heart-coronary" }
+        assertTrue(heart.parts.any { it.latin == "Ramus interventricularis anterior" && it.name.uz == "Oldingi qorinchalararo tarmoq" })
+        assertTrue(heart.parts.any { it.latin == "Ramus circumflexus" })
+    }
+
+    @Test fun invalidCatalogsAreRejected() {
+        assertEquals(1, parseAnatomyCatalog(catalog()).size)
+        listOf(
+            catalog().replace("\"atlas3d/demo.msm\"", "\"lessons/../demo.msm\""),
+            catalog().replace("\"ru\":\"Демо\"", "\"ru\":\" \""),
+            catalog(sha = "xyz"),
+            catalog(bytes = 50_000_000),
+            catalog().replace("\"id\":\"b\"", "\"id\":\"a\""),
+            catalog().replace("#E9DFC9", "red"),
+        ).forEach { bad -> try { parseAnatomyCatalog(bad); fail("Accepted: $bad") } catch (_: Exception) { } }
+    }
+
+    @Test fun meshFileDecodesPartsAndRejectsDamage() {
+        val mesh = parseAnatomyMesh(meshBytes(), 2)
+        assertEquals(2, mesh.parts.size)
+        val v = mesh.parts[1].chunks.single().vertices
+        assertEquals(1f, v[0], 1e-4f); assertEquals(1f, v[3 * 0 + 5], 1e-2f)   // origin x and the normal's z
+        assertEquals(2f, v[6], 1e-3f)                                             // 1 + 65535 * (1 / 65535)
+        assertTrue(mesh.radius > 0f)
+        assertThrows(Exception::class.java) { parseAnatomyMesh(meshBytes(), 3) }
+        assertThrows(Exception::class.java) { parseAnatomyMesh(byteArrayOf(1, 2, 3, 4, 5), 2) }
+    }
+
+    @Test fun findRoundAsksEachNameOnceAndAcceptsEitherSideOfAPair() {
+        val model = parseAnatomyCatalog(catalog()).single()
+        repeat(10) { seed ->
+            val round = findRound(model, seed.toLong())
+            assertEquals(3, round.size)
+            assertEquals(3, round.map { model.latinOf(it) }.toSet().size)
+        }
+        assertTrue(findCorrect(model, "t_l", "t_r"))
+        assertFalse(findCorrect(model, "a", "b"))
+        assertFalse(findCorrect(model, "a", null))
+    }
+
+    @Test fun bestScoresArePerAccountAndOnlyImprove() {
+        val store = AnatomyStore(context, "atlas-a")
+        store.record("demo", 60); store.record("demo", 40); store.record("demo", 90)
+        assertEquals(90, store.best("demo"))
+        assertNull(AnatomyStore(context, "atlas-b").best("demo"))
+    }
+
+    @Test fun modelIsDownloadedOnceVerifiedAndThenOpensOffline() = runBlocking {
+        val bytes = meshBytes()
+        val sha = MessageDigest.getInstance("SHA-256").digest(bytes).joinToString("") { "%02x".format(it) }
+        val model = parseAnatomyCatalog(catalog(sha, bytes.size.toLong())).single()
+        AnatomyFiles.target(context, model).delete()
+        var calls = 0
+        fun server(payload: ByteArray): (URL) -> HttpURLConnection = { url ->
+            calls++
+            object : HttpURLConnection(url) {
+                override fun getResponseCode() = 200
+                override fun getInputStream() = payload.inputStream()
+                override fun connect() {}; override fun disconnect() {}; override fun usingProxy() = false
+            }
+        }
+        // A damaged download is refused and nothing is kept.
+        try { AnatomyFiles.load(context, model, "https://media.example", server(bytes.copyOf().also { it[10] = (it[10] + 1).toByte() })); fail() } catch (_: IOException) { }
+        assertNull(AnatomyFiles.available(context, model))
+        val progress = mutableListOf<Float>()
+        assertEquals(2, AnatomyFiles.load(context, model, "https://media.example", server(bytes)) { progress += it }.parts.size)
+        assertEquals(1f, progress.last(), 1e-6f)
+        assertNotNull(AnatomyFiles.available(context, model))
+        val before = calls
+        AnatomyFiles.load(context, model, "https://media.example", { error("offline") })
+        assertEquals(before, calls)
+    }
+
+    /** Stands in for the OpenGL view: one button per part or pin, plus "empty space". */
+    private val fakeViewport: AnatomyViewport = { _, model, scene, _, onPick, _ ->
+        Column {
+            (model.parts.map { it.id } + model.pins.map { it.id }).forEachIndexed { i, id ->
+                Button(onClick = { onPick(i) }, modifier = Modifier.testTag("pick_$id")) { Text("$id:${scene.highlight[i] ?: 0}") }
+            }
+            Button(onClick = { onPick(null) }, modifier = Modifier.testTag("pick_none")) { Text("none") }
+        }
+    }
+
+    @Test fun learnModeNamesTheTappedPartAndCanHideIt() {
+        val model = parseAnatomyCatalog(catalog()).single()
+        val mesh = parseAnatomyMesh(meshBytes(), 2)
+        compose.setContent { MedStudyTheme("LIGHT") { Anatomy3DScreen(model, "RU", AnatomyStore(context, "learn"), FlashStore(context, "learn"),
+            load = { mesh }, viewport = fakeViewport) } }
+        compose.onNodeWithTag("atlas3d_hint").assertExists()
+        compose.onNodeWithTag("pick_b").performClick()
+        compose.onNodeWithTag("atlas3d_latin").assertTextEquals("Tibia")
+        compose.onNodeWithTag("atlas3d_name").assertTextEquals("Большеберцовая кость")
+        compose.onNodeWithTag("atlas3d_hide").performClick()
+        compose.onNodeWithTag("atlas3d_show_all").assertExists()
+        // Tapping one side of a pair highlights both pins.
+        compose.onNodeWithTag("pick_t_l").performClick()
+        compose.onNodeWithTag("atlas3d_latin").assertTextEquals("Processus transversus")
+        compose.onNodeWithTag("pick_t_r").assertTextContains("t_r:${0xFF2EC4B6.toInt()}")
+        compose.onNodeWithTag("pick_none").performClick()
+        compose.onNodeWithTag("atlas3d_hint").assertExists()
+    }
+
+    @Test fun findModeScoresTapsAndRecordsTheBest() {
+        val model = parseAnatomyCatalog(catalog()).single()
+        val mesh = parseAnatomyMesh(meshBytes(), 2)
+        val store = AnatomyStore(context, "find"); val flash = FlashStore(context, "find")
+        compose.mainClock.autoAdvance = true
+        compose.setContent { MedStudyTheme("LIGHT") { Anatomy3DScreen(model, "UZ", store, flash, clock = { 5L }, load = { mesh }, viewport = fakeViewport) } }
+        compose.onNodeWithTag("atlas3d_find").performClick()
+        val round = findRound(model, 5L)
+        round.forEachIndexed { i, target ->
+            compose.onNode(hasText(model.nameOf(target)!!.uz, substring = true) and hasAnyAncestor(hasTestTag("atlas3d_prompt")), useUnmergedTree = true).assertExists()
+            // The first answer is wrong on purpose; the rest are right.
+            val tap = if (i == 0) model.parts.first { model.latinOf(it.id) != model.latinOf(target) }.id else target
+            compose.onNodeWithTag("pick_$tap").performClick()
+            compose.mainClock.advanceTimeBy(2_000)
+            compose.waitForIdle()
+        }
+        compose.onNodeWithTag("atlas3d_result").assertTextEquals("Natija: 2 / 3")
+        compose.runOnIdle { assertEquals(66, store.best(model.id)); assertEquals(1, flash.streak(studyDay(5L))) }
+    }
+
+    @Test fun listScreenGroupsModelsAndOpensOne() {
+        var opened = ""
+        val models = parseAnatomyCatalog(hosted)
+        compose.setContent { MedStudyTheme("LIGHT") { Anatomy3DListScreen(HostedListState(models, false, false) {}, "UZ", AnatomyStore(context, "list"), { it }) { opened = it } } }
+        compose.onNodeWithTag("atlas3d_list").performScrollToNode(hasTestTag("atlas3d_heart-coronary"))
+        compose.onNodeWithTag("atlas3d_heart-coronary").performClick()
+        compose.runOnIdle { assertEquals("heart-coronary", opened) }
+    }
+}

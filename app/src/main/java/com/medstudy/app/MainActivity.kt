@@ -140,6 +140,10 @@ private fun StudyShell(database: MedStudyDatabase, language: String, changeLangu
     var gameKey by rememberSaveable { mutableStateOf("") }  // "<game>:<deck id>" while a game is open
     var gameRunning by remember { mutableStateOf(false) }
     val gameStore = remember(accountId) { GameStore(context, accountId) }
+    var model3dId by rememberSaveable { mutableStateOf("") }
+    val anatomyCatalog = rememberHostedList(AnatomyCatalog)
+    LaunchedEffect(anatomyCatalog.items) { if (anatomyCatalog.items.isNotEmpty()) AnatomyKnownHashes.current = anatomyCatalog.items.map { it.sha256 }.toSet() }
+    val anatomyStore = remember(accountId) { AnatomyStore(context, accountId) }
     var askQuizExit by remember { mutableStateOf(false) }
     val quizCatalog = rememberQuizCatalog()
     val quizStore = remember(accountId) { QuizStore(context, accountId) }
@@ -151,8 +155,8 @@ private fun StudyShell(database: MedStudyDatabase, language: String, changeLangu
     val reader = resources.find { it.id == readerId }
     fun tr(uz: String, ru: String, en: String) = localized(language, uz, ru, en)
     fun open(item: ResourceItem) { readerId = item.id; store.open(item.id); lastRead = item.id }
-    fun back() { when { readerId != -1 -> readerId = -1; quizId.isNotEmpty() -> if (quizRunning) askQuizExit = true else quizId = ""; flashDeckId.isNotEmpty() -> flashDeckId = ""; gameKey.isNotEmpty() -> gameKey = ""; topicId != -1 -> topicId = currentTopic?.parentId ?: -1; bookLanguage != null -> bookLanguageCode = ""; subjectId != -1 -> subjectId = -1; section.isNotEmpty() -> section = ""; else -> tab = "home" } }
-    val canGoBack = readerId != -1 || quizId.isNotEmpty() || flashDeckId.isNotEmpty() || gameKey.isNotEmpty() || subjectId != -1 || section.isNotEmpty() || tab != "home"
+    fun back() { when { readerId != -1 -> readerId = -1; quizId.isNotEmpty() -> if (quizRunning) askQuizExit = true else quizId = ""; flashDeckId.isNotEmpty() -> flashDeckId = ""; gameKey.isNotEmpty() -> gameKey = ""; model3dId.isNotEmpty() -> model3dId = ""; topicId != -1 -> topicId = currentTopic?.parentId ?: -1; bookLanguage != null -> bookLanguageCode = ""; subjectId != -1 -> subjectId = -1; section.isNotEmpty() -> section = ""; else -> tab = "home" } }
+    val canGoBack = readerId != -1 || quizId.isNotEmpty() || flashDeckId.isNotEmpty() || gameKey.isNotEmpty() || model3dId.isNotEmpty() || subjectId != -1 || section.isNotEmpty() || tab != "home"
     BackHandler(canGoBack) { back() }
     if (askQuizExit) QuizExitDialog(language, { askQuizExit = false }) { askQuizExit = false; quizRunning = false; quizId = "" }
     val title = when {
@@ -164,6 +168,8 @@ private fun StudyShell(database: MedStudyDatabase, language: String, changeLangu
         quizId.isNotEmpty() -> tr("Test", "Тест", "Quiz")
         flashDeckId.isNotEmpty() || section == "flash" -> tr("Flesh-kartalar", "Карточки", "Flashcards")
         gameKey.isNotEmpty() || section == "games" -> tr("Mini o‘yinlar", "Мини-игры", "Mini games")
+        model3dId.isNotEmpty() -> anatomyCatalog.items.find { it.id == model3dId }?.title?.text(language) ?: tr("3D anatomiya", "3D-анатомия", "3D anatomy")
+        section == "atlas3d" -> tr("3D anatomiya", "3D-анатомия", "3D anatomy")
         tab == "library" && subject != null && bookLanguage != null -> bookLanguage.title(language)
         currentTopic != null -> currentTopic.title(language)
         subject != null -> subject.title(language)
@@ -179,18 +185,18 @@ private fun StudyShell(database: MedStudyDatabase, language: String, changeLangu
     }
     Scaffold(containerColor = MaterialTheme.colorScheme.background,
         topBar = { Box(Modifier.fillMaxWidth().background(MaterialTheme.colorScheme.background), contentAlignment = Alignment.Center) { TopAppBar(modifier = Modifier.widthIn(max = 840.dp), title = { Text(title, maxLines = 2, overflow = TextOverflow.Ellipsis, style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold) },
-            navigationIcon = { if (readerId != -1 || quizId.isNotEmpty() || flashDeckId.isNotEmpty() || gameKey.isNotEmpty() || subjectId != -1 || section.isNotEmpty()) IconButton(onClick = { back() }) { Icon(Icons.AutoMirrored.Outlined.ArrowBack, tr("Orqaga", "Назад", "Back")) } },
+            navigationIcon = { if (readerId != -1 || quizId.isNotEmpty() || flashDeckId.isNotEmpty() || gameKey.isNotEmpty() || model3dId.isNotEmpty() || subjectId != -1 || section.isNotEmpty()) IconButton(onClick = { back() }) { Icon(Icons.AutoMirrored.Outlined.ArrowBack, tr("Orqaga", "Назад", "Back")) } },
             actions = { if (reader != null) IconButton(onClick = { saved = store.toggleSaved(reader.id) }) {
                 Icon(if (reader.id.toString() in saved) Icons.Outlined.BookmarkAdded else Icons.Outlined.BookmarkBorder, tr("Saqlash", "Сохранить", "Save"))
             } }, colors = TopAppBarDefaults.topAppBarColors(containerColor = MaterialTheme.colorScheme.background)) } },
-        bottomBar = { if (readerId == -1 && !quizRunning && !flashRunning && !gameRunning && !WindowInsets.isImeVisible) Column(Modifier.fillMaxWidth().background(MaterialTheme.colorScheme.surface), horizontalAlignment = Alignment.CenterHorizontally) { HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant.copy(alpha = .5f)); NavigationBar(modifier = Modifier.widthIn(max = 680.dp),containerColor = MaterialTheme.colorScheme.surface, tonalElevation = 0.dp) {
+        bottomBar = { if (readerId == -1 && model3dId.isEmpty() && !quizRunning && !flashRunning && !gameRunning && !WindowInsets.isImeVisible) Column(Modifier.fillMaxWidth().background(MaterialTheme.colorScheme.surface), horizontalAlignment = Alignment.CenterHorizontally) { HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant.copy(alpha = .5f)); NavigationBar(modifier = Modifier.widthIn(max = 680.dp),containerColor = MaterialTheme.colorScheme.surface, tonalElevation = 0.dp) {
             listOf(
                 Triple("profile", Icons.Outlined.PersonOutline, tr("Profil", "Профиль", "Profile")),
                 Triple("library", Icons.AutoMirrored.Outlined.MenuBook, tr("Kutubxona", "Библиотека", "Library")),
                 Triple("home", Icons.Outlined.Home, tr("Bosh sahifa", "Главная", "Home")),
                 Triple("downloads", Icons.Outlined.Download, tr("Yuklanganlar", "Загрузки", "Downloads")),
                 Triple("settings", Icons.Outlined.Settings, tr("Sozlamalar", "Настройки", "Settings"))).forEach { (id, icon, label) ->
-                NavigationBarItem(modifier = Modifier.testTag("nav_$id").semantics { contentDescription = label }, selected = tab == id, onClick = { tab = id; section = ""; subjectId = -1; topicId = -1; quizId = ""; flashDeckId = ""; gameKey = "" },
+                NavigationBarItem(modifier = Modifier.testTag("nav_$id").semantics { contentDescription = label }, selected = tab == id, onClick = { tab = id; section = ""; subjectId = -1; topicId = -1; quizId = ""; flashDeckId = ""; gameKey = ""; model3dId = "" },
                     icon = { Icon(icon, null, Modifier.size(26.dp)) },
                     label = { Text(label, maxLines = 1, overflow = TextOverflow.Ellipsis, style = MaterialTheme.typography.labelSmall) },
                     alwaysShowLabel = true)
@@ -225,6 +231,12 @@ private fun StudyShell(database: MedStudyDatabase, language: String, changeLangu
             val game = MiniGame.entries.first { gameKey.startsWith(it.id + ":") }
             key(gameKey) { MiniGameScreen(game, gameKey.substringAfter(':'), deckCatalog.items, language, gameStore, flashStore, Modifier.padding(padding),
                 onRunningChange = { gameRunning = it }) { gameKey = "" } }
+        } else if (model3dId.isNotEmpty()) {
+            val model = anatomyCatalog.items.find { it.id == model3dId }
+            if (model == null) Box(Modifier.padding(padding).padding(24.dp)) { EmptyMessage(tr("Model topilmadi", "Модель не найдена", "Model not found"), tr("Orqaga qayting.", "Вернитесь назад.", "Please go back.")) }
+            else key(model.id) { Anatomy3DScreen(model, language, anatomyStore, flashStore, Modifier.padding(padding)) }
+        } else if (section == "atlas3d") {
+            Anatomy3DListScreen(anatomyCatalog, language, anatomyStore, { uz -> allSubjects.find { it.titleUz == uz }?.title(language) ?: uz }, Modifier.padding(padding)) { model3dId = it }
         } else if (section == "games") {
             MiniGamesScreen(deckCatalog, language, gameStore, Modifier.padding(padding)) { game, deck -> gameKey = "${game.id}:$deck" }
         } else if (section == "flash") {
@@ -268,7 +280,8 @@ private fun StudyShell(database: MedStudyDatabase, language: String, changeLangu
                         val children = topics.filter { it.parentId == if (topicId == -1) null else topicId }
                         val topicResources = resources.filter { it.topicId == topicId }
                         val topicQuizzes = quizCatalog.quizzes.filter { it.subjectUz == subject.titleUz && it.topicUz == (currentTopic?.titleUz ?: "") }
-                        if (children.isEmpty() && topicResources.isEmpty() && topicQuizzes.isEmpty()) item {
+                        val topicModels = anatomyCatalog.items.filter { it.subjectUz == subject.titleUz && it.topicUz == (currentTopic?.titleUz ?: "") }
+                        if (children.isEmpty() && topicResources.isEmpty() && topicQuizzes.isEmpty() && topicModels.isEmpty()) item {
                             EmptyMessage(tr("Manba hali joylanmagan", "Материал ещё не добавлен", "Resource not added yet"),
                                 tr("Bu bo‘lim uchun o‘quv manbasi keyinroq joylanadi.", "Учебный материал для этого раздела будет добавлен позже.", "Learning resources for this section will be added later."))
                         }
@@ -290,6 +303,8 @@ private fun StudyShell(database: MedStudyDatabase, language: String, changeLangu
                         // Then the topic's Latin terms as flashcards.
                         val topicDecks = deckCatalog.items.filter { it.subjectUz == subject.titleUz && it.topicUz == (currentTopic?.titleUz ?: "") }
                         items(topicDecks, key = { "deck_${it.id}" }) { d -> DeckCard(d, d.title.text(language), d.terms.size, language, flashStore, studyDay(System.currentTimeMillis())) { flashDeckId = d.id } }
+                        // Last, the topic's interactive 3D models.
+                        items(topicModels, key = { "model3d_${it.id}" }) { m -> AnatomyModelCard(m, language, anatomyStore) { model3dId = m.id } }
                     }
                     section == "subjects" || tab == "library" -> {
                         item { SearchBox(query, { query = it }, tr("Fan qidirish", "Поиск предметов", "Search subjects"), language) }
@@ -330,6 +345,7 @@ private fun StudyShell(database: MedStudyDatabase, language: String, changeLangu
                             StudyShortcut(tr("Testlar", "Тесты", "Quizzes"), tr("Mashq va imtihon", "Тренировка и экзамен", "Practice and exam"), Icons.Outlined.Quiz, Modifier.weight(1f).fillMaxHeight()) { section = "quiz" }
                             StudyShortcut(tr("Mini o‘yinlar", "Мини-игры", "Mini games"), tr("Juftlik, imlo, tezlik", "Пары, правописание, скорость", "Match, spell, speed"), Icons.Outlined.SportsEsports, Modifier.weight(1f).fillMaxHeight().testTag("home_games")) { section = "games" }
                         } }
+                        item { Box(Modifier.testTag("home_atlas3d")) { ActionCard(tr("3D anatomiya", "3D-анатомия", "3D anatomy"), tr("Skelet, umurtqalar va yurak — aylantiring va o‘rganing", "Скелет, позвонки и сердце — вращайте и изучайте", "Skeleton, vertebrae and heart — rotate and explore"), Icons.Outlined.ViewInAr) { section = "atlas3d" } } }
                         item { ActionCard(tr("Yuklanganlar", "Загрузки", "Downloads"), tr("Internetsiz o‘qish uchun darslar", "Уроки для чтения без интернета", "Lessons for offline study"), Icons.Outlined.Download) { tab = "downloads"; section = ""; subjectId = -1; topicId = -1 } }
                     }
                 }
@@ -404,7 +420,7 @@ private fun ResourceCard(item: ResourceItem, language: String, saved: Boolean, t
     }
 }
 @Composable
-private fun EmptyMessage(title: String, subtitle: String) {
+internal fun EmptyMessage(title: String, subtitle: String) {
     StudyEmptyState(Icons.Outlined.AutoStories, title, subtitle)
 }
 @Composable
