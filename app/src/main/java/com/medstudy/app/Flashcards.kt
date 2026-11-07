@@ -96,10 +96,27 @@ class FlashStore(context: Context, accountId: String?) {
         return if (last == today || last == today - 1) prefs.getInt("streak_days", 0) else 0
     }
     fun markStudied(today: Long) {
+        val studied = studyDays() + today
         val last = prefs.getLong("streak_last", Long.MIN_VALUE)
-        if (last == today) return
+        if (last == today) { prefs.edit().putStringSet("study_days", keepRecent(studied, today)).apply(); return }
         val days = if (last == today - 1) prefs.getInt("streak_days", 0) + 1 else 1
-        prefs.edit().putLong("streak_last", today).putInt("streak_days", days).putInt("streak_best", maxOf(days, best())).apply()
+        prefs.edit().putLong("streak_last", today).putInt("streak_days", days).putInt("streak_best", maxOf(days, best()))
+            .putStringSet("study_days", keepRecent(studied, today)).apply()
     }
+    /**
+     * Every day with study activity (for the profile calendar). Installs from before this list existed
+     * get the days of their current streak, which are known to be consecutive study days.
+     */
+    fun studyDays(): Set<Long> {
+        prefs.getStringSet("study_days", null)?.let { stored -> return stored.mapNotNull { it.toLongOrNull() }.toSet() }
+        val last = prefs.getLong("streak_last", Long.MIN_VALUE)
+        if (last == Long.MIN_VALUE) return emptySet()
+        val run = prefs.getInt("streak_days", 0).coerceIn(0, STUDY_DAYS_KEPT)
+        return (0 until run).map { last - it }.toSet()
+    }
+    private fun keepRecent(days: Set<Long>, today: Long) = days.filter { it > today - STUDY_DAYS_KEPT }.map { it.toString() }.toSet()
     fun best() = prefs.getInt("streak_best", 0)
 }
+
+/** About a year of study days is kept; the calendar shows the last three months. */
+const val STUDY_DAYS_KEPT = 400

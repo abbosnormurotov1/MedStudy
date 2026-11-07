@@ -71,6 +71,8 @@ class GameStore(context: Context, accountId: String?) {
         val score = seconds + mistakes * 5 // each wrong pair costs five seconds
         if (bestMatchSeconds(deckId)?.let { score < it } != false) prefs.edit().putInt("match_$deckId", score).apply()
     }
+    /** How many game and deck combinations have a record. */
+    fun recordCount() = prefs.all.size
     fun best(game: MiniGame, deckId: String): Int? = prefs.getInt("${game.id}_$deckId", -1).takeIf { it >= 0 }
     /** Spelling and Speed: most correct answers (higher is better). */
     fun recordScore(game: MiniGame, deckId: String, score: Int) {

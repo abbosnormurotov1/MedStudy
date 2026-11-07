@@ -83,6 +83,8 @@ class PdfMarkStore(context: Context, accountId: String?) {
             .put("color", m.color).put("note", m.note).put("created", m.created)) }
         prefs.edit().putString(path, array.toString()).apply()
     }
+    /** Highlights across every PDF edition of this account. */
+    fun allMarks(): List<PdfMark> = prefs.all.keys.flatMap { marks(it) }
     fun upsert(path: String, mark: PdfMark): List<PdfMark> = (marks(path).filter { it.id != mark.id } + mark).also { save(path, it) }
     fun delete(path: String, id: String): List<PdfMark> = marks(path).filter { it.id != id }.also { save(path, it) }
 }

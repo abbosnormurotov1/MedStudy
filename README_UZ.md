@@ -1,4 +1,6 @@
-# MedStudy 1.11.1
+# MedStudy 1.12.0
+
+Yangi Profil: rangli sarlavha (avatar, kirish usuli, universitet/kurs, streak, «MedStudy’da N kun»), statistika (streak, testlar, atamalar, o‘qilgan darslar, 3D, PDF belgilari), 13 haftalik o‘qish taqvimi va 10 ta yutuq. Batafsil: RELEASE_1_12_0.md.
 
 Parol siyosati ilovada ham (8+ belgi, katta/kichik harf, raqam, maxsus belgi — ro‘yxatdan o‘tishda belgilanib boradi); bosh sahifada «3D anatomiya» yuqoriga ko‘tarildi, «Yuklanganlar» kartochkasi olib tashlandi (pastki menyuda bor); Yuklanganlar: kartochka bosilsa ochiladi, o‘chirish — axlat qutisi belgisi. Batafsil: RELEASE_1_11_1.md.
 
@@ -36,6 +38,6 @@ Bu yordamchining tibbiy-semantik tekshiruvi, mustaqil ekspert sertifikatsiyasi e
 
 Faol katalog: app/src/main/assets/dictionary/catalog-v4.json (lug‘at sxemasi4). Bor tillar aniq ko‘rsatiladi; bo‘sh tarjima qidiruvda qatnashmaydi. Uch tildagi ikki yo‘nalishli qidiruv va EN solishtirish saqlangan. PDF/video, yuklamalar, profil, kutubxona, navigatsiya va sozlamalar o‘zgarmagan.
 
-Build: JDK17, SDK35, Gradle8.9; ./gradlew :app:assembleDebug :app:testDebugUnitTest :app:lintDebug. Paket com.medstudy.app, versionName1.11.1, versionCode46; DBschema3 va avvalgi signer saqlanadi.
+Build: JDK17, SDK35, Gradle8.9; ./gradlew :app:assembleDebug :app:testDebugUnitTest :app:lintDebug. Paket com.medstudy.app, versionName1.12.0, versionCode47; DBschema3 va avvalgi signer saqlanadi.
 
 Source ZIP foydalanuvchi bergan kitob va ilovani yangilash uchun signing kalitini saqlaydi; shaxsiy foydalanish uchun. Versiya ruxsati: docs/VERSION_POLICY.md.
