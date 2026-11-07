@@ -3,7 +3,7 @@
 2026-11-07 tekshiruvi natijasi va qolgan qadamlar.
 
 ## Ilovada (1.10.1 dan)
-- Zaxira nusxa o‘chirilgan (`allowBackup="false"`, `data_extraction_rules.xml`): kirish sessiyasi va mahalliy ma’lumotlar bulutli zaxira yoki qurilmadan qurilmaga ko‘chirish orqali chiqib ketmaydi. Natijada yangi telefonga o‘tganda mahalliy progress (testlar, kartalar, belgilar) ko‘chmaydi.
+- Zaxira nusxa (`data_extraction_rules.xml`, Android 11 va eskisi uchun `backup_rules.xml`): o‘qish progressi (testlar, kartalar, belgilar, rekordlar, sozlamalar) Google zaxirasi orqali yangi telefonga ko‘chadi. Firebase kirish sessiyasi esa zaxiraga kirmaydi — yangi telefonda talaba hisobiga qayta kiradi. Progress hisob ID’si bo‘yicha saqlangani uchun kirgach o‘z joyida bo‘ladi. Yuklangan darslar va modellar qayta yuklanadi. Sessiya fayli nomi `google-services.json` dagi ilova ID’siga bog‘liq: Firebase loyihasi almashsa, qoidalar yangilanishi kerak (SecurityConfigTest buni tekshiradi).
 - Tarmoq: `network_security_config.xml` — barcha Android versiyalarida faqat HTTPS, faqat tizim sertifikatlari.
 - Ishlatilmagan `firebase-storage` kutubxonasi olib tashlangan (Storage bucket yaratilmagan).
 - Yuklanadigan fayllar (PDF, matn qatlami, 3D model) SHA-256 bilan tekshiriladi; loglarda shaxsiy ma’lumot yo‘q; WebView yo‘q.

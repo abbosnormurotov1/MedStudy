@@ -30,7 +30,7 @@
 
 1.10.0 — PDF ichida ishlash: lug‘at, belgilash, izohlar, qidiruv.
 
-1.10.1 — xavfsizlik: zaxira nusxa o‘chirildi, faqat HTTPS, firebase-storage olib tashlandi.
+1.10.1 — xavfsizlik: kirish sessiyasi zaxiraga kirmaydi, faqat HTTPS, firebase-storage olib tashlandi.
 
 Joriy yangilanish: versionName `1.10.1`, versionCode `44`.
 

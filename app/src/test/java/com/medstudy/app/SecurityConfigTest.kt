@@ -15,18 +15,33 @@ import java.io.File
 class SecurityConfigTest {
     private val context = ApplicationProvider.getApplicationContext<Context>()
 
-    @Test fun backupIsOffAndOnlyHttpsIsAllowed() {
-        assertEquals(0, context.applicationInfo.flags and ApplicationInfo.FLAG_ALLOW_BACKUP)
+    /** Firebase names its stores "<prefix>.<base64url(app name)>+<base64url(app id)>" (FirebaseApp.getPersistenceKey). */
+    private fun firebaseKey(): String {
+        val json = org.json.JSONObject(File("google-services.json").readText())
+        val appId = json.getJSONArray("client").getJSONObject(0).getJSONObject("client_info").getString("mobilesdk_app_id")
+        fun b64(s: String) = java.util.Base64.getUrlEncoder().withoutPadding().encodeToString(s.toByteArray())
+        return b64("[DEFAULT]") + "+" + b64(appId)
+    }
+
+    @Test fun progressIsBackedUpButTheSignInSessionStaysOnThePhone() {
+        assertNotEquals(0, context.applicationInfo.flags and ApplicationInfo.FLAG_ALLOW_BACKUP)
         val manifest = File("src/main/AndroidManifest.xml").readText()
         assertTrue(manifest.contains("android:dataExtractionRules=\"@xml/data_extraction_rules\""))
+        assertTrue(manifest.contains("android:fullBackupContent=\"@xml/backup_rules\""))
+        val session = "exclude domain=\"sharedpref\" path=\"com.google.firebase.auth.api.Store.${firebaseKey()}.xml\""
+        val extraction = File("src/main/res/xml/data_extraction_rules.xml").readText()
+        assertEquals(2, Regex(Regex.escape(session)).findAll(extraction).count())       // cloud backup and device transfer
+        assertFalse(extraction.contains("<include"))                                   // everything else is kept
+        val legacy = File("src/main/res/xml/backup_rules.xml").readText()
+        assertTrue(legacy.contains(session))
+    }
+
+    @Test fun onlyHttpsIsAllowed() {
+        val manifest = File("src/main/AndroidManifest.xml").readText()
         assertTrue(manifest.contains("android:networkSecurityConfig=\"@xml/network_security_config\""))
         val network = File("src/main/res/xml/network_security_config.xml").readText()
         assertTrue(network.contains("cleartextTrafficPermitted=\"false\""))
         assertFalse(network.contains("domain-config"))   // no per-domain exceptions
-        val extraction = File("src/main/res/xml/data_extraction_rules.xml").readText()
-        listOf("root", "file", "database", "sharedpref", "external").forEach { domain ->
-            assertEquals(2, Regex("exclude domain=\"$domain\"").findAll(extraction).count())
-        }
     }
 
     @Test fun everyHostedAddressIsHttps() {

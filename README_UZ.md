@@ -1,6 +1,6 @@
 # MedStudy 1.10.1
 
-Xavfsizlik: zaxira nusxa o‘chirildi, faqat HTTPS, ishlatilmagan firebase-storage olib tashlandi; Firestore qoidalari namunasi va qo‘llanma — docs/SECURITY_UZ.md. Batafsil: RELEASE_1_10_1.md.
+Xavfsizlik: zaxiradan kirish sessiyasi chiqarildi (progress yangi telefonga ko‘chadi), faqat HTTPS, ishlatilmagan firebase-storage olib tashlandi; Firestore qoidalari namunasi va qo‘llanma — docs/SECURITY_UZ.md. Batafsil: RELEASE_1_10_1.md.
 
 PDF ichida ishlash: so‘zni bosing — lug‘atdagi tarjimasi chiqadi (lotincha ikki so‘zli atamalar ham); bosib turib suring — matn belgilanadi (4 rang), izoh yozish, nusxa olish; belgilar va izohlar ro‘yxati; PDF ichida qidiruv. Batafsil: RELEASE_1_10_0.md.
 
