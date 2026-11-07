@@ -1,4 +1,6 @@
-# MedStudy 1.9.0
+# MedStudy 1.10.0
+
+PDF ichida ishlash: so‘zni bosing — lug‘atdagi tarjimasi chiqadi (lotincha ikki so‘zli atamalar ham); bosib turib suring — matn belgilanadi (4 rang), izoh yozish, nusxa olish; belgilar va izohlar ro‘yxati; PDF ichida qidiruv. Batafsil: RELEASE_1_10_0.md.
 
 3D anatomiya: umurtqa pog‘onasi, bo‘yin/ko‘krak/bel umurtqalari (belgilar bilan), odam skeleti va yurak (toj arteriyalar bilan) — aylantirish, kattalashtirish, qismni bosib uch tilda nomini ko‘rish, yashirish, «faqat shu», rentgen va «Topib ber» o‘yini. Modellar R2 da, BodyParts3D (CC BY 4.0). Batafsil: RELEASE_1_9_0.md.
 
@@ -28,6 +30,6 @@ Bu yordamchining tibbiy-semantik tekshiruvi, mustaqil ekspert sertifikatsiyasi e
 
 Faol katalog: app/src/main/assets/dictionary/catalog-v4.json (lug‘at sxemasi4). Bor tillar aniq ko‘rsatiladi; bo‘sh tarjima qidiruvda qatnashmaydi. Uch tildagi ikki yo‘nalishli qidiruv va EN solishtirish saqlangan. PDF/video, yuklamalar, profil, kutubxona, navigatsiya va sozlamalar o‘zgarmagan.
 
-Build: JDK17, SDK35, Gradle8.9; ./gradlew :app:assembleDebug :app:testDebugUnitTest :app:lintDebug. Paket com.medstudy.app, versionName1.9.0, versionCode42; DBschema3 va avvalgi signer saqlanadi.
+Build: JDK17, SDK35, Gradle8.9; ./gradlew :app:assembleDebug :app:testDebugUnitTest :app:lintDebug. Paket com.medstudy.app, versionName1.10.0, versionCode43; DBschema3 va avvalgi signer saqlanadi.
 
 Source ZIP foydalanuvchi bergan kitob va ilovani yangilash uchun signing kalitini saqlaydi; shaxsiy foydalanish uchun. Versiya ruxsati: docs/VERSION_POLICY.md.

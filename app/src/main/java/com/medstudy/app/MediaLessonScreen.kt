@@ -62,8 +62,10 @@ import java.io.File
 import kotlin.math.roundToInt
 
 @Composable
-fun MediaLessonScreen(resource: ResourceItem, language: String, accountId: String?, completed: Boolean,
-    modifier: Modifier = Modifier, pdfEngine: LessonPdfEngine = AndroidLessonPdfEngine, close: () -> Unit = {}, finish: () -> Unit) {
+internal fun MediaLessonScreen(resource: ResourceItem, language: String, accountId: String?, completed: Boolean,
+    modifier: Modifier = Modifier, pdfEngine: LessonPdfEngine = AndroidLessonPdfEngine,
+    textLayer: (suspend (String) -> List<PdfTextPage>?)? = null, dictionary: (suspend () -> List<OnlineTerm>)? = null,
+    clock: () -> Long = System::currentTimeMillis, close: () -> Unit = {}, finish: () -> Unit) {
     val context = LocalContext.current
     val progress = remember(accountId) { MediaProgressStore(context, accountId) }
     fun tr(uz: String, ru: String, en: String) = localized(language, uz, ru, en)
@@ -79,7 +81,9 @@ fun MediaLessonScreen(resource: ResourceItem, language: String, accountId: Strin
     }
     // A PDF opens straight into the fullscreen reader; reaching the last page marks it as read.
     if (resource.materialType == "PDF") {
-        PdfLessonViewer(file, language, progress, pdfEngine, close) { if (!completed) finish() }
+        val marks = remember(accountId) { PdfMarkStore(context, accountId) }
+        PdfLessonViewer(file, language, progress, marks, pdfEngine, textLayer ?: { PdfTextLayers.load(context, it) },
+            dictionary ?: { OnlineDictionary.load(context) }, clock, close) { if (!completed) finish() }
         return
     }
     val work = rememberLessonWork()
@@ -115,124 +119,12 @@ fun MediaLessonScreen(resource: ResourceItem, language: String, accountId: Strin
     }
 }
 
-/** Always-fullscreen reader: exit, page number (tap to jump) and download in one bar; pinch to zoom. */
-@Composable
-private fun PdfLessonViewer(path: String, language: String, progress: MediaProgressStore, engine: LessonPdfEngine,
-    close: () -> Unit, reachedEnd: () -> Unit) {
-    val context = LocalContext.current
-    val scope = rememberCoroutineScope()
-    val list = androidx.compose.foundation.lazy.rememberLazyListState(progress.page(path), progress.pdfOffset(path))
-    val horizontal = rememberScrollState()
-    var zoom by rememberSaveable(path) { mutableFloatStateOf(1f) }
-    var jump by remember { mutableStateOf(false) }
-    var pageInput by remember { mutableStateOf("") }
-    var file by remember(path) { mutableStateOf<File?>(null) }
-    var count by remember(path) { mutableIntStateOf(0) }
-    var failed by remember(path) { mutableStateOf(false) }
-    var retry by remember { mutableIntStateOf(0) }
-    val atEnd by rememberUpdatedState(reachedEnd)
-    fun tr(uz: String, ru: String, en: String) = localized(language, uz, ru, en)
-    LaunchedEffect(path, retry) {
-        failed = false
-        try {
-            val result = withContext(Dispatchers.IO) { val f = LessonFiles.pdfFile(context, path); f to engine.pageCount(f) }
-            check(result.second > 0)
-            count = result.second; file = result.first
-            list.scrollToItem(progress.page(path).coerceIn(0, count - 1), progress.pdfOffset(path))
-        } catch (e: CancellationException) { throw e } catch (_: Exception) { failed = true }
-    }
-    LaunchedEffect(file) {
-        if (file != null) snapshotFlow { list.firstVisibleItemIndex to list.firstVisibleItemScrollOffset }.collect { (page, offset) ->
-            progress.savePdfPosition(path, page, offset)
-        }
-    }
-    LaunchedEffect(file, count) {
-        if (file != null) snapshotFlow { list.layoutInfo.visibleItemsInfo.lastOrNull()?.index }.collect { if (it == count - 1) atEnd() }
-    }
-    val visiblePage by remember { derivedStateOf { list.firstVisibleItemIndex + 1 } }
-    Dialog(onDismissRequest = close, properties = DialogProperties(usePlatformDefaultWidth = false, decorFitsSystemWindows = false)) {
-        val view = androidx.compose.ui.platform.LocalView.current
-        DisposableEffect(view) {
-            val window = (view.parent as? androidx.compose.ui.window.DialogWindowProvider)?.window
-            window?.let { immersive(it) }
-            val controller = window?.let { androidx.core.view.WindowCompat.getInsetsController(it, it.decorView) }
-            controller?.systemBarsBehavior = androidx.core.view.WindowInsetsControllerCompat.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE
-            controller?.hide(androidx.core.view.WindowInsetsCompat.Type.systemBars())
-            onDispose { controller?.show(androidx.core.view.WindowInsetsCompat.Type.systemBars()) }
-        }
-        // Bars are hidden, so only insets of bars swiped in transiently apply; no gap is kept for the cutout.
-        Surface(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.systemBars).testTag("pdf_fullscreen")) {
-            Column(Modifier.fillMaxSize()) {
-                // The reader bar stays dark in either app theme, framing the white pages.
-                Surface(color = ReaderBar, contentColor = Color.White, modifier = Modifier.testTag("pdf_toolbar")) {
-                Box(Modifier.fillMaxWidth().heightIn(min = 56.dp).padding(horizontal = 4.dp)) {
-                    IconButton(onClick = close, modifier = Modifier.align(Alignment.CenterStart)) {
-                        Icon(Icons.AutoMirrored.Outlined.ArrowBack, tr("Chiqish", "Выйти", "Exit"))
-                    }
-                    TextButton(onClick = { pageInput = visiblePage.toString(); jump = true }, enabled = count > 0,
-                        colors = ButtonDefaults.textButtonColors(contentColor = ReaderAccent, disabledContentColor = ReaderAccent.copy(alpha = .6f)),
-                        modifier = Modifier.align(Alignment.Center).testTag("pdf_page_counter")) {
-                        Text(if (count > 0) "$visiblePage / $count" else "PDF", style = MaterialTheme.typography.titleLarge)
-                    }
-                    Box(Modifier.align(Alignment.CenterEnd)) { PdfDownloadAction(path, language) }
-                }
-                }
-                BoxWithConstraints(Modifier.weight(1f).fillMaxWidth().background(Color(0xFFE4E9E7))) {
-                    val pageWidth = maxWidth * zoom
-                    val pixels = with(LocalDensity.current) { maxWidth.toPx().roundToInt().coerceIn(800, 1440) }
-                    when {
-                        failed -> Column(Modifier.align(Alignment.Center), horizontalAlignment = Alignment.CenterHorizontally) {
-                            Text(tr("PDFni ochib bo‘lmadi", "Не удалось открыть PDF", "Could not open PDF"))
-                            TextButton(onClick = { retry++ }) { Text(tr("Qayta urinish", "Повторить", "Retry")) }
-                        }
-                        file == null -> CircularProgressIndicator(Modifier.align(Alignment.Center))
-                        else -> Box(Modifier.fillMaxSize()
-                            .semantics { stateDescription = "${(zoom * 100).roundToInt()}%" }.testTag("pdf_zoom")
-                            .pointerInput(Unit) {
-                                // Two fingers zoom around their midpoint; one finger keeps scrolling the pages.
-                                awaitEachGesture {
-                                    awaitFirstDown(requireUnconsumed = false, pass = PointerEventPass.Initial)
-                                    do {
-                                        val event = awaitPointerEvent(PointerEventPass.Initial)
-                                        if (event.changes.count { it.pressed } >= 2) {
-                                            val next = (zoom * event.calculateZoom()).coerceIn(1f, 4f)
-                                            if (next != zoom) {
-                                                val factor = next / zoom
-                                                val centre = event.calculateCentroid()
-                                                zoom = next
-                                                horizontal.dispatchRawDelta((horizontal.value + centre.x) * (factor - 1f))
-                                                list.dispatchRawDelta((list.firstVisibleItemScrollOffset + centre.y) * (factor - 1f))
-                                            }
-                                            event.changes.forEach { it.consume() }
-                                        }
-                                    } while (event.changes.any { it.pressed })
-                                }
-                            }
-                            .horizontalScroll(horizontal)) {
-                            androidx.compose.foundation.lazy.LazyColumn(state = list, modifier = Modifier.width(pageWidth).fillMaxHeight().testTag("pdf_continuous_list"), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                                items(count, key = { it }) { index ->
-                                    ContinuousPdfPage(file!!, index, pixels, pageWidth, language, engine) { zoom = if (zoom < 1.5f) 2f else 1f }
-                                }
-                            }
-                        }
-                    }
-                }
-            }
-            if (jump) AlertDialog(onDismissRequest = { jump = false }, title = { Text(tr("Bet raqami", "Номер страницы", "Page number")) },
-                text = { OutlinedTextField(pageInput, { pageInput = it.filter(Char::isDigit).take(6) }, label = { Text("1–$count") }, singleLine = true,
-                    keyboardOptions = androidx.compose.foundation.text.KeyboardOptions(keyboardType = androidx.compose.ui.text.input.KeyboardType.Number)) },
-                confirmButton = { TextButton(enabled = (pageInput.toIntOrNull() ?: 0) in 1..count, onClick = { val target = pageInput.toInt() - 1; jump = false; scope.launch { list.scrollToItem(target) } }) { Text(tr("Ochish", "Открыть", "Open")) } },
-                dismissButton = { TextButton(onClick = { jump = false }) { Text(tr("Bekor qilish", "Отмена", "Cancel")) } })
-        }
-    }
-}
-
-private val ReaderBar = Color(0xFF14232D)
-private val ReaderAccent = Color(0xFF6ED9CB)
+internal val ReaderBar = Color(0xFF14232D)
+internal val ReaderAccent = Color(0xFF6ED9CB)
 
 /** Download state as a single toolbar icon: download, progress (tap to cancel), or downloaded. */
 @Composable
-private fun PdfDownloadAction(path: String, language: String) {
+internal fun PdfDownloadAction(path: String, language: String) {
     val context = LocalContext.current
     val work = rememberLessonWork()
     fun tr(uz: String, ru: String, en: String) = localized(language, uz, ru, en)
@@ -259,29 +151,7 @@ private fun PdfDownloadAction(path: String, language: String) {
     }
 }
 
-private val pdfPageRenderMutex = kotlinx.coroutines.sync.Mutex()
-
-/** Lazy page tiles retain the PDF's original page content and proportions; only nearby pages render. */
-@Composable
-private fun ContinuousPdfPage(file: File, index: Int, pixels: Int, pageWidth: androidx.compose.ui.unit.Dp,
-    language: String, engine: LessonPdfEngine, doubleTap: () -> Unit) {
-    var bitmap by remember(file, index, pixels) { mutableStateOf<Bitmap?>(null) }
-    var failed by remember(file, index, pixels) { mutableStateOf(false) }
-    var retry by remember { mutableIntStateOf(0) }
-    LaunchedEffect(file, index, pixels, retry) {
-        failed = false
-        try { bitmap = withContext(Dispatchers.IO) { pdfPageRenderMutex.withLock { kotlinx.coroutines.currentCoroutineContext().ensureActive(); engine.renderPage(file, index, pixels) } } }
-        catch (e: CancellationException) { throw e } catch (_: Exception) { failed = true }
-    }
-    val image = bitmap
-    val ratio = image?.let { it.width.toFloat() / it.height } ?: (1f / 1.4142f)
-    Box(Modifier.width(pageWidth).aspectRatio(ratio).background(Color.White)) {
-        if (image != null) Image(image.asImageBitmap(), localized(language, "PDF: ${index + 1}-bet", "PDF: страница ${index + 1}", "PDF: page ${index + 1}"),
-            modifier = Modifier.fillMaxSize().pointerInput(Unit) { detectTapGestures(onDoubleTap = { doubleTap() }) })
-        else if (failed) TextButton(onClick = { retry++ }, modifier = Modifier.align(Alignment.Center)) { Text(localized(language, "Qayta urinish", "Повторить", "Retry")) }
-        else CircularProgressIndicator(Modifier.align(Alignment.Center))
-    }
-}
+internal val pdfPageRenderMutex = kotlinx.coroutines.sync.Mutex()
 
 @androidx.annotation.OptIn(androidx.media3.common.util.UnstableApi::class)
 @Composable
@@ -452,7 +322,7 @@ private fun VideoStudyControls(language: String, a: Long?, b: Long?, bookmark: L
 }
 
 /** Lets a fullscreen dialog cover the whole display, including the camera cutout strip at the top. */
-private fun immersive(window: android.view.Window) {
+internal fun immersive(window: android.view.Window) {
     window.setLayout(android.view.ViewGroup.LayoutParams.MATCH_PARENT, android.view.ViewGroup.LayoutParams.MATCH_PARENT)
     androidx.core.view.WindowCompat.setDecorFitsSystemWindows(window, false)
     if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.P) {
