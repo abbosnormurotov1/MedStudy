@@ -32,14 +32,14 @@ enum class AccountKind { GOOGLE, EMAIL, GUEST }
 
 @Composable
 internal fun ProfileHeader(language: String, name: String, email: String?, avatar: String, university: String, course: String,
-    kind: AccountKind, memberDays: Int, streak: Int) {
+    kind: AccountKind, memberDays: Int, streak: Int, savedCount: Int = 0, onSaved: () -> Unit = {}, onEdit: () -> Unit = {}) {
     fun tr(uz: String, ru: String, en: String) = localized(language, uz, ru, en)
     val shape = RoundedCornerShape(28.dp)
     Box(Modifier.fillMaxWidth().clip(shape)
         .background(Brush.linearGradient(listOf(Color(0xFF123E48), Color(0xFF0E7C72), Color(0xFF16A394))))
         .padding(20.dp).testTag("profile_header")) {
         Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
-            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(16.dp)) {
+            Row(verticalAlignment = Alignment.Top, horizontalArrangement = Arrangement.spacedBy(16.dp)) {
                 Image(painterResource(MedStudyAvatars.drawable(avatar)), tr("Profil avatari", "Аватар профиля", "Profile avatar"),
                     Modifier.size(76.dp).clip(CircleShape).border(3.dp, Color.White.copy(alpha = .85f), CircleShape))
                 Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
@@ -53,6 +53,12 @@ internal fun ProfileHeader(language: String, name: String, email: String?, avata
                         AccountKind.GUEST -> tr("Mehmon", "Гость", "Guest")
                     }, Modifier.testTag("profile_kind"))
                 }
+                // Top-right corner: saved materials and profile editing as small round buttons.
+                Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                    HeaderIcon(Icons.Outlined.BookmarkBorder, tr("Saqlangan materiallar", "Сохранённые материалы", "Saved materials"), "profile_saved", onSaved,
+                        badge = savedCount.takeIf { it > 0 })
+                    HeaderIcon(Icons.Outlined.Edit, tr("Profilni tahrirlash", "Редактировать профиль", "Edit profile"), "profile_edit", onEdit)
+                }
             }
             if (university.isNotBlank() || course.isNotBlank()) Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 if (university.isNotBlank()) HeaderPill("🎓 $university", Modifier.weight(1f, fill = false))
@@ -63,6 +69,19 @@ internal fun ProfileHeader(language: String, name: String, email: String?, avata
                 Text("📅 " + tr("MedStudy’da $memberDays kun", "В MedStudy $memberDays дн.", "$memberDays days on MedStudy"), color = Color.White.copy(alpha = .9f), style = MaterialTheme.typography.labelLarge)
             }
         }
+    }
+}
+
+@Composable
+private fun HeaderIcon(icon: ImageVector, label: String, tag: String, onClick: () -> Unit, badge: Int? = null) {
+    Box {
+        Surface(onClick = onClick, shape = CircleShape, color = Color.White.copy(alpha = .2f), contentColor = Color.White,
+            modifier = Modifier.size(40.dp).testTag(tag).semantics { contentDescription = label }) {
+            Box(contentAlignment = Alignment.Center) { Icon(icon, null, Modifier.size(20.dp)) }
+        }
+        if (badge != null) Text(if (badge > 99) "99+" else "$badge", Modifier.align(Alignment.TopEnd).offset(x = 4.dp, y = (-4).dp)
+            .clip(RoundedCornerShape(50)).background(Color(0xFFFFC94D)).padding(horizontal = 5.dp),
+            color = Color(0xFF4A3000), style = MaterialTheme.typography.labelSmall, fontWeight = FontWeight.Bold)
     }
 }
 

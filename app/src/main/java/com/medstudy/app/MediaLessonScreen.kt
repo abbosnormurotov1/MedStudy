@@ -65,14 +65,15 @@ import kotlin.math.roundToInt
 internal fun MediaLessonScreen(resource: ResourceItem, language: String, accountId: String?, completed: Boolean,
     modifier: Modifier = Modifier, pdfEngine: LessonPdfEngine = AndroidLessonPdfEngine,
     textLayer: (suspend (String) -> List<PdfTextPage>?)? = null, dictionary: (suspend () -> List<OnlineTerm>)? = null,
-    clock: () -> Long = System::currentTimeMillis, close: () -> Unit = {}, finish: () -> Unit) {
+    clock: () -> Long = System::currentTimeMillis, close: () -> Unit = {}, pdfPath: String? = null, finish: () -> Unit) {
     val context = LocalContext.current
     val progress = remember(accountId) { MediaProgressStore(context, accountId) }
     fun tr(uz: String, ru: String, en: String) = localized(language, uz, ru, en)
     val title = tr(resource.titleUz, resource.titleRu, resource.titleEn).ifBlank { resource.titleUz }
     val description = tr(resource.contentUz, resource.contentRu, resource.contentEn).ifBlank { resource.contentUz }
     // The catalog lesson stays the same; its file follows the interface language.
-    val file = lessonPath(resource.assetPath, language)
+    // A note from the profile may point to another language edition of the same PDF.
+    val file = pdfPath?.takeIf { p -> lessonFileSpecs.any { it.path == p } } ?: lessonPath(resource.assetPath, language)
     if (lessonFileSpecs.none { it.path == file }) {
         Box(modifier.fillMaxSize().padding(24.dp), contentAlignment = Alignment.Center) {
             Text(tr("Manba hozir mavjud emas. Keyinroq qayta urinib ko‘ring.", "Материал сейчас недоступен. Повторите позже.", "This resource is unavailable. Please try again later."))

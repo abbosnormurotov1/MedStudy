@@ -49,6 +49,13 @@ fun textLayerPath(pdfPath: String) = pdfPath.removeSuffix(".pdf") + ".words.json
 object PdfTextLayers {
     fun target(context: Context, spec: LessonFileSpec) = File(File(context.noBackupFilesDir, "pdf-text"), "${spec.sha256}.json")
 
+    /** The text layer only if it is already on the phone (never downloads), e.g. for note excerpts in the profile. */
+    fun cached(context: Context, pdfPath: String): List<PdfTextPage>? {
+        val spec = textLayerSpecs.find { it.path == textLayerPath(pdfPath) } ?: return null
+        val file = target(context, spec)
+        return if (file.isFile && file.length() == spec.bytes) try { parsePdfText(file.readText()) } catch (_: Exception) { null } else null
+    }
+
     /** The PDF's text layer, downloaded once and kept for offline use; null when the PDF has none. */
     suspend fun load(context: Context, pdfPath: String): List<PdfTextPage>? = withContext(Dispatchers.IO) {
         val spec = textLayerSpecs.find { it.path == textLayerPath(pdfPath) } ?: return@withContext null
@@ -85,6 +92,8 @@ class PdfMarkStore(context: Context, accountId: String?) {
     }
     /** Highlights across every PDF edition of this account. */
     fun allMarks(): List<PdfMark> = prefs.all.keys.flatMap { marks(it) }
+    /** The PDF files that have at least one highlight. */
+    fun paths(): List<String> = prefs.all.keys.filter { marks(it).isNotEmpty() }.sorted()
     fun upsert(path: String, mark: PdfMark): List<PdfMark> = (marks(path).filter { it.id != mark.id } + mark).also { save(path, it) }
     fun delete(path: String, id: String): List<PdfMark> = marks(path).filter { it.id != id }.also { save(path, it) }
 }

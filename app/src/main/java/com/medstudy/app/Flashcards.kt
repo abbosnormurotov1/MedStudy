@@ -86,9 +86,12 @@ class FlashStore(context: Context, accountId: String?) {
         val json = org.json.JSONObject().apply { updated.forEach { (k, v) -> put(k, "${v.box},${v.due}") } }
         val editor = prefs.edit().putString("cards_$deckId", json.toString())
         if (wasNew) editor.putLong("new_day_$deckId", today).putInt("new_count_$deckId", newToday(deckId, today) + 1)
+        editor.putLong("reviews_day", today).putInt("reviews_count", reviewsToday(today) + 1)
         editor.apply()
         markStudied(today)
     }
+    /** Cards answered today across every deck, for the daily goal. */
+    fun reviewsToday(today: Long) = if (prefs.getLong("reviews_day", -1) == today) prefs.getInt("reviews_count", 0) else 0
     /** Cards in box 3 or higher count as learned (remembered across at least a week). */
     fun learned(deckId: String) = states(deckId).values.count { it.box >= 3 }
     fun streak(today: Long): Int {

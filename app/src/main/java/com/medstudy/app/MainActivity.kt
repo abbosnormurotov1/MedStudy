@@ -132,6 +132,8 @@ private fun StudyShell(database: MedStudyDatabase, language: String, changeLangu
     var topicId by rememberSaveable { mutableIntStateOf(-1) }
     var readerId by rememberSaveable { mutableIntStateOf(-1) }
     var quizId by rememberSaveable { mutableStateOf("") }
+    var quizMistakes by rememberSaveable { mutableStateOf(false) }   // opened from the profile's "my mistakes"
+    var readerPdfPath by rememberSaveable { mutableStateOf("") }     // a note's PDF edition, when it differs from the interface language
     var quizRunning by remember { mutableStateOf(false) }
     var flashDeckId by rememberSaveable { mutableStateOf("") }
     var flashRunning by remember { mutableStateOf(false) }
@@ -154,11 +156,11 @@ private fun StudyShell(database: MedStudyDatabase, language: String, changeLangu
     val currentTopic = topics.find { it.id == topicId }
     val reader = resources.find { it.id == readerId }
     fun tr(uz: String, ru: String, en: String) = localized(language, uz, ru, en)
-    fun open(item: ResourceItem) { readerId = item.id; store.open(item.id); lastRead = item.id }
-    fun back() { when { readerId != -1 -> readerId = -1; quizId.isNotEmpty() -> if (quizRunning) askQuizExit = true else quizId = ""; flashDeckId.isNotEmpty() -> flashDeckId = ""; gameKey.isNotEmpty() -> gameKey = ""; model3dId.isNotEmpty() -> model3dId = ""; topicId != -1 -> topicId = currentTopic?.parentId ?: -1; bookLanguage != null -> bookLanguageCode = ""; subjectId != -1 -> subjectId = -1; section.isNotEmpty() -> section = ""; else -> tab = "home" } }
+    fun open(item: ResourceItem, pdfPath: String = "") { readerPdfPath = pdfPath; readerId = item.id; store.open(item.id); lastRead = item.id }
+    fun back() { when { readerId != -1 -> readerId = -1; quizId.isNotEmpty() -> if (quizRunning) askQuizExit = true else { quizId = ""; quizMistakes = false }; flashDeckId.isNotEmpty() -> flashDeckId = ""; gameKey.isNotEmpty() -> gameKey = ""; model3dId.isNotEmpty() -> model3dId = ""; topicId != -1 -> topicId = currentTopic?.parentId ?: -1; bookLanguage != null -> bookLanguageCode = ""; subjectId != -1 -> subjectId = -1; section.isNotEmpty() -> section = ""; else -> tab = "home" } }
     val canGoBack = readerId != -1 || quizId.isNotEmpty() || flashDeckId.isNotEmpty() || gameKey.isNotEmpty() || model3dId.isNotEmpty() || subjectId != -1 || section.isNotEmpty() || tab != "home"
     BackHandler(canGoBack) { back() }
-    if (askQuizExit) QuizExitDialog(language, { askQuizExit = false }) { askQuizExit = false; quizRunning = false; quizId = "" }
+    if (askQuizExit) QuizExitDialog(language, { askQuizExit = false }) { askQuizExit = false; quizRunning = false; quizId = ""; quizMistakes = false }
     val title = when {
         readerId != -1 -> when (reader?.materialType) {
             "VIDEO" -> tr("Videodars", "Видеолекция", "Video lesson")
@@ -196,7 +198,7 @@ private fun StudyShell(database: MedStudyDatabase, language: String, changeLangu
                 Triple("home", Icons.Outlined.Home, tr("Bosh sahifa", "Главная", "Home")),
                 Triple("downloads", Icons.Outlined.Download, tr("Yuklanganlar", "Загрузки", "Downloads")),
                 Triple("settings", Icons.Outlined.Settings, tr("Sozlamalar", "Настройки", "Settings"))).forEach { (id, icon, label) ->
-                NavigationBarItem(modifier = Modifier.testTag("nav_$id").semantics { contentDescription = label }, selected = tab == id, onClick = { tab = id; section = ""; subjectId = -1; topicId = -1; quizId = ""; flashDeckId = ""; gameKey = ""; model3dId = "" },
+                NavigationBarItem(modifier = Modifier.testTag("nav_$id").semantics { contentDescription = label }, selected = tab == id, onClick = { tab = id; section = ""; subjectId = -1; topicId = -1; quizId = ""; quizMistakes = false; flashDeckId = ""; gameKey = ""; model3dId = "" },
                     icon = { Icon(icon, null, Modifier.size(26.dp)) },
                     label = { Text(label, maxLines = 1, overflow = TextOverflow.Ellipsis, style = MaterialTheme.typography.labelSmall) },
                     alwaysShowLabel = true)
@@ -216,12 +218,12 @@ private fun StudyShell(database: MedStudyDatabase, language: String, changeLangu
             if (reader == null) Box(Modifier.padding(padding).padding(24.dp)) { EmptyMessage(tr("Material topilmadi", "Материал не найден", "Resource not found"), tr("Orqaga qayting.", "Вернитесь назад.", "Please go back.")) }
             else key(reader.id) {
                 if (reader.materialType == "TEXT") ReaderScreen(reader, language, reader.id.toString() in completed, Modifier.padding(padding)) { completed = store.complete(reader.id) }
-                else MediaLessonScreen(reader, language, accountId, reader.id.toString() in completed, Modifier.padding(padding), close = { readerId = -1 }) { completed = store.complete(reader.id); flashStore.markStudied(studyDay(System.currentTimeMillis())) }
+                else MediaLessonScreen(reader, language, accountId, reader.id.toString() in completed, Modifier.padding(padding), close = { readerId = -1 }, pdfPath = readerPdfPath.ifEmpty { null }) { completed = store.complete(reader.id); flashStore.markStudied(studyDay(System.currentTimeMillis())) }
             }
         } else if (quizId.isNotEmpty()) {
             if (quiz == null) Box(Modifier.padding(padding).padding(24.dp)) { EmptyMessage(tr("Test topilmadi", "Тест не найден", "Quiz not found"), tr("Orqaga qayting.", "Вернитесь назад.", "Please go back.")) }
             else QuizScreen(quiz, language, quizStore, Modifier.padding(padding), onRunningChange = { quizRunning = it },
-                onFinished = { flashStore.markStudied(studyDay(System.currentTimeMillis())) }) { quizId = "" }
+                onFinished = { flashStore.markStudied(studyDay(System.currentTimeMillis())) }, startMistakes = quizMistakes) { quizId = ""; quizMistakes = false }
         } else if (section == "quiz") {
             QuizListScreen(quizCatalog, language, quizStore, { uz -> allSubjects.find { it.titleUz == uz }?.title(language) ?: uz }, Modifier.padding(padding)) { quizId = it.id }
         } else if (tab == "downloads") {
@@ -250,7 +252,15 @@ private fun StudyShell(database: MedStudyDatabase, language: String, changeLangu
             Column(Modifier.fillMaxSize().padding(padding).imePadding().verticalScroll(rememberScrollState())) {
                 ProfileScreen(language,
                     completedCount = resources.count { it.id.toString() in completed }, savedCount = resources.count { it.id.toString() in saved }, onExit = exit, onSaved = { tab = "home"; section = "saved" },
-                    quizzes = quizCatalog.quizzes, decks = deckCatalog.items, models = anatomyCatalog.items)
+                    quizzes = quizCatalog.quizzes, decks = deckCatalog.items, models = anatomyCatalog.items,
+                    subjects = allSubjects.map { SubjectRef(it.id, it.titleUz, it.title(language)) }, resources = resources, completed = completed,
+                    openQuiz = { id, mistakes -> quizMistakes = mistakes; quizId = id },
+                    openNote = { n -> n.lesson?.let { r ->
+                        // Open the PDF edition the note was made in, scrolled to its page.
+                        MediaProgressStore(context, accountId).savePdfPosition(n.path, n.mark.page, 0)
+                        open(r, n.path)
+                    } },
+                    openSubject = { id -> tab = "home"; section = "subjects"; topicId = -1; subjectId = id })
             }
         } else key(tab, section, subjectId, topicId) {
             LazyColumn(Modifier.fillMaxSize().padding(padding).testTag("resource_list"), contentPadding = PaddingValues(20.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
@@ -338,6 +348,8 @@ private fun StudyShell(database: MedStudyDatabase, language: String, changeLangu
                             Metric(resources.count { it.id.toString() in completed }.toString(), tr("O‘qilgan", "Прочитано", "Read"), Modifier.weight(1f))
                             Metric(resources.count { it.id.toString() in saved }.toString(), tr("Saqlangan", "Сохранено", "Saved"), Modifier.weight(1f)) { section = "saved" }
                         } }
+                        item { DailyGoalCard(language, remember(accountId) { DailyGoalStore(context, accountId) }.today(studyDay(System.currentTimeMillis())),
+                            action = null) { section = "flash" } }
                         val last = resources.find { it.id == lastRead }
                         if (last != null) item { ActionCard(tr("O‘qishni davom ettirish", "Продолжить чтение", "Continue reading"), last.title(language), Icons.Outlined.History) { open(last) } }
                         // 3D anatomy sits right under "continue reading"; downloads have their own tab at the bottom.
