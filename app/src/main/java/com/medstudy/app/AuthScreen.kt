@@ -1,6 +1,14 @@
 
 package com.medstudy.app
 
+import androidx.compose.ui.semantics.stateDescription
+
+import androidx.compose.ui.semantics.semantics
+
+import androidx.compose.material.icons.outlined.RadioButtonUnchecked
+
+import androidx.compose.material.icons.outlined.CheckCircle
+
 import androidx.compose.ui.platform.testTag
 
 import androidx.compose.material.icons.outlined.AccountCircle
@@ -118,6 +126,20 @@ fun AuthScreen(
         )
 
         if (isRegister) {
+            // The same rules Firebase enforces, ticked off while the student types.
+            Column(Modifier.fillMaxWidth().padding(top = 8.dp, start = 4.dp).testTag("password_rules"), verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                passwordRules.forEachIndexed { i, (label, ok) ->
+                    val met = ok(password)
+                    Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.testTag("password_rule_$i")
+                        .semantics { stateDescription = if (met) "ok" else "missing" }) {
+                        Icon(if (met) Icons.Outlined.CheckCircle else Icons.Outlined.RadioButtonUnchecked, null, Modifier.size(16.dp),
+                            tint = if (met) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurfaceVariant)
+                        Spacer(Modifier.width(6.dp))
+                        Text(tr(label), style = MaterialTheme.typography.bodySmall,
+                            color = if (met) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurfaceVariant)
+                    }
+                }
+            }
             Spacer(Modifier.height(12.dp))
 
             OutlinedTextField(
@@ -147,6 +169,11 @@ fun AuthScreen(
 
                 if (email.isBlank() || password.isBlank()) {
                     message = "Email va parolni kiriting."
+                    return@Button
+                }
+
+                if (isRegister && !passwordMeetsPolicy(password)) {
+                    message = PASSWORD_POLICY_MESSAGE
                     return@Button
                 }
 
@@ -268,7 +295,7 @@ fun AuthScreen(
 }
 
 private fun authMessage(error: Exception): String = when (error) {
-    is IllegalArgumentException -> "Ma’lumotlarni tekshiring."
+    is IllegalArgumentException -> if (error.message == PASSWORD_POLICY_MESSAGE) PASSWORD_POLICY_MESSAGE else "Ma’lumotlarni tekshiring."
     is GoogleSignInUnavailableException -> "Google orqali kirish hali sozlanmagan. Email yoki mehmon sifatida davom eting."
     is androidx.credentials.exceptions.NoCredentialException -> "Telefonda Google hisobi topilmadi. Sozlamalardan Google hisobini qo‘shing."
     is com.google.firebase.auth.FirebaseAuthUserCollisionException -> "Bu email boshqa usul bilan ro‘yxatdan o‘tgan. Email va parol bilan kiring."
@@ -277,7 +304,7 @@ private fun authMessage(error: Exception): String = when (error) {
     is FirebaseAuthException -> when (error.errorCode) {
         "ERROR_EMAIL_ALREADY_IN_USE" -> "Bu email bilan hisob mavjud. Kirish bo‘limidan foydalaning."
         "ERROR_INVALID_EMAIL" -> "Email manzili noto‘g‘ri."
-        "ERROR_WEAK_PASSWORD" -> "Parol kamida 6 belgidan iborat bo‘lsin."
+        "ERROR_WEAK_PASSWORD", "ERROR_PASSWORD_DOES_NOT_MEET_REQUIREMENTS" -> PASSWORD_POLICY_MESSAGE
         "ERROR_OPERATION_NOT_ALLOWED" -> "Email orqali kirish hali yoqilmagan. Mehmon sifatida davom etishingiz mumkin."
         else -> "Kirish amalga oshmadi. Email va parolni tekshiring."
     }

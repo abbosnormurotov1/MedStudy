@@ -29,7 +29,12 @@ private val authTranslations = mapOf(
     "Internetga ulanib qayta urining." to ("Подключитесь к интернету и повторите." to "Connect to the internet and retry."),
     "Bu email bilan hisob mavjud. Kirish bo‘limidan foydalaning." to ("Аккаунт уже существует. Войдите." to "An account already exists. Sign in."),
     "Email manzili noto‘g‘ri." to ("Некорректный email." to "Invalid email address."),
-    "Parol kamida 6 belgidan iborat bo‘lsin." to ("Пароль должен содержать минимум 6 символов." to "Use a password of at least 6 characters."),
+    "Parol kamida 8 belgi, katta va kichik harf, raqam va maxsus belgidan iborat bo‘lsin." to ("Пароль: минимум 8 символов, заглавная и строчная буквы, цифра и спецсимвол." to "Use at least 8 characters with upper- and lowercase letters, a digit and a special character."),
+    "Kamida 8 ta belgi" to ("Минимум 8 символов" to "At least 8 characters"),
+    "Kichik harf (a–z)" to ("Строчная буква (a–z)" to "Lowercase letter (a–z)"),
+    "Katta harf (A–Z)" to ("Заглавная буква (A–Z)" to "Uppercase letter (A–Z)"),
+    "Raqam (0–9)" to ("Цифра (0–9)" to "Digit (0–9)"),
+    "Maxsus belgi (!@#$…)" to ("Спецсимвол (!@#$…)" to "Special character (!@#$…)"),
     "Email orqali kirish hali yoqilmagan. Mehmon sifatida davom etishingiz mumkin." to ("Вход по email недоступен. Продолжите как гость." to "Email sign-in is unavailable. Continue as guest."),
     "Kirish amalga oshmadi. Email va parolni tekshiring." to ("Не удалось войти. Проверьте email и пароль." to "Sign-in failed. Check your email and password."),
     "Ulanishda xatolik. Qayta urining yoki mehmon sifatida davom eting." to ("Ошибка подключения. Повторите или продолжите как гость." to "Connection error. Retry or continue as guest.")

@@ -58,6 +58,29 @@ class GoogleSignInTest {
         assertFalse(signedIn())
     }
 
+    @Test fun passwordRulesMatchTheFirebasePolicy() {
+        assertFalse(passwordMeetsPolicy("abcdef12"))       // the old 6+ rule would have accepted this
+        assertFalse(passwordMeetsPolicy("Abcdef12"))       // no special character
+        assertFalse(passwordMeetsPolicy("Ab1!x"))          // too short
+        assertTrue(passwordMeetsPolicy("Abcdef1!"))
+        assertTrue(passwordMeetsPolicy("O‘quvchi2026#"))
+        assertEquals(5, passwordRules.size)
+    }
+
+    @Test fun registrationTicksRulesAndRefusesAWeakPasswordBeforeAskingFirebase() {
+        show { }
+        compose.onNodeWithText("Hisobingiz yo‘qmi? Ro‘yxatdan o‘ting").performScrollTo().performClick()
+        compose.onNodeWithText("Email").performTextInput("talaba@example.com")
+        compose.onNodeWithText("Parol").performTextInput("abcdef12")
+        fun state(i: Int) = compose.onNodeWithTag("password_rule_$i").fetchSemanticsNode().config[androidx.compose.ui.semantics.SemanticsProperties.StateDescription]
+        assertEquals(listOf("ok", "ok", "missing", "ok", "missing"), (0..4).map { state(it) })
+        compose.onNodeWithText("Parolni takrorlang").performTextInput("abcdef12")
+        compose.onAllNodesWithText("Ro‘yxatdan o‘tish")[0].performScrollTo().performClick()
+        compose.onNodeWithText("Parol kamida 8 belgi, katta va kichik harf, raqam va maxsus belgidan iborat bo‘lsin.").assertExists()
+        compose.onNodeWithText("Parol").performTextReplacement("Abcdef1!")
+        assertTrue((0..4).all { state(it) == "ok" })
+    }
+
     @Test fun webClientIdIsReadFromGoogleServicesWhenPresent() {
         // Until the Google provider is enabled in Firebase, google-services.json has no Web client and the button explains it.
         val json = org.json.JSONObject(java.io.File("google-services.json").readText())

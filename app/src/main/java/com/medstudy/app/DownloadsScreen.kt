@@ -1,5 +1,11 @@
 package com.medstudy.app
 
+import androidx.compose.ui.Alignment
+
+import androidx.compose.ui.platform.testTag
+
+import androidx.compose.material.icons.outlined.Delete
+
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
@@ -85,14 +91,18 @@ fun DownloadsScreen(resources: List<ResourceItem>, language: String, modifier: M
         }
         if (deleteError) item { Text(tr("Faylni o‘chirib bo‘lmadi. Qayta urinib ko‘ring.", "Не удалось удалить файл. Повторите.", "Could not delete file. Please retry."), color = MaterialTheme.colorScheme.error) }
         items(visible, key = { it.id }) { r ->
-            Card(colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface), border = androidx.compose.foundation.BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant.copy(alpha = .5f))) {
-                Column(Modifier.fillMaxWidth().padding(18.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                    Text(localized(language, r.titleUz, r.titleRu, r.titleEn).ifBlank { r.titleUz }, fontWeight = FontWeight.SemiBold)
-                    val local = r in downloaded
-                    LessonDownloadControls(file(r), language, work, local)
-                    if (local) Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                        Button(onClick = { open(r) }) { Text(tr("Ochish", "Открыть", "Open")) }
-                        TextButton(onClick = { delete = r }, colors = ButtonDefaults.textButtonColors(contentColor = MaterialTheme.colorScheme.error)) { Text(tr("O‘chirish", "Удалить", "Delete")) }
+            val local = r in downloaded
+            // A downloaded lesson opens with a tap on its card; the bin at the right edge deletes it.
+            Card(onClick = { open(r) }, enabled = local, modifier = Modifier.testTag("download_${r.id}"),
+                colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface, disabledContainerColor = MaterialTheme.colorScheme.surface, disabledContentColor = MaterialTheme.colorScheme.onSurface),
+                border = androidx.compose.foundation.BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant.copy(alpha = .5f))) {
+                Row(Modifier.fillMaxWidth().padding(start = 18.dp, top = 14.dp, bottom = 14.dp, end = 6.dp), verticalAlignment = Alignment.CenterVertically) {
+                    Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                        Text(localized(language, r.titleUz, r.titleRu, r.titleEn).ifBlank { r.titleUz }, fontWeight = FontWeight.SemiBold)
+                        LessonDownloadControls(file(r), language, work, local)
+                    }
+                    if (local) IconButton(onClick = { delete = r }, modifier = Modifier.testTag("download_delete_${r.id}")) {
+                        Icon(Icons.Outlined.Delete, tr("O‘chirish", "Удалить", "Delete"), tint = MaterialTheme.colorScheme.error)
                     }
                 }
             }

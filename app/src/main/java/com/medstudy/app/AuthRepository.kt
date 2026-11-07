@@ -25,9 +25,7 @@ class AuthRepository(
         require(Patterns.EMAIL_ADDRESS.matcher(email.trim()).matches()) {
             "To‘g‘ri email manzilini kiriting"
         }
-        require(password.length >= 6) {
-            "Parol kamida 6 ta belgidan iborat bo‘lishi kerak"
-        }
+        require(passwordMeetsPolicy(password)) { PASSWORD_POLICY_MESSAGE }
 
         auth.createUserWithEmailAndPassword(
             email.trim(),
@@ -86,3 +84,18 @@ fun googleWebClientId(context: Context): String? {
     val id = context.resources.getIdentifier("default_web_client_id", "string", context.packageName)
     return if (id == 0) null else context.getString(id).takeIf { it.isNotBlank() }
 }
+
+/**
+ * The Firebase password policy for new passwords (enforced on the server too): at least 8 characters with a
+ * lowercase and an uppercase letter, a digit and a special character. Sign-in does not check it, so older
+ * passwords still work until they are changed.
+ */
+val passwordRules: List<Pair<String, (String) -> Boolean>> = listOf(
+    "Kamida 8 ta belgi" to { p -> p.length >= 8 },
+    "Kichik harf (a–z)" to { p -> p.any { it.isLowerCase() } },
+    "Katta harf (A–Z)" to { p -> p.any { it.isUpperCase() } },
+    "Raqam (0–9)" to { p -> p.any { it.isDigit() } },
+    "Maxsus belgi (!@#$…)" to { p -> p.any { !it.isLetterOrDigit() && !it.isWhitespace() } },
+)
+fun passwordMeetsPolicy(password: String) = passwordRules.all { (_, ok) -> ok(password) }
+const val PASSWORD_POLICY_MESSAGE = "Parol kamida 8 belgi, katta va kichik harf, raqam va maxsus belgidan iborat bo‘lsin."
