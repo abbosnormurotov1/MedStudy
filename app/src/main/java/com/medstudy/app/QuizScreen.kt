@@ -105,7 +105,7 @@ private const val SECONDS_PER_EXAM_QUESTION = 60
 
 @Composable
 internal fun QuizScreen(quiz: Quiz, language: String, store: QuizStore, modifier: Modifier = Modifier,
-    clock: () -> Long = System::currentTimeMillis, onRunningChange: (Boolean) -> Unit = {}, onFinished: () -> Unit = {}, onExit: () -> Unit) {
+    clock: () -> Long = System::currentTimeMillis, onRunningChange: (Boolean) -> Unit = {}, onFinished: () -> Unit = {}, startMistakes: Boolean = false, onExit: () -> Unit) {
     fun tr(uz: String, ru: String, en: String) = localized(language, uz, ru, en)
     var phase by rememberSaveable(quiz.id) { mutableStateOf("intro") }
     var exam by rememberSaveable(quiz.id) { mutableStateOf(false) }
@@ -115,22 +115,28 @@ internal fun QuizScreen(quiz: Quiz, language: String, store: QuizStore, modifier
     var answersText by rememberSaveable(quiz.id) { mutableStateOf("") }
     var checked by rememberSaveable(quiz.id) { mutableStateOf(false) }
     var deadline by rememberSaveable(quiz.id) { mutableLongStateOf(0L) }
+    var review by rememberSaveable(quiz.id) { mutableStateOf(false) }
     var confirmFinish by remember { mutableStateOf(false) }
     val questions = remember(quiz, seed, only) { quizOrder(quiz, seed, only.split(',').filter { it.isNotBlank() }.toSet()) }
     val answers = remember(answersText) { decodeAnswers(answersText) }
     fun finish() {
         phase = "result"; checked = false
-        store.record(quiz.id, scoreQuiz(questions, answers), questions.associate { it.id to it.isCorrect(answers[it.id].orEmpty()) })
+        store.record(quiz.id, scoreQuiz(questions, answers), questions.associate { it.id to it.isCorrect(answers[it.id].orEmpty()) },
+            review = review, today = studyDay(clock()))
         onFinished()   // a finished quiz counts as a study day
     }
+    /** A [subset] is a mistakes review: it fixes mistakes but does not count as a scored attempt. */
     fun start(examMode: Boolean, subset: Set<String> = emptySet()) {
-        exam = examMode; seed = clock() xor quiz.id.hashCode().toLong()
+        exam = examMode; seed = clock() xor quiz.id.hashCode().toLong(); review = subset.isNotEmpty()
         // The chosen ids are saved, so rotation or process death restores the same attempt.
         val picked = subset.ifEmpty { pickAttempt(quiz, seed, store.seen(quiz.id), store.wrong(quiz.id)).toSet() }
         only = picked.joinToString(",")
         index = 0; answersText = ""; checked = false; phase = "run"
         deadline = if (examMode) clock() + picked.size * SECONDS_PER_EXAM_QUESTION * 1000L else 0L
     }
+    val mistakes = remember(quiz, phase) { store.wrong(quiz.id).intersect(quiz.questions.map { it.id }.toSet()) }
+    // Opened from the profile's "my mistakes": go straight into practising them.
+    LaunchedEffect(Unit) { if (startMistakes && phase == "intro" && mistakes.isNotEmpty()) start(false, mistakes) }
     LaunchedEffect(phase) { onRunningChange(phase == "run") }
     DisposableEffect(Unit) { onDispose { onRunningChange(false) } }
 
@@ -161,6 +167,10 @@ internal fun QuizScreen(quiz: Quiz, language: String, store: QuizStore, modifier
                     ActionCard(tr("Imtihon rejimi", "Режим экзамена", "Exam mode"),
                     tr("$minutes daqiqa · Natija va izohlar oxirida", "$minutes мин · Результат и пояснения в конце", "$minutes min · Score and explanations at the end"),
                     Icons.Outlined.Timer) { start(true) } }
+                if (mistakes.isNotEmpty()) item { Box(Modifier.testTag("quiz_mistakes")) {
+                    ActionCard(tr("Xatolar ustida ishlash", "Работа над ошибками", "Practice mistakes"),
+                        tr("${mistakes.size} ta savolda xato qilgansiz · natijaga ta’sir qilmaydi", "Ошибок: ${mistakes.size} · не влияет на результат", "${mistakes.size} questions missed · does not affect your score"),
+                        Icons.Outlined.Replay) { start(false, mistakes) } } }
             }
             "run" -> {
                 // Parser guarantees non-empty quizzes and mistake review only starts with wrong answers.

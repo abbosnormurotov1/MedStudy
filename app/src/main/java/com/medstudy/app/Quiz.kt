@@ -109,14 +109,21 @@ class QuizStore(context: Context, accountId: String?) {
     fun attempts(quizId: String) = prefs.getInt("attempts_$quizId", 0)
     fun seen(quizId: String): Set<String> = prefs.getStringSet("seen_$quizId", emptySet())?.toSet().orEmpty()
     fun wrong(quizId: String): Set<String> = prefs.getStringSet("wrong_$quizId", emptySet())?.toSet().orEmpty()
-    /** [results] maps each answered question id to whether it was right; a later right answer clears a mistake. */
-    fun record(quizId: String, score: QuizScore, results: Map<String, Boolean> = emptyMap()) {
-        prefs.edit().putInt("best_$quizId", maxOf(best(quizId) ?: 0, score.percent))
-            .putInt("attempts_$quizId", attempts(quizId) + 1)
-            .putStringSet("seen_$quizId", seen(quizId) + results.keys)
+    /**
+     * [results] maps each answered question id to whether it was right; a later right answer clears a mistake.
+     * A [review] (practising only earlier mistakes) updates the mistakes but not the best score or attempt count,
+     * so redoing a few known questions cannot pass for a 100% quiz.
+     */
+    fun record(quizId: String, score: QuizScore, results: Map<String, Boolean> = emptyMap(), review: Boolean = false, today: Long? = null) {
+        val editor = prefs.edit()
+        if (!review) editor.putInt("best_$quizId", maxOf(best(quizId) ?: 0, score.percent)).putInt("attempts_$quizId", attempts(quizId) + 1)
+        if (today != null) editor.putLong("finished_day", today).putInt("finished_count", finishedToday(today) + 1)
+        editor.putStringSet("seen_$quizId", seen(quizId) + results.keys)
             .putStringSet("wrong_$quizId", wrong(quizId) - results.filterValues { it }.keys + results.filterValues { !it }.keys)
             .apply()
     }
+    /** Quizzes (including mistake reviews) finished today, for the daily goal. */
+    fun finishedToday(today: Long) = if (prefs.getLong("finished_day", -1) == today) prefs.getInt("finished_count", 0) else 0
 }
 
 /** A JSON catalog hosted on R2, validated before it replaces the offline copy. */

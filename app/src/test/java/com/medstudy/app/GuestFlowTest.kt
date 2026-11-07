@@ -244,7 +244,7 @@ class GuestFlowTest {
         compose.onNodeWithContentDescription("Saqlash").performClick()
         compose.runOnUiThread { compose.activity.onBackPressedDispatcher.onBackPressed() }
         compose.onNodeWithContentDescription("Profil").performClick()
-        compose.onNodeWithText("Saqlangan materiallar").performScrollTo().performClick()
+        compose.onNodeWithTag("profile_saved").performClick()   // the bookmark icon in the header's top-right corner
         compose.onNodeWithContentDescription("Saqlanganlardan olish").performClick()
         compose.onNodeWithText("Material topilmadi").assertExists()
         compose.runOnIdle { org.junit.Assert.assertTrue(StudyStore(ApplicationProvider.getApplicationContext<Context>(), null).saved().isEmpty()) }

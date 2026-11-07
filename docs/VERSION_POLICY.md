@@ -38,6 +38,8 @@
 
 1.10.1 — xavfsizlik: kirish sessiyasi zaxiraga kirmaydi, faqat HTTPS, firebase-storage olib tashlandi.
 
-Joriy yangilanish: versionName `1.12.0`, versionCode `47`.
+1.13.0 — profil 2-paket: kunlik maqsad, xatolarim, izohlarim, fanlar bo‘yicha progress.
+
+Joriy yangilanish: versionName `1.13.0`, versionCode `48`.
 
 Lug‘at belgisi haqiqiy faol atamalar sonidan olinadi: 6900 dan kam — `5000+`; 6900–7000 — `7000`; 7000 dan ko‘p — `7000+`. Foydalanuvchi shartlaridagi 7000–7100 oralig‘i ikki bandga tushadi; 7000 dan ortiq uchun aniq `7000+` bandi ustun olindi. Joriy 8318 atama uchun `7000+` ko‘rsatiladi. Bo‘sh qidiruvda jami son chiqarilmaydi.

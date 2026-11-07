@@ -41,7 +41,9 @@ import kotlinx.coroutines.withTimeout
 @Composable
 fun ProfileScreen(language: String, completedCount: Int, savedCount: Int, onExit: () -> Unit, onSaved: () -> Unit = {},
     quizzes: List<Quiz> = emptyList(), decks: List<FlashDeck> = emptyList(), models: List<AnatomyModel> = emptyList(),
-    clock: () -> Long = System::currentTimeMillis) {
+    clock: () -> Long = System::currentTimeMillis, subjects: List<SubjectRef> = emptyList(),
+    resources: List<com.medstudy.app.data.ResourceItem> = emptyList(), completed: Set<String> = emptySet(),
+    openQuiz: (id: String, mistakes: Boolean) -> Unit = { _, _ -> }, openNote: (NoteEntry) -> Unit = {}, openSubject: (Int) -> Unit = {}) {
     val context = LocalContext.current
     val user = FirebaseAuth.getInstance().currentUser
     val profilePrefs = remember(user?.uid) { context.getSharedPreferences("medstudy_profile_${user?.uid ?: "guest"}", Context.MODE_PRIVATE) }
@@ -69,6 +71,16 @@ fun ProfileScreen(language: String, completedCount: Int, savedCount: Int, onExit
     val stats = remember(user?.uid, completedCount, savedCount, quizzes, decks, models, today) {
         collectProfileStats(context, user?.uid, today, completedCount, savedCount, quizzes, decks, models)
     }
+    val quizStore = remember(user?.uid) { QuizStore(context, user?.uid) }
+    val goalStore = remember(user?.uid) { DailyGoalStore(context, user?.uid) }
+    var goalRevision by remember { mutableIntStateOf(0) }
+    var editGoal by remember { mutableStateOf(false) }
+    val goal = remember(user?.uid, today, goalRevision) { goalStore.today(today) }
+    val mistakes = remember(user?.uid, quizzes) { quizMistakes(quizzes, quizStore) }
+    val notes = remember(user?.uid, resources) { allNotes(PdfMarkStore(context, user?.uid), resources) }
+    val progress = remember(user?.uid, subjects, resources, completed, quizzes, decks) {
+        subjectProgress(subjects, resources, completed, quizzes, decks, quizStore, FlashStore(context, user?.uid))
+    }
     var section by rememberSaveable { mutableStateOf("main") }
     var confirmExit by remember { mutableStateOf(false) }
     fun tr(uz: String, ru: String, en: String) = localized(language, uz, ru, en)
@@ -80,33 +92,28 @@ fun ProfileScreen(language: String, completedCount: Int, savedCount: Int, onExit
                 ProfileHeader(language,
                     name = localName.ifBlank { user?.displayName?.takeIf { it.isNotBlank() } ?: if (user == null) tr("Mehmon profili", "Гостевой профиль", "Guest profile") else user.email.orEmpty() },
                     email = user?.email, avatar = localAvatar, university = localUniversity, course = localCourse, kind = kind,
-                    memberDays = (today - studyDay(since) + 1).toInt().coerceAtLeast(1), streak = stats.streak)
+                    memberDays = (today - studyDay(since) + 1).toInt().coerceAtLeast(1), streak = stats.streak,
+                    savedCount = savedCount, onSaved = onSaved, onEdit = { section = "edit" })
                 if (user == null) {
                     Button(onClick = { confirmExit = true }, modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp)) { Text(tr("Hisobga kirish", "Войти в аккаунт", "Sign in")) }
                     Text(tr("Hisob bilan profilingiz bulutda saqlanadi.", "С аккаунтом профиль сохраняется в облаке.", "Sign in to keep your profile in the cloud."), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 }
+                DailyGoalCard(language, goal, action = tr("Sozlash", "Настроить", "Edit")) { editGoal = true }
                 ProfileStatsGrid(language, stats)
+                ProfileShortcuts(language, mistakes.sumOf { it.ids.size }, mistakes.size, notes.size, notes.map { it.path }.distinct().size,
+                    openMistakes = { section = "mistakes" }, openNotes = { section = "notes" })
+                SubjectProgressList(language, progress, openSubject)
                 StudyCalendar(language, stats.studyDays, today)
                 AchievementsGrid(language, achievements(stats))
-                ActionCard(tr("Profilni tahrirlash", "Редактировать профиль", "Edit profile"), tr("Avatar, ism, universitet va kurs", "Аватар, имя, университет и курс", "Avatar, name, university and year"), Icons.Outlined.PersonOutline) { section = "edit" }
-                ActionCard(tr("Saqlangan materiallar", "Сохранённые материалы", "Saved materials"), tr("$savedCount ta xatcho‘p", "Закладок: $savedCount", "$savedCount bookmarks"), Icons.Outlined.BookmarkBorder, onSaved)
-                ActionCard(tr("Yordam va ilova haqida", "Помощь и об приложении", "Help and about"), "MedStudy · ${BuildConfig.VERSION_NAME}", Icons.AutoMirrored.Outlined.HelpOutline) { section = "support" }
                 if (user != null) OutlinedButton(onClick = { confirmExit = true }, modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp), colors = ButtonDefaults.outlinedButtonColors(contentColor = MaterialTheme.colorScheme.error)) { Text(tr("Tizimdan chiqish", "Выйти", "Sign out")) }
+                SupportFooter(language)
             }
             "edit" -> ProfileEditor(language)
-            "support" -> {
-                Text("MedStudy", style = MaterialTheme.typography.headlineMedium, fontWeight = FontWeight.Bold)
-                Text(tr("Tibbiyot talabalari uchun fanlar va o‘quv resurslari.", "Предметы и материалы для студентов-медиков.", "Subjects and learning resources for medical students."))
-                Text(tr("Umumiy tushunchalar bo‘limida PDF va videodars mavjud. Boshqa fanlarda qisqa namuna matnlar bor.", "В разделе общих сведений есть PDF и видеолекция. В других предметах представлены краткие примеры.", "General concepts includes a PDF and a video lesson. Other subjects contain short samples."))
-                Text(tr("Saqlanganlar va o‘qish tarixi qurilmada, har bir hisob uchun alohida saqlanadi. Ilova ma’lumotlarini o‘chirish ularni ham o‘chiradi.", "Закладки и история хранятся на устройстве отдельно для каждого аккаунта. Очистка данных приложения удаляет их.", "Bookmarks and history are stored on this device per account. Clearing app data removes them."))
-                OutlinedButton(onClick = {
-                    try { context.startActivity(Intent(Intent.ACTION_SENDTO, Uri.parse("mailto:abbos.normurodov967@gmail.com")).putExtra(Intent.EXTRA_SUBJECT, "MedStudy ${BuildConfig.VERSION_NAME} — yordam")) }
-                    catch (_: android.content.ActivityNotFoundException) { Toast.makeText(context, "abbos.normurodov967@gmail.com", Toast.LENGTH_LONG).show() }
-                }, modifier = Modifier.fillMaxWidth()) { Text(tr("Email orqali bog‘lanish", "Написать по email", "Contact by email")) }
-                Text("abbos.normurodov967@gmail.com", style = MaterialTheme.typography.bodySmall)
-            }
+            "mistakes" -> MistakesSection(language, mistakes) { openQuiz(it, true) }
+            "notes" -> NotesSection(language, notes, openNote)
         }
     }
+    if (editGoal) DailyGoalDialog(language, goalStore) { editGoal = false; goalRevision++ }
     if (confirmExit) AlertDialog(onDismissRequest = { confirmExit = false }, title = { Text(tr("Davom etasizmi?", "Продолжить?", "Continue?")) },
         text = { Text(tr("Saqlangan materiallaringiz shu qurilmada qoladi.", "Сохранённые материалы останутся на устройстве.", "Your saved resources will remain on this device.")) },
         confirmButton = { TextButton(onClick = onExit) { Text(tr("Davom etish", "Продолжить", "Continue")) } },
