@@ -30,12 +30,14 @@
 
 1.10.0 — PDF ichida ishlash: lug‘at, belgilash, izohlar, qidiruv.
 
+1.12.0 — yangi Profil: statistika, o‘qish taqvimi, yutuqlar.
+
 1.11.1 — parol siyosati ilovada, bosh sahifa va Yuklanganlar soddalashtirildi.
 
 1.11.0 — Google orqali kirish.
 
 1.10.1 — xavfsizlik: kirish sessiyasi zaxiraga kirmaydi, faqat HTTPS, firebase-storage olib tashlandi.
 
-Joriy yangilanish: versionName `1.11.1`, versionCode `46`.
+Joriy yangilanish: versionName `1.12.0`, versionCode `47`.
 
 Lug‘at belgisi haqiqiy faol atamalar sonidan olinadi: 6900 dan kam — `5000+`; 6900–7000 — `7000`; 7000 dan ko‘p — `7000+`. Foydalanuvchi shartlaridagi 7000–7100 oralig‘i ikki bandga tushadi; 7000 dan ortiq uchun aniq `7000+` bandi ustun olindi. Joriy 8318 atama uchun `7000+` ko‘rsatiladi. Bo‘sh qidiruvda jami son chiqarilmaydi.

@@ -105,7 +105,7 @@ private const val SECONDS_PER_EXAM_QUESTION = 60
 
 @Composable
 internal fun QuizScreen(quiz: Quiz, language: String, store: QuizStore, modifier: Modifier = Modifier,
-    clock: () -> Long = System::currentTimeMillis, onRunningChange: (Boolean) -> Unit = {}, onExit: () -> Unit) {
+    clock: () -> Long = System::currentTimeMillis, onRunningChange: (Boolean) -> Unit = {}, onFinished: () -> Unit = {}, onExit: () -> Unit) {
     fun tr(uz: String, ru: String, en: String) = localized(language, uz, ru, en)
     var phase by rememberSaveable(quiz.id) { mutableStateOf("intro") }
     var exam by rememberSaveable(quiz.id) { mutableStateOf(false) }
@@ -121,6 +121,7 @@ internal fun QuizScreen(quiz: Quiz, language: String, store: QuizStore, modifier
     fun finish() {
         phase = "result"; checked = false
         store.record(quiz.id, scoreQuiz(questions, answers), questions.associate { it.id to it.isCorrect(answers[it.id].orEmpty()) })
+        onFinished()   // a finished quiz counts as a study day
     }
     fun start(examMode: Boolean, subset: Set<String> = emptySet()) {
         exam = examMode; seed = clock() xor quiz.id.hashCode().toLong()

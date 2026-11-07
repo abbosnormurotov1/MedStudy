@@ -39,7 +39,9 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withTimeout
 
 @Composable
-fun ProfileScreen(language: String, completedCount: Int, savedCount: Int, onExit: () -> Unit, onSaved: () -> Unit = {}) {
+fun ProfileScreen(language: String, completedCount: Int, savedCount: Int, onExit: () -> Unit, onSaved: () -> Unit = {},
+    quizzes: List<Quiz> = emptyList(), decks: List<FlashDeck> = emptyList(), models: List<AnatomyModel> = emptyList(),
+    clock: () -> Long = System::currentTimeMillis) {
     val context = LocalContext.current
     val user = FirebaseAuth.getInstance().currentUser
     val profilePrefs = remember(user?.uid) { context.getSharedPreferences("medstudy_profile_${user?.uid ?: "guest"}", Context.MODE_PRIVATE) }
@@ -51,6 +53,22 @@ fun ProfileScreen(language: String, completedCount: Int, savedCount: Int, onExit
     }
     val localName = remember(profileRevision) { profilePrefs.getString("name", "").orEmpty() }
     val localAvatar = remember(profileRevision) { profilePrefs.getString("avatar", "portrait_1").orEmpty() }
+    val localUniversity = remember(profileRevision) { profilePrefs.getString("university", "").orEmpty() }
+    val localCourse = remember(profileRevision) { profilePrefs.getString("course", "").orEmpty() }
+    val today = studyDay(clock())
+    // Signed-in students count from account creation; a guest from the first time this profile was opened.
+    val since = remember(user?.uid) {
+        user?.metadata?.creationTimestamp ?: profilePrefs.getLong("first_seen", 0L).takeIf { it > 0 }
+            ?: clock().also { profilePrefs.edit().putLong("first_seen", it).apply() }
+    }
+    val kind = when {
+        user == null -> AccountKind.GUEST
+        user.providerData.any { it.providerId == "google.com" } -> AccountKind.GOOGLE
+        else -> AccountKind.EMAIL
+    }
+    val stats = remember(user?.uid, completedCount, savedCount, quizzes, decks, models, today) {
+        collectProfileStats(context, user?.uid, today, completedCount, savedCount, quizzes, decks, models)
+    }
     var section by rememberSaveable { mutableStateOf("main") }
     var confirmExit by remember { mutableStateOf(false) }
     fun tr(uz: String, ru: String, en: String) = localized(language, uz, ru, en)
@@ -59,17 +77,17 @@ fun ProfileScreen(language: String, completedCount: Int, savedCount: Int, onExit
         if (section != "main") TextButton(onClick = { section = "main" }) { Icon(Icons.AutoMirrored.Outlined.ArrowBack, null); Spacer(Modifier.width(8.dp)); Text(tr("Profilga qaytish", "К профилю", "Back to profile")) }
         when (section) {
             "main" -> {
-                Surface(shape = MaterialTheme.shapes.large, color = MaterialTheme.colorScheme.primaryContainer) {
-                    Column(Modifier.fillMaxWidth().padding(24.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                        androidx.compose.foundation.Image(androidx.compose.ui.res.painterResource(MedStudyAvatars.drawable(localAvatar)), contentDescription = tr("Profil avatari", "Аватар профиля", "Profile avatar"), modifier = Modifier.size(80.dp).clip(androidx.compose.foundation.shape.CircleShape))
-                        Text(localName.ifBlank { if (user == null) tr("Mehmon profili", "Гостевой профиль", "Guest profile") else user.email.orEmpty() }, style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold)
-                        Text(tr("$completedCount o‘qilgan · $savedCount saqlangan", "Прочитано: $completedCount · Сохранено: $savedCount", "$completedCount read · $savedCount saved"))
-                    }
-                }
+                ProfileHeader(language,
+                    name = localName.ifBlank { user?.displayName?.takeIf { it.isNotBlank() } ?: if (user == null) tr("Mehmon profili", "Гостевой профиль", "Guest profile") else user.email.orEmpty() },
+                    email = user?.email, avatar = localAvatar, university = localUniversity, course = localCourse, kind = kind,
+                    memberDays = (today - studyDay(since) + 1).toInt().coerceAtLeast(1), streak = stats.streak)
                 if (user == null) {
                     Button(onClick = { confirmExit = true }, modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp)) { Text(tr("Hisobga kirish", "Войти в аккаунт", "Sign in")) }
                     Text(tr("Hisob bilan profilingiz bulutda saqlanadi.", "С аккаунтом профиль сохраняется в облаке.", "Sign in to keep your profile in the cloud."), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 }
+                ProfileStatsGrid(language, stats)
+                StudyCalendar(language, stats.studyDays, today)
+                AchievementsGrid(language, achievements(stats))
                 ActionCard(tr("Profilni tahrirlash", "Редактировать профиль", "Edit profile"), tr("Avatar, ism, universitet va kurs", "Аватар, имя, университет и курс", "Avatar, name, university and year"), Icons.Outlined.PersonOutline) { section = "edit" }
                 ActionCard(tr("Saqlangan materiallar", "Сохранённые материалы", "Saved materials"), tr("$savedCount ta xatcho‘p", "Закладок: $savedCount", "$savedCount bookmarks"), Icons.Outlined.BookmarkBorder, onSaved)
                 ActionCard(tr("Yordam va ilova haqida", "Помощь и об приложении", "Help and about"), "MedStudy · ${BuildConfig.VERSION_NAME}", Icons.AutoMirrored.Outlined.HelpOutline) { section = "support" }

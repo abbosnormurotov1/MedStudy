@@ -216,11 +216,12 @@ private fun StudyShell(database: MedStudyDatabase, language: String, changeLangu
             if (reader == null) Box(Modifier.padding(padding).padding(24.dp)) { EmptyMessage(tr("Material topilmadi", "Материал не найден", "Resource not found"), tr("Orqaga qayting.", "Вернитесь назад.", "Please go back.")) }
             else key(reader.id) {
                 if (reader.materialType == "TEXT") ReaderScreen(reader, language, reader.id.toString() in completed, Modifier.padding(padding)) { completed = store.complete(reader.id) }
-                else MediaLessonScreen(reader, language, accountId, reader.id.toString() in completed, Modifier.padding(padding), close = { readerId = -1 }) { completed = store.complete(reader.id) }
+                else MediaLessonScreen(reader, language, accountId, reader.id.toString() in completed, Modifier.padding(padding), close = { readerId = -1 }) { completed = store.complete(reader.id); flashStore.markStudied(studyDay(System.currentTimeMillis())) }
             }
         } else if (quizId.isNotEmpty()) {
             if (quiz == null) Box(Modifier.padding(padding).padding(24.dp)) { EmptyMessage(tr("Test topilmadi", "Тест не найден", "Quiz not found"), tr("Orqaga qayting.", "Вернитесь назад.", "Please go back.")) }
-            else QuizScreen(quiz, language, quizStore, Modifier.padding(padding), onRunningChange = { quizRunning = it }) { quizId = "" }
+            else QuizScreen(quiz, language, quizStore, Modifier.padding(padding), onRunningChange = { quizRunning = it },
+                onFinished = { flashStore.markStudied(studyDay(System.currentTimeMillis())) }) { quizId = "" }
         } else if (section == "quiz") {
             QuizListScreen(quizCatalog, language, quizStore, { uz -> allSubjects.find { it.titleUz == uz }?.title(language) ?: uz }, Modifier.padding(padding)) { quizId = it.id }
         } else if (tab == "downloads") {
@@ -248,7 +249,8 @@ private fun StudyShell(database: MedStudyDatabase, language: String, changeLangu
         } else if (tab == "profile") {
             Column(Modifier.fillMaxSize().padding(padding).imePadding().verticalScroll(rememberScrollState())) {
                 ProfileScreen(language,
-                    completedCount = resources.count { it.id.toString() in completed }, savedCount = resources.count { it.id.toString() in saved }, onExit = exit, onSaved = { tab = "home"; section = "saved" })
+                    completedCount = resources.count { it.id.toString() in completed }, savedCount = resources.count { it.id.toString() in saved }, onExit = exit, onSaved = { tab = "home"; section = "saved" },
+                    quizzes = quizCatalog.quizzes, decks = deckCatalog.items, models = anatomyCatalog.items)
             }
         } else key(tab, section, subjectId, topicId) {
             LazyColumn(Modifier.fillMaxSize().padding(padding).testTag("resource_list"), contentPadding = PaddingValues(20.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
