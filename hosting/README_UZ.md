@@ -36,6 +36,20 @@ Rasmiy manbalar:
 | lessons/cardiac_pathology_ru.pdf | 520409 |
 | lessons/cardiac_pathology_en.pdf | 498601 |
 
+Har bir PDF yonida uning matn qatlami turadi: `lessons/<nom>.words.json` (har bet uchun `ratio` va so'zlar `[chap, yuqori, o'ng, past, "matn"]`, sahifaga nisbatan 0..1). Ilova uni bir marta yuklab, SHA-256 ni tekshiradi; so'zni bosish (lug'at), belgilash, izoh va qidiruv shu qatlam orqali ishlaydi. PDF almashtirilsa, matn qatlami ham qayta yasalishi va `PdfText.kt` dagi `textLayerSpecs` yangilanishi kerak.
+
+| Yo'l | Bayt |
+|---|---:|
+| lessons/human_body_uz.words.json | 128767 |
+| lessons/human_body_ru.words.json | 147653 |
+| lessons/human_body_en.words.json | 144358 |
+| lessons/osteology_uz.words.json | 114828 |
+| lessons/osteology_ru.words.json | 129803 |
+| lessons/osteology_en.words.json | 128841 |
+| lessons/cardiac_pathology_uz.words.json | 298850 |
+| lessons/cardiac_pathology_ru.words.json | 345234 |
+| lessons/cardiac_pathology_en.words.json | 313628 |
+
 Bir dars bir nechta tilda bo'lsa, `BundledLessons.kt` dagi `files` xaritasi har bir interfeys tiliga (UZ/RU/EN) o'z faylini bog'laydi; Sozlamalarda til o'zgarsa, dars o'sha tildagi faylni ochadi.
 
 2026-11-03: R2 dagi nusxalar SHA-256 bo'yicha tekshirildi va mahalliy `hosting/lessons` nusxasi o'chirildi — asl nusxa endi faqat R2 da. Test PDF nusxasi faqat `src/test/resources` ichida bo'lib, APKga kirmaydi.
