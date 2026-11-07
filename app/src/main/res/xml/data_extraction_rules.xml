@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Study progress (tests, flashcards, highlights, records, settings) moves to a new phone with the Google backup.
+  The Firebase sign-in session stays on this phone, so on a new phone the student signs in again.
+  The file name is "<store>.<base64url(app name)>+<base64url(app id)>", as built by FirebaseApp.getPersistenceKey().
+  Downloaded lessons and models live in no_backup / cache and are fetched again.
+-->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="sharedpref" path="com.google.firebase.auth.api.Store.W0RFRkFVTFRd+MTo5NTcyMTgxOTg0MDE6YW5kcm9pZDpkMmVmNmQ2Y2QyODM1ZWRhNGEwZTgw.xml" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="sharedpref" path="com.google.firebase.auth.api.Store.W0RFRkFVTFRd+MTo5NTcyMTgxOTg0MDE6YW5kcm9pZDpkMmVmNmQ2Y2QyODM1ZWRhNGEwZTgw.xml" />
+    </device-transfer>
+</data-extraction-rules>
