@@ -55,3 +55,20 @@ Yuklash (bir marta `npx wrangler login` dan keyin):
 `flashcards/decks.json` — mavzu deck'lari (R2 da `flashcards/decks.json`). Har bir atama: `id`, `latin`, `uz`, `ru`, `en` (uchala til shart). Deck: `id`, `subject`, `topic` (mavzuning o'zbekcha nomi — deck shu mavzuda PDF va testdan keyin chiqadi), `title`, `newPerDay` (kuniga yangi kartalar, standart 10). «Butun lug'at» deck'i ilova ichidagi lug'atdan yasaladi va bu faylga kirmaydi.
 
     npx wrangler r2 object put medstudy-lessons/flashcards/decks.json --file hosting/flashcards/decks.json --content-type "application/json; charset=utf-8" --remote
+
+## 3D anatomiya
+
+`atlas3d/catalog.json` — 3D modellar ro'yxati (R2 da shu yo'lda). Har bir model: `id`, `subject`, `topic` (model shu mavzuda PDF, test va kartalardan keyin chiqadi), `title`, `file` (`atlas3d/<id>.msm`), `bytes`, `sha256`, `credit`, `parts` (har bir qism: `id`, `latin`, `name` uch tilda, `color`) va ixtiyoriy `pins` (sirtdagi belgilar: `x`, `y`, `z` model koordinatalarida; bir xil lotincha nomli juft belgilar «Topib ber»da bitta savol). Ilova modelni bir marta yuklab, SHA-256 ni tekshiradi va internetsiz ochadi.
+
+`.msm` fayli: `MSZ1` + zlib; ichida qismlar, har qism bo'laklardan (16-bit koordinatalar, 8-bit normallar, 16-bit indekslar) iborat. Manba: BodyParts3D, © The Database Center for Life Science, CC BY 4.0 (dbarchive.biosciencedbc.jp/en/bodyparts3d). Koordinatalar: Y — yuqoriga, Z — oldinga, X — bemorning chap tomoniga, millimetrda.
+
+| Yo'l | Bayt |
+|---|---:|
+| atlas3d/spine-column.msm | 1141466 |
+| atlas3d/vertebra-cervical.msm | 37020 |
+| atlas3d/vertebra-thoracic.msm | 42023 |
+| atlas3d/vertebra-lumbar.msm | 120854 |
+| atlas3d/heart-coronary.msm | 1264743 |
+| atlas3d/skeleton.msm | 4476255 |
+
+    npx wrangler r2 object put medstudy-lessons/atlas3d/catalog.json --file hosting/atlas3d/catalog.json --content-type "application/json; charset=utf-8" --remote

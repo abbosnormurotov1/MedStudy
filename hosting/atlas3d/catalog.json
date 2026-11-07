@@ -1,0 +1,1400 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "spine-column",
+      "subject": "Anatomiya",
+      "topic": "Umumiy tushunchalar",
+      "title": {
+        "uz": "Umurtqa pog‘onasi — 3D",
+        "ru": "Позвоночный столб — 3D",
+        "en": "Vertebral column — 3D"
+      },
+      "file": "atlas3d/spine-column.msm",
+      "bytes": 1141466,
+      "sha256": "5dcf70f40db378c3a2767bbbb4101d4b9d3c9f4dac60f3dfba470ddad772ca10",
+      "credit": "BodyParts3D, © The Database Center for Life Science, CC BY 4.0 (dbarchive.biosciencedbc.jp/en/bodyparts3d)",
+      "parts": [
+        {
+          "id": "atlas",
+          "latin": "Atlas (C1)",
+          "name": {
+            "uz": "Atlant — I bo‘yin umurtqasi (C1)",
+            "ru": "Атлант — I шейный позвонок (C1)",
+            "en": "Atlas — first cervical vertebra (C1)"
+          },
+          "color": "#E8A27C"
+        },
+        {
+          "id": "axis",
+          "latin": "Axis (C2)",
+          "name": {
+            "uz": "O‘q umurtqa — II bo‘yin umurtqasi (C2)",
+            "ru": "Осевой позвонок — II шейный (C2)",
+            "en": "Axis — second cervical vertebra (C2)"
+          },
+          "color": "#E8A27C"
+        },
+        {
+          "id": "c3",
+          "latin": "Vertebra cervicalis III (C3)",
+          "name": {
+            "uz": "III bo‘yin umurtqasi (C3)",
+            "ru": "III шейный позвонок (C3)",
+            "en": "Third cervical vertebra (C3)"
+          },
+          "color": "#E8A27C"
+        },
+        {
+          "id": "c4",
+          "latin": "Vertebra cervicalis IV (C4)",
+          "name": {
+            "uz": "IV bo‘yin umurtqasi (C4)",
+            "ru": "IV шейный позвонок (C4)",
+            "en": "Fourth cervical vertebra (C4)"
+          },
+          "color": "#E8A27C"
+        },
+        {
+          "id": "c5",
+          "latin": "Vertebra cervicalis V (C5)",
+          "name": {
+            "uz": "V bo‘yin umurtqasi (C5)",
+            "ru": "V шейный позвонок (C5)",
+            "en": "Fifth cervical vertebra (C5)"
+          },
+          "color": "#E8A27C"
+        },
+        {
+          "id": "c6",
+          "latin": "Vertebra cervicalis VI (C6)",
+          "name": {
+            "uz": "VI bo‘yin umurtqasi (C6)",
+            "ru": "VI шейный позвонок (C6)",
+            "en": "Sixth cervical vertebra (C6)"
+          },
+          "color": "#E8A27C"
+        },
+        {
+          "id": "c7",
+          "latin": "Vertebra prominens (C7)",
+          "name": {
+            "uz": "Turtib chiqqan umurtqa — VII bo‘yin umurtqasi (C7)",
+            "ru": "Выступающий позвонок — VII шейный (C7)",
+            "en": "Vertebra prominens — seventh cervical (C7)"
+          },
+          "color": "#E8A27C"
+        },
+        {
+          "id": "th1",
+          "latin": "Vertebra thoracica I (Th1)",
+          "name": {
+            "uz": "I ko‘krak umurtqasi (Th1)",
+            "ru": "I грудной позвонок (Th1)",
+            "en": "First thoracic vertebra (Th1)"
+          },
+          "color": "#8FA6D9"
+        },
+        {
+          "id": "th2",
+          "latin": "Vertebra thoracica II (Th2)",
+          "name": {
+            "uz": "II ko‘krak umurtqasi (Th2)",
+            "ru": "II грудной позвонок (Th2)",
+            "en": "Second thoracic vertebra (Th2)"
+          },
+          "color": "#8FA6D9"
+        },
+        {
+          "id": "th3",
+          "latin": "Vertebra thoracica III (Th3)",
+          "name": {
+            "uz": "III ko‘krak umurtqasi (Th3)",
+            "ru": "III грудной позвонок (Th3)",
+            "en": "Third thoracic vertebra (Th3)"
+          },
+          "color": "#8FA6D9"
+        },
+        {
+          "id": "th4",
+          "latin": "Vertebra thoracica IV (Th4)",
+          "name": {
+            "uz": "IV ko‘krak umurtqasi (Th4)",
+            "ru": "IV грудной позвонок (Th4)",
+            "en": "Fourth thoracic vertebra (Th4)"
+          },
+          "color": "#8FA6D9"
+        },
+        {
+          "id": "th5",
+          "latin": "Vertebra thoracica V (Th5)",
+          "name": {
+            "uz": "V ko‘krak umurtqasi (Th5)",
+            "ru": "V грудной позвонок (Th5)",
+            "en": "Fifth thoracic vertebra (Th5)"
+          },
+          "color": "#8FA6D9"
+        },
+        {
+          "id": "th6",
+          "latin": "Vertebra thoracica VI (Th6)",
+          "name": {
+            "uz": "VI ko‘krak umurtqasi (Th6)",
+            "ru": "VI грудной позвонок (Th6)",
+            "en": "Sixth thoracic vertebra (Th6)"
+          },
+          "color": "#8FA6D9"
+        },
+        {
+          "id": "th7",
+          "latin": "Vertebra thoracica VII (Th7)",
+          "name": {
+            "uz": "VII ko‘krak umurtqasi (Th7)",
+            "ru": "VII грудной позвонок (Th7)",
+            "en": "Seventh thoracic vertebra (Th7)"
+          },
+          "color": "#8FA6D9"
+        },
+        {
+          "id": "th8",
+          "latin": "Vertebra thoracica VIII (Th8)",
+          "name": {
+            "uz": "VIII ko‘krak umurtqasi (Th8)",
+            "ru": "VIII грудной позвонок (Th8)",
+            "en": "Eighth thoracic vertebra (Th8)"
+          },
+          "color": "#8FA6D9"
+        },
+        {
+          "id": "th9",
+          "latin": "Vertebra thoracica IX (Th9)",
+          "name": {
+            "uz": "IX ko‘krak umurtqasi (Th9)",
+            "ru": "IX грудной позвонок (Th9)",
+            "en": "Ninth thoracic vertebra (Th9)"
+          },
+          "color": "#8FA6D9"
+        },
+        {
+          "id": "th10",
+          "latin": "Vertebra thoracica X (Th10)",
+          "name": {
+            "uz": "X ko‘krak umurtqasi (Th10)",
+            "ru": "X грудной позвонок (Th10)",
+            "en": "Tenth thoracic vertebra (Th10)"
+          },
+          "color": "#8FA6D9"
+        },
+        {
+          "id": "th11",
+          "latin": "Vertebra thoracica XI (Th11)",
+          "name": {
+            "uz": "XI ko‘krak umurtqasi (Th11)",
+            "ru": "XI грудной позвонок (Th11)",
+            "en": "Eleventh thoracic vertebra (Th11)"
+          },
+          "color": "#8FA6D9"
+        },
+        {
+          "id": "th12",
+          "latin": "Vertebra thoracica XII (Th12)",
+          "name": {
+            "uz": "XII ko‘krak umurtqasi (Th12)",
+            "ru": "XII грудной позвонок (Th12)",
+            "en": "Twelfth thoracic vertebra (Th12)"
+          },
+          "color": "#8FA6D9"
+        },
+        {
+          "id": "l1",
+          "latin": "Vertebra lumbalis I (L1)",
+          "name": {
+            "uz": "I bel umurtqasi (L1)",
+            "ru": "I поясничный позвонок (L1)",
+            "en": "First lumbar vertebra (L1)"
+          },
+          "color": "#E3CF72"
+        },
+        {
+          "id": "l2",
+          "latin": "Vertebra lumbalis II (L2)",
+          "name": {
+            "uz": "II bel umurtqasi (L2)",
+            "ru": "II поясничный позвонок (L2)",
+            "en": "Second lumbar vertebra (L2)"
+          },
+          "color": "#E3CF72"
+        },
+        {
+          "id": "l3",
+          "latin": "Vertebra lumbalis III (L3)",
+          "name": {
+            "uz": "III bel umurtqasi (L3)",
+            "ru": "III поясничный позвонок (L3)",
+            "en": "Third lumbar vertebra (L3)"
+          },
+          "color": "#E3CF72"
+        },
+        {
+          "id": "l4",
+          "latin": "Vertebra lumbalis IV (L4)",
+          "name": {
+            "uz": "IV bel umurtqasi (L4)",
+            "ru": "IV поясничный позвонок (L4)",
+            "en": "Fourth lumbar vertebra (L4)"
+          },
+          "color": "#E3CF72"
+        },
+        {
+          "id": "l5",
+          "latin": "Vertebra lumbalis V (L5)",
+          "name": {
+            "uz": "V bel umurtqasi (L5)",
+            "ru": "V поясничный позвонок (L5)",
+            "en": "Fifth lumbar vertebra (L5)"
+          },
+          "color": "#E3CF72"
+        },
+        {
+          "id": "sacrum",
+          "latin": "Os sacrum",
+          "name": {
+            "uz": "Dumg‘aza suyagi",
+            "ru": "Крестец",
+            "en": "Sacrum"
+          },
+          "color": "#9FCB8E"
+        },
+        {
+          "id": "discs",
+          "latin": "Disci intervertebrales",
+          "name": {
+            "uz": "Umurtqalararo disklar",
+            "ru": "Межпозвоночные диски",
+            "en": "Intervertebral discs"
+          },
+          "color": "#CFE6EA"
+        }
+      ],
+      "pins": []
+    },
+    {
+      "id": "vertebra-cervical",
+      "subject": "Anatomiya",
+      "topic": "Bo‘yin umurtqasi",
+      "title": {
+        "uz": "Bo‘yin umurtqasi — 3D",
+        "ru": "Шейный позвонок — 3D",
+        "en": "Cervical vertebra — 3D"
+      },
+      "file": "atlas3d/vertebra-cervical.msm",
+      "bytes": 37020,
+      "sha256": "d0d317bcfb1175103298be252bbf9f939af2c7f81b88502b2f0f21279a379053",
+      "credit": "BodyParts3D, © The Database Center for Life Science, CC BY 4.0 (dbarchive.biosciencedbc.jp/en/bodyparts3d)",
+      "parts": [
+        {
+          "id": "vertebra",
+          "latin": "Vertebra cervicalis IV (C4)",
+          "name": {
+            "uz": "IV bo‘yin umurtqasi (C4)",
+            "ru": "IV шейный позвонок (C4)",
+            "en": "Fourth cervical vertebra (C4)"
+          },
+          "color": "#E8A27C"
+        }
+      ],
+      "pins": [
+        {
+          "id": "corpus",
+          "latin": "Corpus vertebrae",
+          "name": {
+            "uz": "Umurtqa tanasi",
+            "ru": "Тело позвонка",
+            "en": "Vertebral body"
+          },
+          "x": 0.06,
+          "y": 1430.2,
+          "z": 98.86
+        },
+        {
+          "id": "foramen",
+          "latin": "Foramen vertebrale",
+          "name": {
+            "uz": "Umurtqa teshigi",
+            "ru": "Позвоночное отверстие",
+            "en": "Vertebral foramen"
+          },
+          "x": -0.8,
+          "y": 1433.07,
+          "z": 74.53
+        },
+        {
+          "id": "arcus",
+          "latin": "Arcus vertebrae",
+          "name": {
+            "uz": "Umurtqa ravog‘i",
+            "ru": "Дуга позвонка",
+            "en": "Vertebral arch"
+          },
+          "x": 0.51,
+          "y": 1431.57,
+          "z": 53.96
+        },
+        {
+          "id": "spinosus",
+          "latin": "Processus spinosus",
+          "name": {
+            "uz": "Qirrali o‘siq",
+            "ru": "Остистый отросток",
+            "en": "Spinous process"
+          },
+          "x": 0.22,
+          "y": 1422.54,
+          "z": 45.07
+        },
+        {
+          "id": "transversus_l",
+          "latin": "Processus transversus",
+          "name": {
+            "uz": "Ko‘ndalang o‘siq",
+            "ru": "Поперечный отросток",
+            "en": "Transverse process"
+          },
+          "x": 28.55,
+          "y": 1430.77,
+          "z": 86.44
+        },
+        {
+          "id": "art_sup_l",
+          "latin": "Processus articularis superior",
+          "name": {
+            "uz": "Yuqori bo‘g‘im o‘sig‘i",
+            "ru": "Верхний суставной отросток",
+            "en": "Superior articular process"
+          },
+          "x": 19.25,
+          "y": 1444.92,
+          "z": 80.6
+        },
+        {
+          "id": "art_inf_l",
+          "latin": "Processus articularis inferior",
+          "name": {
+            "uz": "Pastki bo‘g‘im o‘sig‘i",
+            "ru": "Нижний суставной отросток",
+            "en": "Inferior articular process"
+          },
+          "x": 4.72,
+          "y": 1423.07,
+          "z": 62.24
+        },
+        {
+          "id": "transversus_r",
+          "latin": "Processus transversus",
+          "name": {
+            "uz": "Ko‘ndalang o‘siq",
+            "ru": "Поперечный отросток",
+            "en": "Transverse process"
+          },
+          "x": -30.13,
+          "y": 1431.19,
+          "z": 85.99
+        },
+        {
+          "id": "art_sup_r",
+          "latin": "Processus articularis superior",
+          "name": {
+            "uz": "Yuqori bo‘g‘im o‘sig‘i",
+            "ru": "Верхний суставной отросток",
+            "en": "Superior articular process"
+          },
+          "x": -23.29,
+          "y": 1446.19,
+          "z": 82.2
+        },
+        {
+          "id": "art_inf_r",
+          "latin": "Processus articularis inferior",
+          "name": {
+            "uz": "Pastki bo‘g‘im o‘sig‘i",
+            "ru": "Нижний суставной отросток",
+            "en": "Inferior articular process"
+          },
+          "x": -7.09,
+          "y": 1424.19,
+          "z": 66.05
+        }
+      ]
+    },
+    {
+      "id": "vertebra-thoracic",
+      "subject": "Anatomiya",
+      "topic": "Ko‘krak umurtqasi",
+      "title": {
+        "uz": "Ko‘krak umurtqasi — 3D",
+        "ru": "Грудной позвонок — 3D",
+        "en": "Thoracic vertebra — 3D"
+      },
+      "file": "atlas3d/vertebra-thoracic.msm",
+      "bytes": 42023,
+      "sha256": "fd263b9b08bf3925a56fe8a559c8b325a1d3ae22168eae16df56a3019a7376ec",
+      "credit": "BodyParts3D, © The Database Center for Life Science, CC BY 4.0 (dbarchive.biosciencedbc.jp/en/bodyparts3d)",
+      "parts": [
+        {
+          "id": "vertebra",
+          "latin": "Vertebra thoracica VI (Th6)",
+          "name": {
+            "uz": "VI ko‘krak umurtqasi (Th6)",
+            "ru": "VI грудной позвонок (Th6)",
+            "en": "Sixth thoracic vertebra (Th6)"
+          },
+          "color": "#8FA6D9"
+        }
+      ],
+      "pins": [
+        {
+          "id": "corpus",
+          "latin": "Corpus vertebrae",
+          "name": {
+            "uz": "Umurtqa tanasi",
+            "ru": "Тело позвонка",
+            "en": "Vertebral body"
+          },
+          "x": -6.38,
+          "y": 1263.65,
+          "z": 64.63
+        },
+        {
+          "id": "foramen",
+          "latin": "Foramen vertebrale",
+          "name": {
+            "uz": "Umurtqa teshigi",
+            "ru": "Позвоночное отверстие",
+            "en": "Vertebral foramen"
+          },
+          "x": -2.5,
+          "y": 1266.22,
+          "z": 30.14
+        },
+        {
+          "id": "arcus",
+          "latin": "Arcus vertebrae",
+          "name": {
+            "uz": "Umurtqa ravog‘i",
+            "ru": "Дуга позвонка",
+            "en": "Vertebral arch"
+          },
+          "x": -3.21,
+          "y": 1267.64,
+          "z": 9.64
+        },
+        {
+          "id": "spinosus",
+          "latin": "Processus spinosus",
+          "name": {
+            "uz": "Qirrali o‘siq",
+            "ru": "Остистый отросток",
+            "en": "Spinous process"
+          },
+          "x": -1.39,
+          "y": 1234.01,
+          "z": -0.58
+        },
+        {
+          "id": "transversus_l",
+          "latin": "Processus transversus",
+          "name": {
+            "uz": "Ko‘ndalang o‘siq",
+            "ru": "Поперечный отросток",
+            "en": "Transverse process"
+          },
+          "x": 33.88,
+          "y": 1272.04,
+          "z": 12.52
+        },
+        {
+          "id": "art_sup_l",
+          "latin": "Processus articularis superior",
+          "name": {
+            "uz": "Yuqori bo‘g‘im o‘sig‘i",
+            "ru": "Верхний суставной отросток",
+            "en": "Superior articular process"
+          },
+          "x": 11.69,
+          "y": 1291.68,
+          "z": 27.93
+        },
+        {
+          "id": "art_inf_l",
+          "latin": "Processus articularis inferior",
+          "name": {
+            "uz": "Pastki bo‘g‘im o‘sig‘i",
+            "ru": "Нижний суставной отросток",
+            "en": "Inferior articular process"
+          },
+          "x": 3.95,
+          "y": 1245.59,
+          "z": 13.81
+        },
+        {
+          "id": "transversus_r",
+          "latin": "Processus transversus",
+          "name": {
+            "uz": "Ko‘ndalang o‘siq",
+            "ru": "Поперечный отросток",
+            "en": "Transverse process"
+          },
+          "x": -38.89,
+          "y": 1275.27,
+          "z": 12.13
+        },
+        {
+          "id": "art_sup_r",
+          "latin": "Processus articularis superior",
+          "name": {
+            "uz": "Yuqori bo‘g‘im o‘sig‘i",
+            "ru": "Верхний суставной отросток",
+            "en": "Superior articular process"
+          },
+          "x": -11.72,
+          "y": 1290.24,
+          "z": 29.14
+        },
+        {
+          "id": "art_inf_r",
+          "latin": "Processus articularis inferior",
+          "name": {
+            "uz": "Pastki bo‘g‘im o‘sig‘i",
+            "ru": "Нижний суставной отросток",
+            "en": "Inferior articular process"
+          },
+          "x": -8.99,
+          "y": 1250.44,
+          "z": 18.56
+        }
+      ]
+    },
+    {
+      "id": "vertebra-lumbar",
+      "subject": "Anatomiya",
+      "topic": "Bel umurtqasi",
+      "title": {
+        "uz": "Bel umurtqasi — 3D",
+        "ru": "Поясничный позвонок — 3D",
+        "en": "Lumbar vertebra — 3D"
+      },
+      "file": "atlas3d/vertebra-lumbar.msm",
+      "bytes": 120854,
+      "sha256": "3779d5378ee274779caaeebc8cf83d1680727316e45ab4b7f9bfb20f709162f1",
+      "credit": "BodyParts3D, © The Database Center for Life Science, CC BY 4.0 (dbarchive.biosciencedbc.jp/en/bodyparts3d)",
+      "parts": [
+        {
+          "id": "vertebra",
+          "latin": "Vertebra lumbalis III (L3)",
+          "name": {
+            "uz": "III bel umurtqasi (L3)",
+            "ru": "III поясничный позвонок (L3)",
+            "en": "Third lumbar vertebra (L3)"
+          },
+          "color": "#E3CF72"
+        }
+      ],
+      "pins": [
+        {
+          "id": "corpus",
+          "latin": "Corpus vertebrae",
+          "name": {
+            "uz": "Umurtqa tanasi",
+            "ru": "Тело позвонка",
+            "en": "Vertebral body"
+          },
+          "x": 1.59,
+          "y": 1003.32,
+          "z": 117.1
+        },
+        {
+          "id": "foramen",
+          "latin": "Foramen vertebrale",
+          "name": {
+            "uz": "Umurtqa teshigi",
+            "ru": "Позвоночное отверстие",
+            "en": "Vertebral foramen"
+          },
+          "x": -1.11,
+          "y": 1001.93,
+          "z": 74.47
+        },
+        {
+          "id": "arcus",
+          "latin": "Arcus vertebrae",
+          "name": {
+            "uz": "Umurtqa ravog‘i",
+            "ru": "Дуга позвонка",
+            "en": "Vertebral arch"
+          },
+          "x": 2.74,
+          "y": 1001.33,
+          "z": 54.75
+        },
+        {
+          "id": "spinosus",
+          "latin": "Processus spinosus",
+          "name": {
+            "uz": "Qirrali o‘siq",
+            "ru": "Остистый отросток",
+            "en": "Spinous process"
+          },
+          "x": 0.7,
+          "y": 982.83,
+          "z": 32.4
+        },
+        {
+          "id": "transversus_l",
+          "latin": "Processus transversus",
+          "name": {
+            "uz": "Ko‘ndalang o‘siq",
+            "ru": "Поперечный отросток",
+            "en": "Transverse process"
+          },
+          "x": 40.27,
+          "y": 1005.08,
+          "z": 61.51
+        },
+        {
+          "id": "art_sup_l",
+          "latin": "Processus articularis superior",
+          "name": {
+            "uz": "Yuqori bo‘g‘im o‘sig‘i",
+            "ru": "Верхний суставной отросток",
+            "en": "Superior articular process"
+          },
+          "x": 12.05,
+          "y": 1022.33,
+          "z": 65.87
+        },
+        {
+          "id": "art_inf_l",
+          "latin": "Processus articularis inferior",
+          "name": {
+            "uz": "Pastki bo‘g‘im o‘sig‘i",
+            "ru": "Нижний суставной отросток",
+            "en": "Inferior articular process"
+          },
+          "x": 14.52,
+          "y": 976.12,
+          "z": 62.66
+        },
+        {
+          "id": "transversus_r",
+          "latin": "Processus transversus",
+          "name": {
+            "uz": "Ko‘ndalang o‘siq",
+            "ru": "Поперечный отросток",
+            "en": "Transverse process"
+          },
+          "x": -42.48,
+          "y": 1003.63,
+          "z": 67.11
+        },
+        {
+          "id": "art_sup_r",
+          "latin": "Processus articularis superior",
+          "name": {
+            "uz": "Yuqori bo‘g‘im o‘sig‘i",
+            "ru": "Верхний суставной отросток",
+            "en": "Superior articular process"
+          },
+          "x": -17.08,
+          "y": 1020.44,
+          "z": 67.11
+        },
+        {
+          "id": "art_inf_r",
+          "latin": "Processus articularis inferior",
+          "name": {
+            "uz": "Pastki bo‘g‘im o‘sig‘i",
+            "ru": "Нижний суставной отросток",
+            "en": "Inferior articular process"
+          },
+          "x": -16.01,
+          "y": 975.63,
+          "z": 61.65
+        }
+      ]
+    },
+    {
+      "id": "heart-coronary",
+      "subject": "Patologik fiziologiya",
+      "topic": "Yurak ishemik kasalliklari",
+      "title": {
+        "uz": "Yurak va toj arteriyalar — 3D",
+        "ru": "Сердце и коронарные артерии — 3D",
+        "en": "Heart and coronary arteries — 3D"
+      },
+      "file": "atlas3d/heart-coronary.msm",
+      "bytes": 1264743,
+      "sha256": "f2788550fedca924d63e03fe586a5a34f4457fbdb76136467242027fae94f291",
+      "credit": "BodyParts3D, © The Database Center for Life Science, CC BY 4.0 (dbarchive.biosciencedbc.jp/en/bodyparts3d)",
+      "parts": [
+        {
+          "id": "myocardium",
+          "latin": "Myocardium ventriculorum",
+          "name": {
+            "uz": "Qorinchalar devori (miokard)",
+            "ru": "Стенка желудочков (миокард)",
+            "en": "Ventricular wall (myocardium)"
+          },
+          "color": "#C4544F"
+        },
+        {
+          "id": "atrium_d",
+          "latin": "Atrium dextrum",
+          "name": {
+            "uz": "O‘ng bo‘lmacha",
+            "ru": "Правое предсердие",
+            "en": "Right atrium"
+          },
+          "color": "#D9837B"
+        },
+        {
+          "id": "atrium_s",
+          "latin": "Atrium sinistrum",
+          "name": {
+            "uz": "Chap bo‘lmacha",
+            "ru": "Левое предсердие",
+            "en": "Left atrium"
+          },
+          "color": "#D9837B"
+        },
+        {
+          "id": "aorta",
+          "latin": "Aorta (pars ascendens et arcus)",
+          "name": {
+            "uz": "Aorta (ko‘tariluvchi qismi va ravog‘i)",
+            "ru": "Аорта (восходящая часть и дуга)",
+            "en": "Aorta (ascending part and arch)"
+          },
+          "color": "#D8443A"
+        },
+        {
+          "id": "truncus_pulm",
+          "latin": "Truncus pulmonalis",
+          "name": {
+            "uz": "O‘pka poyasi",
+            "ru": "Лёгочный ствол",
+            "en": "Pulmonary trunk"
+          },
+          "color": "#5B7FC7"
+        },
+        {
+          "id": "vcs",
+          "latin": "Vena cava superior",
+          "name": {
+            "uz": "Yuqori kovak vena",
+            "ru": "Верхняя полая вена",
+            "en": "Superior vena cava"
+          },
+          "color": "#4467B0"
+        },
+        {
+          "id": "vci",
+          "latin": "Vena cava inferior",
+          "name": {
+            "uz": "Pastki kovak vena",
+            "ru": "Нижняя полая вена",
+            "en": "Inferior vena cava"
+          },
+          "color": "#4467B0"
+        },
+        {
+          "id": "vv_pulm",
+          "latin": "Venae pulmonales",
+          "name": {
+            "uz": "O‘pka venalari",
+            "ru": "Лёгочные вены",
+            "en": "Pulmonary veins"
+          },
+          "color": "#E07E70"
+        },
+        {
+          "id": "valva_aortae",
+          "latin": "Valva aortae",
+          "name": {
+            "uz": "Aorta klapani",
+            "ru": "Аортальный клапан",
+            "en": "Aortic valve"
+          },
+          "color": "#F1E3C2"
+        },
+        {
+          "id": "valva_pulm",
+          "latin": "Valva trunci pulmonalis",
+          "name": {
+            "uz": "O‘pka poyasi klapani",
+            "ru": "Клапан лёгочного ствола",
+            "en": "Pulmonary valve"
+          },
+          "color": "#F1E3C2"
+        },
+        {
+          "id": "valva_mitralis",
+          "latin": "Valva mitralis",
+          "name": {
+            "uz": "Mitral (ikki tavaqali) klapan",
+            "ru": "Митральный клапан",
+            "en": "Mitral valve"
+          },
+          "color": "#F1E3C2"
+        },
+        {
+          "id": "valva_tricusp",
+          "latin": "Valva tricuspidalis",
+          "name": {
+            "uz": "Uch tavaqali klapan",
+            "ru": "Трёхстворчатый клапан",
+            "en": "Tricuspid valve"
+          },
+          "color": "#F1E3C2"
+        },
+        {
+          "id": "papillares",
+          "latin": "Musculi papillares",
+          "name": {
+            "uz": "So‘rg‘ichsimon mushaklar",
+            "ru": "Сосочковые мышцы",
+            "en": "Papillary muscles"
+          },
+          "color": "#B0443E"
+        },
+        {
+          "id": "acd",
+          "latin": "Arteria coronaria dextra",
+          "name": {
+            "uz": "O‘ng toj arteriya",
+            "ru": "Правая коронарная артерия",
+            "en": "Right coronary artery"
+          },
+          "color": "#FF3B30"
+        },
+        {
+          "id": "riv_post",
+          "latin": "Ramus interventricularis posterior",
+          "name": {
+            "uz": "Orqa qorinchalararo tarmoq",
+            "ru": "Задняя межжелудочковая ветвь",
+            "en": "Posterior interventricular branch"
+          },
+          "color": "#FF7043"
+        },
+        {
+          "id": "acs",
+          "latin": "Arteria coronaria sinistra",
+          "name": {
+            "uz": "Chap toj arteriya (umumiy o‘zagi)",
+            "ru": "Левая коронарная артерия (ствол)",
+            "en": "Left coronary artery (main stem)"
+          },
+          "color": "#FF3B30"
+        },
+        {
+          "id": "riv_ant",
+          "latin": "Ramus interventricularis anterior",
+          "name": {
+            "uz": "Oldingi qorinchalararo tarmoq",
+            "ru": "Передняя межжелудочковая ветвь",
+            "en": "Anterior interventricular branch (LAD)"
+          },
+          "color": "#FF2D55"
+        },
+        {
+          "id": "rr_diag",
+          "latin": "Rami diagonales",
+          "name": {
+            "uz": "Diagonal tarmoqlar",
+            "ru": "Диагональные ветви",
+            "en": "Diagonal branches"
+          },
+          "color": "#FF8A65"
+        },
+        {
+          "id": "r_circ",
+          "latin": "Ramus circumflexus",
+          "name": {
+            "uz": "Aylanma tarmoq",
+            "ru": "Огибающая ветвь",
+            "en": "Circumflex branch"
+          },
+          "color": "#FF9F0A"
+        },
+        {
+          "id": "sinus_cor",
+          "latin": "Sinus coronarius",
+          "name": {
+            "uz": "Toj sinus",
+            "ru": "Венечный синус",
+            "en": "Coronary sinus"
+          },
+          "color": "#3F5FAF"
+        },
+        {
+          "id": "v_magna",
+          "latin": "Vena cordis magna",
+          "name": {
+            "uz": "Yurakning katta venasi",
+            "ru": "Большая вена сердца",
+            "en": "Great cardiac vein"
+          },
+          "color": "#5A78C4"
+        },
+        {
+          "id": "v_media",
+          "latin": "Vena cordis media",
+          "name": {
+            "uz": "Yurakning o‘rta venasi",
+            "ru": "Средняя вена сердца",
+            "en": "Middle cardiac vein"
+          },
+          "color": "#5A78C4"
+        },
+        {
+          "id": "v_parva",
+          "latin": "Vena cordis parva",
+          "name": {
+            "uz": "Yurakning kichik venasi",
+            "ru": "Малая вена сердца",
+            "en": "Small cardiac vein"
+          },
+          "color": "#5A78C4"
+        }
+      ],
+      "pins": []
+    },
+    {
+      "id": "skeleton",
+      "subject": "Anatomiya",
+      "topic": "Umumiy tushunchalar",
+      "title": {
+        "uz": "Odam skeleti — 3D",
+        "ru": "Скелет человека — 3D",
+        "en": "Human skeleton — 3D"
+      },
+      "file": "atlas3d/skeleton.msm",
+      "bytes": 4476255,
+      "sha256": "5ede6ac4e8b123aa485e624901fc5517f742b23582f14f790c63e1a2c205fc01",
+      "credit": "BodyParts3D, © The Database Center for Life Science, CC BY 4.0 (dbarchive.biosciencedbc.jp/en/bodyparts3d)",
+      "parts": [
+        {
+          "id": "frontale",
+          "latin": "Os frontale",
+          "name": {
+            "uz": "Peshona suyagi",
+            "ru": "Лобная кость",
+            "en": "Frontal bone"
+          },
+          "color": "#E9DFC9"
+        },
+        {
+          "id": "parietale",
+          "latin": "Os parietale",
+          "name": {
+            "uz": "Tepa suyagi",
+            "ru": "Теменная кость",
+            "en": "Parietal bone"
+          },
+          "color": "#E9DFC9"
+        },
+        {
+          "id": "temporale",
+          "latin": "Os temporale",
+          "name": {
+            "uz": "Chakka suyagi",
+            "ru": "Височная кость",
+            "en": "Temporal bone"
+          },
+          "color": "#E9DFC9"
+        },
+        {
+          "id": "occipitale",
+          "latin": "Os occipitale",
+          "name": {
+            "uz": "Ensa suyagi",
+            "ru": "Затылочная кость",
+            "en": "Occipital bone"
+          },
+          "color": "#E9DFC9"
+        },
+        {
+          "id": "sphenoidale",
+          "latin": "Os sphenoidale",
+          "name": {
+            "uz": "Ponasimon suyak",
+            "ru": "Клиновидная кость",
+            "en": "Sphenoid bone"
+          },
+          "color": "#E9DFC9"
+        },
+        {
+          "id": "ethmoidale",
+          "latin": "Os ethmoidale",
+          "name": {
+            "uz": "G‘alvirsimon suyak",
+            "ru": "Решётчатая кость",
+            "en": "Ethmoid bone"
+          },
+          "color": "#E9DFC9"
+        },
+        {
+          "id": "maxilla",
+          "latin": "Maxilla",
+          "name": {
+            "uz": "Yuqori jag‘ suyagi",
+            "ru": "Верхняя челюсть",
+            "en": "Maxilla"
+          },
+          "color": "#E9DFC9"
+        },
+        {
+          "id": "mandibula",
+          "latin": "Mandibula",
+          "name": {
+            "uz": "Pastki jag‘ suyagi",
+            "ru": "Нижняя челюсть",
+            "en": "Mandible"
+          },
+          "color": "#E9DFC9"
+        },
+        {
+          "id": "zygomaticum",
+          "latin": "Os zygomaticum",
+          "name": {
+            "uz": "Yonoq suyagi",
+            "ru": "Скуловая кость",
+            "en": "Zygomatic bone"
+          },
+          "color": "#E9DFC9"
+        },
+        {
+          "id": "nasale",
+          "latin": "Os nasale",
+          "name": {
+            "uz": "Burun suyagi",
+            "ru": "Носовая кость",
+            "en": "Nasal bone"
+          },
+          "color": "#E9DFC9"
+        },
+        {
+          "id": "lacrimale",
+          "latin": "Os lacrimale",
+          "name": {
+            "uz": "Ko‘z yoshi suyagi",
+            "ru": "Слёзная кость",
+            "en": "Lacrimal bone"
+          },
+          "color": "#E9DFC9"
+        },
+        {
+          "id": "palatinum",
+          "latin": "Os palatinum",
+          "name": {
+            "uz": "Tanglay suyagi",
+            "ru": "Нёбная кость",
+            "en": "Palatine bone"
+          },
+          "color": "#E9DFC9"
+        },
+        {
+          "id": "vomer",
+          "latin": "Vomer",
+          "name": {
+            "uz": "Dimog‘ suyagi (vomer)",
+            "ru": "Сошник",
+            "en": "Vomer"
+          },
+          "color": "#E9DFC9"
+        },
+        {
+          "id": "hyoideum",
+          "latin": "Os hyoideum",
+          "name": {
+            "uz": "Til osti suyagi",
+            "ru": "Подъязычная кость",
+            "en": "Hyoid bone"
+          },
+          "color": "#E9DFC9"
+        },
+        {
+          "id": "v_cerv",
+          "latin": "Vertebrae cervicales",
+          "name": {
+            "uz": "Bo‘yin umurtqalari",
+            "ru": "Шейные позвонки",
+            "en": "Cervical vertebrae"
+          },
+          "color": "#E8A27C"
+        },
+        {
+          "id": "v_thor",
+          "latin": "Vertebrae thoracicae",
+          "name": {
+            "uz": "Ko‘krak umurtqalari",
+            "ru": "Грудные позвонки",
+            "en": "Thoracic vertebrae"
+          },
+          "color": "#8FA6D9"
+        },
+        {
+          "id": "v_lumb",
+          "latin": "Vertebrae lumbales",
+          "name": {
+            "uz": "Bel umurtqalari",
+            "ru": "Поясничные позвонки",
+            "en": "Lumbar vertebrae"
+          },
+          "color": "#E3CF72"
+        },
+        {
+          "id": "sacrum",
+          "latin": "Os sacrum",
+          "name": {
+            "uz": "Dumg‘aza suyagi",
+            "ru": "Крестец",
+            "en": "Sacrum"
+          },
+          "color": "#9FCB8E"
+        },
+        {
+          "id": "costae",
+          "latin": "Costae",
+          "name": {
+            "uz": "Qovurg‘alar",
+            "ru": "Рёбра",
+            "en": "Ribs"
+          },
+          "color": "#E9DFC9"
+        },
+        {
+          "id": "cart_cost",
+          "latin": "Cartilagines costales",
+          "name": {
+            "uz": "Qovurg‘a tog‘aylari",
+            "ru": "Рёберные хрящи",
+            "en": "Costal cartilages"
+          },
+          "color": "#CFE6EA"
+        },
+        {
+          "id": "manubrium",
+          "latin": "Manubrium sterni",
+          "name": {
+            "uz": "To‘sh suyagi dastasi",
+            "ru": "Рукоятка грудины",
+            "en": "Manubrium of sternum"
+          },
+          "color": "#E9DFC9"
+        },
+        {
+          "id": "corpus_sterni",
+          "latin": "Corpus sterni",
+          "name": {
+            "uz": "To‘sh suyagi tanasi",
+            "ru": "Тело грудины",
+            "en": "Body of sternum"
+          },
+          "color": "#E9DFC9"
+        },
+        {
+          "id": "xiphoideus",
+          "latin": "Processus xiphoideus",
+          "name": {
+            "uz": "Xanjarsimon o‘siq",
+            "ru": "Мечевидный отросток",
+            "en": "Xiphoid process"
+          },
+          "color": "#E9DFC9"
+        },
+        {
+          "id": "clavicula",
+          "latin": "Clavicula",
+          "name": {
+            "uz": "O‘mrov suyagi",
+            "ru": "Ключица",
+            "en": "Clavicle"
+          },
+          "color": "#E9DFC9"
+        },
+        {
+          "id": "scapula",
+          "latin": "Scapula",
+          "name": {
+            "uz": "Kurak suyagi",
+            "ru": "Лопатка",
+            "en": "Scapula"
+          },
+          "color": "#E9DFC9"
+        },
+        {
+          "id": "humerus",
+          "latin": "Humerus",
+          "name": {
+            "uz": "Yelka suyagi",
+            "ru": "Плечевая кость",
+            "en": "Humerus"
+          },
+          "color": "#E9DFC9"
+        },
+        {
+          "id": "radius",
+          "latin": "Radius",
+          "name": {
+            "uz": "Bilak suyagi",
+            "ru": "Лучевая кость",
+            "en": "Radius"
+          },
+          "color": "#E9DFC9"
+        },
+        {
+          "id": "ulna",
+          "latin": "Ulna",
+          "name": {
+            "uz": "Tirsak suyagi",
+            "ru": "Локтевая кость",
+            "en": "Ulna"
+          },
+          "color": "#E9DFC9"
+        },
+        {
+          "id": "carpi",
+          "latin": "Ossa carpi",
+          "name": {
+            "uz": "Qo‘l kafti usti suyaklari",
+            "ru": "Кости запястья",
+            "en": "Carpal bones"
+          },
+          "color": "#E9DFC9"
+        },
+        {
+          "id": "metacarpi",
+          "latin": "Ossa metacarpi",
+          "name": {
+            "uz": "Qo‘l kafti suyaklari",
+            "ru": "Пястные кости",
+            "en": "Metacarpal bones"
+          },
+          "color": "#E9DFC9"
+        },
+        {
+          "id": "phal_manus",
+          "latin": "Phalanges digitorum manus",
+          "name": {
+            "uz": "Qo‘l barmoqlari falangalari",
+            "ru": "Фаланги пальцев кисти",
+            "en": "Phalanges of the fingers"
+          },
+          "color": "#E9DFC9"
+        },
+        {
+          "id": "coxae",
+          "latin": "Os coxae",
+          "name": {
+            "uz": "Chanoq suyagi",
+            "ru": "Тазовая кость",
+            "en": "Hip bone"
+          },
+          "color": "#E9DFC9"
+        },
+        {
+          "id": "femur",
+          "latin": "Femur",
+          "name": {
+            "uz": "Son suyagi",
+            "ru": "Бедренная кость",
+            "en": "Femur"
+          },
+          "color": "#E9DFC9"
+        },
+        {
+          "id": "patella",
+          "latin": "Patella",
+          "name": {
+            "uz": "Tizza qopqog‘i",
+            "ru": "Надколенник",
+            "en": "Patella"
+          },
+          "color": "#E9DFC9"
+        },
+        {
+          "id": "tibia",
+          "latin": "Tibia",
+          "name": {
+            "uz": "Katta boldir suyagi",
+            "ru": "Большеберцовая кость",
+            "en": "Tibia"
+          },
+          "color": "#E9DFC9"
+        },
+        {
+          "id": "fibula",
+          "latin": "Fibula",
+          "name": {
+            "uz": "Kichik boldir suyagi",
+            "ru": "Малоберцовая кость",
+            "en": "Fibula"
+          },
+          "color": "#E9DFC9"
+        },
+        {
+          "id": "talus",
+          "latin": "Talus",
+          "name": {
+            "uz": "Oshiq suyagi",
+            "ru": "Таранная кость",
+            "en": "Talus"
+          },
+          "color": "#E9DFC9"
+        },
+        {
+          "id": "calcaneus",
+          "latin": "Calcaneus",
+          "name": {
+            "uz": "Tovon suyagi",
+            "ru": "Пяточная кость",
+            "en": "Calcaneus"
+          },
+          "color": "#E9DFC9"
+        },
+        {
+          "id": "tarsi_cet",
+          "latin": "Os naviculare, os cuboideum, ossa cuneiformia",
+          "name": {
+            "uz": "Qayiqsimon, kubsimon va ponasimon suyaklar",
+            "ru": "Ладьевидная, кубовидная и клиновидные кости",
+            "en": "Navicular, cuboid and cuneiform bones"
+          },
+          "color": "#E9DFC9"
+        },
+        {
+          "id": "metatarsi",
+          "latin": "Ossa metatarsi",
+          "name": {
+            "uz": "Oyoq kafti suyaklari",
+            "ru": "Плюсневые кости",
+            "en": "Metatarsal bones"
+          },
+          "color": "#E9DFC9"
+        },
+        {
+          "id": "phal_pedis",
+          "latin": "Phalanges digitorum pedis",
+          "name": {
+            "uz": "Oyoq barmoqlari falangalari",
+            "ru": "Фаланги пальцев стопы",
+            "en": "Phalanges of the toes"
+          },
+          "color": "#E9DFC9"
+        }
+      ],
+      "pins": []
+    }
+  ]
+}
