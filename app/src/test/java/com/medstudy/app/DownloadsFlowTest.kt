@@ -30,15 +30,17 @@ class DownloadsFlowTest {
         var opened = false
         compose.setContent { MedStudyTheme("LIGHT") { DownloadsScreen(listOf(resource), "UZ") { opened = true } } }
         compose.onNodeWithText("Odam organizmi — PDF").assertExists()
-        compose.onNodeWithText("Ochish").performClick()
+        // No separate "Open" button: the card itself opens the lesson; the bin icon asks before deleting.
+        compose.onNodeWithText("Ochish").assertDoesNotExist()
+        compose.onNodeWithTag("download_10").performClick()
         compose.runOnIdle { assertTrue(opened) }
-        compose.onNodeWithText("O‘chirish").performClick()
+        compose.onNodeWithTag("download_delete_10").assertContentDescriptionEquals("O‘chirish").performClick()
         compose.onNodeWithText("Yuklangan fayl o‘chirilsinmi?").assertExists()
         compose.runOnIdle { assertNotNull(LessonDownloads.available(context, lessonPath(resource.assetPath, "UZ"))) }
         compose.onNodeWithText("Bekor qilish").performClick()
         compose.runOnIdle { assertNotNull(LessonDownloads.available(context, lessonPath(resource.assetPath, "UZ"))) }
+        compose.onNodeWithTag("download_delete_10").performClick()
         compose.onNodeWithText("O‘chirish").performClick()
-        compose.onAllNodesWithText("O‘chirish").onLast().performClick()
         compose.onNodeWithText("Hozircha yuklangan fayl yo‘q").assertExists()
         compose.onNodeWithText("Kerakli darsni ochib, «Yuklab olish»ni bosing. U shu yerda paydo bo‘ladi.").assertExists()
         compose.runOnIdle { assertNull(LessonDownloads.available(context, lessonPath(resource.assetPath, "UZ"))) }

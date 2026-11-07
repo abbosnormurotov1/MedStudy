@@ -338,6 +338,8 @@ private fun StudyShell(database: MedStudyDatabase, language: String, changeLangu
                         } }
                         val last = resources.find { it.id == lastRead }
                         if (last != null) item { ActionCard(tr("O‘qishni davom ettirish", "Продолжить чтение", "Continue reading"), last.title(language), Icons.Outlined.History) { open(last) } }
+                        // 3D anatomy sits right under "continue reading"; downloads have their own tab at the bottom.
+                        item { Box(Modifier.testTag("home_atlas3d")) { ActionCard(tr("3D anatomiya", "3D-анатомия", "3D anatomy"), tr("Skelet, umurtqalar va yurak — aylantiring va o‘rganing", "Скелет, позвонки и сердце — вращайте и изучайте", "Skeleton, vertebrae and heart — rotate and explore"), Icons.Outlined.ViewInAr) { section = "atlas3d" } } }
                         item { Text(tr("O‘quv makoningiz", "Ваше обучение", "Your study space"), style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold) }
                         // Subjects are reached from the banner and the "Fanlar" metric; the dictionary gets the featured card.
                         item { DictionaryFeature(language, openFlashcards = { section = "flash" }) { section = "latin" } }
@@ -345,8 +347,6 @@ private fun StudyShell(database: MedStudyDatabase, language: String, changeLangu
                             StudyShortcut(tr("Testlar", "Тесты", "Quizzes"), tr("Mashq va imtihon", "Тренировка и экзамен", "Practice and exam"), Icons.Outlined.Quiz, Modifier.weight(1f).fillMaxHeight()) { section = "quiz" }
                             StudyShortcut(tr("Mini o‘yinlar", "Мини-игры", "Mini games"), tr("Juftlik, imlo, tezlik", "Пары, правописание, скорость", "Match, spell, speed"), Icons.Outlined.SportsEsports, Modifier.weight(1f).fillMaxHeight().testTag("home_games")) { section = "games" }
                         } }
-                        item { Box(Modifier.testTag("home_atlas3d")) { ActionCard(tr("3D anatomiya", "3D-анатомия", "3D anatomy"), tr("Skelet, umurtqalar va yurak — aylantiring va o‘rganing", "Скелет, позвонки и сердце — вращайте и изучайте", "Skeleton, vertebrae and heart — rotate and explore"), Icons.Outlined.ViewInAr) { section = "atlas3d" } } }
-                        item { ActionCard(tr("Yuklanganlar", "Загрузки", "Downloads"), tr("Internetsiz o‘qish uchun darslar", "Уроки для чтения без интернета", "Lessons for offline study"), Icons.Outlined.Download) { tab = "downloads"; section = ""; subjectId = -1; topicId = -1 } }
                     }
                 }
                 item { Spacer(Modifier.height(8.dp)) }
