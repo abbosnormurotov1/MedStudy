@@ -1,6 +1,10 @@
 
 package com.medstudy.app
 
+import androidx.compose.ui.platform.testTag
+
+import androidx.compose.material.icons.outlined.AccountCircle
+
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
@@ -34,11 +38,13 @@ fun AuthScreen(
     onAuthenticated: () -> Unit,
     onGuest: () -> Unit,
     language: String = "UZ",
-    changeLanguage: (String) -> Unit = {}
+    changeLanguage: (String) -> Unit = {},
+    googleSignIn: suspend (android.content.Context) -> Unit = { AuthRepository().signInWithGoogle(it) }
 ) {
     fun tr(text: String) = authText(language, text)
     val focus = LocalFocusManager.current
     val repository = remember { AuthRepository() }
+    val context = androidx.compose.ui.platform.LocalContext.current
     val scope = rememberCoroutineScope()
 
     var isRegister by rememberSaveable { mutableStateOf(false) }
@@ -186,6 +192,41 @@ fun AuthScreen(
             }
         }
 
+        // Or one tap with the Google account already on the phone (no password to remember).
+        Row(Modifier.fillMaxWidth().padding(vertical = 12.dp), verticalAlignment = Alignment.CenterVertically) {
+            HorizontalDivider(Modifier.weight(1f))
+            Text(tr("yoki"), Modifier.padding(horizontal = 12.dp), style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            HorizontalDivider(Modifier.weight(1f))
+        }
+        OutlinedButton(
+            onClick = {
+                focus.clearFocus()
+                message = ""
+                messageIsError = true
+                scope.launch {
+                    loading = true
+                    try {
+                        withTimeout(60_000) { googleSignIn(context) }
+                        onAuthenticated()
+                    } catch (_: kotlinx.coroutines.TimeoutCancellationException) {
+                        message = "Ulanish vaqti tugadi. Qayta urining."
+                    } catch (e: CancellationException) { throw e
+                    } catch (_: androidx.credentials.exceptions.GetCredentialCancellationException) {
+                        // The student closed the account sheet: nothing to report.
+                    } catch (e: Exception) { message = authMessage(e)
+                    } finally {
+                        loading = false
+                    }
+                }
+            },
+            modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp).testTag("auth_google"),
+            enabled = !loading
+        ) {
+            Icon(Icons.Outlined.AccountCircle, null, Modifier.size(20.dp))
+            Spacer(Modifier.width(8.dp))
+            Text(tr("Google orqali kirish"))
+        }
+
         TextButton(
             onClick = {
                 isRegister = !isRegister
@@ -228,6 +269,10 @@ fun AuthScreen(
 
 private fun authMessage(error: Exception): String = when (error) {
     is IllegalArgumentException -> "Ma’lumotlarni tekshiring."
+    is GoogleSignInUnavailableException -> "Google orqali kirish hali sozlanmagan. Email yoki mehmon sifatida davom eting."
+    is androidx.credentials.exceptions.NoCredentialException -> "Telefonda Google hisobi topilmadi. Sozlamalardan Google hisobini qo‘shing."
+    is com.google.firebase.auth.FirebaseAuthUserCollisionException -> "Bu email boshqa usul bilan ro‘yxatdan o‘tgan. Email va parol bilan kiring."
+    is androidx.credentials.exceptions.GetCredentialException -> "Google orqali kirib bo‘lmadi. Qayta urining."
     is FirebaseNetworkException -> "Internetga ulanib qayta urining."
     is FirebaseAuthException -> when (error.errorCode) {
         "ERROR_EMAIL_ALREADY_IN_USE" -> "Bu email bilan hisob mavjud. Kirish bo‘limidan foydalaning."

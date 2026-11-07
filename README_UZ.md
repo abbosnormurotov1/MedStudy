@@ -1,4 +1,6 @@
-# MedStudy 1.10.1
+# MedStudy 1.11.0
+
+Google orqali kirish: kirish ekranida «Google orqali kirish» — telefondagi Google hisobi bilan bir bosishda, parolsiz (Credential Manager + Firebase). Batafsil: RELEASE_1_11_0.md.
 
 Xavfsizlik: zaxiradan kirish sessiyasi chiqarildi (progress yangi telefonga ko‘chadi), faqat HTTPS, ishlatilmagan firebase-storage olib tashlandi; Firestore qoidalari namunasi va qo‘llanma — docs/SECURITY_UZ.md. Batafsil: RELEASE_1_10_1.md.
 
@@ -32,6 +34,6 @@ Bu yordamchining tibbiy-semantik tekshiruvi, mustaqil ekspert sertifikatsiyasi e
 
 Faol katalog: app/src/main/assets/dictionary/catalog-v4.json (lug‘at sxemasi4). Bor tillar aniq ko‘rsatiladi; bo‘sh tarjima qidiruvda qatnashmaydi. Uch tildagi ikki yo‘nalishli qidiruv va EN solishtirish saqlangan. PDF/video, yuklamalar, profil, kutubxona, navigatsiya va sozlamalar o‘zgarmagan.
 
-Build: JDK17, SDK35, Gradle8.9; ./gradlew :app:assembleDebug :app:testDebugUnitTest :app:lintDebug. Paket com.medstudy.app, versionName1.10.1, versionCode44; DBschema3 va avvalgi signer saqlanadi.
+Build: JDK17, SDK35, Gradle8.9; ./gradlew :app:assembleDebug :app:testDebugUnitTest :app:lintDebug. Paket com.medstudy.app, versionName1.11.0, versionCode45; DBschema3 va avvalgi signer saqlanadi.
 
 Source ZIP foydalanuvchi bergan kitob va ilovani yangilash uchun signing kalitini saqlaydi; shaxsiy foydalanish uchun. Versiya ruxsati: docs/VERSION_POLICY.md.

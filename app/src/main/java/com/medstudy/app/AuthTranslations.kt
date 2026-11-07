@@ -1,6 +1,12 @@
 package com.medstudy.app
 
 private val authTranslations = mapOf(
+    "yoki" to ("или" to "or"),
+    "Google orqali kirish" to ("Войти через Google" to "Sign in with Google"),
+    "Google orqali kirish hali sozlanmagan. Email yoki mehmon sifatida davom eting." to ("Вход через Google ещё не настроен. Войдите по email или как гость." to "Google sign-in is not set up yet. Use email or continue as a guest."),
+    "Telefonda Google hisobi topilmadi. Sozlamalardan Google hisobini qo‘shing." to ("На телефоне нет аккаунта Google. Добавьте его в настройках." to "No Google account on this phone. Add one in Settings."),
+    "Bu email boshqa usul bilan ro‘yxatdan o‘tgan. Email va parol bilan kiring." to ("Этот email зарегистрирован другим способом. Войдите по email и паролю." to "This email is registered another way. Sign in with email and password."),
+    "Google orqali kirib bo‘lmadi. Qayta urining." to ("Не удалось войти через Google. Повторите." to "Google sign-in failed. Please retry."),
     "Yangi hisob yarating" to ("Создайте аккаунт" to "Create an account"),
     "Hisobingizga kiring" to ("Войдите в аккаунт" to "Sign in to your account"),
     "Parol" to ("Пароль" to "Password"),

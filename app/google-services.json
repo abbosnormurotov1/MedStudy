@@ -12,7 +12,20 @@
           "package_name": "com.medstudy.app"
         }
       },
-      "oauth_client": [],
+      "oauth_client": [
+        {
+          "client_id": "957218198401-2p64v8slv949bfkrg16j5t686b34vk28.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.medstudy.app",
+            "certificate_hash": "93743d4e2f865538b40c52b2844ee69c877e5aee"
+          }
+        },
+        {
+          "client_id": "957218198401-dof51sn7u57ar4klim86vk8stclmibcm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
       "api_key": [
         {
           "current_key": "AIzaSyDdkgrX7YubkbwkSemfK83zRhfovX13A8E"
@@ -20,7 +33,12 @@
       ],
       "services": {
         "appinvite_service": {
-          "other_platform_oauth_client": []
+          "other_platform_oauth_client": [
+            {
+              "client_id": "957218198401-dof51sn7u57ar4klim86vk8stclmibcm.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
         }
       }
     }

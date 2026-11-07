@@ -13,5 +13,8 @@
 2. **API kalitni cheklash** — Google Cloud Console → APIs & Services → Credentials → Android key (`google-services.json` dagi kalit): Application restrictions = Android apps, paket `com.medstudy.app`, imzo SHA-1 `93:74:3D:4E:2F:86:55:38:B4:0C:52:B2:84:4E:E6:9C:87:7E:5A:EE` (hozirgi imzo; release kalitga o‘tilganda uning SHA-1 i ham qo‘shiladi). API restrictions: faqat Identity Toolkit, Token Service, Cloud Firestore, Firebase Installations.
 3. **Authentication → Settings**: Email enumeration protection — yoqish; Password policy — kamida 8 belgi.
 
+## Google orqali kirish (1.11.0)
+Firebase → Authentication → Sign-in method → Google yoqilgan; Project settings → Android ilova barmoq izlari: SHA-1 `93:74:3D:4E:2F:86:55:38:B4:0C:52:B2:84:4E:E6:9C:87:7E:5A:EE`, SHA-256 `D3:A2:DB:47:18:24:0D:86:A4:18:3E:C4:60:A4:79:0D:AE:8D:CB:82:7E:50:D7:B2:7A:F2:35:22:30:AF:D1:B`. Release kalitga o‘tilganda (va Play App Signing kaliti uchun) ularning barmoq izlari ham shu yerga qo‘shilishi va yangi `google-services.json` olinishi kerak, aks holda Google orqali kirish ishlamaydi.
+
 ## Keyingi qadam
 Release imzo (maxfiy kalit, repoga kirmaydi) va R8 bilan release APK — keng tarqatish va Play Market’dan oldin.
