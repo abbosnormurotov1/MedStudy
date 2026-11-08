@@ -61,7 +61,20 @@ class BundledMediaTest {
         assertEquals("lessons/osteology_en.pdf", lessonPath("lessons/osteology.pdf", "EN"))
         assertEquals("lessons/cardiac_pathology_ru.pdf", lessonPath("lessons/cardiac_pathology.pdf", "RU"))
         assertEquals("lessons/cardiac_pathology_en.pdf", lessonPath("lessons/cardiac_pathology.pdf", "EN"))
-        introductoryLessons.forEach { l -> assertEquals(setOf("UZ", "RU", "EN"), l.files.keys); l.files.values.forEach { lessonFileSpec(it) } }
+        introductoryLessons.filter { it.type == "PDF" }.forEach { l -> assertEquals(setOf("UZ", "RU", "EN"), l.files.keys) }
+        introductoryLessons.forEach { l -> assertTrue("UZ" in l.files); l.files.values.forEach { lessonFileSpec(it) } }
+    }
+
+    @Test fun uzbekOnlyVideoFollowsThePdfAndIsHiddenInOtherLanguages() {
+        val video = introductoryLessons.single { it.type == "VIDEO" }
+        val pdf = introductoryLessons.single { it.assetPath == "lessons/cardiac_pathology.pdf" }
+        assertEquals(LessonSection.ISCHEMIC_HEART, video.section)
+        assertTrue(pdf.title.uz < video.title.uz)          // resources are listed by title, so the PDF comes first
+        assertEquals("lessons/cardiac_pathology_uz.mp4", lessonPath(video.assetPath, "UZ"))
+        assertTrue(lessonAvailable(video.assetPath, "UZ"))
+        assertFalse(lessonAvailable(video.assetPath, "RU")); assertFalse(lessonAvailable(video.assetPath, "EN"))
+        assertTrue(lessonAvailable(pdf.assetPath, "RU")); assertTrue(lessonAvailable("lessons/other.pdf", "EN"))
+        assertEquals(79897484L, lessonFileSpec("lessons/cardiac_pathology_uz.mp4").bytes)
     }
 
     @Test fun upgradeFreesRetiredOfflineLessons() {

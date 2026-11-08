@@ -38,9 +38,10 @@ class PathophysiologyStructureTest {
             assertEquals(listOf("Yurak ishemik kasalliklari", "Ишемическая болезнь сердца", "Ischemic heart disease"), listOf(ischemic.titleUz, ischemic.titleRu, ischemic.titleEn))
 
             val materials = dao.observeResources().first().filter { it.subjectId == subjectId }
-            val pdf = materials.single()
-            assertEquals("lessons/cardiac_pathology.pdf", pdf.assetPath)
-            assertEquals(ischemic.id, pdf.topicId)
+            // The PDF first, then its video lesson, both in the ischemic heart disease section.
+            assertEquals(listOf("lessons/cardiac_pathology.pdf", "lessons/cardiac_pathology.mp4"), materials.map { it.assetPath })
+            assertEquals(listOf("PDF", "VIDEO"), materials.map { it.materialType })
+            assertTrue(materials.all { it.topicId == ischemic.id })
 
             initializeDatabase(db)
             assertEquals(topics, dao.getTopicsBySubject(subjectId).first())

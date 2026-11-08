@@ -35,7 +35,7 @@ class PdfTextTest {
         OnlineTerm("vertebra", "vertebra", "umurtqa", null, "позвонок"))
 
     @Test fun hostedTextLayersMatchTheLessonPdfs() {
-        assertEquals(lessonFileSpecs.map { textLayerPath(it.path) }.toSet(), textLayerSpecs.map { it.path }.toSet())
+        assertEquals(lessonFileSpecs.filter { it.path.endsWith(".pdf") }.map { textLayerPath(it.path) }.toSet(), textLayerSpecs.map { it.path }.toSet())
         textLayerSpecs.forEach { assertTrue(it.bytes in 1..2_000_000); assertEquals(64, it.sha256.length) }
         assertEquals("lessons/osteology_ru.words.json", textLayerPath("lessons/osteology_ru.pdf"))
     }

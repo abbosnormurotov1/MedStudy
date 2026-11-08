@@ -29,8 +29,21 @@ val introductoryLessons = listOf(
             "Свойства сердца, коронарное кровообращение, атеросклероз, стенокардия, инфаркт миокарда, аритмии, сердечная недостаточность, врождённые и клапанные пороки.",
             "Cardiac properties, coronary circulation, atherosclerosis, angina, myocardial infarction, arrhythmias, heart failure, congenital and valvular defects."),
         mapOf("UZ" to "lessons/cardiac_pathology_uz.pdf", "RU" to "lessons/cardiac_pathology_ru.pdf", "EN" to "lessons/cardiac_pathology_en.pdf"),
+        LessonSection.ISCHEMIC_HEART),
+    // Uzbek only for now: Russian and English interfaces do not list it until those editions are added to [files].
+    BundledLesson("VIDEO", "lessons/cardiac_pathology.mp4",
+        TopicTitle("Yurak patologiyasi. Yurakning ishemik kasalligi — videodars", "Патология сердца. Ишемическая болезнь сердца — видеолекция",
+            "Cardiac pathology. Ischemic heart disease — video lesson"),
+        TopicTitle("5,5 daqiqalik videodars (o‘zbek tilida). PDF qo‘llanmadan keyin ko‘rish tavsiya etiladi.",
+            "Видеолекция на 5,5 минут (на узбекском языке). Смотрите после PDF-пособия.",
+            "A 5.5-minute video lesson (in Uzbek). Watch it after the PDF guide."),
+        mapOf("UZ" to "lessons/cardiac_pathology_uz.mp4"),
         LessonSection.ISCHEMIC_HEART)
 )
+
+/** A catalog lesson made only in some languages is hidden from the other interface languages until its edition is added. */
+fun lessonAvailable(assetPath: String, language: String): Boolean =
+    introductoryLessons.firstOrNull { it.assetPath == assetPath }?.files?.let { language in it } ?: true
 
 /** Lessons removed from the catalog; their rows and offline copies are deleted on upgrade. */
 val retiredLessonPaths = listOf("lessons/anatomy_intro.pdf", "lessons/anatomy_intro.mp4")
@@ -49,6 +62,7 @@ val lessonFileSpecs = listOf(
     LessonFileSpec("lessons/osteology_en.pdf", 600574L, "cbd4d5fbe95f99dab400b50f6fe4bcce8c6720ce169b3ad8cea03ce2312f6dd9"),
     LessonFileSpec("lessons/cardiac_pathology_uz.pdf", 500226L, "5777ad6daa4684430e52938010f4fb7db1132a4b2c91da6ccf36039a0b5b0e16"),
     LessonFileSpec("lessons/cardiac_pathology_ru.pdf", 520409L, "5a226005221d1a20f0434be9bd40bf9a5d579cd21c5e808a9a1fbab86d64a7d4"),
-    LessonFileSpec("lessons/cardiac_pathology_en.pdf", 498601L, "e1d3ab73494774873ca828e74c9734655ae8aaa2e8d4cc3b878e47687f276e61")
+    LessonFileSpec("lessons/cardiac_pathology_en.pdf", 498601L, "e1d3ab73494774873ca828e74c9734655ae8aaa2e8d4cc3b878e47687f276e61"),
+    LessonFileSpec("lessons/cardiac_pathology_uz.mp4", 79897484L, "1680702882eb844a05308a6e0dc9861284cf89c7a38ad5e68247170eeb958cff")
 )
 fun lessonFileSpec(path: String) = lessonFileSpecs.single { it.path == path }
