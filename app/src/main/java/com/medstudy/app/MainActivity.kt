@@ -110,7 +110,9 @@ private fun StudyShell(database: MedStudyDatabase, language: String, changeLangu
     }
     val dao = remember(database) { database.medicalDao() }
     val allSubjects by remember(dao) { dao.getAllSubjects() }.collectAsStateWithLifecycle(emptyList())
-    val resources by remember(dao) { dao.observeResources() }.collectAsStateWithLifecycle(emptyList())
+    val allResources by remember(dao) { dao.observeResources() }.collectAsStateWithLifecycle(emptyList())
+    // Lessons not yet made in the interface language (e.g. an Uzbek-only video) are not listed anywhere.
+    val resources = remember(allResources, language) { allResources.filter { lessonAvailable(it.assetPath, language) } }
     var initialized by remember { mutableStateOf(false) }
     var failure by remember { mutableStateOf(false) }
     var retry by remember { mutableIntStateOf(0) }
