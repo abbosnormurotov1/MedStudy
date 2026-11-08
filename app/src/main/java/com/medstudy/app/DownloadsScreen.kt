@@ -11,6 +11,8 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.outlined.DownloadForOffline
+import androidx.compose.material.icons.outlined.PictureAsPdf
+import androidx.compose.material.icons.outlined.PlayCircleOutline
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Modifier
@@ -61,6 +63,7 @@ fun LessonDownloadControls(path: String, language: String, work: List<WorkInfo>,
     }
 }
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun DownloadsScreen(resources: List<ResourceItem>, language: String, modifier: Modifier = Modifier, open: (ResourceItem) -> Unit) {
     val context = LocalContext.current
@@ -78,16 +81,35 @@ fun DownloadsScreen(resources: List<ResourceItem>, language: String, modifier: M
     val failed = downloadable.filter { r ->
         work.lessonWork(file(r))?.state == WorkInfo.State.FAILED
     }
-    val visible = (downloaded + inQueue + failed).distinctBy { it.id }
+    // Two shelves: PDFs and videos. Files live inside the app (not the phone's gallery or Downloads folder).
+    var tab by androidx.compose.runtime.saveable.rememberSaveable { mutableStateOf("PDF") }
+    val all = (downloaded + inQueue + failed).distinctBy { it.id }
+    val visible = all.filter { if (tab == "VIDEO") it.materialType == "VIDEO" else it.materialType != "VIDEO" }
+    val shelf = downloaded.filter { it in visible }
     LazyColumn(modifier.fillMaxSize(), contentPadding = PaddingValues(20.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
         item {
             Text(tr("Yuklanganlar", "Загрузки", "Downloads"), style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold)
-            Text(tr("${downloaded.size} fayl · ${lessonSize(downloaded.sumOf { lessonFileSpec(file(it)).bytes })}", "Файлов: ${downloaded.size} · ${lessonSize(downloaded.sumOf { lessonFileSpec(file(it)).bytes })}", "${downloaded.size} files · ${lessonSize(downloaded.sumOf { lessonFileSpec(file(it)).bytes })}"))
             Text(tr("Bu qurilmaga yuklangan darslar internetsiz ochiladi.", "Загруженные на это устройство уроки доступны без интернета.", "Lessons downloaded to this device are available offline."), style = MaterialTheme.typography.bodySmall)
         }
+        item {
+            val pdfCount = all.count { it.materialType != "VIDEO" }
+            val videoCount = all.count { it.materialType == "VIDEO" }
+            SecondaryTabRow(selectedTabIndex = if (tab == "VIDEO") 1 else 0, containerColor = MaterialTheme.colorScheme.background) {
+                Tab(selected = tab == "PDF", onClick = { tab = "PDF" }, modifier = Modifier.testTag("downloads_tab_pdf"),
+                    icon = { Icon(Icons.Outlined.PictureAsPdf, null) }, text = { Text("PDF ($pdfCount)") })
+                Tab(selected = tab == "VIDEO", onClick = { tab = "VIDEO" }, modifier = Modifier.testTag("downloads_tab_video"),
+                    icon = { Icon(Icons.Outlined.PlayCircleOutline, null) }, text = { Text(tr("Videolar", "Видео", "Videos") + " ($videoCount)") })
+            }
+        }
+        item {
+            Text(tr("${shelf.size} fayl · ${lessonSize(shelf.sumOf { lessonFileSpec(file(it)).bytes })}", "Файлов: ${shelf.size} · ${lessonSize(shelf.sumOf { lessonFileSpec(file(it)).bytes })}",
+                "${shelf.size} files · ${lessonSize(shelf.sumOf { lessonFileSpec(file(it)).bytes })}"), style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        }
         if (visible.isEmpty()) item {
-            StudyEmptyState(Icons.Outlined.DownloadForOffline, tr("Hozircha yuklangan fayl yo‘q", "Пока нет загрузок", "No downloads yet"),
-                tr("Kerakli darsni ochib, «Yuklab olish»ni bosing. U shu yerda paydo bo‘ladi.", "Откройте урок и нажмите «Скачать». Он появится здесь.", "Open a lesson and tap Download. It will appear here."))
+            if (tab == "VIDEO") StudyEmptyState(Icons.Outlined.PlayCircleOutline, tr("Yuklangan video yo‘q", "Нет загруженных видео", "No downloaded videos"),
+                tr("Videodarsni ochib, pleerdagi yuklab olish belgisini bosing.", "Откройте видеоурок и нажмите значок загрузки в плеере.", "Open a video lesson and tap the download icon in the player."))
+            else StudyEmptyState(Icons.Outlined.DownloadForOffline, tr("Yuklangan PDF yo‘q", "Нет загруженных PDF", "No downloaded PDFs"),
+                tr("PDF’ni ochib, yuqoridagi yuklab olish belgisini bosing.", "Откройте PDF и нажмите значок загрузки вверху.", "Open a PDF and tap the download icon at the top."))
         }
         if (deleteError) item { Text(tr("Faylni o‘chirib bo‘lmadi. Qayta urinib ko‘ring.", "Не удалось удалить файл. Повторите.", "Could not delete file. Please retry."), color = MaterialTheme.colorScheme.error) }
         items(visible, key = { it.id }) { r ->

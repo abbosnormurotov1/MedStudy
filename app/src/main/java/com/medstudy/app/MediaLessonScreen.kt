@@ -87,36 +87,16 @@ internal fun MediaLessonScreen(resource: ResourceItem, language: String, account
             dictionary ?: { OnlineDictionary.load(context) }, clock, close) { if (!completed) finish() }
         return
     }
-    val work = rememberLessonWork()
-    val downloaded = LessonDownloads.available(context, file) != null
-    var viewing by rememberSaveable(resource.assetPath) { mutableStateOf(downloaded) }
-    val videoUri = remember(file, downloaded) {
-        LessonDownloads.available(context, file)?.let { android.net.Uri.fromFile(it).toString() }
-            ?: if (BuildConfig.MEDIA_BASE_URL.isNotBlank()) lessonUrl(file) else ""
+    // A video opens straight into the fullscreen player and starts playing; finishing it marks the lesson as watched.
+    if (resource.materialType == "VIDEO") {
+        val work = rememberLessonWork()
+        val local = remember(work, file) { LessonDownloads.available(context, file) }
+        val uri = local?.let { android.net.Uri.fromFile(it).toString() } ?: lessonUrl(file)
+        VideoLessonPlayer(file, uri, title, language, progress, close) { if (!completed) finish() }
+        return
     }
-    var showDetails by rememberSaveable(resource.assetPath) { mutableStateOf(false) }
-    Column(modifier.fillMaxSize().padding(horizontal = 16.dp, vertical = 12.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
-        Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-            Text(title, Modifier.weight(1f), style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold, maxLines = 2, overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis)
-            IconButton(onClick = { showDetails = !showDetails }) { Icon(if(showDetails) Icons.Outlined.ExpandLess else Icons.Outlined.ExpandMore, tr("Dars ma’lumotlari va yuklab olish", "Сведения об уроке и загрузка", "Lesson details and download")) }
-        }
-        AnimatedVisibility(!viewing || showDetails) {
-            Column(Modifier.heightIn(max = 160.dp).verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                Text(description, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                LessonDownloadControls(file, language, work, downloaded)
-            }
-        }
-        Box(Modifier.weight(1f).fillMaxWidth()) {
-            if (!viewing) Column(Modifier.align(Alignment.Center), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(12.dp)) {
-                Text(tr("Onlayn ko‘ring yoki internetsiz foydalanish uchun yuklab oling.", "Смотрите онлайн или скачайте для доступа без интернета.", "View online or download for offline access."))
-                Button(onClick = { viewing = true }, enabled = downloaded || BuildConfig.MEDIA_BASE_URL.isNotBlank()) { Text(if (downloaded) tr("Ochish", "Открыть", "Open") else tr("Onlayn ko‘rish", "Смотреть онлайн", "View online")) }
-                if (!downloaded && BuildConfig.MEDIA_BASE_URL.isBlank()) Text(tr("Manba hozir mavjud emas. Keyinroq qayta urinib ko‘ring.", "Материал сейчас недоступен. Повторите позже.", "This resource is unavailable. Please try again later."))
-            } else if (resource.materialType == "VIDEO") VideoLessonViewer(file, videoUri, language, progress)
-            else Text(tr("Fayl turi qo‘llab-quvvatlanmaydi", "Тип файла не поддерживается", "Unsupported file type"))
-        }
-        Button(onClick = finish, enabled = !completed, modifier = Modifier.fillMaxWidth().heightIn(min = 50.dp)) {
-            Text(if (completed) tr("O‘zlashtirilgan", "Завершено", "Completed") else tr("Ko‘rib bo‘ldim", "Просмотрено", "Mark as watched"))
-        }
+    Box(modifier.fillMaxSize().padding(24.dp), contentAlignment = Alignment.Center) {
+        Text(tr("Fayl turi qo‘llab-quvvatlanmaydi", "Тип файла не поддерживается", "Unsupported file type"))
     }
 }
 
@@ -154,20 +134,24 @@ internal fun PdfDownloadAction(path: String, language: String) {
 
 internal val pdfPageRenderMutex = kotlinx.coroutines.sync.Mutex()
 
+/**
+ * The video lesson: fullscreen from the first tap, playing at once. Everything lives in the player itself:
+ * speed in its settings menu, and the download button right beside that menu. Back (or the arrow) leaves.
+ */
 @androidx.annotation.OptIn(androidx.media3.common.util.UnstableApi::class)
 @Composable
-private fun VideoLessonViewer(path: String, uri: String, language: String, progress: MediaProgressStore) {
+private fun VideoLessonPlayer(path: String, uri: String, title: String, language: String, progress: MediaProgressStore,
+    close: () -> Unit, ended: () -> Unit) {
     val context = LocalContext.current
     val owner = LocalLifecycleOwner.current
-    var fullscreen by rememberSaveable(path) { mutableStateOf(false) }
     var player by remember(path) { mutableStateOf<ExoPlayer?>(null) }
     var playbackError by remember(path) { mutableStateOf(false) }
+    var controls by remember { mutableStateOf(true) }
+    // Survives rotation and leaving the app: comes back playing only if it was playing.
+    var playing by rememberSaveable(path) { mutableStateOf(true) }
     var speed by rememberSaveable(path) { mutableFloatStateOf(1f) }
-    var loopA by rememberSaveable(path) { mutableStateOf<Long?>(null) }
-    var loopB by rememberSaveable(path) { mutableStateOf<Long?>(null) }
-    var bookmark by remember(path) { mutableStateOf(progress.videoBookmark(path)) }
-    var loopMessage by remember { mutableStateOf("") }
     val currentUri by rememberUpdatedState(uri)
+    val onEnded by rememberUpdatedState(ended)
     fun tr(uz: String, ru: String, en: String) = localized(language, uz, ru, en)
     DisposableEffect(owner, path) {
         var active: ExoPlayer? = null
@@ -181,17 +165,22 @@ private fun VideoLessonViewer(path: String, uri: String, language: String, progr
                 override fun onPlayerError(error: PlaybackException) { playbackError = true }
                 override fun onPlaybackStateChanged(state: Int) {
                     if (state == Player.STATE_READY) playbackError = false
+                    if (state == Player.STATE_ENDED) { progress.savePosition(path, 0L); onEnded() }
                 }
+                override fun onPlaybackParametersChanged(parameters: androidx.media3.common.PlaybackParameters) { speed = parameters.speed }
             })
             next.setMediaItem(MediaItem.fromUri(currentUri))
             next.seekTo(progress.position(path))
             next.setPlaybackSpeed(speed)
-            next.playWhenReady = false
+            next.playWhenReady = playing
             next.prepare()
             active = next; player = next
         }
         fun stop() {
-            active?.let { progress.savePosition(path, it.currentPosition); it.release() }
+            active?.let {
+                playing = it.playWhenReady && it.playbackState != Player.STATE_ENDED
+                progress.savePosition(path, it.currentPosition); it.release()
+            }
             active = null; player = null
         }
         val observer = LifecycleEventObserver { _, event ->
@@ -202,124 +191,58 @@ private fun VideoLessonViewer(path: String, uri: String, language: String, progr
         if (owner.lifecycle.currentState.isAtLeast(Lifecycle.State.STARTED)) start()
         onDispose { owner.lifecycle.removeObserver(observer); stop() }
     }
+    // A download finishing mid-lesson switches to the offline file without losing the place.
     LaunchedEffect(player, uri) {
         val active = player ?: return@LaunchedEffect
         if (active.currentMediaItem?.localConfiguration?.uri.toString() != uri) {
             val position = active.currentPosition.coerceAtLeast(0)
-            val playing = active.playWhenReady
+            val wasPlaying = active.playWhenReady
             active.setMediaItem(MediaItem.fromUri(uri), position)
             active.prepare()
-            active.playWhenReady = playing
+            active.playWhenReady = wasPlaying
         }
     }
     LaunchedEffect(owner, path) {
         owner.lifecycle.repeatOnLifecycle(Lifecycle.State.STARTED) {
-            while (true) {
-                delay(5000)
-                player?.let { progress.savePosition(path, it.currentPosition) }
-            }
+            while (true) { delay(5000); player?.let { progress.savePosition(path, it.currentPosition) } }
         }
     }
-    LaunchedEffect(player, loopA, loopB) {
-        val active = player ?: return@LaunchedEffect
-        val start = loopA; val end = loopB
-        if(start != null && end != null) while(true) {
-            delay(180)
-            if(player !== active) break
-            if((active.isPlaying || active.playbackState == Player.STATE_ENDED) && active.currentPosition >= end) {
-                active.seekTo(start); active.playWhenReady = true
-            }
+    Dialog(onDismissRequest = close, properties = DialogProperties(usePlatformDefaultWidth = false, decorFitsSystemWindows = false)) {
+        val dialogView = androidx.compose.ui.platform.LocalView.current
+        DisposableEffect(dialogView) {
+            val window = (dialogView.parent as? androidx.compose.ui.window.DialogWindowProvider)?.window
+            window?.let { immersive(it) }
+            val controller = window?.let { androidx.core.view.WindowCompat.getInsetsController(it, it.decorView) }
+            controller?.systemBarsBehavior = androidx.core.view.WindowInsetsControllerCompat.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE
+            controller?.hide(androidx.core.view.WindowInsetsCompat.Type.systemBars())
+            onDispose { controller?.show(androidx.core.view.WindowInsetsCompat.Type.systemBars()) }
         }
-    }
-    val controls: @Composable () -> Unit = {
-        VideoStudyControls(language, loopA, loopB, bookmark,
-            seek = { delta -> player?.let { it.seekTo(videoSeekTarget(it.currentPosition, delta, it.duration)) } },
-            markA = { player?.let { loopA = it.currentPosition.coerceAtLeast(0); loopB = null; loopMessage = "" } },
-            markB = { player?.let { active ->
-                val start = loopA
-                if(start != null && active.currentPosition >= start + 1000) { loopB = active.currentPosition; loopMessage = "" }
-                else loopMessage = tr("B nuqtasi A dan kamida 1 soniya keyin bo‘lsin.", "Точка B должна быть минимум на секунду позже A.", "Set B at least one second after A.")
-            } },
-            clear = { loopA = null; loopB = null; loopMessage = "" },
-            saveBookmark = { player?.let { bookmark = it.currentPosition.coerceAtLeast(0); progress.saveVideoBookmark(path, bookmark!!) } },
-            jumpBookmark = { bookmark?.let { player?.seekTo(it) } }, available = player != null)
-        if(loopMessage.isNotBlank()) Text(loopMessage, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.error)
-    }
-    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(12.dp)) {
-        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.End) {
-            TextButton(onClick = { fullscreen = true }) { Text(tr("To'liq ekran", "Полный экран", "Fullscreen")) }
-        }
-        if (fullscreen) Dialog(onDismissRequest = { fullscreen = false }, properties = DialogProperties(usePlatformDefaultWidth = false, decorFitsSystemWindows = false)) {
-            val dialogView = androidx.compose.ui.platform.LocalView.current
-            DisposableEffect(dialogView) {
-                val window = (dialogView.parent as? androidx.compose.ui.window.DialogWindowProvider)?.window
-                window?.let { immersive(it) }
-                val controller = window?.let { androidx.core.view.WindowCompat.getInsetsController(it, it.decorView) }
-                controller?.systemBarsBehavior = androidx.core.view.WindowInsetsControllerCompat.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE
-                controller?.hide(androidx.core.view.WindowInsetsCompat.Type.systemBars())
-                onDispose { controller?.show(androidx.core.view.WindowInsetsCompat.Type.systemBars()) }
-            }
-            Column(Modifier.fillMaxSize().background(Color.Black).windowInsetsPadding(WindowInsets.systemBars)) {
-                TextButton(onClick = { fullscreen = false }, modifier = Modifier.align(Alignment.End)) { Text(tr("Yopish", "Закрыть", "Exit fullscreen"), color = Color.White) }
-                AndroidView(factory = { ctx -> PlayerView(ctx).apply { useController = true; setShowNextButton(false); setShowPreviousButton(false); setShowBuffering(PlayerView.SHOW_BUFFERING_WHEN_PLAYING); setBackgroundColor(android.graphics.Color.BLACK) } },
-                    modifier = Modifier.fillMaxWidth().weight(1f).testTag("fullscreen_video_player"), update = { it.player = player }, onRelease = { it.player = null })
-                Surface(color = MaterialTheme.colorScheme.surface, modifier = Modifier.fillMaxWidth()) {
-                    Column(Modifier.heightIn(max = 128.dp).verticalScroll(rememberScrollState()).padding(horizontal = 12.dp, vertical = 4.dp)) { controls() }
+        Box(Modifier.fillMaxSize().background(Color.Black).testTag("video_player")) {
+            AndroidView(factory = { ctx -> PlayerView(ctx).apply {
+                    useController = true; setShowNextButton(false); setShowPreviousButton(false)
+                    setShowBuffering(PlayerView.SHOW_BUFFERING_WHEN_PLAYING); setBackgroundColor(android.graphics.Color.BLACK)
+                    setControllerVisibilityListener(PlayerView.ControllerVisibilityListener { controls = it == android.view.View.VISIBLE })
+                } },
+                modifier = Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.systemBars), update = { it.player = player }, onRelease = { it.player = null })
+            if (controls) {
+                Row(Modifier.fillMaxWidth().windowInsetsPadding(WindowInsets.systemBars).padding(4.dp), verticalAlignment = Alignment.CenterVertically) {
+                    IconButton(onClick = close, modifier = Modifier.testTag("video_close")) {
+                        Icon(Icons.AutoMirrored.Outlined.ArrowBack, tr("Orqaga", "Назад", "Back"), tint = Color.White)
+                    }
+                    Text(title, color = Color.White, style = MaterialTheme.typography.titleMedium, maxLines = 1,
+                        overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis, modifier = Modifier.weight(1f))
+                }
+                // Sits in the player's bottom bar, just left of its settings (speed) button.
+                Box(Modifier.align(Alignment.BottomEnd).windowInsetsPadding(WindowInsets.systemBars).padding(end = 52.dp, bottom = 6.dp).testTag("video_download")) {
+                    CompositionLocalProvider(LocalContentColor provides Color.White) { PdfDownloadAction(path, language) }
                 }
             }
-        }
-        if (!fullscreen) AndroidView(
-            factory = { ctx ->
-                PlayerView(ctx).apply {
-                    useController = true
-                    setShowBuffering(PlayerView.SHOW_BUFFERING_WHEN_PLAYING)
-                    setShowNextButton(false)
-                    setShowPreviousButton(false)
-                    setBackgroundColor(android.graphics.Color.BLACK)
-                }
-            },
-            modifier = Modifier.fillMaxWidth().aspectRatio(16f / 9f).testTag("video_player"),
-            update = { it.player = player },
-            onRelease = { it.player = null }
-        )
-        if (playbackError) {
-            Text(tr("Videoni ochib bo‘lmadi. Qayta urinib ko‘ring.", "Не удалось открыть видео. Повторите попытку.", "Could not open the video. Please retry."), color = MaterialTheme.colorScheme.error)
-            TextButton(onClick = { playbackError = false; player?.prepare() }) { Text(tr("Qayta urinish", "Повторить", "Retry")) }
-        }
-        if (!fullscreen) controls()
-        Text(tr("Ijro tezligi", "Скорость воспроизведения", "Playback speed"), style = MaterialTheme.typography.labelLarge)
-        Row(Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            listOf(1f, 1.25f, 1.5f, 2f).forEach { value ->
-                FilterChip(selected = speed == value, onClick = { speed = value; player?.setPlaybackSpeed(value) }, label = { Text("${value}×") })
+            if (playbackError) Column(Modifier.align(Alignment.Center).padding(24.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+                Text(tr("Videoni ochib bo‘lmadi. Internetni tekshiring.", "Не удалось открыть видео. Проверьте интернет.", "Could not open the video. Check your connection."), color = Color.White)
+                TextButton(onClick = { playbackError = false; player?.prepare() }) { Text(tr("Qayta urinish", "Повторить", "Retry"), color = ReaderAccent) }
             }
         }
-        Text(tr("Ilovadan chiqsangiz, ijro to‘xtaydi va joyi saqlanadi.", "При выходе воспроизведение останавливается, позиция сохраняется.", "Leaving the app stops playback and saves your position."), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
     }
-}
-
-/** Clamp jump controls even when the player has not discovered the duration yet. */
-internal fun videoSeekTarget(position: Long, delta: Long, duration: Long): Long =
-    (position + delta).coerceAtLeast(0).let { if(duration > 0) it.coerceAtMost(duration) else it }
-
-private fun videoTime(milliseconds: Long): String = "%02d:%02d".format(milliseconds / 60_000, (milliseconds / 1000) % 60)
-
-@Composable
-private fun VideoStudyControls(language: String, a: Long?, b: Long?, bookmark: Long?, seek: (Long) -> Unit,
-    markA: () -> Unit, markB: () -> Unit, clear: () -> Unit, saveBookmark: () -> Unit, jumpBookmark: () -> Unit, available: Boolean) {
-    fun tr(uz: String, ru: String, en: String) = localized(language,uz,ru,en)
-    Row(Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()),horizontalArrangement = Arrangement.spacedBy(6.dp), verticalAlignment = Alignment.CenterVertically) {
-        OutlinedButton(onClick = { seek(-10_000) }, enabled = available) { Text("−10 s") }
-        OutlinedButton(onClick = { seek(10_000) }, enabled = available) { Text("+10 s") }
-        TextButton(onClick = saveBookmark, enabled = available) { Text(tr("Belgi qo‘yish", "Сохранить момент", "Bookmark")) }
-        if(bookmark != null) TextButton(onClick = jumpBookmark, enabled = available) { Text("↪ " + videoTime(bookmark)) }
-    }
-    Row(Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()),horizontalArrangement = Arrangement.spacedBy(6.dp),verticalAlignment = Alignment.CenterVertically) {
-        Text("A–B", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary)
-        FilterChip(a != null, onClick = markA, enabled = available, label = { Text(if(a == null) tr("Boshlanish A", "Начало A", "Start A") else "A · " + videoTime(a)) })
-        FilterChip(b != null, onClick = markB, enabled = available && a != null, label = { Text(if(b == null) tr("Tugash B", "Конец B", "End B") else "B · " + videoTime(b)) })
-        if(a != null) TextButton(onClick = clear) { Text(tr("Bekor", "Сброс", "Reset")) }
-    }
-    if(b != null) Text(tr("Tanlangan parcha takrorlanmoqda", "Выбранный фрагмент повторяется", "Repeating the selected segment"), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.primary)
 }
 
 /** Lets a fullscreen dialog cover the whole display, including the camera cutout strip at the top. */

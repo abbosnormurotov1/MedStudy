@@ -55,10 +55,7 @@ class OnlineDictionaryTest {
     @Test fun malformedBookDataFailsRatherThanShowingInventedFallbackGlosses() {
         try { OnlineDictionary.parseCatalog("{\"schema\":1}");fail("Expected rejection") } catch(_:Exception) {}
     }
-    @Test fun videoSeekingClampsAtBothEndsAndBookmarkIsAccountSpecific() {
-        assertEquals(0L,videoSeekTarget(4000,-10000,15000))
-        assertEquals(15000L,videoSeekTarget(10000,10000,15000))
-        assertEquals(12000L,videoSeekTarget(2000,10000,-1))
+    @Test fun videoBookmarkIsAccountSpecific() {
         val ctx=androidx.test.core.app.ApplicationProvider.getApplicationContext<android.content.Context>()
         val first=MediaProgressStore(ctx,"first");first.saveVideoBookmark("test.mp4",45000)
         assertEquals(45000L,MediaProgressStore(ctx,"first").videoBookmark("test.mp4"))
