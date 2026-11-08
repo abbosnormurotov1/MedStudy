@@ -41,8 +41,7 @@ class DownloadsFlowTest {
         compose.runOnIdle { assertNotNull(LessonDownloads.available(context, lessonPath(resource.assetPath, "UZ"))) }
         compose.onNodeWithTag("download_delete_10").performClick()
         compose.onNodeWithText("O‘chirish").performClick()
-        compose.onNodeWithText("Hozircha yuklangan fayl yo‘q").assertExists()
-        compose.onNodeWithText("Kerakli darsni ochib, «Yuklab olish»ni bosing. U shu yerda paydo bo‘ladi.").assertExists()
+        compose.onNodeWithText("Yuklangan PDF yo‘q").assertExists()
         compose.runOnIdle { assertNull(LessonDownloads.available(context, lessonPath(resource.assetPath, "UZ"))) }
     }
 
@@ -55,9 +54,54 @@ class DownloadsFlowTest {
         compose.setContent { MedStudyTheme("LIGHT") { DownloadsScreen(listOf(resource), language) { } } }
         compose.onNodeWithText("Организм человека — PDF").assertExists()
         compose.runOnIdle { language = "UZ" }
-        compose.onNodeWithText("Hozircha yuklangan fayl yo‘q").assertExists()
+        compose.onNodeWithText("Yuklangan PDF yo‘q").assertExists()
         compose.runOnIdle { language = "EN" }
-        compose.onNodeWithText("No downloads yet").assertExists()
+        compose.onNodeWithText("No downloaded PDFs").assertExists()
         LessonDownloads.delete(context, "lessons/human_body_ru.pdf")
+    }
+
+    private val video = ResourceItem(id = 20, topicId = 9, subjectId = 2,
+        titleUz = "Yurak patologiyasi — videodars", titleRu = "Видео", titleEn = "Video",
+        contentUz = "", contentRu = "", contentEn = "", subjectUz = "Patologik fiziologiya", subjectRu = "", subjectEn = "",
+        materialType = "VIDEO", assetPath = "lessons/cardiac_pathology.mp4")
+
+    @Test fun downloadsAreSplitIntoPdfAndVideoShelves() {
+        val context = ApplicationProvider.getApplicationContext<Context>()
+        androidx.work.testing.WorkManagerTestInitHelper.initializeTestWorkManager(context, androidx.work.Configuration.Builder().setExecutor(androidx.work.testing.SynchronousExecutor()).build())
+        installTestPdf(context)
+        // A finished video download is a file of the exact catalogued size inside the app's own storage.
+        val videoPath = "lessons/cardiac_pathology_uz.mp4"
+        val target = LessonDownloads.target(context, videoPath)
+        java.io.RandomAccessFile(target, "rw").use { it.setLength(lessonFileSpec(videoPath).bytes) }
+        assertTrue(target.absolutePath.startsWith(context.noBackupFilesDir.absolutePath))
+        var opened: ResourceItem? = null
+        compose.setContent { MedStudyTheme("LIGHT") { DownloadsScreen(listOf(resource, video), "UZ") { opened = it } } }
+        compose.onNodeWithText("PDF (1)").assertExists()
+        compose.onNodeWithText("Videolar (1)").assertExists()
+        compose.onNodeWithText("Odam organizmi — PDF").assertExists()
+        compose.onNodeWithText("Yurak patologiyasi — videodars").assertDoesNotExist()
+        compose.onNodeWithTag("downloads_tab_video").performClick()
+        compose.onNodeWithText("Odam organizmi — PDF").assertDoesNotExist()
+        compose.onNodeWithTag("download_20").performClick()
+        compose.runOnIdle { assertEquals(video, opened) }
+        compose.onNodeWithTag("download_delete_20").performClick()
+        compose.onNodeWithText("O‘chirish").performClick()
+        compose.onNodeWithText("Yuklangan video yo‘q").assertExists()
+        compose.onNodeWithText("Videolar (0)").assertExists()
+        compose.runOnIdle { assertFalse(target.exists()) }
+        LessonDownloads.delete(context, lessonPath(resource.assetPath, "UZ"))
+    }
+
+    @Test fun videoOpensStraightIntoTheFullscreenPlayerWithoutExtraControls() {
+        val context = ApplicationProvider.getApplicationContext<Context>()
+        androidx.work.testing.WorkManagerTestInitHelper.initializeTestWorkManager(context, androidx.work.Configuration.Builder().setExecutor(androidx.work.testing.SynchronousExecutor()).build())
+        var closed = false
+        compose.setContent { MedStudyTheme("LIGHT") { MediaLessonScreen(video, "UZ", "video-test", false, close = { closed = true }) {} } }
+        compose.onNodeWithTag("video_player").assertExists()
+        compose.onNodeWithTag("video_download").assertExists()
+        listOf("Onlayn ko‘rish", "Yuklab olish · ", "To'liq ekran", "Belgi qo‘yish", "Boshlanish A", "Tugash B", "−10 s", "+10 s",
+            "Ijro tezligi", "Ko‘rib bo‘ldim").forEach { compose.onAllNodesWithText(it, substring = true).assertCountEquals(0) }
+        compose.onNodeWithTag("video_close").performClick()
+        compose.runOnIdle { assertTrue(closed) }
     }
 }
