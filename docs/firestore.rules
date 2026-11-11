@@ -27,6 +27,16 @@ service cloud.firestore {
         && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['fullName', 'university', 'course', 'avatarEmoji'])
         && validProfile(request.resource.data);
       allow delete: if owner(uid);
+
+      // Study progress synced from the app: one document per store, only these eight names, only by the owner.
+      match /progress/{store} {
+        allow read, delete: if owner(uid);
+        allow create, update: if owner(uid)
+          && store in ['flash', 'quiz', 'games', 'atlas3d', 'goal', 'pdfmarks', 'reading', 'media']
+          && request.resource.data.keys().hasOnly(['data', 'updated', 'v'])
+          && request.resource.data.data is string && request.resource.data.data.size() <= 900000
+          && request.resource.data.updated is int && request.resource.data.v == 1;
+      }
     }
 
     match /{document=**} {

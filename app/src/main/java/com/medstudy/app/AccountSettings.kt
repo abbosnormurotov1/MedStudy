@@ -69,6 +69,9 @@ class FirebaseAccountActions(private val activity: Context, private val auth: Fi
         // A fresh sign-in first, so the final delete cannot fail half-way with "recent login required".
         account.reauthenticate(credential).await()
         val uid = account.uid
+        // Stop syncing first, so nothing is uploaded again while the cloud copy is being removed.
+        CloudSync.stop()
+        FirestoreSyncRemote().deleteAll(uid)
         FirebaseFirestore.getInstance().collection("users").document(uid).delete().await()
         account.delete().await()
         clearLocalAccountData(activity, uid)
@@ -76,7 +79,7 @@ class FirebaseAccountActions(private val activity: Context, private val auth: Fi
 }
 
 /** Every per-account store on the phone; deleting an account removes its progress, notes and settings here too. */
-internal val accountStores = listOf("atlas3d", "flash", "games", "goal", "media", "pdfmarks", "profile", "quiz", "reading")
+internal val accountStores = listOf("atlas3d", "flash", "games", "goal", "media", "pdfmarks", "profile", "quiz", "reading", "sync")
 
 fun clearLocalAccountData(context: Context, uid: String) {
     accountStores.forEach { name ->
@@ -152,6 +155,8 @@ internal fun AccountSettingsScreen(language: String, actions: AccountActions, on
             }
         }
     }
+
+    CloudSyncCard(language)
 
     AccountCard(Icons.Outlined.Lock, tr("Parolni o‘zgartirish", "Сменить пароль", "Change password"), "account_password") {
         if (!actions.usesPassword) Text(tr("Siz Google orqali kirgansiz. Parolingiz Google hisobida boshqariladi.",
@@ -230,6 +235,32 @@ internal fun AccountSettingsScreen(language: String, actions: AccountActions, on
                         }) { Text(tr("Butunlay o‘chirish", "Удалить навсегда", "Delete for good")) }
                 }
             }
+        }
+    }
+}
+
+/** Shows how the cloud copy of the progress is doing, with a button to sync right now. */
+@Composable
+private fun CloudSyncCard(language: String) {
+    fun tr(uz: String, ru: String, en: String) = localized(language, uz, ru, en)
+    val status by CloudSync.status.collectAsState()
+    AccountCard(Icons.Outlined.CloudSync, tr("Progress bulutda", "Прогресс в облаке", "Progress in the cloud"), "account_sync") {
+        Text(tr("Testlar, kartalar, o‘yinlar, 3D, PDF belgilari, maqsad va o‘qish joyi hisobingiz bilan saqlanadi. Yangi telefonda shu hisob bilan kirsangiz, hammasi qaytadi.",
+            "Тесты, карточки, игры, 3D, выделения в PDF, цель и место чтения сохраняются в аккаунте. На новом телефоне войдите в этот аккаунт — всё вернётся.",
+            "Quizzes, cards, games, 3D, PDF highlights, your goal and reading place are kept with your account. Sign in on a new phone and it all comes back."),
+            style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        val (text, good) = when (val s = status) {
+            is SyncStatus.Synced -> tr("Sinxronlandi · ", "Синхронизировано · ", "Synced · ") +
+                java.text.SimpleDateFormat("HH:mm", java.util.Locale.ROOT).format(java.util.Date(s.at)) to true
+            SyncStatus.Syncing -> tr("Sinxronlanmoqda…", "Синхронизация…", "Syncing…") to true
+            is SyncStatus.Failed -> (if (s.denied) tr("Bulut ruxsat bermadi (Firestore qoidalari)", "Облако отказало (правила Firestore)", "The cloud refused (Firestore rules)")
+                else tr("Internet yo‘q — keyinroq o‘zi urinadi", "Нет интернета — повторится позже", "Offline — will retry later")) to false
+            SyncStatus.Off -> tr("Hali sinxronlanmagan", "Ещё не синхронизировано", "Not synced yet") to false
+        }
+        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            StatusPill(text, good, Modifier.weight(1f, fill = false).testTag("account_sync_status"))
+            TextButton(onClick = { CloudSync.syncNow() }, enabled = status != SyncStatus.Syncing && status != SyncStatus.Off,
+                modifier = Modifier.testTag("account_sync_now")) { Text(tr("Hozir", "Сейчас", "Now")) }
         }
     }
 }
