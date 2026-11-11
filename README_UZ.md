@@ -1,4 +1,6 @@
-# MedStudy 1.13.2
+# MedStudy 1.13.3
+
+Video pleer: ekranni burish tugmasi; tezlik va yuklab olish ⚙ sozlamalar menyusi ichida. Yuklanganlar’da fayl hajmi ko‘rsatilmaydi. Batafsil: RELEASE_1_13_3.md.
 
 Videodars: bosilganda darhol to‘liq ekranda o‘ynaydi; ortiqcha tugmalar olib tashlandi; tezlik pleer sozlamalarida, yuklab olish uning yonida. Yuklanganlar: «PDF» va «Videolar» bo‘limlari. Batafsil: RELEASE_1_13_2.md.
 
@@ -44,6 +46,6 @@ Bu yordamchining tibbiy-semantik tekshiruvi, mustaqil ekspert sertifikatsiyasi e
 
 Faol katalog: app/src/main/assets/dictionary/catalog-v4.json (lug‘at sxemasi4). Bor tillar aniq ko‘rsatiladi; bo‘sh tarjima qidiruvda qatnashmaydi. Uch tildagi ikki yo‘nalishli qidiruv va EN solishtirish saqlangan. PDF/video, yuklamalar, profil, kutubxona, navigatsiya va sozlamalar o‘zgarmagan.
 
-Build: JDK17, SDK35, Gradle8.9; ./gradlew :app:assembleDebug :app:testDebugUnitTest :app:lintDebug. Paket com.medstudy.app, versionName1.13.2, versionCode50; DBschema3 va avvalgi signer saqlanadi.
+Build: JDK17, SDK35, Gradle8.9; ./gradlew :app:assembleDebug :app:testDebugUnitTest :app:lintDebug. Paket com.medstudy.app, versionName1.13.3, versionCode51; DBschema3 va avvalgi signer saqlanadi.
 
 Source ZIP foydalanuvchi bergan kitob va ilovani yangilash uchun signing kalitini saqlaydi; shaxsiy foydalanish uchun. Versiya ruxsati: docs/VERSION_POLICY.md.

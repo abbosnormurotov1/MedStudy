@@ -41,7 +41,7 @@ fun LessonDownloadControls(path: String, language: String, work: List<WorkInfo>,
     var startError by remember { mutableStateOf(false) }
     Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
         if (downloaded) {
-            Text(tr("Yuklangan · ${lessonSize(spec.bytes)} · Internetsiz ochiladi", "Загружено · ${lessonSize(spec.bytes)} · Доступно офлайн", "Downloaded · ${lessonSize(spec.bytes)} · Available offline"), color = MaterialTheme.colorScheme.primary, style = MaterialTheme.typography.labelLarge)
+            Text(tr("Yuklangan · Internetsiz ochiladi", "Загружено · Доступно офлайн", "Downloaded · Available offline"), color = MaterialTheme.colorScheme.primary, style = MaterialTheme.typography.labelLarge)
         } else if (busy) {
             val percent = ((state?.progress?.getLong("bytes", 0L) ?: 0L) * 100 / spec.bytes).toInt().coerceIn(0, 100)
             if (state?.state == WorkInfo.State.RUNNING) {
@@ -54,7 +54,7 @@ fun LessonDownloadControls(path: String, language: String, work: List<WorkInfo>,
                 startError = false
                 try { LessonDownloads.start(context, path) } catch (_: Exception) { startError = true }
             }, modifier = Modifier.fillMaxWidth()) {
-                Text(tr("Yuklab olish · ${lessonSize(spec.bytes)}", "Скачать · ${lessonSize(spec.bytes)}", "Download · ${lessonSize(spec.bytes)}"))
+                Text(tr("Yuklab olish", "Скачать", "Download"))
             }
             if (startError || state?.state == WorkInfo.State.FAILED) Text(
                 tr("Yuklab bo‘lmadi. Internetni tekshirib, qayta urinib ko‘ring.", "Не удалось скачать. Проверьте интернет и повторите.", "Download failed. Check your connection and retry."),
@@ -85,7 +85,6 @@ fun DownloadsScreen(resources: List<ResourceItem>, language: String, modifier: M
     var tab by androidx.compose.runtime.saveable.rememberSaveable { mutableStateOf("PDF") }
     val all = (downloaded + inQueue + failed).distinctBy { it.id }
     val visible = all.filter { if (tab == "VIDEO") it.materialType == "VIDEO" else it.materialType != "VIDEO" }
-    val shelf = downloaded.filter { it in visible }
     LazyColumn(modifier.fillMaxSize(), contentPadding = PaddingValues(20.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
         item {
             Text(tr("Yuklanganlar", "Загрузки", "Downloads"), style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold)
@@ -101,13 +100,9 @@ fun DownloadsScreen(resources: List<ResourceItem>, language: String, modifier: M
                     icon = { Icon(Icons.Outlined.PlayCircleOutline, null) }, text = { Text(tr("Videolar", "Видео", "Videos") + " ($videoCount)") })
             }
         }
-        item {
-            Text(tr("${shelf.size} fayl · ${lessonSize(shelf.sumOf { lessonFileSpec(file(it)).bytes })}", "Файлов: ${shelf.size} · ${lessonSize(shelf.sumOf { lessonFileSpec(file(it)).bytes })}",
-                "${shelf.size} files · ${lessonSize(shelf.sumOf { lessonFileSpec(file(it)).bytes })}"), style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
-        }
         if (visible.isEmpty()) item {
             if (tab == "VIDEO") StudyEmptyState(Icons.Outlined.PlayCircleOutline, tr("Yuklangan video yo‘q", "Нет загруженных видео", "No downloaded videos"),
-                tr("Videodarsni ochib, pleerdagi yuklab olish belgisini bosing.", "Откройте видеоурок и нажмите значок загрузки в плеере.", "Open a video lesson and tap the download icon in the player."))
+                tr("Videodarsni oching va pleerdagi ⚙ sozlamalardan «Yuklab olish»ni tanlang.", "Откройте видеоурок и выберите «Скачать» в настройках ⚙ плеера.", "Open a video lesson and choose Download in the player’s ⚙ settings."))
             else StudyEmptyState(Icons.Outlined.DownloadForOffline, tr("Yuklangan PDF yo‘q", "Нет загруженных PDF", "No downloaded PDFs"),
                 tr("PDF’ni ochib, yuqoridagi yuklab olish belgisini bosing.", "Откройте PDF и нажмите значок загрузки вверху.", "Open a PDF and tap the download icon at the top."))
         }
