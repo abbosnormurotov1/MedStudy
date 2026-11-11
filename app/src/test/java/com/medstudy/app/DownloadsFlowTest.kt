@@ -78,6 +78,7 @@ class DownloadsFlowTest {
         compose.setContent { MedStudyTheme("LIGHT") { DownloadsScreen(listOf(resource, video), "UZ") { opened = it } } }
         compose.onNodeWithText("PDF (1)").assertExists()
         compose.onNodeWithText("Videolar (1)").assertExists()
+        compose.onAllNodesWithText("MB", substring = true).assertCountEquals(0)   // no file sizes on this screen
         compose.onNodeWithText("Odam organizmi — PDF").assertExists()
         compose.onNodeWithText("Yurak patologiyasi — videodars").assertDoesNotExist()
         compose.onNodeWithTag("downloads_tab_video").performClick()
@@ -98,10 +99,34 @@ class DownloadsFlowTest {
         var closed = false
         compose.setContent { MedStudyTheme("LIGHT") { MediaLessonScreen(video, "UZ", "video-test", false, close = { closed = true }) {} } }
         compose.onNodeWithTag("video_player").assertExists()
-        compose.onNodeWithTag("video_download").assertExists()
+        compose.onNodeWithTag("video_rotate").assertExists()
+        compose.onNodeWithTag("video_download").assertDoesNotExist()   // download lives in the gear menu now
         listOf("Onlayn ko‘rish", "Yuklab olish · ", "To'liq ekran", "Belgi qo‘yish", "Boshlanish A", "Tugash B", "−10 s", "+10 s",
             "Ijro tezligi", "Ko‘rib bo‘ldim").forEach { compose.onAllNodesWithText(it, substring = true).assertCountEquals(0) }
         compose.onNodeWithTag("video_close").performClick()
         compose.runOnIdle { assertTrue(closed) }
+    }
+
+    @Test fun gearMenuHoldsSpeedAndDownload() {
+        val context = ApplicationProvider.getApplicationContext<Context>()
+        androidx.work.testing.WorkManagerTestInitHelper.initializeTestWorkManager(context, androidx.work.Configuration.Builder().setExecutor(androidx.work.testing.SynchronousExecutor()).build())
+        val path = "lessons/cardiac_pathology_uz.mp4"
+        LessonDownloads.delete(context, path)
+        var page by androidx.compose.runtime.mutableStateOf("main")
+        var speed by androidx.compose.runtime.mutableStateOf(1f)
+        compose.setContent { MedStudyTheme("DARK") { VideoSettingsMenu(path, "UZ", page, speed, androidx.compose.ui.Modifier, { page = it }) { speed = it; page = "main" } } }
+        compose.onNodeWithText("Ijro tezligi").assertExists()
+        compose.onNodeWithText("1.0×").assertExists()
+        compose.onNodeWithText("Yuklab olish").assertExists()
+        compose.onNodeWithTag("video_menu_speed").performClick()
+        compose.onNodeWithTag("video_speed_1.5").performClick()
+        compose.runOnIdle { assertEquals(1.5f, speed); assertEquals("main", page) }
+        compose.onNodeWithText("1.5×").assertExists()
+        val target = LessonDownloads.target(context, path)
+        java.io.RandomAccessFile(target, "rw").use { it.setLength(lessonFileSpec(path).bytes) }
+        compose.runOnIdle { page = "speed" }; compose.runOnIdle { page = "main" }
+        compose.onNodeWithText("Yuklangan").assertExists()
+        compose.onNodeWithText("Yuklanganlar → Videolar").assertExists()
+        LessonDownloads.delete(context, path)
     }
 }
