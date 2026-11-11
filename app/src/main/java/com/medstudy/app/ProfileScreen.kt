@@ -30,6 +30,7 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.core.content.ContextCompat
@@ -43,7 +44,8 @@ fun ProfileScreen(language: String, completedCount: Int, savedCount: Int, onExit
     quizzes: List<Quiz> = emptyList(), decks: List<FlashDeck> = emptyList(), models: List<AnatomyModel> = emptyList(),
     clock: () -> Long = System::currentTimeMillis, subjects: List<SubjectRef> = emptyList(),
     resources: List<com.medstudy.app.data.ResourceItem> = emptyList(), completed: Set<String> = emptySet(),
-    openQuiz: (id: String, mistakes: Boolean) -> Unit = { _, _ -> }, openNote: (NoteEntry) -> Unit = {}, openSubject: (Int) -> Unit = {}) {
+    openQuiz: (id: String, mistakes: Boolean) -> Unit = { _, _ -> }, openNote: (NoteEntry) -> Unit = {}, openSubject: (Int) -> Unit = {},
+    accountActions: AccountActions? = null) {
     val context = LocalContext.current
     val user = FirebaseAuth.getInstance().currentUser
     val profilePrefs = remember(user?.uid) { context.getSharedPreferences("medstudy_profile_${user?.uid ?: "guest"}", Context.MODE_PRIVATE) }
@@ -105,12 +107,18 @@ fun ProfileScreen(language: String, completedCount: Int, savedCount: Int, onExit
                 SubjectProgressList(language, progress, openSubject)
                 StudyCalendar(language, stats.studyDays, today)
                 AchievementsGrid(language, achievements(stats))
+                if (user != null) Box(Modifier.testTag("profile_account")) {
+                    ActionCard(tr("Hisob sozlamalari", "Настройки аккаунта", "Account settings"),
+                        tr("Email tasdiqlash, parol, hisobni o‘chirish", "Подтверждение email, пароль, удаление аккаунта", "Email verification, password, delete account"),
+                        Icons.Outlined.ManageAccounts) { section = "account" }
+                }
                 if (user != null) OutlinedButton(onClick = { confirmExit = true }, modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp), colors = ButtonDefaults.outlinedButtonColors(contentColor = MaterialTheme.colorScheme.error)) { Text(tr("Tizimdan chiqish", "Выйти", "Sign out")) }
                 SupportFooter(language)
             }
             "edit" -> ProfileEditor(language)
             "mistakes" -> MistakesSection(language, mistakes) { openQuiz(it, true) }
             "notes" -> NotesSection(language, notes, openNote)
+            "account" -> if (user != null) AccountSettingsScreen(language, accountActions ?: remember(user.uid) { FirebaseAccountActions(context) }, onExit)
         }
     }
     if (editGoal) DailyGoalDialog(language, goalStore) { editGoal = false; goalRevision++ }

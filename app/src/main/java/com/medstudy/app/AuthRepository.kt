@@ -60,6 +60,11 @@ class AuthRepository(
      * enabled in Firebase; without it [GoogleSignInUnavailableException] is thrown.
      */
     suspend fun signInWithGoogle(activity: Context) {
+        auth.signInWithCredential(googleCredential(activity)).await()
+    }
+
+    /** Shows the Google account sheet and returns a Firebase credential (also used to confirm account deletion). */
+    suspend fun googleCredential(activity: Context): com.google.firebase.auth.AuthCredential {
         val clientId = googleWebClientId(activity) ?: throw GoogleSignInUnavailableException()
         val request = GetCredentialRequest.Builder()
             .addCredentialOption(GetSignInWithGoogleOption.Builder(clientId).build())
@@ -68,7 +73,7 @@ class AuthRepository(
         if (credential !is CustomCredential || credential.type != GoogleIdTokenCredential.TYPE_GOOGLE_ID_TOKEN_CREDENTIAL)
             throw GoogleSignInUnavailableException()
         val google = GoogleIdTokenCredential.createFrom(credential.data)
-        auth.signInWithCredential(GoogleAuthProvider.getCredential(google.idToken, null)).await()
+        return GoogleAuthProvider.getCredential(google.idToken, null)
     }
 
     fun logout() {
