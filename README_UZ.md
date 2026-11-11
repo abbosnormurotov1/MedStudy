@@ -1,4 +1,6 @@
-# MedStudy 1.15.0
+# MedStudy 1.16.0
+
+Profil → «Kurs reytingi»: haftalik bellashuv (o‘qish kuni ×20, test ×10, karta ×1), «Kursdoshlar» va «Hammasi»; qo‘shilish ixtiyoriy, istalgan vaqtda chiqish mumkin. Firestore qoidalarini qayta Publish qilish kerak. Batafsil: RELEASE_1_16_0.md.
 
 Progress bulutda: hisobga kirgan talabaning testlari, kartalari, o‘yinlari, 3D natijalari, PDF belgilari, maqsadi va o‘qish joyi Firestore’ga sinxronlanadi; yangi telefonda shu hisob bilan kirilsa hammasi qaytadi. Firestore qoidalarini (docs/firestore.rules) qayta Publish qilish kerak. Batafsil: RELEASE_1_15_0.md.
 
@@ -50,6 +52,6 @@ Bu yordamchining tibbiy-semantik tekshiruvi, mustaqil ekspert sertifikatsiyasi e
 
 Faol katalog: app/src/main/assets/dictionary/catalog-v4.json (lug‘at sxemasi4). Bor tillar aniq ko‘rsatiladi; bo‘sh tarjima qidiruvda qatnashmaydi. Uch tildagi ikki yo‘nalishli qidiruv va EN solishtirish saqlangan. PDF/video, yuklamalar, profil, kutubxona, navigatsiya va sozlamalar o‘zgarmagan.
 
-Build: JDK17, SDK35, Gradle8.9; ./gradlew :app:assembleDebug :app:testDebugUnitTest :app:lintDebug. Paket com.medstudy.app, versionName1.15.0, versionCode53; DBschema3 va avvalgi signer saqlanadi.
+Build: JDK17, SDK35, Gradle8.9; ./gradlew :app:assembleDebug :app:testDebugUnitTest :app:lintDebug. Paket com.medstudy.app, versionName1.16.0, versionCode54; DBschema3 va avvalgi signer saqlanadi.
 
 Source ZIP foydalanuvchi bergan kitob va ilovani yangilash uchun signing kalitini saqlaydi; shaxsiy foydalanish uchun. Versiya ruxsati: docs/VERSION_POLICY.md.

@@ -55,6 +55,9 @@ val leitnerIntervals = listOf(1, 3, 7, 14, 30, 60)
 data class CardState(val box: Int, val due: Long)
 
 /** Local calendar day number, so "today" follows the phone's time zone. */
+/** Monday-to-Sunday week number of a [studyDay] (day 0, 1970-01-01, was a Thursday). */
+fun studyWeek(day: Long): Long = Math.floorDiv(day + 3, 7L)
+
 fun studyDay(millis: Long, zone: java.util.TimeZone = java.util.TimeZone.getDefault()): Long = Math.floorDiv(millis + zone.getOffset(millis), 86_400_000L)
 
 fun review(state: CardState?, knew: Boolean, today: Long): CardState =
@@ -87,11 +90,13 @@ class FlashStore(context: Context, accountId: String?) {
         val editor = prefs.edit().putString("cards_$deckId", json.toString())
         if (wasNew) editor.putLong("new_day_$deckId", today).putInt("new_count_$deckId", newToday(deckId, today) + 1)
         editor.putLong("reviews_day", today).putInt("reviews_count", reviewsToday(today) + 1)
+            .putLong("reviews_week", studyWeek(today)).putInt("reviews_week_count", reviewsThisWeek(today) + 1)
         editor.apply()
         markStudied(today)
     }
     /** Cards answered today across every deck, for the daily goal. */
     fun reviewsToday(today: Long) = if (prefs.getLong("reviews_day", -1) == today) prefs.getInt("reviews_count", 0) else 0
+    fun reviewsThisWeek(today: Long) = if (prefs.getLong("reviews_week", Long.MIN_VALUE) == studyWeek(today)) prefs.getInt("reviews_week_count", 0) else 0
     /** Cards in box 3 or higher count as learned (remembered across at least a week). */
     fun learned(deckId: String) = states(deckId).values.count { it.box >= 3 }
     fun streak(today: Long): Int {
