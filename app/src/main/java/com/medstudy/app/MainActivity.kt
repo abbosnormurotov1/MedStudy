@@ -78,6 +78,18 @@ private fun MedStudyApp(database: MedStudyDatabase) {
         auth.addAuthStateListener(listener)
         onDispose { auth.removeAuthStateListener(listener) }
     }
+    // Signed-in progress follows the account to the cloud; downloaded data redraws the study screens.
+    DisposableEffect(user?.uid) {
+        user?.uid?.let { CloudSync.start(context, it) }
+        onDispose { CloudSync.stop() }
+    }
+    val lifecycle = androidx.lifecycle.compose.LocalLifecycleOwner.current
+    DisposableEffect(lifecycle) {
+        val observer = androidx.lifecycle.LifecycleEventObserver { _, event -> if (event == androidx.lifecycle.Lifecycle.Event.ON_STOP) CloudSync.flush() }
+        lifecycle.lifecycle.addObserver(observer)
+        onDispose { lifecycle.lifecycle.removeObserver(observer) }
+    }
+    val syncRevision by CloudSync.revision.collectAsState()
     var introduced by remember { mutableStateOf(prefs.getBoolean("onboarding_complete", user != null || prefs.contains("continue_as_guest"))) }
     MedStudyTheme(theme) {
         Surface(Modifier.fillMaxSize(), color = MaterialTheme.colorScheme.background) {
@@ -88,7 +100,7 @@ private fun MedStudyApp(database: MedStudyDatabase) {
                 language = language, changeLanguage = { language = it; prefs.edit().putString("language", it).apply() },
                 onAuthenticated = { guest = false; prefs.edit().putBoolean("continue_as_guest", false).apply(); user = auth.currentUser },
                 onGuest = { guest = true; prefs.edit().putBoolean("continue_as_guest", true).apply() })
-            else key(user?.uid ?: "guest") {
+            else key(user?.uid ?: "guest", syncRevision) {
                 StudyShell(database, language, { language = it; prefs.edit().putString("language", it).apply() },
                     theme, { theme = it; prefs.edit().putString("theme", it).apply() }, user?.uid) {
                     prefs.edit().putBoolean("continue_as_guest", false).apply(); guest = false; auth.signOut()
