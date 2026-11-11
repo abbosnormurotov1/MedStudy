@@ -50,6 +50,8 @@
 
 1.15.0 — profil 3-paket, 10-band: progressni bulutga sinxronlash.
 
-Joriy yangilanish: versionName `1.15.0`, versionCode `53`.
+1.16.0 — profil 3-paket, 12-band: haftalik kurs reytingi.
+
+Joriy yangilanish: versionName `1.16.0`, versionCode `54`.
 
 Lug‘at belgisi haqiqiy faol atamalar sonidan olinadi: 6900 dan kam — `5000+`; 6900–7000 — `7000`; 7000 dan ko‘p — `7000+`. Foydalanuvchi shartlaridagi 7000–7100 oralig‘i ikki bandga tushadi; 7000 dan ortiq uchun aniq `7000+` bandi ustun olindi. Joriy 8318 atama uchun `7000+` ko‘rsatiladi. Bo‘sh qidiruvda jami son chiqarilmaydi.

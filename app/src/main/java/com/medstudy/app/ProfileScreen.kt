@@ -45,7 +45,7 @@ fun ProfileScreen(language: String, completedCount: Int, savedCount: Int, onExit
     clock: () -> Long = System::currentTimeMillis, subjects: List<SubjectRef> = emptyList(),
     resources: List<com.medstudy.app.data.ResourceItem> = emptyList(), completed: Set<String> = emptySet(),
     openQuiz: (id: String, mistakes: Boolean) -> Unit = { _, _ -> }, openNote: (NoteEntry) -> Unit = {}, openSubject: (Int) -> Unit = {},
-    accountActions: AccountActions? = null) {
+    accountActions: AccountActions? = null, leaderboardRemote: LeaderboardRemote? = null) {
     val context = LocalContext.current
     val user = FirebaseAuth.getInstance().currentUser
     val profilePrefs = remember(user?.uid) { context.getSharedPreferences("medstudy_profile_${user?.uid ?: "guest"}", Context.MODE_PRIVATE) }
@@ -104,6 +104,10 @@ fun ProfileScreen(language: String, completedCount: Int, savedCount: Int, onExit
                 ProfileStatsGrid(language, stats)
                 ProfileShortcuts(language, mistakes.sumOf { it.ids.size }, mistakes.size, notes.size, notes.map { it.path }.distinct().size,
                     openMistakes = { section = "mistakes" }, openNotes = { section = "notes" })
+                Box(Modifier.testTag("profile_leaderboard")) {
+                    ActionCard(tr("Kurs reytingi", "Рейтинг курса", "Course leaderboard"),
+                        tr("Haftalik bellashuv kursdoshlar bilan", "Недельное соревнование с однокурсниками", "This week's race with your classmates"), Icons.Outlined.EmojiEvents) { section = "leaderboard" }
+                }
                 SubjectProgressList(language, progress, openSubject)
                 StudyCalendar(language, stats.studyDays, today)
                 AchievementsGrid(language, achievements(stats))
@@ -118,6 +122,9 @@ fun ProfileScreen(language: String, completedCount: Int, savedCount: Int, onExit
             "edit" -> ProfileEditor(language)
             "mistakes" -> MistakesSection(language, mistakes) { openQuiz(it, true) }
             "notes" -> NotesSection(language, notes, openNote)
+            "leaderboard" -> LeaderboardScreen(language, user?.uid,
+                localName.ifBlank { user?.displayName.orEmpty() }, localAvatar, localUniversity, localCourse,
+                leaderboardRemote ?: remember { FirestoreLeaderboard() }, clock)
             "account" -> if (user != null) AccountSettingsScreen(language, accountActions ?: remember(user.uid) { FirebaseAccountActions(context) }, onExit)
         }
     }

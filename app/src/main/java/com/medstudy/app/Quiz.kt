@@ -118,12 +118,15 @@ class QuizStore(context: Context, accountId: String?) {
         val editor = prefs.edit()
         if (!review) editor.putInt("best_$quizId", maxOf(best(quizId) ?: 0, score.percent)).putInt("attempts_$quizId", attempts(quizId) + 1)
         if (today != null) editor.putLong("finished_day", today).putInt("finished_count", finishedToday(today) + 1)
+            .putLong("finished_week", studyWeek(today)).putInt("finished_week_count", finishedThisWeek(today) + 1)
         editor.putStringSet("seen_$quizId", seen(quizId) + results.keys)
             .putStringSet("wrong_$quizId", wrong(quizId) - results.filterValues { it }.keys + results.filterValues { !it }.keys)
             .apply()
     }
     /** Quizzes (including mistake reviews) finished today, for the daily goal. */
     fun finishedToday(today: Long) = if (prefs.getLong("finished_day", -1) == today) prefs.getInt("finished_count", 0) else 0
+    /** Quizzes finished in the Monday-to-Sunday week of [today], for the course leaderboard. */
+    fun finishedThisWeek(today: Long) = if (prefs.getLong("finished_week", Long.MIN_VALUE) == studyWeek(today)) prefs.getInt("finished_week_count", 0) else 0
 }
 
 /** A JSON catalog hosted on R2, validated before it replaces the offline copy. */

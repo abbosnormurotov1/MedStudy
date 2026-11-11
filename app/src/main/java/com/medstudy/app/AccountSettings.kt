@@ -72,6 +72,7 @@ class FirebaseAccountActions(private val activity: Context, private val auth: Fi
         // Stop syncing first, so nothing is uploaded again while the cloud copy is being removed.
         CloudSync.stop()
         FirestoreSyncRemote().deleteAll(uid)
+        FirestoreLeaderboard().remove(uid)
         FirebaseFirestore.getInstance().collection("users").document(uid).delete().await()
         account.delete().await()
         clearLocalAccountData(activity, uid)
