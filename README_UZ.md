@@ -1,4 +1,6 @@
-# MedStudy 1.13.3
+# MedStudy 1.14.0
+
+Profil → «Hisob sozlamalari»: emailni tasdiqlash, parolni o‘zgartirish (yoki tiklash xati), hisobni butunlay o‘chirish (parol yoki Google bilan qayta tasdiqlanadi; bulutdagi profil va telefondagi progress ham o‘chadi). Batafsil: RELEASE_1_14_0.md.
 
 Video pleer: ekranni burish tugmasi; tezlik va yuklab olish ⚙ sozlamalar menyusi ichida. Yuklanganlar’da fayl hajmi ko‘rsatilmaydi. Batafsil: RELEASE_1_13_3.md.
 
@@ -46,6 +48,6 @@ Bu yordamchining tibbiy-semantik tekshiruvi, mustaqil ekspert sertifikatsiyasi e
 
 Faol katalog: app/src/main/assets/dictionary/catalog-v4.json (lug‘at sxemasi4). Bor tillar aniq ko‘rsatiladi; bo‘sh tarjima qidiruvda qatnashmaydi. Uch tildagi ikki yo‘nalishli qidiruv va EN solishtirish saqlangan. PDF/video, yuklamalar, profil, kutubxona, navigatsiya va sozlamalar o‘zgarmagan.
 
-Build: JDK17, SDK35, Gradle8.9; ./gradlew :app:assembleDebug :app:testDebugUnitTest :app:lintDebug. Paket com.medstudy.app, versionName1.13.3, versionCode51; DBschema3 va avvalgi signer saqlanadi.
+Build: JDK17, SDK35, Gradle8.9; ./gradlew :app:assembleDebug :app:testDebugUnitTest :app:lintDebug. Paket com.medstudy.app, versionName1.14.0, versionCode52; DBschema3 va avvalgi signer saqlanadi.
 
 Source ZIP foydalanuvchi bergan kitob va ilovani yangilash uchun signing kalitini saqlaydi; shaxsiy foydalanish uchun. Versiya ruxsati: docs/VERSION_POLICY.md.
