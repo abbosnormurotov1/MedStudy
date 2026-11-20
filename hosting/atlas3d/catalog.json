@@ -1395,6 +1395,383 @@
         }
       ],
       "pins": []
+    },
+    {
+      "id": "digestive-system",
+      "subject": "Operativ jarrohlik va topografik anatomiya",
+      "topic": "",
+      "title": {
+        "uz": "Ovqat hazm qilish tizimi — 3D",
+        "ru": "Пищеварительная система — 3D",
+        "en": "Digestive system — 3D"
+      },
+      "file": "atlas3d/digestive-system.msm",
+      "bytes": 4119103,
+      "sha256": "fb91f5fd2b4e2e1c789083cbe6df43ce8816bcdb922dbe7f2f738e56b82fe9e7",
+      "credit": "BodyParts3D, © The Database Center for Life Science, CC BY 4.0 (dbarchive.biosciencedbc.jp/en/bodyparts3d)",
+      "parts": [
+        {
+          "id": "oesophagus",
+          "latin": "Oesophagus",
+          "name": {
+            "uz": "Qizilo‘ngach",
+            "ru": "Пищевод",
+            "en": "Oesophagus"
+          },
+          "color": "#D98880"
+        },
+        {
+          "id": "gaster",
+          "latin": "Gaster (ventriculus)",
+          "name": {
+            "uz": "Me’da (oshqozon)",
+            "ru": "Желудок",
+            "en": "Stomach"
+          },
+          "color": "#E9967A"
+        },
+        {
+          "id": "duodenum",
+          "latin": "Duodenum",
+          "name": {
+            "uz": "O‘n ikki barmoqli ichak",
+            "ru": "Двенадцатиперстная кишка",
+            "en": "Duodenum"
+          },
+          "color": "#EDB27C"
+        },
+        {
+          "id": "caecum",
+          "latin": "Caecum",
+          "name": {
+            "uz": "Ko‘r ichak",
+            "ru": "Слепая кишка",
+            "en": "Caecum"
+          },
+          "color": "#C99B62"
+        },
+        {
+          "id": "jejunum",
+          "latin": "Jejunum",
+          "name": {
+            "uz": "Och ichak",
+            "ru": "Тощая кишка",
+            "en": "Jejunum"
+          },
+          "color": "#F2B8A6"
+        },
+        {
+          "id": "ileum",
+          "latin": "Ileum",
+          "name": {
+            "uz": "Yonbosh ichak",
+            "ru": "Подвздошная кишка",
+            "en": "Ileum"
+          },
+          "color": "#E8A090"
+        },
+        {
+          "id": "appendix",
+          "latin": "Appendix vermiformis",
+          "name": {
+            "uz": "Chuvalchangsimon o‘simta",
+            "ru": "Червеобразный отросток",
+            "en": "Vermiform appendix"
+          },
+          "color": "#B5813F"
+        },
+        {
+          "id": "colon_asc",
+          "latin": "Colon ascendens",
+          "name": {
+            "uz": "Ko‘tariluvchi chambar ichak",
+            "ru": "Восходящая ободочная кишка",
+            "en": "Ascending colon"
+          },
+          "color": "#D6AE74"
+        },
+        {
+          "id": "colon_trans",
+          "latin": "Colon transversum",
+          "name": {
+            "uz": "Ko‘ndalang chambar ichak",
+            "ru": "Поперечная ободочная кишка",
+            "en": "Transverse colon"
+          },
+          "color": "#DDB983"
+        },
+        {
+          "id": "colon_desc",
+          "latin": "Colon descendens",
+          "name": {
+            "uz": "Pastga tushuvchi chambar ichak",
+            "ru": "Нисходящая ободочная кишка",
+            "en": "Descending colon"
+          },
+          "color": "#D3A86C"
+        },
+        {
+          "id": "rectum",
+          "latin": "Rectum",
+          "name": {
+            "uz": "To‘g‘ri ichak",
+            "ru": "Прямая кишка",
+            "en": "Rectum"
+          },
+          "color": "#B98A5A"
+        },
+        {
+          "id": "seg1",
+          "latin": "Segmentum I (lobus caudatus)",
+          "name": {
+            "uz": "I segment — dumli bo‘lak",
+            "ru": "I сегмент — хвостатая доля",
+            "en": "Segment I — caudate lobe"
+          },
+          "color": "#8A3B2C"
+        },
+        {
+          "id": "seg2",
+          "latin": "Segmentum II",
+          "name": {
+            "uz": "II segment (chap bo‘lak)",
+            "ru": "II сегмент (левая доля)",
+            "en": "Segment II (left lobe)"
+          },
+          "color": "#A9503C"
+        },
+        {
+          "id": "seg3",
+          "latin": "Segmentum III",
+          "name": {
+            "uz": "III segment (chap bo‘lak)",
+            "ru": "III сегмент (левая доля)",
+            "en": "Segment III (left lobe)"
+          },
+          "color": "#B65B45"
+        },
+        {
+          "id": "seg4",
+          "latin": "Segmentum IV (lobus quadratus)",
+          "name": {
+            "uz": "IV segment — kvadrat bo‘lak",
+            "ru": "IV сегмент — квадратная доля",
+            "en": "Segment IV — quadrate lobe"
+          },
+          "color": "#9C4636"
+        },
+        {
+          "id": "seg5",
+          "latin": "Segmentum V",
+          "name": {
+            "uz": "V segment (o‘ng bo‘lak)",
+            "ru": "V сегмент (правая доля)",
+            "en": "Segment V (right lobe)"
+          },
+          "color": "#A44A39"
+        },
+        {
+          "id": "seg6",
+          "latin": "Segmentum VI",
+          "name": {
+            "uz": "VI segment (o‘ng bo‘lak)",
+            "ru": "VI сегмент (правая доля)",
+            "en": "Segment VI (right lobe)"
+          },
+          "color": "#B0563F"
+        },
+        {
+          "id": "seg7",
+          "latin": "Segmentum VII",
+          "name": {
+            "uz": "VII segment (o‘ng bo‘lak)",
+            "ru": "VII сегмент (правая доля)",
+            "en": "Segment VII (right lobe)"
+          },
+          "color": "#94402F"
+        },
+        {
+          "id": "seg8",
+          "latin": "Segmentum VIII",
+          "name": {
+            "uz": "VIII segment (o‘ng bo‘lak)",
+            "ru": "VIII сегмент (правая доля)",
+            "en": "Segment VIII (right lobe)"
+          },
+          "color": "#A0473A"
+        },
+        {
+          "id": "vesica",
+          "latin": "Vesica biliaris (fellea)",
+          "name": {
+            "uz": "O‘t pufagi",
+            "ru": "Жёлчный пузырь",
+            "en": "Gallbladder"
+          },
+          "color": "#5FA84E"
+        },
+        {
+          "id": "d_cysticus",
+          "latin": "Ductus cysticus",
+          "name": {
+            "uz": "O‘t pufagi yo‘li",
+            "ru": "Пузырный проток",
+            "en": "Cystic duct"
+          },
+          "color": "#7DBE63"
+        },
+        {
+          "id": "d_hep_comm",
+          "latin": "Ductus hepaticus communis",
+          "name": {
+            "uz": "Umumiy jigar yo‘li",
+            "ru": "Общий печёночный проток",
+            "en": "Common hepatic duct"
+          },
+          "color": "#7DBE63"
+        },
+        {
+          "id": "d_hep",
+          "latin": "Ductus hepatici dexter et sinister (ductuli biliferi)",
+          "name": {
+            "uz": "O‘ng va chap jigar yo‘llari (jigar ichi o‘t yo‘llari)",
+            "ru": "Правый и левый печёночные протоки (внутрипечёночные)",
+            "en": "Right and left hepatic ducts (intrahepatic bile ducts)"
+          },
+          "color": "#9ED08A"
+        },
+        {
+          "id": "pancreas",
+          "latin": "Pancreas",
+          "name": {
+            "uz": "Oshqozon osti bezi",
+            "ru": "Поджелудочная железа",
+            "en": "Pancreas"
+          },
+          "color": "#F2C76E"
+        },
+        {
+          "id": "d_pancr",
+          "latin": "Ductus pancreaticus (Wirsungi)",
+          "name": {
+            "uz": "Oshqozon osti bezi yo‘li (Virsung)",
+            "ru": "Проток поджелудочной железы (вирсунгов)",
+            "en": "Pancreatic duct (of Wirsung)"
+          },
+          "color": "#D9A441"
+        },
+        {
+          "id": "lien",
+          "latin": "Lien (splen)",
+          "name": {
+            "uz": "Taloq",
+            "ru": "Селезёнка",
+            "en": "Spleen"
+          },
+          "color": "#8E3B5C"
+        },
+        {
+          "id": "v_portae",
+          "latin": "Vena portae hepatis",
+          "name": {
+            "uz": "Darvoza venasi (shoxlari bilan)",
+            "ru": "Воротная вена (с ветвями)",
+            "en": "Hepatic portal vein (with branches)"
+          },
+          "color": "#4A6FC2"
+        },
+        {
+          "id": "v_lienalis",
+          "latin": "Vena splenica (lienalis)",
+          "name": {
+            "uz": "Taloq venasi",
+            "ru": "Селезёночная вена",
+            "en": "Splenic vein"
+          },
+          "color": "#5B7FD0"
+        },
+        {
+          "id": "v_mes_sup",
+          "latin": "Vena mesenterica superior",
+          "name": {
+            "uz": "Yuqori tutqich venasi",
+            "ru": "Верхняя брыжеечная вена",
+            "en": "Superior mesenteric vein"
+          },
+          "color": "#5B7FD0"
+        },
+        {
+          "id": "vv_hepaticae",
+          "latin": "Venae hepaticae",
+          "name": {
+            "uz": "Jigar venalari",
+            "ru": "Печёночные вены",
+            "en": "Hepatic veins"
+          },
+          "color": "#3B5AA8"
+        },
+        {
+          "id": "tr_coeliacus",
+          "latin": "Truncus coeliacus",
+          "name": {
+            "uz": "Qorin (seliak) poyasi",
+            "ru": "Чревный ствол",
+            "en": "Celiac trunk"
+          },
+          "color": "#D62A1E"
+        },
+        {
+          "id": "a_gastr_sin",
+          "latin": "Arteria gastrica sinistra",
+          "name": {
+            "uz": "Chap me’da arteriyasi",
+            "ru": "Левая желудочная артерия",
+            "en": "Left gastric artery"
+          },
+          "color": "#E0392B"
+        },
+        {
+          "id": "a_lienalis",
+          "latin": "Arteria splenica (lienalis)",
+          "name": {
+            "uz": "Taloq arteriyasi",
+            "ru": "Селезёночная артерия",
+            "en": "Splenic artery"
+          },
+          "color": "#E0392B"
+        },
+        {
+          "id": "a_hepatica",
+          "latin": "Arteria hepatica communis et propria",
+          "name": {
+            "uz": "Umumiy va xususiy jigar arteriyasi (shoxlari bilan)",
+            "ru": "Общая и собственная печёночные артерии (с ветвями)",
+            "en": "Common and proper hepatic arteries (with branches)"
+          },
+          "color": "#F05A3C"
+        },
+        {
+          "id": "a_gastroduod",
+          "latin": "Arteria gastroduodenalis",
+          "name": {
+            "uz": "Me’da-o‘n ikki barmoq ichak arteriyasi",
+            "ru": "Желудочно-двенадцатиперстная артерия",
+            "en": "Gastroduodenal artery"
+          },
+          "color": "#F07A52"
+        },
+        {
+          "id": "a_mes_sup",
+          "latin": "Arteria mesenterica superior",
+          "name": {
+            "uz": "Yuqori tutqich arteriyasi (shoxlari bilan)",
+            "ru": "Верхняя брыжеечная артерия (с ветвями)",
+            "en": "Superior mesenteric artery (with branches)"
+          },
+          "color": "#E2453A"
+        }
+      ],
+      "pins": []
     }
   ]
 }

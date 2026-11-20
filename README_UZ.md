@@ -1,5 +1,7 @@
 # MedStudy 1.16.0
 
+3D (kontent, ilova o‘zgarmagan): «Ovqat hazm qilish tizimi — 3D» — Operativ jarrohlik va topografik anatomiya fanida. 36 tuzilma: qizilo‘ngachdan to‘g‘ri ichakkacha, jigar Couinaud bo‘yicha I–VIII segmentlarda, o‘t pufagi va yo‘llari, oshqozon osti bezi va Virsung yo‘li, taloq, darvoza venasi tizimi, jigar venalari, qorin poyasi, jigar, taloq, chap me’da, me’da-o‘n ikki barmoq va yuqori tutqich arteriyalari. BodyParts3D 4.0 (CC BY 4.0); kam poligonli a’zolar Loop usulida silliqlangan. R2: atlas3d/digestive-system.msm (4,1 MB).
+
 Profil → «Kurs reytingi»: haftalik bellashuv (o‘qish kuni ×20, test ×10, karta ×1), «Kursdoshlar» va «Hammasi»; qo‘shilish ixtiyoriy, istalgan vaqtda chiqish mumkin. Firestore qoidalarini qayta Publish qilish kerak. Batafsil: RELEASE_1_16_0.md.
 
 Progress bulutda: hisobga kirgan talabaning testlari, kartalari, o‘yinlari, 3D natijalari, PDF belgilari, maqsadi va o‘qish joyi Firestore’ga sinxronlanadi; yangi telefonda shu hisob bilan kirilsa hammasi qaytadi. Firestore qoidalarini (docs/firestore.rules) qayta Publish qilish kerak. Batafsil: RELEASE_1_15_0.md.
