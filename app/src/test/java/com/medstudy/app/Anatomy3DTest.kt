@@ -58,8 +58,9 @@ class Anatomy3DTest {
 
     @Test fun hostedCatalogIsTrilingualAndAttachedToExistingTopics() {
         val models = parseAnatomyCatalog(hosted)
-        assertEquals(listOf("spine-column", "vertebra-cervical", "vertebra-thoracic", "vertebra-lumbar", "heart-coronary", "skeleton"), models.map { it.id })
-        val topics = spineSections.map { it.uz } + ischemicHeartTitle.uz
+        assertEquals(listOf("spine-column", "vertebra-cervical", "vertebra-thoracic", "vertebra-lumbar", "heart-coronary", "skeleton", "digestive-system"), models.map { it.id })
+        // "" places a model at the top of its subject (the digestive system under Operative surgery).
+        val topics = spineSections.map { it.uz } + ischemicHeartTitle.uz + ""
         models.forEach { m ->
             assertTrue(m.subjectUz in subjects.map { it.uz })
             assertTrue("${m.id}: ${m.topicUz}", m.topicUz in topics)
@@ -72,6 +73,11 @@ class Anatomy3DTest {
         val heart = models.single { it.id == "heart-coronary" }
         assertTrue(heart.parts.any { it.latin == "Ramus interventricularis anterior" && it.name.uz == "Oldingi qorinchalararo tarmoq" })
         assertTrue(heart.parts.any { it.latin == "Ramus circumflexus" })
+        val gut = models.single { it.id == "digestive-system" }
+        assertEquals("Operativ jarrohlik va topografik anatomiya", gut.subjectUz)
+        assertEquals(36, gut.parts.size)
+        assertEquals(8, gut.parts.count { it.id.startsWith("seg") })                  // Couinaud segments I–VIII
+        assertTrue(gut.parts.any { it.latin == "Vena portae hepatis" && it.name.uz.startsWith("Darvoza venasi") })
     }
 
     @Test fun invalidCatalogsAreRejected() {
