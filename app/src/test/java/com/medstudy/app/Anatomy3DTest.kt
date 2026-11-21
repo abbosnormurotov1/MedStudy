@@ -58,15 +58,26 @@ class Anatomy3DTest {
 
     @Test fun hostedCatalogIsTrilingualAndAttachedToExistingTopics() {
         val models = parseAnatomyCatalog(hosted)
-        assertEquals(listOf("spine-column", "vertebra-cervical", "vertebra-thoracic", "vertebra-lumbar", "heart-coronary", "skeleton", "digestive-system"), models.map { it.id })
+        assertEquals(listOf("spine-column", "vertebra-cervical", "vertebra-thoracic", "vertebra-lumbar", "heart-coronary", "skeleton", "digestive-system",
+            "abdominal-wall-hernias", "peritoneum-bursae"), models.map { it.id })
         // "" places a model at the top of its subject (the digestive system under Operative surgery).
         val topics = spineSections.map { it.uz } + ischemicHeartTitle.uz + ""
         models.forEach { m ->
             assertTrue(m.subjectUz in subjects.map { it.uz })
             assertTrue("${m.id}: ${m.topicUz}", m.topicUz in topics)
-            assertTrue(m.credit.contains("BodyParts3D") && m.credit.contains("CC BY 4.0"))
+            assertTrue(m.credit.contains("BodyParts3D") && (m.credit.contains("CC BY 4.0") || m.credit.contains("CC BY-SA 4.0")))
             assertTrue(m.bytes in 1..12_000_000)
         }
+        // Z-Anatomy models: hernias and abscesses are pathology parts, canals and bursae are schematic.
+        val wall = models.single { it.id == "abdominal-wall-hernias" }
+        assertTrue(wall.credit.contains("Z-Anatomy"))
+        assertEquals(setOf("hernia_obl", "hernia_dir", "hernia_fem", "hernia_umb", "hernia_epig", "corona_mortis"), wall.pathologyIds)
+        assertTrue(wall.parts.single { it.id == "canalis_ing" }.let { it.schematic && !it.pathology })
+        assertTrue(wall.parts.single { it.id == "lig_ing" }.let { !it.schematic && it.latin.startsWith("Ligamentum inguinale") })
+        val bursae = models.single { it.id == "peritoneum-bursae" }
+        assertTrue(bursae.parts.any { it.latin == "Bursa omentalis (cum vestibulo)" && it.schematic })
+        assertTrue(bursae.parts.any { it.latin == "Omentum majus" && !it.schematic })
+        assertEquals(3, bursae.pathologyIds.size)
         val lumbar = models.single { it.id == "vertebra-lumbar" }
         assertEquals("Bel umurtqasi", lumbar.topicUz)
         assertEquals(7, lumbar.pins.distinctBy { it.latin }.size)
@@ -195,6 +206,45 @@ class Anatomy3DTest {
         }
         compose.onNodeWithTag("atlas3d_result").assertTextEquals("Natija: 2 / 3")
         compose.runOnIdle { assertEquals(66, store.best(model.id)); assertEquals(1, flash.streak(studyDay(5L))) }
+    }
+
+    private fun pathologyCatalog() = catalog().replace("\"color\":\"#E9DFC9\"}", "\"color\":\"#E9DFC9\",\"schematic\":true}")
+        .replace("\"en\":\"Tibia\"}}", "\"en\":\"Tibia\"},\"pathology\":true,\"schematic\":true}")
+
+    @Test fun pathologyPartsAppearOnlyInThePathologyView() {
+        val model = parseAnatomyCatalog(pathologyCatalog()).single()
+        assertTrue(model.parts[0].schematic && !model.parts[0].pathology)
+        assertTrue(model.parts[1].pathology); assertEquals(setOf("b"), model.pathologyIds)
+        repeat(20) { seed -> assertFalse("b" in findRound(model, seed.toLong())) }
+        assertTrue((0 until 20).any { seed -> "b" in findRound(model, seed.toLong(), withPathology = true) })
+        val mesh = parseAnatomyMesh(meshBytes(), 2)
+        val hiddenViewport: AnatomyViewport = { _, m, scene, _, onPick, _ ->
+            Column { (m.parts.map { it.id } + m.pins.map { it.id }).forEachIndexed { i, id ->
+                Button(onClick = { onPick(i) }, modifier = Modifier.testTag("pick_$id")) { Text("$id:" + if (i in scene.hidden) "hidden" else "shown") } } }
+        }
+        compose.setContent { MedStudyTheme("LIGHT") { Anatomy3DScreen(model, "UZ", AnatomyStore(context, "patho"), FlashStore(context, "patho"),
+            load = { mesh }, viewport = hiddenViewport) } }
+        compose.onNodeWithTag("atlas3d_mode").assertExists()
+        compose.onNodeWithTag("pick_b").assertTextContains("b:hidden")
+        compose.onNodeWithTag("pick_a").assertTextContains("a:shown")
+        compose.onNodeWithTag("pick_a").performClick()
+        compose.onNodeWithTag("atlas3d_tag_schematic", useUnmergedTree = true).assertExists()
+        compose.onNodeWithTag("atlas3d_pathology").performClick()
+        compose.onNodeWithTag("pick_b").assertTextContains("b:shown")
+        compose.onNodeWithTag("pick_b").performClick()
+        compose.onNodeWithTag("atlas3d_tag_pathology", useUnmergedTree = true).assertExists()
+        compose.onNodeWithTag("atlas3d_normal").performClick()
+        compose.onNodeWithTag("pick_b").assertTextContains("b:hidden")
+        compose.onNodeWithTag("atlas3d_hint").assertExists()        // the hidden pathology part is no longer selected
+    }
+
+    @Test fun modelsWithoutPathologyHaveNoModeSwitch() {
+        val model = parseAnatomyCatalog(catalog()).single()
+        val mesh = parseAnatomyMesh(meshBytes(), 2)
+        compose.setContent { MedStudyTheme("LIGHT") { Anatomy3DScreen(model, "UZ", AnatomyStore(context, "plain"), FlashStore(context, "plain"),
+            load = { mesh }, viewport = fakeViewport) } }
+        compose.onNodeWithTag("atlas3d_hint").assertExists()
+        compose.onNodeWithTag("atlas3d_mode").assertDoesNotExist()
     }
 
     @Test fun listScreenGroupsModelsAndOpensOne() {

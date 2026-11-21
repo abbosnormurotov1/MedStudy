@@ -17,7 +17,9 @@ import java.security.MessageDigest
  * selectable parts and surface pins; the geometry is a small binary mesh file (also on R2) that is
  * downloaded once, checked against its SHA-256 and kept for offline use.
  */
-data class AnatomyPart(val id: String, val latin: String, val name: TopicTitle, val color: Int)
+/** [schematic]: drawn by MedStudy rather than scanned anatomy; [pathology]: shown only in the model's Pathology view. */
+data class AnatomyPart(val id: String, val latin: String, val name: TopicTitle, val color: Int,
+    val schematic: Boolean = false, val pathology: Boolean = false)
 data class AnatomyPin(val id: String, val latin: String, val name: TopicTitle, val x: Float, val y: Float, val z: Float)
 data class AnatomyModel(val id: String, val subjectUz: String, val topicUz: String, val title: TopicTitle,
     val file: String, val bytes: Long, val sha256: String, val credit: String,
@@ -26,6 +28,8 @@ data class AnatomyModel(val id: String, val subjectUz: String, val topicUz: Stri
     val targets: List<Pair<String, String>> get() = parts.map { it.id to it.latin } + pins.map { it.id to it.latin }
     fun latinOf(id: String) = parts.find { it.id == id }?.latin ?: pins.find { it.id == id }?.latin
     fun nameOf(id: String) = parts.find { it.id == id }?.name ?: pins.find { it.id == id }?.name
+    val hasPathology: Boolean get() = parts.any { it.pathology }
+    val pathologyIds: Set<String> get() = parts.filter { it.pathology }.map { it.id }.toSet()
 }
 
 private val modelIdPattern = Regex("[a-z0-9][a-z0-9-]{0,63}")
@@ -58,7 +62,8 @@ fun parseAnatomyCatalog(text: String): List<AnatomyModel> {
             val o = partsJson.getJSONObject(p)
             val color = o.optString("color", "#E9DFC9")
             require(Regex("#[0-9A-Fa-f]{6}").matches(color)) { "Bad colour in $id" }
-            AnatomyPart(o.getString("id"), o.getString("latin").trim(), title(o, "name"), (0xFF000000 or color.substring(1).toLong(16)).toInt())
+            AnatomyPart(o.getString("id"), o.getString("latin").trim(), title(o, "name"), (0xFF000000 or color.substring(1).toLong(16)).toInt(),
+                o.optBoolean("schematic", false), o.optBoolean("pathology", false))
         }
         require(parts.isNotEmpty()) { "Model $id has no parts" }
         val pinsJson = m.optJSONArray("pins")
@@ -205,8 +210,10 @@ const val FIND_ROUND = 10
  * A "find it" round: up to [FIND_ROUND] targets in a seeded order. Paired pins (left and right transverse
  * process) share a Latin name, so a round asks for each name once and either side counts as correct.
  */
-fun findRound(model: AnatomyModel, seed: Long): List<String> =
-    model.targets.distinctBy { it.second }.map { it.first }.shuffled(kotlin.random.Random(seed)).take(FIND_ROUND)
+/** A "Find it" round; pathology parts take part only while the Pathology view is on. */
+fun findRound(model: AnatomyModel, seed: Long, withPathology: Boolean = false): List<String> =
+    model.targets.filter { withPathology || it.first !in model.pathologyIds }.distinctBy { it.second }.map { it.first }
+        .shuffled(kotlin.random.Random(seed)).take(FIND_ROUND)
 
 fun findCorrect(model: AnatomyModel, target: String, picked: String?): Boolean =
     picked != null && model.latinOf(picked) == model.latinOf(target)
