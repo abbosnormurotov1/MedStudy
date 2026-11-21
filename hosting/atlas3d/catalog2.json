@@ -2,9 +2,6032 @@
  "schema": 1,
  "models": [
   {
+   "id": "whole-body",
+   "subject": "Anatomiya",
+   "topic": "",
+   "title": {
+    "uz": "Butun tana — barcha tizimlar (3D)",
+    "ru": "Всё тело — все системы (3D)",
+    "en": "Whole body — all systems (3D)"
+   },
+   "file": "atlas3d/sys/whole-body.msm",
+   "bytes": 13145117,
+   "sha256": "b7450af750ad23d7a78a328d3dec0cb6a0930815a5a55cbdfe68aeceb39e1bc7",
+   "credit": "Z-Anatomy — the libre 3D atlas of anatomy, CC BY-SA 4.0 (z-anatomy.com), based on BodyParts3D © DBCLS",
+   "parts": [
+    {
+     "id": "skeleton_os_frontale",
+     "latin": "Os frontale",
+     "name": {
+      "uz": "Peshona suyagi",
+      "ru": "Лобная кость",
+      "en": "Frontal bone"
+     },
+     "color": "#EADCC0",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_os_parietale",
+     "latin": "Os parietale",
+     "name": {
+      "uz": "Tepa suyagi",
+      "ru": "Теменная кость",
+      "en": "Parietal bone"
+     },
+     "color": "#E1CFAE",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_os_occipitale",
+     "latin": "Os occipitale",
+     "name": {
+      "uz": "Ensa suyagi",
+      "ru": "Затылочная кость",
+      "en": "Occipital bone"
+     },
+     "color": "#E6D5B6",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_os_temporale",
+     "latin": "Os temporale",
+     "name": {
+      "uz": "Chakka suyagi",
+      "ru": "Височная кость",
+      "en": "Temporal bone"
+     },
+     "color": "#E2CFA8",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_os_sphenoidale",
+     "latin": "Os sphenoidale",
+     "name": {
+      "uz": "Ponasimon suyak",
+      "ru": "Клиновидная кость",
+      "en": "Sphenoid bone"
+     },
+     "color": "#D9B98C",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_os_ethmoidale",
+     "latin": "Os ethmoidale",
+     "name": {
+      "uz": "G‘alvirsimon suyak",
+      "ru": "Решётчатая кость",
+      "en": "Ethmoid bone"
+     },
+     "color": "#E6D3A0",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_maxilla",
+     "latin": "Maxilla",
+     "name": {
+      "uz": "Yuqori jag‘ suyagi",
+      "ru": "Верхняя челюсть",
+      "en": "Maxilla"
+     },
+     "color": "#E1CFAE",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_os_palatinum",
+     "latin": "Os palatinum",
+     "name": {
+      "uz": "Tanglay suyagi",
+      "ru": "Нёбная кость",
+      "en": "Palatine bone"
+     },
+     "color": "#DCC39A",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_os_zygomaticum",
+     "latin": "Os zygomaticum",
+     "name": {
+      "uz": "Yonoq suyagi",
+      "ru": "Скуловая кость",
+      "en": "Zygomatic bone"
+     },
+     "color": "#E5D2AC",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_os_nasale",
+     "latin": "Os nasale",
+     "name": {
+      "uz": "Burun suyagi",
+      "ru": "Носовая кость",
+      "en": "Nasal bone"
+     },
+     "color": "#E6D5B6",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_os_lacrimale",
+     "latin": "Os lacrimale",
+     "name": {
+      "uz": "Ko‘z yosh suyagi",
+      "ru": "Слёзная кость",
+      "en": "Lacrimal bone"
+     },
+     "color": "#D8C29C",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_concha_inf",
+     "latin": "Concha nasalis inferior",
+     "name": {
+      "uz": "Pastki burun chig‘anog‘i",
+      "ru": "Нижняя носовая раковина",
+      "en": "Inferior nasal concha"
+     },
+     "color": "#DCC9A4",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_vomer",
+     "latin": "Vomer",
+     "name": {
+      "uz": "Dimog‘ suyagi (vomer)",
+      "ru": "Сошник",
+      "en": "Vomer"
+     },
+     "color": "#D6BC93",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_mandibula",
+     "latin": "Mandibula",
+     "name": {
+      "uz": "Pastki jag‘ suyagi",
+      "ru": "Нижняя челюсть",
+      "en": "Mandible"
+     },
+     "color": "#EADCC0",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_os_hyoideum",
+     "latin": "Os hyoideum",
+     "name": {
+      "uz": "Til osti suyagi",
+      "ru": "Подъязычная кость",
+      "en": "Hyoid bone"
+     },
+     "color": "#E1CFAE",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_ossicula",
+     "latin": "Ossicula auditus (malleus, incus, stapes)",
+     "name": {
+      "uz": "Eshitish suyakchalari (bolg‘acha, sandon, uzangi)",
+      "ru": "Слуховые косточки (молоточек, наковальня, стремя)",
+      "en": "Auditory ossicles (malleus, incus, stapes)"
+     },
+     "color": "#F0DFA8",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_dentes",
+     "latin": "Dentes",
+     "name": {
+      "uz": "Tishlar",
+      "ru": "Зубы",
+      "en": "Teeth"
+     },
+     "color": "#F6F2E8",
+     "material": "tooth",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_atlas",
+     "latin": "Atlas (vertebra cervicalis I)",
+     "name": {
+      "uz": "Atlant (I bo‘yin umurtqasi)",
+      "ru": "Атлант (I шейный позвонок)",
+      "en": "Atlas (C1)"
+     },
+     "color": "#E3CF72",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_axis",
+     "latin": "Axis (vertebra cervicalis II)",
+     "name": {
+      "uz": "O‘q umurtqa (II bo‘yin umurtqasi)",
+      "ru": "Осевой позвонок (II шейный)",
+      "en": "Axis (C2)"
+     },
+     "color": "#D9C063",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_vert_cerv",
+     "latin": "Vertebrae cervicales III–VII",
+     "name": {
+      "uz": "Bo‘yin umurtqalari (C3–C7)",
+      "ru": "Шейные позвонки (C3–C7)",
+      "en": "Cervical vertebrae (C3–C7)"
+     },
+     "color": "#E8D68A",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_vert_thor",
+     "latin": "Vertebrae thoracicae I–XII",
+     "name": {
+      "uz": "Ko‘krak umurtqalari (T1–T12)",
+      "ru": "Грудные позвонки (T1–T12)",
+      "en": "Thoracic vertebrae (T1–T12)"
+     },
+     "color": "#E5C9A0",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_vert_lumb",
+     "latin": "Vertebrae lumbales I–V",
+     "name": {
+      "uz": "Bel umurtqalari (L1–L5)",
+      "ru": "Поясничные позвонки (L1–L5)",
+      "en": "Lumbar vertebrae (L1–L5)"
+     },
+     "color": "#DDB98A",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_os_sacrum",
+     "latin": "Os sacrum",
+     "name": {
+      "uz": "Dumg‘aza suyagi",
+      "ru": "Крестец",
+      "en": "Sacrum"
+     },
+     "color": "#D8BE96",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_os_coccygis",
+     "latin": "Os coccygis",
+     "name": {
+      "uz": "Dum suyagi",
+      "ru": "Копчик",
+      "en": "Coccyx"
+     },
+     "color": "#CFB48A",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_costa_1",
+     "latin": "Costa I",
+     "name": {
+      "uz": "I qovurg‘a",
+      "ru": "Первое ребро",
+      "en": "First rib"
+     },
+     "color": "#EADBC0",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_costa_2",
+     "latin": "Costa II",
+     "name": {
+      "uz": "II qovurg‘a",
+      "ru": "Второе ребро",
+      "en": "Second rib"
+     },
+     "color": "#E2D0B0",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_costa_3",
+     "latin": "Costa III",
+     "name": {
+      "uz": "III qovurg‘a",
+      "ru": "Третье ребро",
+      "en": "Third rib"
+     },
+     "color": "#EADBC0",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_costa_4",
+     "latin": "Costa IV",
+     "name": {
+      "uz": "IV qovurg‘a",
+      "ru": "Четвёртое ребро",
+      "en": "Fourth rib"
+     },
+     "color": "#E2D0B0",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_costa_5",
+     "latin": "Costa V",
+     "name": {
+      "uz": "V qovurg‘a",
+      "ru": "Пятое ребро",
+      "en": "Fifth rib"
+     },
+     "color": "#EADBC0",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_costa_6",
+     "latin": "Costa VI",
+     "name": {
+      "uz": "VI qovurg‘a",
+      "ru": "Шестое ребро",
+      "en": "Sixth rib"
+     },
+     "color": "#E2D0B0",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_costa_7",
+     "latin": "Costa VII",
+     "name": {
+      "uz": "VII qovurg‘a",
+      "ru": "Седьмое ребро",
+      "en": "Seventh rib"
+     },
+     "color": "#EADBC0",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_costa_8",
+     "latin": "Costa VIII",
+     "name": {
+      "uz": "VIII qovurg‘a",
+      "ru": "Восьмое ребро",
+      "en": "Eighth rib"
+     },
+     "color": "#E2D0B0",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_costa_9",
+     "latin": "Costa IX",
+     "name": {
+      "uz": "IX qovurg‘a",
+      "ru": "Девятое ребро",
+      "en": "Ninth rib"
+     },
+     "color": "#EADBC0",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_costa_10",
+     "latin": "Costa X",
+     "name": {
+      "uz": "X qovurg‘a",
+      "ru": "Десятое ребро",
+      "en": "Tenth rib"
+     },
+     "color": "#E2D0B0",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_costa_11",
+     "latin": "Costa XI",
+     "name": {
+      "uz": "XI qovurg‘a",
+      "ru": "Одиннадцатое ребро",
+      "en": "Eleventh rib"
+     },
+     "color": "#EADBC0",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_costa_12",
+     "latin": "Costa XII",
+     "name": {
+      "uz": "XII qovurg‘a",
+      "ru": "Двенадцатое ребро",
+      "en": "Twelfth rib"
+     },
+     "color": "#E2D0B0",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_cart_costales",
+     "latin": "Cartilagines costales",
+     "name": {
+      "uz": "Qovurg‘a tog‘aylari",
+      "ru": "Рёберные хрящи",
+      "en": "Costal cartilages"
+     },
+     "color": "#B9D0DC",
+     "material": "cartilage",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_manubrium",
+     "latin": "Manubrium sterni",
+     "name": {
+      "uz": "To‘sh dastasi",
+      "ru": "Рукоятка грудины",
+      "en": "Manubrium of sternum"
+     },
+     "color": "#E1CFAE",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_corpus_sterni",
+     "latin": "Corpus sterni",
+     "name": {
+      "uz": "To‘sh tanasi",
+      "ru": "Тело грудины",
+      "en": "Body of sternum"
+     },
+     "color": "#EADCC0",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_xiphoid",
+     "latin": "Processus xiphoideus",
+     "name": {
+      "uz": "Xanjarsimon o‘siq",
+      "ru": "Мечевидный отросток",
+      "en": "Xiphoid process"
+     },
+     "color": "#E8E0CF",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_clavicula",
+     "latin": "Clavicula",
+     "name": {
+      "uz": "O‘mrov suyagi",
+      "ru": "Ключица",
+      "en": "Clavicle"
+     },
+     "color": "#E1CFAE",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_scapula",
+     "latin": "Scapula",
+     "name": {
+      "uz": "Kurak suyagi",
+      "ru": "Лопатка",
+      "en": "Scapula"
+     },
+     "color": "#EADCC0",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_humerus",
+     "latin": "Humerus",
+     "name": {
+      "uz": "Yelka suyagi",
+      "ru": "Плечевая кость",
+      "en": "Humerus"
+     },
+     "color": "#E6D5B6",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_radius",
+     "latin": "Radius",
+     "name": {
+      "uz": "Bilak suyagi (nur suyagi)",
+      "ru": "Лучевая кость",
+      "en": "Radius"
+     },
+     "color": "#E6D0A6",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_ulna",
+     "latin": "Ulna",
+     "name": {
+      "uz": "Tirsak suyagi",
+      "ru": "Локтевая кость",
+      "en": "Ulna"
+     },
+     "color": "#DCC297",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_scaphoideum",
+     "latin": "Os scaphoideum",
+     "name": {
+      "uz": "Qayiqsimon suyak (kaft usti)",
+      "ru": "Ладьевидная кость (запястья)",
+      "en": "Scaphoid"
+     },
+     "color": "#E9C98F",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_lunatum",
+     "latin": "Os lunatum",
+     "name": {
+      "uz": "Yarim oysimon suyak",
+      "ru": "Полулунная кость",
+      "en": "Lunate"
+     },
+     "color": "#DDB57C",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_triquetrum",
+     "latin": "Os triquetrum",
+     "name": {
+      "uz": "Uch qirrali suyak",
+      "ru": "Трёхгранная кость",
+      "en": "Triquetrum"
+     },
+     "color": "#E8D19C",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_pisiforme",
+     "latin": "Os pisiforme",
+     "name": {
+      "uz": "No‘xatsimon suyak",
+      "ru": "Гороховидная кость",
+      "en": "Pisiform"
+     },
+     "color": "#F0D9A6",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_trapezium",
+     "latin": "Os trapezium",
+     "name": {
+      "uz": "Katta trapetsiyasimon suyak",
+      "ru": "Кость-трапеция",
+      "en": "Trapezium"
+     },
+     "color": "#D8B586",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_trapezoideum",
+     "latin": "Os trapezoideum",
+     "name": {
+      "uz": "Kichik trapetsiyasimon suyak",
+      "ru": "Трапециевидная кость",
+      "en": "Trapezoid"
+     },
+     "color": "#E3C38E",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_capitatum",
+     "latin": "Os capitatum",
+     "name": {
+      "uz": "Boshchali suyak",
+      "ru": "Головчатая кость",
+      "en": "Capitate"
+     },
+     "color": "#EBCD94",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_hamatum",
+     "latin": "Os hamatum",
+     "name": {
+      "uz": "Ilmoqli suyak",
+      "ru": "Крючковидная кость",
+      "en": "Hamate"
+     },
+     "color": "#D5B07E",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_metacarpi",
+     "latin": "Ossa metacarpi I–V",
+     "name": {
+      "uz": "Kaft suyaklari",
+      "ru": "Пястные кости",
+      "en": "Metacarpal bones"
+     },
+     "color": "#E1CFAE",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_phalanges_manus",
+     "latin": "Phalanges digitorum manus",
+     "name": {
+      "uz": "Qo‘l barmoqlari falangalari",
+      "ru": "Фаланги пальцев кисти",
+      "en": "Phalanges of the hand"
+     },
+     "color": "#EADCC0",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_os_coxae",
+     "latin": "Os coxae",
+     "name": {
+      "uz": "Chanoq suyagi",
+      "ru": "Тазовая кость",
+      "en": "Hip bone"
+     },
+     "color": "#DFC9A2",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_femur",
+     "latin": "Femur",
+     "name": {
+      "uz": "Son suyagi",
+      "ru": "Бедренная кость",
+      "en": "Femur"
+     },
+     "color": "#EADCC0",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_patella",
+     "latin": "Patella",
+     "name": {
+      "uz": "Tizza qopqog‘i",
+      "ru": "Надколенник",
+      "en": "Patella"
+     },
+     "color": "#E8CF98",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_tibia",
+     "latin": "Tibia",
+     "name": {
+      "uz": "Katta boldir suyagi",
+      "ru": "Большеберцовая кость",
+      "en": "Tibia"
+     },
+     "color": "#E6D5B6",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_fibula",
+     "latin": "Fibula",
+     "name": {
+      "uz": "Kichik boldir suyagi",
+      "ru": "Малоберцовая кость",
+      "en": "Fibula"
+     },
+     "color": "#D9BE91",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_talus",
+     "latin": "Talus",
+     "name": {
+      "uz": "Oshiq suyagi",
+      "ru": "Таранная кость",
+      "en": "Talus"
+     },
+     "color": "#E9C98F",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_calcaneus",
+     "latin": "Calcaneus",
+     "name": {
+      "uz": "Tovon suyagi",
+      "ru": "Пяточная кость",
+      "en": "Calcaneus"
+     },
+     "color": "#DDB57C",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_naviculare",
+     "latin": "Os naviculare",
+     "name": {
+      "uz": "Qayiqsimon suyak (oyoq)",
+      "ru": "Ладьевидная кость (стопы)",
+      "en": "Navicular"
+     },
+     "color": "#E8D19C",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_cuboideum",
+     "latin": "Os cuboideum",
+     "name": {
+      "uz": "Kubsimon suyak",
+      "ru": "Кубовидная кость",
+      "en": "Cuboid"
+     },
+     "color": "#D8B586",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_cuneiformia",
+     "latin": "Ossa cuneiformia",
+     "name": {
+      "uz": "Ponasimon suyaklar (oyoq)",
+      "ru": "Клиновидные кости (стопы)",
+      "en": "Cuneiform bones"
+     },
+     "color": "#EBCD94",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_metatarsi",
+     "latin": "Ossa metatarsi I–V",
+     "name": {
+      "uz": "Oyoq kaft suyaklari",
+      "ru": "Плюсневые кости",
+      "en": "Metatarsal bones"
+     },
+     "color": "#E1CFAE",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "skeleton_phalanges_pedis",
+     "latin": "Phalanges digitorum pedis",
+     "name": {
+      "uz": "Oyoq barmoqlari falangalari",
+      "ru": "Фаланги пальцев стопы",
+      "en": "Phalanges of the foot"
+     },
+     "color": "#EADCC0",
+     "material": "bone",
+     "layer": "skeleton"
+    },
+    {
+     "id": "joints_art_tmj",
+     "latin": "Articulatio temporomandibularis",
+     "name": {
+      "uz": "Chakka-pastki jag‘ bo‘g‘imi",
+      "ru": "Височно-нижнечелюстной сустав",
+      "en": "Temporomandibular joint"
+     },
+     "color": "#E9DFC8",
+     "material": "ligament",
+     "layer": "joints"
+    },
+    {
+     "id": "joints_disci_iv",
+     "latin": "Disci intervertebrales",
+     "name": {
+      "uz": "Umurtqalararo disklar",
+      "ru": "Межпозвоночные диски",
+      "en": "Intervertebral discs"
+     },
+     "color": "#BCD3E0",
+     "material": "cartilage",
+     "layer": "joints"
+    },
+    {
+     "id": "joints_nuclei_pulposi",
+     "latin": "Nuclei pulposi",
+     "name": {
+      "uz": "Ilikli yadrolar",
+      "ru": "Студенистые ядра",
+      "en": "Nuclei pulposi"
+     },
+     "color": "#9FC0D6",
+     "material": "cartilage",
+     "layer": "joints"
+    },
+    {
+     "id": "joints_ligg_longitudinalia",
+     "latin": "Ligamenta longitudinalia anterius et posterius",
+     "name": {
+      "uz": "Oldingi va orqa bo‘ylama boylamlar",
+      "ru": "Передняя и задняя продольные связки",
+      "en": "Anterior and posterior longitudinal ligaments"
+     },
+     "color": "#EDE2CC",
+     "material": "ligament",
+     "layer": "joints"
+    },
+    {
+     "id": "joints_ligg_flava",
+     "latin": "Ligamenta flava",
+     "name": {
+      "uz": "Sariq boylamlar",
+      "ru": "Жёлтые связки",
+      "en": "Ligamenta flava"
+     },
+     "color": "#E8CF7A",
+     "material": "ligament",
+     "layer": "joints"
+    },
+    {
+     "id": "joints_ligg_spinalia",
+     "latin": "Ligg. interspinalia, supraspinale, intertransversaria et nuchae",
+     "name": {
+      "uz": "Qirralararo, qirra usti, ko‘ndalang o‘siqlararo va ensa boylamlari",
+      "ru": "Межостистые, надостистая, межпоперечные и выйная связки",
+      "en": "Interspinous, supraspinous, intertransverse and nuchal ligaments"
+     },
+     "color": "#F1E6CF",
+     "material": "ligament",
+     "layer": "joints"
+    },
+    {
+     "id": "joints_art_costovertebrales",
+     "latin": "Articulationes costovertebrales et sternoclaviculares",
+     "name": {
+      "uz": "Qovurg‘a-umurtqa va to‘sh-o‘mrov bo‘g‘imlari",
+      "ru": "Рёберно-позвоночные и грудино-ключичные суставы",
+      "en": "Costovertebral and sternoclavicular joints"
+     },
+     "color": "#E2D4B8",
+     "material": "ligament",
+     "layer": "joints"
+    },
+    {
+     "id": "joints_membranae_intercostales",
+     "latin": "Membranae intercostales",
+     "name": {
+      "uz": "Qovurg‘alararo pardalar",
+      "ru": "Межрёберные мембраны",
+      "en": "Intercostal membranes"
+     },
+     "color": "#EDE2CC",
+     "material": "ligament",
+     "layer": "joints"
+    },
+    {
+     "id": "joints_lig_acromioclav",
+     "latin": "Articulatio acromioclavicularis et ligg. scapulae",
+     "name": {
+      "uz": "Akromion-o‘mrov bo‘g‘imi va kurak boylamlari",
+      "ru": "Акромиально-ключичный сустав и связки лопатки",
+      "en": "Acromioclavicular joint and ligaments of the scapula"
+     },
+     "color": "#E9DFC8",
+     "material": "ligament",
+     "layer": "joints"
+    },
+    {
+     "id": "joints_art_humeri",
+     "latin": "Articulatio humeri",
+     "name": {
+      "uz": "Yelka bo‘g‘imi",
+      "ru": "Плечевой сустав",
+      "en": "Glenohumeral (shoulder) joint"
+     },
+     "color": "#F1E6CF",
+     "material": "ligament",
+     "layer": "joints"
+    },
+    {
+     "id": "joints_art_cubiti",
+     "latin": "Articulatio cubiti",
+     "name": {
+      "uz": "Tirsak bo‘g‘imi",
+      "ru": "Локтевой сустав",
+      "en": "Elbow joint"
+     },
+     "color": "#E2D4B8",
+     "material": "ligament",
+     "layer": "joints"
+    },
+    {
+     "id": "joints_membr_interossea_antebrachii",
+     "latin": "Membrana interossea antebrachii",
+     "name": {
+      "uz": "Bilak suyaklararo pardasi",
+      "ru": "Межкостная перепонка предплечья",
+      "en": "Interosseous membrane of forearm"
+     },
+     "color": "#EDE2CC",
+     "material": "ligament",
+     "layer": "joints"
+    },
+    {
+     "id": "joints_art_radiocarpalis",
+     "latin": "Articulatio radiocarpalis et articulationes carpi",
+     "name": {
+      "uz": "Bilak-kaft usti bo‘g‘imi va kaft usti bo‘g‘imlari",
+      "ru": "Лучезапястный сустав и суставы запястья",
+      "en": "Wrist and carpal joints"
+     },
+     "color": "#E9DFC8",
+     "material": "ligament",
+     "layer": "joints"
+    },
+    {
+     "id": "joints_art_manus",
+     "latin": "Articulationes manus (carpometacarpales, metacarpophalangeae, interphalangeae)",
+     "name": {
+      "uz": "Qo‘l panjasi bo‘g‘imlari",
+      "ru": "Суставы кисти",
+      "en": "Joints of the hand"
+     },
+     "color": "#F1E6CF",
+     "material": "ligament",
+     "layer": "joints"
+    },
+    {
+     "id": "joints_art_sacroiliaca",
+     "latin": "Articulatio sacroiliaca et ligg. pelvis",
+     "name": {
+      "uz": "Dumg‘aza-yonbosh bo‘g‘imi va chanoq boylamlari",
+      "ru": "Крестцово-подвздошный сустав и связки таза",
+      "en": "Sacro-iliac joint and pelvic ligaments"
+     },
+     "color": "#E2D4B8",
+     "material": "ligament",
+     "layer": "joints"
+    },
+    {
+     "id": "joints_symphysis_pubica",
+     "latin": "Symphysis pubica",
+     "name": {
+      "uz": "Qov birlashmasi",
+      "ru": "Лобковый симфиз",
+      "en": "Pubic symphysis"
+     },
+     "color": "#C6D8E2",
+     "material": "cartilage",
+     "layer": "joints"
+    },
+    {
+     "id": "joints_art_coxae",
+     "latin": "Articulatio coxae",
+     "name": {
+      "uz": "Chanoq-son bo‘g‘imi",
+      "ru": "Тазобедренный сустав",
+      "en": "Hip joint"
+     },
+     "color": "#E9DFC8",
+     "material": "ligament",
+     "layer": "joints"
+    },
+    {
+     "id": "joints_art_genus_capsula",
+     "latin": "Capsula articularis genus et ligg. collateralia",
+     "name": {
+      "uz": "Tizza bo‘g‘imi xaltasi va yon boylamlari",
+      "ru": "Капсула и коллатеральные связки коленного сустава",
+      "en": "Knee capsule and collateral ligaments"
+     },
+     "color": "#F1E6CF",
+     "material": "ligament",
+     "layer": "joints"
+    },
+    {
+     "id": "joints_ligg_cruciata",
+     "latin": "Ligamenta cruciata genus",
+     "name": {
+      "uz": "Tizzaning chalishtirma boylamlari",
+      "ru": "Крестообразные связки колена",
+      "en": "Cruciate ligaments of the knee"
+     },
+     "color": "#F3D9A4",
+     "material": "ligament",
+     "layer": "joints"
+    },
+    {
+     "id": "joints_menisci",
+     "latin": "Menisci medialis et lateralis",
+     "name": {
+      "uz": "Medial va lateral meniskalar",
+      "ru": "Медиальный и латеральный мениски",
+      "en": "Medial and lateral menisci"
+     },
+     "color": "#B4CEDF",
+     "material": "cartilage",
+     "layer": "joints"
+    },
+    {
+     "id": "joints_corpus_adiposum",
+     "latin": "Corpus adiposum infrapatellare",
+     "name": {
+      "uz": "Tizza qopqog‘i osti yog‘ tanachasi",
+      "ru": "Поднадколенниковое жировое тело",
+      "en": "Infrapatellar fat pad"
+     },
+     "color": "#F2D27A",
+     "material": "fat",
+     "layer": "joints"
+    },
+    {
+     "id": "joints_art_tibiofibularis",
+     "latin": "Articulationes tibiofibulares et membrana interossea cruris",
+     "name": {
+      "uz": "Katta va kichik boldir suyaklari birikmalari",
+      "ru": "Межберцовые соединения",
+      "en": "Tibiofibular joints and interosseous membrane"
+     },
+     "color": "#F1E6CF",
+     "material": "ligament",
+     "layer": "joints"
+    },
+    {
+     "id": "joints_art_talocruralis",
+     "latin": "Articulatio talocruralis",
+     "name": {
+      "uz": "Boldir-oshiq (to‘piq) bo‘g‘imi",
+      "ru": "Голеностопный сустав",
+      "en": "Ankle joint"
+     },
+     "color": "#E2D4B8",
+     "material": "ligament",
+     "layer": "joints"
+    },
+    {
+     "id": "joints_art_tarsi",
+     "latin": "Articulationes tarsi",
+     "name": {
+      "uz": "Oyoq kaft usti bo‘g‘imlari",
+      "ru": "Суставы предплюсны",
+      "en": "Tarsal joints"
+     },
+     "color": "#EDE2CC",
+     "material": "ligament",
+     "layer": "joints"
+    },
+    {
+     "id": "joints_art_pedis",
+     "latin": "Articulationes pedis distales",
+     "name": {
+      "uz": "Oyoq panjasining distal bo‘g‘imlari",
+      "ru": "Дистальные суставы стопы",
+      "en": "Distal joints of the foot"
+     },
+     "color": "#E9DFC8",
+     "material": "ligament",
+     "layer": "joints"
+    },
+    {
+     "id": "muscles_m_occipitofrontalis",
+     "latin": "Musculus occipitofrontalis et galea aponeurotica",
+     "name": {
+      "uz": "Ensa-peshona muskuli va pay dubulg‘asi",
+      "ru": "Затылочно-лобная мышца и сухожильный шлем",
+      "en": "Occipitofrontalis and epicranial aponeurosis"
+     },
+     "color": "#B5473D",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_orbicularis_oculi",
+     "latin": "Musculus orbicularis oculi",
+     "name": {
+      "uz": "Ko‘zning aylana muskuli",
+      "ru": "Круговая мышца глаза",
+      "en": "Orbicularis oculi"
+     },
+     "color": "#C25A4C",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_corrugator",
+     "latin": "Musculus corrugator supercilii et m. procerus",
+     "name": {
+      "uz": "Qosh chimiruvchi muskul va burun qirrasi muskuli",
+      "ru": "Мышца, сморщивающая бровь, и мышца гордецов",
+      "en": "Corrugator supercilii and procerus"
+     },
+     "color": "#A53B33",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_nasalis",
+     "latin": "Musculus nasalis et m. depressor septi nasi",
+     "name": {
+      "uz": "Burun muskuli",
+      "ru": "Носовая мышца",
+      "en": "Nasalis"
+     },
+     "color": "#CC6656",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_levator_labii",
+     "latin": "Musculus levator labii superioris (et alaeque nasi)",
+     "name": {
+      "uz": "Yuqori labni ko‘taruvchi muskul",
+      "ru": "Мышца, поднимающая верхнюю губу",
+      "en": "Levator labii superioris"
+     },
+     "color": "#9E3A31",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_zygomaticus_major",
+     "latin": "Musculus zygomaticus major",
+     "name": {
+      "uz": "Katta yonoq muskuli",
+      "ru": "Большая скуловая мышца",
+      "en": "Zygomaticus major"
+     },
+     "color": "#BA4E42",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_zygomaticus_minor",
+     "latin": "Musculus zygomaticus minor",
+     "name": {
+      "uz": "Kichik yonoq muskuli",
+      "ru": "Малая скуловая мышца",
+      "en": "Zygomaticus minor"
+     },
+     "color": "#D07060",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_risorius",
+     "latin": "Musculus risorius",
+     "name": {
+      "uz": "Kulgi muskuli",
+      "ru": "Мышца смеха",
+      "en": "Risorius"
+     },
+     "color": "#A8463B",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_levator_anguli",
+     "latin": "Musculus levator anguli oris",
+     "name": {
+      "uz": "Og‘iz burchagini ko‘taruvchi muskul",
+      "ru": "Мышца, поднимающая угол рта",
+      "en": "Levator anguli oris"
+     },
+     "color": "#B5473D",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_depressor_anguli",
+     "latin": "Musculus depressor anguli oris",
+     "name": {
+      "uz": "Og‘iz burchagini tushiruvchi muskul",
+      "ru": "Мышца, опускающая угол рта",
+      "en": "Depressor anguli oris"
+     },
+     "color": "#C25A4C",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_depressor_labii",
+     "latin": "Musculus depressor labii inferioris",
+     "name": {
+      "uz": "Pastki labni tushiruvchi muskul",
+      "ru": "Мышца, опускающая нижнюю губу",
+      "en": "Depressor labii inferioris"
+     },
+     "color": "#A53B33",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_mentalis",
+     "latin": "Musculus mentalis",
+     "name": {
+      "uz": "Iyak muskuli",
+      "ru": "Подбородочная мышца",
+      "en": "Mentalis"
+     },
+     "color": "#CC6656",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_orbicularis_oris",
+     "latin": "Musculus orbicularis oris",
+     "name": {
+      "uz": "Og‘izning aylana muskuli",
+      "ru": "Круговая мышца рта",
+      "en": "Orbicularis oris"
+     },
+     "color": "#9E3A31",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_buccinator",
+     "latin": "Musculus buccinator",
+     "name": {
+      "uz": "Lunj muskuli",
+      "ru": "Щёчная мышца",
+      "en": "Buccinator"
+     },
+     "color": "#BA4E42",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_platysma",
+     "latin": "Platysma",
+     "name": {
+      "uz": "Bo‘yin teri osti muskuli",
+      "ru": "Подкожная мышца шеи",
+      "en": "Platysma"
+     },
+     "color": "#D07060",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_masseter",
+     "latin": "Musculus masseter",
+     "name": {
+      "uz": "Chaynov muskuli",
+      "ru": "Жевательная мышца",
+      "en": "Masseter"
+     },
+     "color": "#A8463B",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_temporalis",
+     "latin": "Musculus temporalis",
+     "name": {
+      "uz": "Chakka muskuli",
+      "ru": "Височная мышца",
+      "en": "Temporalis"
+     },
+     "color": "#B5473D",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_pterygoideus_med",
+     "latin": "Musculus pterygoideus medialis",
+     "name": {
+      "uz": "Medial qanotsimon muskul",
+      "ru": "Медиальная крыловидная мышца",
+      "en": "Medial pterygoid"
+     },
+     "color": "#C25A4C",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_pterygoideus_lat",
+     "latin": "Musculus pterygoideus lateralis",
+     "name": {
+      "uz": "Lateral qanotsimon muskul",
+      "ru": "Латеральная крыловидная мышца",
+      "en": "Lateral pterygoid"
+     },
+     "color": "#A53B33",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_sternocleidomastoideus",
+     "latin": "Musculus sternocleidomastoideus",
+     "name": {
+      "uz": "To‘sh-o‘mrov-so‘rg‘ichsimon muskul",
+      "ru": "Грудино-ключично-сосцевидная мышца",
+      "en": "Sternocleidomastoid"
+     },
+     "color": "#CC6656",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_digastricus",
+     "latin": "Musculus digastricus",
+     "name": {
+      "uz": "Ikki qorinchali muskul",
+      "ru": "Двубрюшная мышца",
+      "en": "Digastric"
+     },
+     "color": "#9E3A31",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_stylohyoideus",
+     "latin": "Musculus stylohyoideus",
+     "name": {
+      "uz": "Bigizsimon-til osti muskuli",
+      "ru": "Шилоподъязычная мышца",
+      "en": "Stylohyoid"
+     },
+     "color": "#BA4E42",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_mylohyoideus",
+     "latin": "Musculus mylohyoideus",
+     "name": {
+      "uz": "Jag‘-til osti muskuli",
+      "ru": "Челюстно-подъязычная мышца",
+      "en": "Mylohyoid"
+     },
+     "color": "#D07060",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_geniohyoideus",
+     "latin": "Musculus geniohyoideus",
+     "name": {
+      "uz": "Iyak-til osti muskuli",
+      "ru": "Подбородочно-подъязычная мышца",
+      "en": "Geniohyoid"
+     },
+     "color": "#A8463B",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_sternohyoideus",
+     "latin": "Musculus sternohyoideus",
+     "name": {
+      "uz": "To‘sh-til osti muskuli",
+      "ru": "Грудино-подъязычная мышца",
+      "en": "Sternohyoid"
+     },
+     "color": "#B5473D",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_sternothyroideus",
+     "latin": "Musculus sternothyroideus",
+     "name": {
+      "uz": "To‘sh-qalqonsimon muskul",
+      "ru": "Грудино-щитовидная мышца",
+      "en": "Sternothyroid"
+     },
+     "color": "#C25A4C",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_thyrohyoideus",
+     "latin": "Musculus thyrohyoideus",
+     "name": {
+      "uz": "Qalqonsimon-til osti muskuli",
+      "ru": "Щитоподъязычная мышца",
+      "en": "Thyrohyoid"
+     },
+     "color": "#A53B33",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_omohyoideus",
+     "latin": "Musculus omohyoideus",
+     "name": {
+      "uz": "Kurak-til osti muskuli",
+      "ru": "Лопаточно-подъязычная мышца",
+      "en": "Omohyoid"
+     },
+     "color": "#CC6656",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_mm_scaleni",
+     "latin": "Musculi scaleni (anterior, medius, posterior)",
+     "name": {
+      "uz": "Narvonsimon muskullar",
+      "ru": "Лестничные мышцы",
+      "en": "Scalene muscles"
+     },
+     "color": "#9E3A31",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_longus_colli",
+     "latin": "Musculi longus colli et longus capitis",
+     "name": {
+      "uz": "Bo‘yin va boshning uzun muskullari",
+      "ru": "Длинные мышцы шеи и головы",
+      "en": "Longus colli and longus capitis"
+     },
+     "color": "#BA4E42",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_mm_suboccipitales",
+     "latin": "Musculi suboccipitales",
+     "name": {
+      "uz": "Ensa osti muskullari",
+      "ru": "Подзатылочные мышцы",
+      "en": "Suboccipital muscles"
+     },
+     "color": "#D07060",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_splenius",
+     "latin": "Musculi splenius capitis et colli",
+     "name": {
+      "uz": "Boshning va bo‘yinning tasmasimon muskullari",
+      "ru": "Ременные мышцы головы и шеи",
+      "en": "Splenius capitis and cervicis"
+     },
+     "color": "#A8463B",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_levator_scapulae",
+     "latin": "Musculus levator scapulae",
+     "name": {
+      "uz": "Kurakni ko‘taruvchi muskul",
+      "ru": "Мышца, поднимающая лопатку",
+      "en": "Levator scapulae"
+     },
+     "color": "#B5473D",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_lingua_mm",
+     "latin": "Musculi genioglossus et hyoglossus",
+     "name": {
+      "uz": "Tilning iyak-til va til osti-til muskullari",
+      "ru": "Подбородочно-язычная и подъязычно-язычная мышцы",
+      "en": "Genioglossus and hyoglossus"
+     },
+     "color": "#C25A4C",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_mm_constrictores",
+     "latin": "Musculi constrictores pharyngis",
+     "name": {
+      "uz": "Halqum siquvchi muskullari",
+      "ru": "Констрикторы глотки",
+      "en": "Pharyngeal constrictors"
+     },
+     "color": "#A53B33",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_mm_levatores_pharyngis",
+     "latin": "Musculi stylopharyngeus et palatopharyngeus",
+     "name": {
+      "uz": "Bigizsimon-halqum va tanglay-halqum muskullari",
+      "ru": "Шилоглоточная и нёбно-глоточная мышцы",
+      "en": "Stylopharyngeus and palatopharyngeus"
+     },
+     "color": "#CC6656",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_fascia_cervicalis",
+     "latin": "Lamina superficialis fasciae cervicalis et fascia temporalis",
+     "name": {
+      "uz": "Bo‘yin fassiyasining yuza plastinkasi va chakka fassiyasi",
+      "ru": "Поверхностная пластинка шейной фасции и височная фасция",
+      "en": "Superficial cervical and temporal fascia"
+     },
+     "color": "#E6DCCB",
+     "material": "tendon",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_trapezius",
+     "latin": "Musculus trapezius",
+     "name": {
+      "uz": "Trapetsiyasimon muskul",
+      "ru": "Трапециевидная мышца",
+      "en": "Trapezius"
+     },
+     "color": "#BA4E42",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_latissimus_dorsi",
+     "latin": "Musculus latissimus dorsi",
+     "name": {
+      "uz": "Orqaning serbar muskuli",
+      "ru": "Широчайшая мышца спины",
+      "en": "Latissimus dorsi"
+     },
+     "color": "#D07060",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_rhomboideus_major",
+     "latin": "Musculus rhomboideus major",
+     "name": {
+      "uz": "Katta rombsimon muskul",
+      "ru": "Большая ромбовидная мышца",
+      "en": "Rhomboid major"
+     },
+     "color": "#A8463B",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_rhomboideus_minor",
+     "latin": "Musculus rhomboideus minor",
+     "name": {
+      "uz": "Kichik rombsimon muskul",
+      "ru": "Малая ромбовидная мышца",
+      "en": "Rhomboid minor"
+     },
+     "color": "#B5473D",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_serratus_post_sup",
+     "latin": "Musculus serratus posterior superior",
+     "name": {
+      "uz": "Yuqori orqa tishli muskul",
+      "ru": "Верхняя задняя зубчатая мышца",
+      "en": "Serratus posterior superior"
+     },
+     "color": "#C25A4C",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_serratus_post_inf",
+     "latin": "Musculus serratus posterior inferior",
+     "name": {
+      "uz": "Pastki orqa tishli muskul",
+      "ru": "Нижняя задняя зубчатая мышца",
+      "en": "Serratus posterior inferior"
+     },
+     "color": "#A53B33",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_iliocostalis",
+     "latin": "Musculus iliocostalis",
+     "name": {
+      "uz": "Yonbosh-qovurg‘a muskuli",
+      "ru": "Подвздошно-рёберная мышца",
+      "en": "Iliocostalis"
+     },
+     "color": "#CC6656",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_longissimus",
+     "latin": "Musculus longissimus",
+     "name": {
+      "uz": "Eng uzun muskul",
+      "ru": "Длиннейшая мышца",
+      "en": "Longissimus"
+     },
+     "color": "#9E3A31",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_spinalis",
+     "latin": "Musculus spinalis",
+     "name": {
+      "uz": "Qirrali muskul",
+      "ru": "Остистая мышца",
+      "en": "Spinalis"
+     },
+     "color": "#BA4E42",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_semispinalis",
+     "latin": "Musculus semispinalis",
+     "name": {
+      "uz": "Yarim qirrali muskul",
+      "ru": "Полуостистая мышца",
+      "en": "Semispinalis"
+     },
+     "color": "#D07060",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_mm_transversospinales",
+     "latin": "Musculi multifidi et rotatores",
+     "name": {
+      "uz": "Ko‘p bo‘lakli va aylantiruvchi muskullar",
+      "ru": "Многораздельные мышцы и мышцы-вращатели",
+      "en": "Multifidus and rotatores"
+     },
+     "color": "#A8463B",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_mm_interspinales",
+     "latin": "Musculi interspinales et intertransversarii",
+     "name": {
+      "uz": "Qirralararo va ko‘ndalang o‘siqlararo muskullar",
+      "ru": "Межостистые и межпоперечные мышцы",
+      "en": "Interspinales and intertransversarii"
+     },
+     "color": "#B5473D",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_mm_levatores_costarum",
+     "latin": "Musculi levatores costarum",
+     "name": {
+      "uz": "Qovurg‘alarni ko‘taruvchi muskullar",
+      "ru": "Мышцы, поднимающие рёбра",
+      "en": "Levatores costarum"
+     },
+     "color": "#C25A4C",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_fascia_thoracolumbalis",
+     "latin": "Fascia thoracolumbalis",
+     "name": {
+      "uz": "Ko‘krak-bel fassiyasi",
+      "ru": "Пояснично-грудная фасция",
+      "en": "Thoracolumbar fascia"
+     },
+     "color": "#E6DCCB",
+     "material": "tendon",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_pectoralis_major",
+     "latin": "Musculus pectoralis major",
+     "name": {
+      "uz": "Katta ko‘krak muskuli",
+      "ru": "Большая грудная мышца",
+      "en": "Pectoralis major"
+     },
+     "color": "#CC6656",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_pectoralis_minor",
+     "latin": "Musculus pectoralis minor",
+     "name": {
+      "uz": "Kichik ko‘krak muskuli",
+      "ru": "Малая грудная мышца",
+      "en": "Pectoralis minor"
+     },
+     "color": "#9E3A31",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_subclavius",
+     "latin": "Musculus subclavius",
+     "name": {
+      "uz": "O‘mrov osti muskuli",
+      "ru": "Подключичная мышца",
+      "en": "Subclavius"
+     },
+     "color": "#BA4E42",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_serratus_anterior",
+     "latin": "Musculus serratus anterior",
+     "name": {
+      "uz": "Oldingi tishli muskul",
+      "ru": "Передняя зубчатая мышца",
+      "en": "Serratus anterior"
+     },
+     "color": "#D07060",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_mm_intercostales_ext",
+     "latin": "Musculi intercostales externi",
+     "name": {
+      "uz": "Tashqi qovurg‘alararo muskullar",
+      "ru": "Наружные межрёберные мышцы",
+      "en": "External intercostal muscles"
+     },
+     "color": "#A8463B",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_mm_intercostales_int",
+     "latin": "Musculi intercostales interni et intimi",
+     "name": {
+      "uz": "Ichki va eng ichki qovurg‘alararo muskullar",
+      "ru": "Внутренние и самые внутренние межрёберные мышцы",
+      "en": "Internal and innermost intercostal muscles"
+     },
+     "color": "#B5473D",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_transversus_thoracis",
+     "latin": "Musculus transversus thoracis",
+     "name": {
+      "uz": "Ko‘krakning ko‘ndalang muskuli",
+      "ru": "Поперечная мышца груди",
+      "en": "Transversus thoracis"
+     },
+     "color": "#C25A4C",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_diaphragma",
+     "latin": "Diaphragma",
+     "name": {
+      "uz": "Diafragma (ko‘krak-qorin to‘sig‘i)",
+      "ru": "Диафрагма",
+      "en": "Diaphragm"
+     },
+     "color": "#A53B33",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_rectus_abdominis",
+     "latin": "Musculus rectus abdominis",
+     "name": {
+      "uz": "Qorinning to‘g‘ri muskuli",
+      "ru": "Прямая мышца живота",
+      "en": "Rectus abdominis"
+     },
+     "color": "#CC6656",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_pyramidalis",
+     "latin": "Musculus pyramidalis",
+     "name": {
+      "uz": "Piramidasimon muskul",
+      "ru": "Пирамидальная мышца",
+      "en": "Pyramidalis"
+     },
+     "color": "#9E3A31",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_obliquus_ext",
+     "latin": "Musculus obliquus externus abdominis",
+     "name": {
+      "uz": "Qorinning tashqi qiyshiq muskuli",
+      "ru": "Наружная косая мышца живота",
+      "en": "External oblique"
+     },
+     "color": "#BA4E42",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_obliquus_int",
+     "latin": "Musculus obliquus internus abdominis",
+     "name": {
+      "uz": "Qorinning ichki qiyshiq muskuli",
+      "ru": "Внутренняя косая мышца живота",
+      "en": "Internal oblique"
+     },
+     "color": "#D07060",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_transversus_abd",
+     "latin": "Musculus transversus abdominis",
+     "name": {
+      "uz": "Qorinning ko‘ndalang muskuli",
+      "ru": "Поперечная мышца живота",
+      "en": "Transversus abdominis"
+     },
+     "color": "#A8463B",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_quadratus_lumborum",
+     "latin": "Musculus quadratus lumborum",
+     "name": {
+      "uz": "Belning kvadrat muskuli",
+      "ru": "Квадратная мышца поясницы",
+      "en": "Quadratus lumborum"
+     },
+     "color": "#B5473D",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_linea_alba",
+     "latin": "Linea alba et lig. inguinale",
+     "name": {
+      "uz": "Oq chiziq va chov boylami",
+      "ru": "Белая линия живота и паховая связка",
+      "en": "Linea alba and inguinal ligament"
+     },
+     "color": "#E6DCCB",
+     "material": "tendon",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_levator_ani",
+     "latin": "Musculus levator ani",
+     "name": {
+      "uz": "Orqa chiqaruv teshigini ko‘taruvchi muskul",
+      "ru": "Мышца, поднимающая задний проход",
+      "en": "Levator ani"
+     },
+     "color": "#A53B33",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_coccygeus",
+     "latin": "Musculus coccygeus",
+     "name": {
+      "uz": "Dum muskuli",
+      "ru": "Копчиковая мышца",
+      "en": "Coccygeus"
+     },
+     "color": "#CC6656",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_sphincter_ani_ext",
+     "latin": "Musculus sphincter ani externus",
+     "name": {
+      "uz": "Orqa chiqaruv teshigining tashqi sfinkteri",
+      "ru": "Наружный сфинктер заднего прохода",
+      "en": "External anal sphincter"
+     },
+     "color": "#9E3A31",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_deltoideus",
+     "latin": "Musculus deltoideus",
+     "name": {
+      "uz": "Deltasimon muskul",
+      "ru": "Дельтовидная мышца",
+      "en": "Deltoid"
+     },
+     "color": "#BA4E42",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_supraspinatus",
+     "latin": "Musculus supraspinatus",
+     "name": {
+      "uz": "Qirra usti muskuli",
+      "ru": "Надостная мышца",
+      "en": "Supraspinatus"
+     },
+     "color": "#D07060",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_infraspinatus",
+     "latin": "Musculus infraspinatus",
+     "name": {
+      "uz": "Qirra osti muskuli",
+      "ru": "Подостная мышца",
+      "en": "Infraspinatus"
+     },
+     "color": "#A8463B",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_teres_minor",
+     "latin": "Musculus teres minor",
+     "name": {
+      "uz": "Kichik yumaloq muskul",
+      "ru": "Малая круглая мышца",
+      "en": "Teres minor"
+     },
+     "color": "#B5473D",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_teres_major",
+     "latin": "Musculus teres major",
+     "name": {
+      "uz": "Katta yumaloq muskul",
+      "ru": "Большая круглая мышца",
+      "en": "Teres major"
+     },
+     "color": "#C25A4C",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_subscapularis",
+     "latin": "Musculus subscapularis",
+     "name": {
+      "uz": "Kurak osti muskuli",
+      "ru": "Подлопаточная мышца",
+      "en": "Subscapularis"
+     },
+     "color": "#A53B33",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_coracobrachialis",
+     "latin": "Musculus coracobrachialis",
+     "name": {
+      "uz": "Tumshuqsimon-yelka muskuli",
+      "ru": "Клювовидно-плечевая мышца",
+      "en": "Coracobrachialis"
+     },
+     "color": "#CC6656",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_biceps_brachii",
+     "latin": "Musculus biceps brachii",
+     "name": {
+      "uz": "Yelkaning ikki boshli muskuli",
+      "ru": "Двуглавая мышца плеча",
+      "en": "Biceps brachii"
+     },
+     "color": "#9E3A31",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_brachialis",
+     "latin": "Musculus brachialis",
+     "name": {
+      "uz": "Yelka muskuli",
+      "ru": "Плечевая мышца",
+      "en": "Brachialis"
+     },
+     "color": "#BA4E42",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_triceps_brachii",
+     "latin": "Musculus triceps brachii",
+     "name": {
+      "uz": "Yelkaning uch boshli muskuli",
+      "ru": "Трёхглавая мышца плеча",
+      "en": "Triceps brachii"
+     },
+     "color": "#D07060",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_anconeus",
+     "latin": "Musculus anconeus",
+     "name": {
+      "uz": "Tirsak muskuli",
+      "ru": "Локтевая мышца",
+      "en": "Anconeus"
+     },
+     "color": "#A8463B",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_pronator_teres",
+     "latin": "Musculus pronator teres",
+     "name": {
+      "uz": "Yumaloq pronator",
+      "ru": "Круглый пронатор",
+      "en": "Pronator teres"
+     },
+     "color": "#B5473D",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_flexor_carpi_radialis",
+     "latin": "Musculus flexor carpi radialis",
+     "name": {
+      "uz": "Kaftning bilak bukuvchisi",
+      "ru": "Лучевой сгибатель запястья",
+      "en": "Flexor carpi radialis"
+     },
+     "color": "#C25A4C",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_palmaris_longus",
+     "latin": "Musculus palmaris longus",
+     "name": {
+      "uz": "Uzun kaft muskuli",
+      "ru": "Длинная ладонная мышца",
+      "en": "Palmaris longus"
+     },
+     "color": "#A53B33",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_flexor_carpi_ulnaris",
+     "latin": "Musculus flexor carpi ulnaris",
+     "name": {
+      "uz": "Kaftning tirsak bukuvchisi",
+      "ru": "Локтевой сгибатель запястья",
+      "en": "Flexor carpi ulnaris"
+     },
+     "color": "#CC6656",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_fds",
+     "latin": "Musculus flexor digitorum superficialis",
+     "name": {
+      "uz": "Barmoqlarning yuza bukuvchisi",
+      "ru": "Поверхностный сгибатель пальцев",
+      "en": "Flexor digitorum superficialis"
+     },
+     "color": "#9E3A31",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_fdp",
+     "latin": "Musculus flexor digitorum profundus",
+     "name": {
+      "uz": "Barmoqlarning chuqur bukuvchisi",
+      "ru": "Глубокий сгибатель пальцев",
+      "en": "Flexor digitorum profundus"
+     },
+     "color": "#BA4E42",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_fpl",
+     "latin": "Musculus flexor pollicis longus",
+     "name": {
+      "uz": "Bosh barmoqning uzun bukuvchisi",
+      "ru": "Длинный сгибатель большого пальца кисти",
+      "en": "Flexor pollicis longus"
+     },
+     "color": "#D07060",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_pronator_quadratus",
+     "latin": "Musculus pronator quadratus",
+     "name": {
+      "uz": "Kvadrat pronator",
+      "ru": "Квадратный пронатор",
+      "en": "Pronator quadratus"
+     },
+     "color": "#A8463B",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_brachioradialis",
+     "latin": "Musculus brachioradialis",
+     "name": {
+      "uz": "Yelka-bilak muskuli",
+      "ru": "Плечелучевая мышца",
+      "en": "Brachioradialis"
+     },
+     "color": "#B5473D",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_ecrl",
+     "latin": "Musculus extensor carpi radialis longus",
+     "name": {
+      "uz": "Kaftning uzun bilak yozuvchisi",
+      "ru": "Длинный лучевой разгибатель запястья",
+      "en": "Extensor carpi radialis longus"
+     },
+     "color": "#C25A4C",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_ecrb",
+     "latin": "Musculus extensor carpi radialis brevis",
+     "name": {
+      "uz": "Kaftning kalta bilak yozuvchisi",
+      "ru": "Короткий лучевой разгибатель запястья",
+      "en": "Extensor carpi radialis brevis"
+     },
+     "color": "#A53B33",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_extensor_digitorum",
+     "latin": "Musculus extensor digitorum",
+     "name": {
+      "uz": "Barmoqlar yozuvchisi",
+      "ru": "Разгибатель пальцев",
+      "en": "Extensor digitorum"
+     },
+     "color": "#CC6656",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_edm",
+     "latin": "Musculus extensor digiti minimi",
+     "name": {
+      "uz": "Jimjiloq yozuvchisi",
+      "ru": "Разгибатель мизинца",
+      "en": "Extensor digiti minimi"
+     },
+     "color": "#9E3A31",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_ecu",
+     "latin": "Musculus extensor carpi ulnaris",
+     "name": {
+      "uz": "Kaftning tirsak yozuvchisi",
+      "ru": "Локтевой разгибатель запястья",
+      "en": "Extensor carpi ulnaris"
+     },
+     "color": "#BA4E42",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_supinator",
+     "latin": "Musculus supinator",
+     "name": {
+      "uz": "Supinator",
+      "ru": "Супинатор",
+      "en": "Supinator"
+     },
+     "color": "#D07060",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_apl",
+     "latin": "Musculus abductor pollicis longus",
+     "name": {
+      "uz": "Bosh barmoqni uzoqlashtiruvchi uzun muskul",
+      "ru": "Длинная мышца, отводящая большой палец",
+      "en": "Abductor pollicis longus"
+     },
+     "color": "#A8463B",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_epb",
+     "latin": "Musculus extensor pollicis brevis",
+     "name": {
+      "uz": "Bosh barmoqning kalta yozuvchisi",
+      "ru": "Короткий разгибатель большого пальца",
+      "en": "Extensor pollicis brevis"
+     },
+     "color": "#B5473D",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_epl",
+     "latin": "Musculus extensor pollicis longus",
+     "name": {
+      "uz": "Bosh barmoqning uzun yozuvchisi",
+      "ru": "Длинный разгибатель большого пальца",
+      "en": "Extensor pollicis longus"
+     },
+     "color": "#C25A4C",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_extensor_indicis",
+     "latin": "Musculus extensor indicis",
+     "name": {
+      "uz": "Ko‘rsatkich barmoq yozuvchisi",
+      "ru": "Разгибатель указательного пальца",
+      "en": "Extensor indicis"
+     },
+     "color": "#A53B33",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_thenar",
+     "latin": "Musculi thenaris (abductor et flexor pollicis brevis, opponens pollicis)",
+     "name": {
+      "uz": "Bosh barmoq tepaligi muskullari",
+      "ru": "Мышцы возвышения большого пальца",
+      "en": "Thenar muscles"
+     },
+     "color": "#CC6656",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_adductor_pollicis",
+     "latin": "Musculus adductor pollicis",
+     "name": {
+      "uz": "Bosh barmoqni yaqinlashtiruvchi muskul",
+      "ru": "Мышца, приводящая большой палец",
+      "en": "Adductor pollicis"
+     },
+     "color": "#9E3A31",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_hypothenar",
+     "latin": "Musculi hypothenaris",
+     "name": {
+      "uz": "Jimjiloq tepaligi muskullari",
+      "ru": "Мышцы возвышения мизинца",
+      "en": "Hypothenar muscles"
+     },
+     "color": "#BA4E42",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_mm_lumbricales_manus",
+     "latin": "Musculi lumbricales manus",
+     "name": {
+      "uz": "Qo‘lning chuvalchangsimon muskullari",
+      "ru": "Червеобразные мышцы кисти",
+      "en": "Lumbricals of the hand"
+     },
+     "color": "#D07060",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_mm_interossei_manus",
+     "latin": "Musculi interossei manus",
+     "name": {
+      "uz": "Qo‘lning suyaklararo muskullari",
+      "ru": "Межкостные мышцы кисти",
+      "en": "Interossei of the hand"
+     },
+     "color": "#A8463B",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_aponeurosis_palmaris",
+     "latin": "Aponeurosis palmaris et retinacula",
+     "name": {
+      "uz": "Kaft aponevrozi va tutqichlar",
+      "ru": "Ладонный апоневроз и удерживатели",
+      "en": "Palmar aponeurosis and retinacula"
+     },
+     "color": "#E6DCCB",
+     "material": "tendon",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_iliopsoas",
+     "latin": "Musculus iliopsoas (psoas major, iliacus)",
+     "name": {
+      "uz": "Yonbosh-bel muskuli",
+      "ru": "Подвздошно-поясничная мышца",
+      "en": "Iliopsoas"
+     },
+     "color": "#C25A4C",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_gluteus_maximus",
+     "latin": "Musculus gluteus maximus",
+     "name": {
+      "uz": "Katta dumba muskuli",
+      "ru": "Большая ягодичная мышца",
+      "en": "Gluteus maximus"
+     },
+     "color": "#A53B33",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_gluteus_medius",
+     "latin": "Musculus gluteus medius",
+     "name": {
+      "uz": "O‘rta dumba muskuli",
+      "ru": "Средняя ягодичная мышца",
+      "en": "Gluteus medius"
+     },
+     "color": "#CC6656",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_gluteus_minimus",
+     "latin": "Musculus gluteus minimus",
+     "name": {
+      "uz": "Kichik dumba muskuli",
+      "ru": "Малая ягодичная мышца",
+      "en": "Gluteus minimus"
+     },
+     "color": "#9E3A31",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_tfl",
+     "latin": "Musculus tensor fasciae latae",
+     "name": {
+      "uz": "Keng fassiyani taranglovchi muskul",
+      "ru": "Напрягатель широкой фасции",
+      "en": "Tensor fasciae latae"
+     },
+     "color": "#BA4E42",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_tractus_iliotibialis",
+     "latin": "Tractus iliotibialis",
+     "name": {
+      "uz": "Yonbosh-katta boldir yo‘li",
+      "ru": "Подвздошно-большеберцовый тракт",
+      "en": "Iliotibial tract"
+     },
+     "color": "#E6DCCB",
+     "material": "tendon",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_piriformis",
+     "latin": "Musculus piriformis",
+     "name": {
+      "uz": "Noksimon muskul",
+      "ru": "Грушевидная мышца",
+      "en": "Piriformis"
+     },
+     "color": "#A8463B",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_mm_gemelli_obt_int",
+     "latin": "Musculi gemelli et obturator internus",
+     "name": {
+      "uz": "Egizak muskullar va ichki yopqich muskul",
+      "ru": "Близнецовые мышцы и внутренняя запирательная мышца",
+      "en": "Gemelli and obturator internus"
+     },
+     "color": "#B5473D",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_quadratus_femoris",
+     "latin": "Musculus quadratus femoris",
+     "name": {
+      "uz": "Sonning kvadrat muskuli",
+      "ru": "Квадратная мышца бедра",
+      "en": "Quadratus femoris"
+     },
+     "color": "#C25A4C",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_obturator_ext",
+     "latin": "Musculus obturator externus",
+     "name": {
+      "uz": "Tashqi yopqich muskul",
+      "ru": "Наружная запирательная мышца",
+      "en": "Obturator externus"
+     },
+     "color": "#A53B33",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_sartorius",
+     "latin": "Musculus sartorius",
+     "name": {
+      "uz": "Tikuvchi muskul",
+      "ru": "Портняжная мышца",
+      "en": "Sartorius"
+     },
+     "color": "#CC6656",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_rectus_femoris",
+     "latin": "Musculus rectus femoris",
+     "name": {
+      "uz": "Sonning to‘g‘ri muskuli",
+      "ru": "Прямая мышца бедра",
+      "en": "Rectus femoris"
+     },
+     "color": "#9E3A31",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_vastus_lateralis",
+     "latin": "Musculus vastus lateralis",
+     "name": {
+      "uz": "Sonning lateral keng muskuli",
+      "ru": "Латеральная широкая мышца бедра",
+      "en": "Vastus lateralis"
+     },
+     "color": "#BA4E42",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_vastus_medialis",
+     "latin": "Musculus vastus medialis",
+     "name": {
+      "uz": "Sonning medial keng muskuli",
+      "ru": "Медиальная широкая мышца бедра",
+      "en": "Vastus medialis"
+     },
+     "color": "#D07060",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_vastus_intermedius",
+     "latin": "Musculus vastus intermedius",
+     "name": {
+      "uz": "Sonning oraliq keng muskuli",
+      "ru": "Промежуточная широкая мышца бедра",
+      "en": "Vastus intermedius"
+     },
+     "color": "#A8463B",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_pectineus",
+     "latin": "Musculus pectineus",
+     "name": {
+      "uz": "Taroqsimon muskul",
+      "ru": "Гребенчатая мышца",
+      "en": "Pectineus"
+     },
+     "color": "#B5473D",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_adductor_longus",
+     "latin": "Musculus adductor longus",
+     "name": {
+      "uz": "Uzun yaqinlashtiruvchi muskul",
+      "ru": "Длинная приводящая мышца",
+      "en": "Adductor longus"
+     },
+     "color": "#C25A4C",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_adductor_brevis",
+     "latin": "Musculus adductor brevis",
+     "name": {
+      "uz": "Kalta yaqinlashtiruvchi muskul",
+      "ru": "Короткая приводящая мышца",
+      "en": "Adductor brevis"
+     },
+     "color": "#A53B33",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_adductor_magnus",
+     "latin": "Musculus adductor magnus",
+     "name": {
+      "uz": "Katta yaqinlashtiruvchi muskul",
+      "ru": "Большая приводящая мышца",
+      "en": "Adductor magnus"
+     },
+     "color": "#CC6656",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_gracilis",
+     "latin": "Musculus gracilis",
+     "name": {
+      "uz": "Nozik muskul",
+      "ru": "Тонкая мышца",
+      "en": "Gracilis"
+     },
+     "color": "#9E3A31",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_biceps_femoris",
+     "latin": "Musculus biceps femoris",
+     "name": {
+      "uz": "Sonning ikki boshli muskuli",
+      "ru": "Двуглавая мышца бедра",
+      "en": "Biceps femoris"
+     },
+     "color": "#BA4E42",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_semitendinosus",
+     "latin": "Musculus semitendinosus",
+     "name": {
+      "uz": "Yarim payli muskul",
+      "ru": "Полусухожильная мышца",
+      "en": "Semitendinosus"
+     },
+     "color": "#D07060",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_semimembranosus",
+     "latin": "Musculus semimembranosus",
+     "name": {
+      "uz": "Yarim pardali muskul",
+      "ru": "Полуперепончатая мышца",
+      "en": "Semimembranosus"
+     },
+     "color": "#A8463B",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_tibialis_anterior",
+     "latin": "Musculus tibialis anterior",
+     "name": {
+      "uz": "Oldingi katta boldir muskuli",
+      "ru": "Передняя большеберцовая мышца",
+      "en": "Tibialis anterior"
+     },
+     "color": "#B5473D",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_edl",
+     "latin": "Musculus extensor digitorum longus",
+     "name": {
+      "uz": "Barmoqlarning uzun yozuvchisi",
+      "ru": "Длинный разгибатель пальцев",
+      "en": "Extensor digitorum longus"
+     },
+     "color": "#C25A4C",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_ehl",
+     "latin": "Musculus extensor hallucis longus",
+     "name": {
+      "uz": "Bosh barmoqning uzun yozuvchisi (oyoq)",
+      "ru": "Длинный разгибатель большого пальца стопы",
+      "en": "Extensor hallucis longus"
+     },
+     "color": "#A53B33",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_fibularis_longus",
+     "latin": "Musculus fibularis (peroneus) longus",
+     "name": {
+      "uz": "Uzun kichik boldir muskuli",
+      "ru": "Длинная малоберцовая мышца",
+      "en": "Fibularis longus"
+     },
+     "color": "#CC6656",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_fibularis_brevis",
+     "latin": "Musculus fibularis (peroneus) brevis et tertius",
+     "name": {
+      "uz": "Kalta va uchinchi kichik boldir muskullari",
+      "ru": "Короткая и третья малоберцовые мышцы",
+      "en": "Fibularis brevis and tertius"
+     },
+     "color": "#9E3A31",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_gastrocnemius",
+     "latin": "Musculus gastrocnemius",
+     "name": {
+      "uz": "Boldirning ikki boshli muskuli",
+      "ru": "Икроножная мышца",
+      "en": "Gastrocnemius"
+     },
+     "color": "#BA4E42",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_soleus",
+     "latin": "Musculus soleus",
+     "name": {
+      "uz": "Kambalasimon muskul",
+      "ru": "Камбаловидная мышца",
+      "en": "Soleus"
+     },
+     "color": "#D07060",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_plantaris",
+     "latin": "Musculus plantaris",
+     "name": {
+      "uz": "Tovon muskuli",
+      "ru": "Подошвенная мышца",
+      "en": "Plantaris"
+     },
+     "color": "#A8463B",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_tendo_calcaneus",
+     "latin": "Tendo calcaneus (Achillis)",
+     "name": {
+      "uz": "Tovon payi (Axill payi)",
+      "ru": "Пяточное (ахиллово) сухожилие",
+      "en": "Calcaneal (Achilles) tendon"
+     },
+     "color": "#E6DCCB",
+     "material": "tendon",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_popliteus",
+     "latin": "Musculus popliteus",
+     "name": {
+      "uz": "Taqim muskuli",
+      "ru": "Подколенная мышца",
+      "en": "Popliteus"
+     },
+     "color": "#C25A4C",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_tibialis_posterior",
+     "latin": "Musculus tibialis posterior",
+     "name": {
+      "uz": "Orqa katta boldir muskuli",
+      "ru": "Задняя большеберцовая мышца",
+      "en": "Tibialis posterior"
+     },
+     "color": "#A53B33",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_fdl",
+     "latin": "Musculus flexor digitorum longus",
+     "name": {
+      "uz": "Barmoqlarning uzun bukuvchisi (oyoq)",
+      "ru": "Длинный сгибатель пальцев стопы",
+      "en": "Flexor digitorum longus"
+     },
+     "color": "#CC6656",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_fhl",
+     "latin": "Musculus flexor hallucis longus",
+     "name": {
+      "uz": "Bosh barmoqning uzun bukuvchisi (oyoq)",
+      "ru": "Длинный сгибатель большого пальца стопы",
+      "en": "Flexor hallucis longus"
+     },
+     "color": "#9E3A31",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_mm_dorsi_pedis",
+     "latin": "Musculi extensores breves pedis",
+     "name": {
+      "uz": "Oyoq panjasi orqasining kalta yozuvchilari",
+      "ru": "Короткие разгибатели стопы",
+      "en": "Short extensors of the foot"
+     },
+     "color": "#BA4E42",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_abductor_hallucis",
+     "latin": "Musculus abductor hallucis",
+     "name": {
+      "uz": "Bosh barmoqni uzoqlashtiruvchi muskul (oyoq)",
+      "ru": "Мышца, отводящая большой палец стопы",
+      "en": "Abductor hallucis"
+     },
+     "color": "#D07060",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_fdb",
+     "latin": "Musculus flexor digitorum brevis",
+     "name": {
+      "uz": "Barmoqlarning kalta bukuvchisi (oyoq)",
+      "ru": "Короткий сгибатель пальцев стопы",
+      "en": "Flexor digitorum brevis"
+     },
+     "color": "#A8463B",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_m_quadratus_plantae",
+     "latin": "Musculus quadratus plantae",
+     "name": {
+      "uz": "Oyoq tagining kvadrat muskuli",
+      "ru": "Квадратная мышца подошвы",
+      "en": "Quadratus plantae"
+     },
+     "color": "#B5473D",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_mm_hallucis_breves",
+     "latin": "Musculi flexor et adductor hallucis",
+     "name": {
+      "uz": "Bosh barmoqning kalta bukuvchisi va yaqinlashtiruvchisi",
+      "ru": "Короткий сгибатель и приводящая мышца большого пальца стопы",
+      "en": "Flexor hallucis brevis and adductor hallucis"
+     },
+     "color": "#C25A4C",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_mm_digiti_minimi_pedis",
+     "latin": "Musculi digiti minimi pedis",
+     "name": {
+      "uz": "Oyoq jimjilog‘i muskullari",
+      "ru": "Мышцы мизинца стопы",
+      "en": "Muscles of the little toe"
+     },
+     "color": "#A53B33",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_mm_lumbr_interossei_pedis",
+     "latin": "Musculi lumbricales et interossei pedis",
+     "name": {
+      "uz": "Oyoqning chuvalchangsimon va suyaklararo muskullari",
+      "ru": "Червеобразные и межкостные мышцы стопы",
+      "en": "Lumbricals and interossei of the foot"
+     },
+     "color": "#CC6656",
+     "material": "muscle",
+     "layer": "muscles"
+    },
+    {
+     "id": "muscles_aponeurosis_plantaris",
+     "latin": "Aponeurosis plantaris et retinacula",
+     "name": {
+      "uz": "Oyoq tagi aponevrozi va tutqichlar",
+      "ru": "Подошвенный апоневроз и удерживатели",
+      "en": "Plantar aponeurosis and retinacula"
+     },
+     "color": "#E6DCCB",
+     "material": "tendon",
+     "layer": "muscles"
+    },
+    {
+     "id": "heart_atrium_dextrum",
+     "latin": "Atrium dextrum",
+     "name": {
+      "uz": "O‘ng bo‘lmacha",
+      "ru": "Правое предсердие",
+      "en": "Right atrium"
+     },
+     "color": "#C9605A",
+     "material": "muscle",
+     "layer": "heart"
+    },
+    {
+     "id": "heart_ventriculus_dexter",
+     "latin": "Ventriculus dexter",
+     "name": {
+      "uz": "O‘ng qorincha",
+      "ru": "Правый желудочек",
+      "en": "Right ventricle"
+     },
+     "color": "#B4473F",
+     "material": "muscle",
+     "layer": "heart"
+    },
+    {
+     "id": "heart_atrium_sinistrum",
+     "latin": "Atrium sinistrum",
+     "name": {
+      "uz": "Chap bo‘lmacha",
+      "ru": "Левое предсердие",
+      "en": "Left atrium"
+     },
+     "color": "#D26E5F",
+     "material": "muscle",
+     "layer": "heart"
+    },
+    {
+     "id": "heart_ventriculus_sinister",
+     "latin": "Ventriculus sinister",
+     "name": {
+      "uz": "Chap qorincha",
+      "ru": "Левый желудочек",
+      "en": "Left ventricle"
+     },
+     "color": "#A83C36",
+     "material": "muscle",
+     "layer": "heart"
+    },
+    {
+     "id": "heart_valva_tricuspidalis",
+     "latin": "Valva atrioventricularis dextra (tricuspidalis)",
+     "name": {
+      "uz": "Uch tavaqali qopqoq",
+      "ru": "Трёхстворчатый клапан",
+      "en": "Tricuspid valve"
+     },
+     "color": "#F1E3C4",
+     "material": "tendon",
+     "layer": "heart"
+    },
+    {
+     "id": "heart_valva_mitralis",
+     "latin": "Valva atrioventricularis sinistra (mitralis)",
+     "name": {
+      "uz": "Ikki tavaqali (mitral) qopqoq",
+      "ru": "Митральный клапан",
+      "en": "Mitral valve"
+     },
+     "color": "#EFD9B4",
+     "material": "tendon",
+     "layer": "heart"
+    },
+    {
+     "id": "heart_valva_trunci_pulm",
+     "latin": "Valva trunci pulmonalis",
+     "name": {
+      "uz": "O‘pka poyasi qopqog‘i",
+      "ru": "Клапан лёгочного ствола",
+      "en": "Pulmonary valve"
+     },
+     "color": "#E9E0F0",
+     "material": "tendon",
+     "layer": "heart"
+    },
+    {
+     "id": "heart_valva_aortae",
+     "latin": "Valva aortae",
+     "name": {
+      "uz": "Aorta qopqog‘i",
+      "ru": "Аортальный клапан",
+      "en": "Aortic valve"
+     },
+     "color": "#F4E6D0",
+     "material": "tendon",
+     "layer": "heart"
+    },
+    {
+     "id": "heart_mm_papillares",
+     "latin": "Musculi papillares",
+     "name": {
+      "uz": "So‘rg‘ichsimon muskullar",
+      "ru": "Сосочковые мышцы",
+      "en": "Papillary muscles"
+     },
+     "color": "#8E2F2B",
+     "material": "muscle",
+     "layer": "heart"
+    },
+    {
+     "id": "heart_aorta_asc",
+     "latin": "Aorta ascendens et arcus aortae",
+     "name": {
+      "uz": "Ko‘tariluvchi aorta va aorta ravog‘i",
+      "ru": "Восходящая аорта и дуга аорты",
+      "en": "Ascending aorta and aortic arch"
+     },
+     "color": "#E0392B",
+     "material": "artery",
+     "layer": "heart"
+    },
+    {
+     "id": "heart_arch_branches",
+     "latin": "Truncus brachiocephalicus, a. carotis communis et a. subclavia sinistrae",
+     "name": {
+      "uz": "Aorta ravog‘i shoxlari (yelka-bosh poyasi, chap umumiy uyqu va o‘mrov osti arteriyalari)",
+      "ru": "Ветви дуги аорты (плечеголовной ствол, левые общая сонная и подключичная артерии)",
+      "en": "Branches of the aortic arch"
+     },
+     "color": "#EF5B4C",
+     "material": "artery",
+     "layer": "heart"
+    },
+    {
+     "id": "heart_aorta_thor",
+     "latin": "Aorta thoracica (pars initialis)",
+     "name": {
+      "uz": "Ko‘krak aortasi",
+      "ru": "Грудная аорта",
+      "en": "Thoracic aorta"
+     },
+     "color": "#C7302A",
+     "material": "artery",
+     "layer": "heart"
+    },
+    {
+     "id": "heart_truncus_pulm",
+     "latin": "Truncus pulmonalis",
+     "name": {
+      "uz": "O‘pka poyasi",
+      "ru": "Лёгочный ствол",
+      "en": "Pulmonary trunk"
+     },
+     "color": "#6C4FB3",
+     "material": "artery",
+     "layer": "heart"
+    },
+    {
+     "id": "heart_aa_pulmonales",
+     "latin": "Arteriae pulmonales dextra et sinistra",
+     "name": {
+      "uz": "O‘ng va chap o‘pka arteriyalari",
+      "ru": "Правая и левая лёгочные артерии",
+      "en": "Right and left pulmonary arteries"
+     },
+     "color": "#7E63C4",
+     "material": "artery",
+     "layer": "heart"
+    },
+    {
+     "id": "heart_vv_pulmonales",
+     "latin": "Venae pulmonales",
+     "name": {
+      "uz": "O‘pka venalari",
+      "ru": "Лёгочные вены",
+      "en": "Pulmonary veins"
+     },
+     "color": "#C0504D",
+     "material": "vein",
+     "layer": "heart"
+    },
+    {
+     "id": "heart_vena_cava_sup",
+     "latin": "Vena cava superior",
+     "name": {
+      "uz": "Yuqori kovak vena",
+      "ru": "Верхняя полая вена",
+      "en": "Superior vena cava"
+     },
+     "color": "#3E63B8",
+     "material": "vein",
+     "layer": "heart"
+    },
+    {
+     "id": "heart_vena_cava_inf",
+     "latin": "Vena cava inferior (pars thoracica)",
+     "name": {
+      "uz": "Pastki kovak vena (ko‘krak qismi)",
+      "ru": "Нижняя полая вена (грудная часть)",
+      "en": "Inferior vena cava (thoracic part)"
+     },
+     "color": "#3557A6",
+     "material": "vein",
+     "layer": "heart"
+    },
+    {
+     "id": "heart_a_coronaria_sin",
+     "latin": "Arteria coronaria sinistra",
+     "name": {
+      "uz": "Chap toj arteriya",
+      "ru": "Левая коронарная артерия",
+      "en": "Left coronary artery"
+     },
+     "color": "#FF4D3D",
+     "material": "artery",
+     "layer": "heart"
+    },
+    {
+     "id": "heart_r_interventricularis_ant",
+     "latin": "Ramus interventricularis anterior",
+     "name": {
+      "uz": "Oldingi qorinchalararo shox",
+      "ru": "Передняя межжелудочковая ветвь",
+      "en": "Anterior interventricular artery"
+     },
+     "color": "#FF6B4A",
+     "material": "artery",
+     "layer": "heart"
+    },
+    {
+     "id": "heart_r_circumflexus",
+     "latin": "Ramus circumflexus",
+     "name": {
+      "uz": "Aylanma shox",
+      "ru": "Огибающая ветвь",
+      "en": "Circumflex artery"
+     },
+     "color": "#F2453A",
+     "material": "artery",
+     "layer": "heart"
+    },
+    {
+     "id": "heart_a_coronaria_dex",
+     "latin": "Arteria coronaria dextra",
+     "name": {
+      "uz": "O‘ng toj arteriya",
+      "ru": "Правая коронарная артерия",
+      "en": "Right coronary artery"
+     },
+     "color": "#FF7F50",
+     "material": "artery",
+     "layer": "heart"
+    },
+    {
+     "id": "heart_sinus_coronarius",
+     "latin": "Sinus coronarius",
+     "name": {
+      "uz": "Toj sinus",
+      "ru": "Венечный синус",
+      "en": "Coronary sinus"
+     },
+     "color": "#2F4F9E",
+     "material": "vein",
+     "layer": "heart"
+    },
+    {
+     "id": "heart_v_cordis_magna",
+     "latin": "Vena cordis magna",
+     "name": {
+      "uz": "Yurakning katta venasi",
+      "ru": "Большая вена сердца",
+      "en": "Great cardiac vein"
+     },
+     "color": "#4B74D1",
+     "material": "vein",
+     "layer": "heart"
+    },
+    {
+     "id": "heart_v_cordis_media",
+     "latin": "Vena cordis media",
+     "name": {
+      "uz": "Yurakning o‘rta venasi",
+      "ru": "Средняя вена сердца",
+      "en": "Middle cardiac vein"
+     },
+     "color": "#5A86E0",
+     "material": "vein",
+     "layer": "heart"
+    },
+    {
+     "id": "heart_v_ventr_sin_post",
+     "latin": "Vena ventriculi sinistri posterior",
+     "name": {
+      "uz": "Chap qorinchaning orqa venasi",
+      "ru": "Задняя вена левого желудочка",
+      "en": "Posterior vein of left ventricle"
+     },
+     "color": "#6A92E6",
+     "material": "vein",
+     "layer": "heart"
+    },
+    {
+     "id": "arteries_aorta_abdominalis",
+     "latin": "Aorta abdominalis",
+     "name": {
+      "uz": "Qorin aortasi",
+      "ru": "Брюшная аорта",
+      "en": "Abdominal aorta"
+     },
+     "color": "#C42A24",
+     "material": "artery",
+     "layer": "arteries"
+    },
+    {
+     "id": "arteries_a_carotis_communis",
+     "latin": "Arteria carotis communis",
+     "name": {
+      "uz": "Umumiy uyqu arteriyasi",
+      "ru": "Общая сонная артерия",
+      "en": "Common carotid artery"
+     },
+     "color": "#B8261F",
+     "material": "artery",
+     "layer": "arteries"
+    },
+    {
+     "id": "arteries_a_carotis_externa",
+     "latin": "Arteria carotis externa",
+     "name": {
+      "uz": "Tashqi uyqu arteriyasi",
+      "ru": "Наружная сонная артерия",
+      "en": "External carotid artery"
+     },
+     "color": "#E23E2F",
+     "material": "artery",
+     "layer": "arteries"
+    },
+    {
+     "id": "arteries_a_facialis",
+     "latin": "Arteria facialis",
+     "name": {
+      "uz": "Yuz arteriyasi",
+      "ru": "Лицевая артерия",
+      "en": "Facial artery"
+     },
+     "color": "#CC3A2E",
+     "material": "artery",
+     "layer": "arteries"
+    },
+    {
+     "id": "arteries_a_temporalis_superf",
+     "latin": "Arteria temporalis superficialis",
+     "name": {
+      "uz": "Yuza chakka arteriyasi",
+      "ru": "Поверхностная височная артерия",
+      "en": "Superficial temporal artery"
+     },
+     "color": "#F27059",
+     "material": "artery",
+     "layer": "arteries"
+    },
+    {
+     "id": "arteries_a_maxillaris",
+     "latin": "Arteria maxillaris",
+     "name": {
+      "uz": "Yuqori jag‘ arteriyasi",
+      "ru": "Верхнечелюстная артерия",
+      "en": "Maxillary artery"
+     },
+     "color": "#D8322A",
+     "material": "artery",
+     "layer": "arteries"
+    },
+    {
+     "id": "arteries_a_carotis_interna",
+     "latin": "Arteria carotis interna",
+     "name": {
+      "uz": "Ichki uyqu arteriyasi",
+      "ru": "Внутренняя сонная артерия",
+      "en": "Internal carotid artery"
+     },
+     "color": "#E8483A",
+     "material": "artery",
+     "layer": "arteries"
+    },
+    {
+     "id": "arteries_a_ophthalmica",
+     "latin": "Arteria ophthalmica",
+     "name": {
+      "uz": "Ko‘z arteriyasi",
+      "ru": "Глазная артерия",
+      "en": "Ophthalmic artery"
+     },
+     "color": "#C42A24",
+     "material": "artery",
+     "layer": "arteries"
+    },
+    {
+     "id": "arteries_a_cerebri_anterior",
+     "latin": "Arteria cerebri anterior",
+     "name": {
+      "uz": "Oldingi miya arteriyasi",
+      "ru": "Передняя мозговая артерия",
+      "en": "Anterior cerebral artery"
+     },
+     "color": "#F0604C",
+     "material": "artery",
+     "layer": "arteries"
+    },
+    {
+     "id": "arteries_a_cerebri_media",
+     "latin": "Arteria cerebri media",
+     "name": {
+      "uz": "O‘rta miya arteriyasi",
+      "ru": "Средняя мозговая артерия",
+      "en": "Middle cerebral artery"
+     },
+     "color": "#B8261F",
+     "material": "artery",
+     "layer": "arteries"
+    },
+    {
+     "id": "arteries_a_vertebralis",
+     "latin": "Arteria vertebralis",
+     "name": {
+      "uz": "Umurtqa arteriyasi",
+      "ru": "Позвоночная артерия",
+      "en": "Vertebral artery"
+     },
+     "color": "#E23E2F",
+     "material": "artery",
+     "layer": "arteries"
+    },
+    {
+     "id": "arteries_a_basilaris",
+     "latin": "Arteria basilaris et aa. cerebelli",
+     "name": {
+      "uz": "Asosiy arteriya va miyacha arteriyalari",
+      "ru": "Базилярная артерия и мозжечковые артерии",
+      "en": "Basilar and cerebellar arteries"
+     },
+     "color": "#CC3A2E",
+     "material": "artery",
+     "layer": "arteries"
+    },
+    {
+     "id": "arteries_a_cerebri_posterior",
+     "latin": "Arteria cerebri posterior",
+     "name": {
+      "uz": "Orqa miya arteriyasi",
+      "ru": "Задняя мозговая артерия",
+      "en": "Posterior cerebral artery"
+     },
+     "color": "#F27059",
+     "material": "artery",
+     "layer": "arteries"
+    },
+    {
+     "id": "arteries_a_subclavia",
+     "latin": "Arteria subclavia",
+     "name": {
+      "uz": "O‘mrov osti arteriyasi",
+      "ru": "Подключичная артерия",
+      "en": "Subclavian artery"
+     },
+     "color": "#D8322A",
+     "material": "artery",
+     "layer": "arteries"
+    },
+    {
+     "id": "arteries_truncus_thyrocervicalis",
+     "latin": "Truncus thyrocervicalis",
+     "name": {
+      "uz": "Qalqonsimon bez-bo‘yin poyasi",
+      "ru": "Щитошейный ствол",
+      "en": "Thyrocervical trunk"
+     },
+     "color": "#E8483A",
+     "material": "artery",
+     "layer": "arteries"
+    },
+    {
+     "id": "arteries_a_thoracica_interna",
+     "latin": "Arteria thoracica interna",
+     "name": {
+      "uz": "Ichki ko‘krak arteriyasi",
+      "ru": "Внутренняя грудная артерия",
+      "en": "Internal thoracic artery"
+     },
+     "color": "#C42A24",
+     "material": "artery",
+     "layer": "arteries"
+    },
+    {
+     "id": "arteries_a_axillaris",
+     "latin": "Arteria axillaris",
+     "name": {
+      "uz": "Qo‘ltiq osti arteriyasi",
+      "ru": "Подмышечная артерия",
+      "en": "Axillary artery"
+     },
+     "color": "#F0604C",
+     "material": "artery",
+     "layer": "arteries"
+    },
+    {
+     "id": "arteries_a_brachialis",
+     "latin": "Arteria brachialis",
+     "name": {
+      "uz": "Yelka arteriyasi",
+      "ru": "Плечевая артерия",
+      "en": "Brachial artery"
+     },
+     "color": "#B8261F",
+     "material": "artery",
+     "layer": "arteries"
+    },
+    {
+     "id": "arteries_a_radialis",
+     "latin": "Arteria radialis",
+     "name": {
+      "uz": "Bilak (nur) arteriyasi",
+      "ru": "Лучевая артерия",
+      "en": "Radial artery"
+     },
+     "color": "#E23E2F",
+     "material": "artery",
+     "layer": "arteries"
+    },
+    {
+     "id": "arteries_a_ulnaris",
+     "latin": "Arteria ulnaris",
+     "name": {
+      "uz": "Tirsak arteriyasi",
+      "ru": "Локтевая артерия",
+      "en": "Ulnar artery"
+     },
+     "color": "#CC3A2E",
+     "material": "artery",
+     "layer": "arteries"
+    },
+    {
+     "id": "arteries_arcus_palmares",
+     "latin": "Arcus palmaris superficialis et profundus",
+     "name": {
+      "uz": "Kaftning yuza va chuqur arterial ravoqlari",
+      "ru": "Поверхностная и глубокая ладонные дуги",
+      "en": "Superficial and deep palmar arches"
+     },
+     "color": "#F27059",
+     "material": "artery",
+     "layer": "arteries"
+    },
+    {
+     "id": "arteries_aa_intercostales",
+     "latin": "Arteriae intercostales posteriores",
+     "name": {
+      "uz": "Orqa qovurg‘alararo arteriyalar",
+      "ru": "Задние межрёберные артерии",
+      "en": "Posterior intercostal arteries"
+     },
+     "color": "#D8322A",
+     "material": "artery",
+     "layer": "arteries"
+    },
+    {
+     "id": "arteries_truncus_coeliacus",
+     "latin": "Truncus coeliacus",
+     "name": {
+      "uz": "Qorin poyasi",
+      "ru": "Чревный ствол",
+      "en": "Coeliac trunk"
+     },
+     "color": "#E8483A",
+     "material": "artery",
+     "layer": "arteries"
+    },
+    {
+     "id": "arteries_a_mesenterica_sup",
+     "latin": "Arteria mesenterica superior",
+     "name": {
+      "uz": "Yuqori tutqich arteriyasi",
+      "ru": "Верхняя брыжеечная артерия",
+      "en": "Superior mesenteric artery"
+     },
+     "color": "#C42A24",
+     "material": "artery",
+     "layer": "arteries"
+    },
+    {
+     "id": "arteries_a_mesenterica_inf",
+     "latin": "Arteria mesenterica inferior",
+     "name": {
+      "uz": "Pastki tutqich arteriyasi",
+      "ru": "Нижняя брыжеечная артерия",
+      "en": "Inferior mesenteric artery"
+     },
+     "color": "#F0604C",
+     "material": "artery",
+     "layer": "arteries"
+    },
+    {
+     "id": "arteries_a_renalis",
+     "latin": "Arteria renalis",
+     "name": {
+      "uz": "Buyrak arteriyasi",
+      "ru": "Почечная артерия",
+      "en": "Renal artery"
+     },
+     "color": "#B8261F",
+     "material": "artery",
+     "layer": "arteries"
+    },
+    {
+     "id": "arteries_aa_parietales_abd",
+     "latin": "Aa. phrenicae inferiores, lumbales et sacralis mediana",
+     "name": {
+      "uz": "Pastki diafragma, bel va o‘rta dumg‘aza arteriyalari",
+      "ru": "Нижние диафрагмальные, поясничные и срединная крестцовая артерии",
+      "en": "Inferior phrenic, lumbar and median sacral arteries"
+     },
+     "color": "#E23E2F",
+     "material": "artery",
+     "layer": "arteries"
+    },
+    {
+     "id": "arteries_a_testicularis",
+     "latin": "Arteria testicularis",
+     "name": {
+      "uz": "Moyak arteriyasi",
+      "ru": "Яичковая артерия",
+      "en": "Testicular artery"
+     },
+     "color": "#CC3A2E",
+     "material": "artery",
+     "layer": "arteries"
+    },
+    {
+     "id": "arteries_a_iliaca_communis",
+     "latin": "Arteria iliaca communis",
+     "name": {
+      "uz": "Umumiy yonbosh arteriyasi",
+      "ru": "Общая подвздошная артерия",
+      "en": "Common iliac artery"
+     },
+     "color": "#F27059",
+     "material": "artery",
+     "layer": "arteries"
+    },
+    {
+     "id": "arteries_a_iliaca_interna",
+     "latin": "Arteria iliaca interna",
+     "name": {
+      "uz": "Ichki yonbosh arteriyasi",
+      "ru": "Внутренняя подвздошная артерия",
+      "en": "Internal iliac artery"
+     },
+     "color": "#D8322A",
+     "material": "artery",
+     "layer": "arteries"
+    },
+    {
+     "id": "arteries_a_iliaca_externa",
+     "latin": "Arteria iliaca externa",
+     "name": {
+      "uz": "Tashqi yonbosh arteriyasi",
+      "ru": "Наружная подвздошная артерия",
+      "en": "External iliac artery"
+     },
+     "color": "#E8483A",
+     "material": "artery",
+     "layer": "arteries"
+    },
+    {
+     "id": "arteries_a_femoralis",
+     "latin": "Arteria femoralis",
+     "name": {
+      "uz": "Son arteriyasi",
+      "ru": "Бедренная артерия",
+      "en": "Femoral artery"
+     },
+     "color": "#C42A24",
+     "material": "artery",
+     "layer": "arteries"
+    },
+    {
+     "id": "arteries_a_profunda_femoris",
+     "latin": "Arteria profunda femoris",
+     "name": {
+      "uz": "Sonning chuqur arteriyasi",
+      "ru": "Глубокая артерия бедра",
+      "en": "Deep femoral artery"
+     },
+     "color": "#F0604C",
+     "material": "artery",
+     "layer": "arteries"
+    },
+    {
+     "id": "arteries_a_poplitea",
+     "latin": "Arteria poplitea",
+     "name": {
+      "uz": "Taqim arteriyasi",
+      "ru": "Подколенная артерия",
+      "en": "Popliteal artery"
+     },
+     "color": "#B8261F",
+     "material": "artery",
+     "layer": "arteries"
+    },
+    {
+     "id": "arteries_a_tibialis_ant",
+     "latin": "Arteria tibialis anterior",
+     "name": {
+      "uz": "Oldingi katta boldir arteriyasi",
+      "ru": "Передняя большеберцовая артерия",
+      "en": "Anterior tibial artery"
+     },
+     "color": "#E23E2F",
+     "material": "artery",
+     "layer": "arteries"
+    },
+    {
+     "id": "arteries_a_dorsalis_pedis",
+     "latin": "Arteria dorsalis pedis",
+     "name": {
+      "uz": "Oyoq panjasi orqa arteriyasi",
+      "ru": "Тыльная артерия стопы",
+      "en": "Dorsalis pedis artery"
+     },
+     "color": "#CC3A2E",
+     "material": "artery",
+     "layer": "arteries"
+    },
+    {
+     "id": "arteries_a_tibialis_post",
+     "latin": "Arteria tibialis posterior",
+     "name": {
+      "uz": "Orqa katta boldir arteriyasi",
+      "ru": "Задняя большеберцовая артерия",
+      "en": "Posterior tibial artery"
+     },
+     "color": "#F27059",
+     "material": "artery",
+     "layer": "arteries"
+    },
+    {
+     "id": "arteries_a_fibularis",
+     "latin": "Arteria fibularis",
+     "name": {
+      "uz": "Kichik boldir arteriyasi",
+      "ru": "Малоберцовая артерия",
+      "en": "Fibular artery"
+     },
+     "color": "#D8322A",
+     "material": "artery",
+     "layer": "arteries"
+    },
+    {
+     "id": "arteries_aa_plantares",
+     "latin": "Arteriae plantares et arcus plantaris",
+     "name": {
+      "uz": "Oyoq tagi arteriyalari va ravog‘i",
+      "ru": "Подошвенные артерии и дуга",
+      "en": "Plantar arteries and arch"
+     },
+     "color": "#E8483A",
+     "material": "artery",
+     "layer": "arteries"
+    },
+    {
+     "id": "arteries_aa_pulmonales",
+     "latin": "Truncus pulmonalis et arteriae pulmonales",
+     "name": {
+      "uz": "O‘pka poyasi va o‘pka arteriyalari",
+      "ru": "Лёгочный ствол и лёгочные артерии",
+      "en": "Pulmonary trunk and arteries"
+     },
+     "color": "#7B5BC7",
+     "material": "artery",
+     "layer": "arteries"
+    },
+    {
+     "id": "veins_vv_brachiocephalicae",
+     "latin": "Venae brachiocephalicae",
+     "name": {
+      "uz": "Yelka-bosh venalari",
+      "ru": "Плечеголовные вены",
+      "en": "Brachiocephalic veins"
+     },
+     "color": "#4F78CF",
+     "material": "vein",
+     "layer": "veins"
+    },
+    {
+     "id": "veins_v_cava_inferior",
+     "latin": "Vena cava inferior",
+     "name": {
+      "uz": "Pastki kovak vena",
+      "ru": "Нижняя полая вена",
+      "en": "Inferior vena cava"
+     },
+     "color": "#2F55A6",
+     "material": "vein",
+     "layer": "veins"
+    },
+    {
+     "id": "veins_sinus_durae",
+     "latin": "Sinus durae matris",
+     "name": {
+      "uz": "Qattiq parda sinuslari",
+      "ru": "Синусы твёрдой мозговой оболочки",
+      "en": "Dural venous sinuses"
+     },
+     "color": "#5A86E0",
+     "material": "vein",
+     "layer": "veins"
+    },
+    {
+     "id": "veins_v_jugularis_interna",
+     "latin": "Vena jugularis interna",
+     "name": {
+      "uz": "Ichki bo‘yinturuq venasi",
+      "ru": "Внутренняя яремная вена",
+      "en": "Internal jugular vein"
+     },
+     "color": "#3A5DB0",
+     "material": "vein",
+     "layer": "veins"
+    },
+    {
+     "id": "veins_v_jugularis_externa",
+     "latin": "Venae jugulares externa et anterior",
+     "name": {
+      "uz": "Tashqi va oldingi bo‘yinturuq venalari",
+      "ru": "Наружная и передняя яремные вены",
+      "en": "External and anterior jugular veins"
+     },
+     "color": "#6690E2",
+     "material": "vein",
+     "layer": "veins"
+    },
+    {
+     "id": "veins_v_facialis",
+     "latin": "Vena facialis",
+     "name": {
+      "uz": "Yuz venasi",
+      "ru": "Лицевая вена",
+      "en": "Facial vein"
+     },
+     "color": "#2C4C97",
+     "material": "vein",
+     "layer": "veins"
+    },
+    {
+     "id": "veins_v_retromandibularis",
+     "latin": "Vena retromandibularis",
+     "name": {
+      "uz": "Jag‘ orti venasi",
+      "ru": "Занижнечелюстная вена",
+      "en": "Retromandibular vein"
+     },
+     "color": "#4C6FC6",
+     "material": "vein",
+     "layer": "veins"
+    },
+    {
+     "id": "veins_vv_ophthalmicae",
+     "latin": "Venae ophthalmicae",
+     "name": {
+      "uz": "Ko‘z venalari",
+      "ru": "Глазные вены",
+      "en": "Ophthalmic veins"
+     },
+     "color": "#3E63B8",
+     "material": "vein",
+     "layer": "veins"
+    },
+    {
+     "id": "veins_v_vertebralis",
+     "latin": "Vena vertebralis",
+     "name": {
+      "uz": "Umurtqa venasi",
+      "ru": "Позвоночная вена",
+      "en": "Vertebral vein"
+     },
+     "color": "#4F78CF",
+     "material": "vein",
+     "layer": "veins"
+    },
+    {
+     "id": "veins_v_subclavia",
+     "latin": "Vena subclavia",
+     "name": {
+      "uz": "O‘mrov osti venasi",
+      "ru": "Подключичная вена",
+      "en": "Subclavian vein"
+     },
+     "color": "#2F55A6",
+     "material": "vein",
+     "layer": "veins"
+    },
+    {
+     "id": "veins_v_axillaris",
+     "latin": "Vena axillaris",
+     "name": {
+      "uz": "Qo‘ltiq osti venasi",
+      "ru": "Подмышечная вена",
+      "en": "Axillary vein"
+     },
+     "color": "#5A86E0",
+     "material": "vein",
+     "layer": "veins"
+    },
+    {
+     "id": "veins_v_cephalica",
+     "latin": "Vena cephalica",
+     "name": {
+      "uz": "Bilakning lateral teri osti venasi (v. cephalica)",
+      "ru": "Латеральная подкожная вена руки",
+      "en": "Cephalic vein"
+     },
+     "color": "#3A5DB0",
+     "material": "vein",
+     "layer": "veins"
+    },
+    {
+     "id": "veins_v_basilica",
+     "latin": "Vena basilica",
+     "name": {
+      "uz": "Bilakning medial teri osti venasi (v. basilica)",
+      "ru": "Медиальная подкожная вена руки",
+      "en": "Basilic vein"
+     },
+     "color": "#6690E2",
+     "material": "vein",
+     "layer": "veins"
+    },
+    {
+     "id": "veins_v_mediana_cubiti",
+     "latin": "Vena mediana cubiti et v. mediana antebrachii",
+     "name": {
+      "uz": "Tirsakning o‘rta venasi va bilakning o‘rta venasi",
+      "ru": "Срединная вена локтя и срединная вена предплечья",
+      "en": "Median cubital and median antebrachial veins"
+     },
+     "color": "#2C4C97",
+     "material": "vein",
+     "layer": "veins"
+    },
+    {
+     "id": "veins_vv_profundae_membri_sup",
+     "latin": "Venae brachiales, radiales et ulnares",
+     "name": {
+      "uz": "Yelka, bilak va tirsak venalari",
+      "ru": "Плечевые, лучевые и локтевые вены",
+      "en": "Brachial, radial and ulnar veins"
+     },
+     "color": "#4C6FC6",
+     "material": "vein",
+     "layer": "veins"
+    },
+    {
+     "id": "veins_vv_manus",
+     "latin": "Venae manus",
+     "name": {
+      "uz": "Qo‘l panjasi venalari",
+      "ru": "Вены кисти",
+      "en": "Veins of the hand"
+     },
+     "color": "#3E63B8",
+     "material": "vein",
+     "layer": "veins"
+    },
+    {
+     "id": "veins_v_thoracica_interna",
+     "latin": "Venae thoracicae internae",
+     "name": {
+      "uz": "Ichki ko‘krak venalari",
+      "ru": "Внутренние грудные вены",
+      "en": "Internal thoracic veins"
+     },
+     "color": "#4F78CF",
+     "material": "vein",
+     "layer": "veins"
+    },
+    {
+     "id": "veins_v_azygos",
+     "latin": "Vena azygos et v. hemiazygos",
+     "name": {
+      "uz": "Toq va yarim toq venalar",
+      "ru": "Непарная и полунепарная вены",
+      "en": "Azygos and hemi-azygos veins"
+     },
+     "color": "#2F55A6",
+     "material": "vein",
+     "layer": "veins"
+    },
+    {
+     "id": "veins_v_portae",
+     "latin": "Vena portae hepatis",
+     "name": {
+      "uz": "Darvoza venasi",
+      "ru": "Воротная вена",
+      "en": "Hepatic portal vein"
+     },
+     "color": "#7A4FB5",
+     "material": "vein",
+     "layer": "veins"
+    },
+    {
+     "id": "veins_v_lienalis",
+     "latin": "Vena splenica et v. mesenterica inferior",
+     "name": {
+      "uz": "Taloq venasi va pastki tutqich venasi",
+      "ru": "Селезёночная и нижняя брыжеечная вены",
+      "en": "Splenic and inferior mesenteric veins"
+     },
+     "color": "#8A5FC2",
+     "material": "vein",
+     "layer": "veins"
+    },
+    {
+     "id": "veins_v_mesenterica_sup",
+     "latin": "Vena mesenterica superior",
+     "name": {
+      "uz": "Yuqori tutqich venasi",
+      "ru": "Верхняя брыжеечная вена",
+      "en": "Superior mesenteric vein"
+     },
+     "color": "#9670CF",
+     "material": "vein",
+     "layer": "veins"
+    },
+    {
+     "id": "veins_vv_hepaticae",
+     "latin": "Venae hepaticae",
+     "name": {
+      "uz": "Jigar venalari",
+      "ru": "Печёночные вены",
+      "en": "Hepatic veins"
+     },
+     "color": "#2C4C97",
+     "material": "vein",
+     "layer": "veins"
+    },
+    {
+     "id": "veins_v_renalis",
+     "latin": "Venae renales",
+     "name": {
+      "uz": "Buyrak venalari",
+      "ru": "Почечные вены",
+      "en": "Renal veins"
+     },
+     "color": "#4C6FC6",
+     "material": "vein",
+     "layer": "veins"
+    },
+    {
+     "id": "veins_v_testicularis",
+     "latin": "Venae testiculares",
+     "name": {
+      "uz": "Moyak venalari",
+      "ru": "Яичковые вены",
+      "en": "Testicular veins"
+     },
+     "color": "#3E63B8",
+     "material": "vein",
+     "layer": "veins"
+    },
+    {
+     "id": "veins_v_iliaca_communis",
+     "latin": "Vena iliaca communis",
+     "name": {
+      "uz": "Umumiy yonbosh venasi",
+      "ru": "Общая подвздошная вена",
+      "en": "Common iliac vein"
+     },
+     "color": "#4F78CF",
+     "material": "vein",
+     "layer": "veins"
+    },
+    {
+     "id": "veins_v_iliaca_interna",
+     "latin": "Vena iliaca interna",
+     "name": {
+      "uz": "Ichki yonbosh venasi",
+      "ru": "Внутренняя подвздошная вена",
+      "en": "Internal iliac vein"
+     },
+     "color": "#2F55A6",
+     "material": "vein",
+     "layer": "veins"
+    },
+    {
+     "id": "veins_v_iliaca_externa",
+     "latin": "Vena iliaca externa",
+     "name": {
+      "uz": "Tashqi yonbosh venasi",
+      "ru": "Наружная подвздошная вена",
+      "en": "External iliac vein"
+     },
+     "color": "#5A86E0",
+     "material": "vein",
+     "layer": "veins"
+    },
+    {
+     "id": "veins_v_femoralis",
+     "latin": "Vena femoralis",
+     "name": {
+      "uz": "Son venasi",
+      "ru": "Бедренная вена",
+      "en": "Femoral vein"
+     },
+     "color": "#3A5DB0",
+     "material": "vein",
+     "layer": "veins"
+    },
+    {
+     "id": "veins_v_saphena_magna",
+     "latin": "Vena saphena magna",
+     "name": {
+      "uz": "Katta teri osti venasi",
+      "ru": "Большая подкожная вена",
+      "en": "Great saphenous vein"
+     },
+     "color": "#6690E2",
+     "material": "vein",
+     "layer": "veins"
+    },
+    {
+     "id": "veins_v_saphena_parva",
+     "latin": "Vena saphena parva",
+     "name": {
+      "uz": "Kichik teri osti venasi",
+      "ru": "Малая подкожная вена",
+      "en": "Small saphenous vein"
+     },
+     "color": "#2C4C97",
+     "material": "vein",
+     "layer": "veins"
+    },
+    {
+     "id": "veins_v_poplitea",
+     "latin": "Vena poplitea",
+     "name": {
+      "uz": "Taqim venasi",
+      "ru": "Подколенная вена",
+      "en": "Popliteal vein"
+     },
+     "color": "#4C6FC6",
+     "material": "vein",
+     "layer": "veins"
+    },
+    {
+     "id": "veins_vv_cruris",
+     "latin": "Venae tibiales et fibulares",
+     "name": {
+      "uz": "Katta va kichik boldir venalari",
+      "ru": "Большеберцовые и малоберцовые вены",
+      "en": "Tibial and fibular veins"
+     },
+     "color": "#3E63B8",
+     "material": "vein",
+     "layer": "veins"
+    },
+    {
+     "id": "veins_vv_pedis",
+     "latin": "Venae pedis",
+     "name": {
+      "uz": "Oyoq panjasi venalari",
+      "ru": "Вены стопы",
+      "en": "Veins of the foot"
+     },
+     "color": "#4F78CF",
+     "material": "vein",
+     "layer": "veins"
+    },
+    {
+     "id": "lymph_lien",
+     "latin": "Lien (splen)",
+     "name": {
+      "uz": "Taloq",
+      "ru": "Селезёнка",
+      "en": "Spleen"
+     },
+     "color": "#8E3B4E",
+     "material": "organ",
+     "layer": "lymph"
+    },
+    {
+     "id": "lymph_thymus",
+     "latin": "Thymus",
+     "name": {
+      "uz": "Ayrisimon bez (timus)",
+      "ru": "Вилочковая железа (тимус)",
+      "en": "Thymus"
+     },
+     "color": "#E7B9A6",
+     "material": "gland",
+     "layer": "lymph"
+    },
+    {
+     "id": "lymph_tonsilla_palatina",
+     "latin": "Tonsilla palatina",
+     "name": {
+      "uz": "Tanglay murtagi",
+      "ru": "Нёбная миндалина",
+      "en": "Palatine tonsil"
+     },
+     "color": "#E3949A",
+     "material": "lymph",
+     "layer": "lymph"
+    },
+    {
+     "id": "lymph_nll_capitis_colli",
+     "latin": "Nodi lymphoidei capitis et colli",
+     "name": {
+      "uz": "Bosh va bo‘yin limfa tugunlari",
+      "ru": "Лимфатические узлы головы и шеи",
+      "en": "Lymph nodes of head and neck"
+     },
+     "color": "#8DC26A",
+     "material": "lymph",
+     "layer": "lymph"
+    },
+    {
+     "id": "lymph_nll_membri_sup",
+     "latin": "Nodi lymphoidei axillares et membri superioris",
+     "name": {
+      "uz": "Qo‘ltiq osti va qo‘l limfa tugunlari",
+      "ru": "Подмышечные узлы и узлы верхней конечности",
+      "en": "Axillary and upper limb lymph nodes"
+     },
+     "color": "#A1CE79",
+     "material": "lymph",
+     "layer": "lymph"
+    },
+    {
+     "id": "lymph_nll_thoracis",
+     "latin": "Nodi lymphoidei thoracis",
+     "name": {
+      "uz": "Ko‘krak qafasi limfa tugunlari",
+      "ru": "Лимфатические узлы грудной полости",
+      "en": "Thoracic lymph nodes"
+     },
+     "color": "#79B65A",
+     "material": "lymph",
+     "layer": "lymph"
+    },
+    {
+     "id": "lymph_nll_abdominis",
+     "latin": "Nodi lymphoidei abdominis",
+     "name": {
+      "uz": "Qorin bo‘shlig‘i limfa tugunlari",
+      "ru": "Лимфатические узлы брюшной полости",
+      "en": "Abdominal lymph nodes"
+     },
+     "color": "#B2D68A",
+     "material": "lymph",
+     "layer": "lymph"
+    },
+    {
+     "id": "lymph_nll_pelvis",
+     "latin": "Nodi lymphoidei pelvis",
+     "name": {
+      "uz": "Chanoq limfa tugunlari",
+      "ru": "Лимфатические узлы таза",
+      "en": "Pelvic lymph nodes"
+     },
+     "color": "#6BAA4E",
+     "material": "lymph",
+     "layer": "lymph"
+    },
+    {
+     "id": "lymph_nll_membri_inf",
+     "latin": "Nodi lymphoidei inguinales et membri inferioris",
+     "name": {
+      "uz": "Chov va oyoq limfa tugunlari",
+      "ru": "Паховые узлы и узлы нижней конечности",
+      "en": "Inguinal and lower limb lymph nodes"
+     },
+     "color": "#94C873",
+     "material": "lymph",
+     "layer": "lymph"
+    },
+    {
+     "id": "brain_gyrus_precentralis",
+     "latin": "Gyrus precentralis",
+     "name": {
+      "uz": "Markaz oldi pushtasi",
+      "ru": "Предцентральная извилина",
+      "en": "Precentral gyrus"
+     },
+     "color": "#E39B8B",
+     "material": "brain",
+     "layer": "brain"
+    },
+    {
+     "id": "brain_gyrus_postcentralis",
+     "latin": "Gyrus postcentralis",
+     "name": {
+      "uz": "Markaz orqa pushtasi",
+      "ru": "Постцентральная извилина",
+      "en": "Postcentral gyrus"
+     },
+     "color": "#8EB5E0",
+     "material": "brain",
+     "layer": "brain"
+    },
+    {
+     "id": "brain_sulcus_centralis",
+     "latin": "Sulcus centralis (Rolandi)",
+     "name": {
+      "uz": "Markaziy egat (Rolando egati)",
+      "ru": "Центральная борозда (роландова)",
+      "en": "Central sulcus"
+     },
+     "color": "#5A4A6A",
+     "material": "brain",
+     "layer": "brain"
+    },
+    {
+     "id": "brain_lobus_frontalis",
+     "latin": "Lobus frontalis (gyri frontales)",
+     "name": {
+      "uz": "Peshona bo‘lagi (peshona pushtalari)",
+      "ru": "Лобная доля (лобные извилины)",
+      "en": "Frontal lobe (frontal gyri)"
+     },
+     "color": "#E8B49A",
+     "material": "brain",
+     "layer": "brain"
+    },
+    {
+     "id": "brain_lobus_parietalis",
+     "latin": "Lobus parietalis",
+     "name": {
+      "uz": "Tepa bo‘lagi",
+      "ru": "Теменная доля",
+      "en": "Parietal lobe"
+     },
+     "color": "#A9C8E6",
+     "material": "brain",
+     "layer": "brain"
+    },
+    {
+     "id": "brain_lobus_temporalis",
+     "latin": "Lobus temporalis",
+     "name": {
+      "uz": "Chakka bo‘lagi",
+      "ru": "Височная доля",
+      "en": "Temporal lobe"
+     },
+     "color": "#B8D8A8",
+     "material": "brain",
+     "layer": "brain"
+    },
+    {
+     "id": "brain_lobus_occipitalis",
+     "latin": "Lobus occipitalis",
+     "name": {
+      "uz": "Ensa bo‘lagi",
+      "ru": "Затылочная доля",
+      "en": "Occipital lobe"
+     },
+     "color": "#E5D38C",
+     "material": "brain",
+     "layer": "brain"
+    },
+    {
+     "id": "brain_lobus_limbicus",
+     "latin": "Lobus limbicus (gyrus cinguli, gyrus parahippocampalis)",
+     "name": {
+      "uz": "Limbik bo‘lak (belbog‘ va dengiz oti oldi pushtalari)",
+      "ru": "Лимбическая доля (поясная и парагиппокампальная извилины)",
+      "en": "Limbic lobe (cingulate and parahippocampal gyri)"
+     },
+     "color": "#D7A9D6",
+     "material": "brain",
+     "layer": "brain"
+    },
+    {
+     "id": "brain_insula",
+     "latin": "Insula",
+     "name": {
+      "uz": "Orolcha",
+      "ru": "Островок",
+      "en": "Insula"
+     },
+     "color": "#F0B6C0",
+     "material": "brain",
+     "layer": "brain"
+    },
+    {
+     "id": "brain_substantia_alba",
+     "latin": "Substantia alba telencephali",
+     "name": {
+      "uz": "Oxirgi miyaning oq moddasi",
+      "ru": "Белое вещество конечного мозга",
+      "en": "White matter of telencephalon"
+     },
+     "color": "#F2ECE2",
+     "material": "brain",
+     "layer": "brain"
+    },
+    {
+     "id": "brain_corpus_callosum",
+     "latin": "Corpus callosum",
+     "name": {
+      "uz": "Qadoqsimon tana",
+      "ru": "Мозолистое тело",
+      "en": "Corpus callosum"
+     },
+     "color": "#F6F1E6",
+     "material": "brain",
+     "layer": "brain"
+    },
+    {
+     "id": "brain_fornix",
+     "latin": "Fornix et commissurae",
+     "name": {
+      "uz": "Gumbaz va bitishmalar",
+      "ru": "Свод и спайки",
+      "en": "Fornix and commissures"
+     },
+     "color": "#EFE5D0",
+     "material": "brain",
+     "layer": "brain"
+    },
+    {
+     "id": "brain_septum_pellucidum",
+     "latin": "Septum pellucidum",
+     "name": {
+      "uz": "Tiniq to‘siq",
+      "ru": "Прозрачная перегородка",
+      "en": "Septum pellucidum"
+     },
+     "color": "#E5E1D8",
+     "material": "brain",
+     "layer": "brain"
+    },
+    {
+     "id": "brain_hippocampus",
+     "latin": "Hippocampus",
+     "name": {
+      "uz": "Dengiz oti (gippokamp)",
+      "ru": "Гиппокамп",
+      "en": "Hippocampus"
+     },
+     "color": "#C98FC4",
+     "material": "brain",
+     "layer": "brain"
+    },
+    {
+     "id": "brain_corpus_amygdaloideum",
+     "latin": "Corpus amygdaloideum",
+     "name": {
+      "uz": "Bodomsimon tana",
+      "ru": "Миндалевидное тело",
+      "en": "Amygdaloid body"
+     },
+     "color": "#B57CB0",
+     "material": "brain",
+     "layer": "brain"
+    },
+    {
+     "id": "brain_nucleus_caudatus",
+     "latin": "Nucleus caudatus",
+     "name": {
+      "uz": "Dumli yadro",
+      "ru": "Хвостатое ядро",
+      "en": "Caudate nucleus"
+     },
+     "color": "#9D7C5E",
+     "material": "brain",
+     "layer": "brain"
+    },
+    {
+     "id": "brain_putamen",
+     "latin": "Putamen",
+     "name": {
+      "uz": "Po‘choq",
+      "ru": "Скорлупа",
+      "en": "Putamen"
+     },
+     "color": "#8C6E52",
+     "material": "brain",
+     "layer": "brain"
+    },
+    {
+     "id": "brain_globus_pallidus",
+     "latin": "Globus pallidus",
+     "name": {
+      "uz": "Oqish shar",
+      "ru": "Бледный шар",
+      "en": "Globus pallidus"
+     },
+     "color": "#C9B79E",
+     "material": "brain",
+     "layer": "brain"
+    },
+    {
+     "id": "brain_thalamus",
+     "latin": "Thalamus",
+     "name": {
+      "uz": "Ko‘ruv do‘mbog‘i (talamus)",
+      "ru": "Таламус",
+      "en": "Thalamus"
+     },
+     "color": "#7FA0C8",
+     "material": "brain",
+     "layer": "brain"
+    },
+    {
+     "id": "brain_hypothalamus",
+     "latin": "Hypothalamus et corpora mamillaria",
+     "name": {
+      "uz": "Gipotalamus va so‘rg‘ichsimon tanalar",
+      "ru": "Гипоталамус и сосцевидные тела",
+      "en": "Hypothalamus and mamillary bodies"
+     },
+     "color": "#6C8BB5",
+     "material": "brain",
+     "layer": "brain"
+    },
+    {
+     "id": "brain_ventriculi_laterales",
+     "latin": "Ventriculi laterales",
+     "name": {
+      "uz": "Yon qorinchalar",
+      "ru": "Боковые желудочки",
+      "en": "Lateral ventricles"
+     },
+     "color": "#5DA9D6",
+     "material": "brain",
+     "layer": "brain"
+    },
+    {
+     "id": "brain_ventriculus_tertius",
+     "latin": "Ventriculus tertius",
+     "name": {
+      "uz": "Uchinchi qorincha",
+      "ru": "Третий желудочек",
+      "en": "Third ventricle"
+     },
+     "color": "#4F98C6",
+     "material": "brain",
+     "layer": "brain"
+    },
+    {
+     "id": "brain_ventriculus_quartus",
+     "latin": "Ventriculus quartus et aqueductus mesencephali",
+     "name": {
+      "uz": "To‘rtinchi qorincha va o‘rta miya suv yo‘li",
+      "ru": "Четвёртый желудочек и водопровод мозга",
+      "en": "Fourth ventricle and cerebral aqueduct"
+     },
+     "color": "#4489B8",
+     "material": "brain",
+     "layer": "brain"
+    },
+    {
+     "id": "brain_plexus_choroideus",
+     "latin": "Plexus choroideus",
+     "name": {
+      "uz": "Tomirli chigal",
+      "ru": "Сосудистое сплетение",
+      "en": "Choroid plexus"
+     },
+     "color": "#C2575A",
+     "material": "brain",
+     "layer": "brain"
+    },
+    {
+     "id": "brain_mesencephalon",
+     "latin": "Mesencephalon",
+     "name": {
+      "uz": "O‘rta miya",
+      "ru": "Средний мозг",
+      "en": "Midbrain"
+     },
+     "color": "#D0A27A",
+     "material": "brain",
+     "layer": "brain"
+    },
+    {
+     "id": "brain_pons",
+     "latin": "Pons",
+     "name": {
+      "uz": "Varoliy ko‘prigi",
+      "ru": "Мост",
+      "en": "Pons"
+     },
+     "color": "#C79670",
+     "material": "brain",
+     "layer": "brain"
+    },
+    {
+     "id": "brain_medulla_oblongata",
+     "latin": "Medulla oblongata",
+     "name": {
+      "uz": "Uzunchoq miya",
+      "ru": "Продолговатый мозг",
+      "en": "Medulla oblongata"
+     },
+     "color": "#BD8A66",
+     "material": "brain",
+     "layer": "brain"
+    },
+    {
+     "id": "brain_vermis",
+     "latin": "Vermis cerebelli",
+     "name": {
+      "uz": "Miyacha chuvalchangi",
+      "ru": "Червь мозжечка",
+      "en": "Vermis of cerebellum"
+     },
+     "color": "#D9A36F",
+     "material": "brain",
+     "layer": "brain"
+    },
+    {
+     "id": "brain_hemispheria_cerebelli",
+     "latin": "Hemispheria cerebelli",
+     "name": {
+      "uz": "Miyacha yarimsharlari",
+      "ru": "Полушария мозжечка",
+      "en": "Cerebellar hemispheres"
+     },
+     "color": "#E2B486",
+     "material": "brain",
+     "layer": "brain"
+    },
+    {
+     "id": "brain_pedunculus_cbl_sup",
+     "latin": "Pedunculus cerebellaris superior",
+     "name": {
+      "uz": "Miyachaning yuqori oyoqchasi",
+      "ru": "Верхняя ножка мозжечка",
+      "en": "Superior cerebellar peduncle"
+     },
+     "color": "#C7956A",
+     "material": "brain",
+     "layer": "brain"
+    },
+    {
+     "id": "brain_tractus_opticus",
+     "latin": "Chiasma opticum et tractus opticus",
+     "name": {
+      "uz": "Ko‘ruv kesishmasi va ko‘ruv yo‘li",
+      "ru": "Зрительный перекрест и зрительный тракт",
+      "en": "Optic chiasm and tract"
+     },
+     "color": "#F2D04A",
+     "material": "nerve",
+     "layer": "brain"
+    },
+    {
+     "id": "brain_medulla_spinalis",
+     "latin": "Medulla spinalis",
+     "name": {
+      "uz": "Orqa miya",
+      "ru": "Спинной мозг",
+      "en": "Spinal cord"
+     },
+     "color": "#E9DDC6",
+     "material": "brain",
+     "layer": "brain"
+    },
+    {
+     "id": "brain_cauda_equina",
+     "latin": "Cauda equina",
+     "name": {
+      "uz": "Ot dumi",
+      "ru": "Конский хвост",
+      "en": "Cauda equina"
+     },
+     "color": "#F2D04A",
+     "material": "nerve",
+     "layer": "brain"
+    },
+    {
+     "id": "brain_dura_spinalis",
+     "latin": "Dura mater spinalis",
+     "name": {
+      "uz": "Orqa miyaning qattiq pardasi",
+      "ru": "Твёрдая оболочка спинного мозга",
+      "en": "Spinal dura mater"
+     },
+     "color": "#C9D6DF",
+     "material": "mucosa",
+     "layer": "brain"
+    },
+    {
+     "id": "brain_falx_tentorium",
+     "latin": "Falx cerebri et tentorium cerebelli",
+     "name": {
+      "uz": "Katta miya o‘rog‘i va miyacha chodiri",
+      "ru": "Серп большого мозга и намёт мозжечка",
+      "en": "Falx cerebri and tentorium cerebelli"
+     },
+     "color": "#D4DEE4",
+     "material": "mucosa",
+     "layer": "brain"
+    },
+    {
+     "id": "nerves_n_olfactorius",
+     "latin": "Nervus olfactorius (I)",
+     "name": {
+      "uz": "Hid bilish nervi (I)",
+      "ru": "Обонятельный нерв (I)",
+      "en": "Olfactory nerve (I)"
+     },
+     "color": "#F7E08A",
+     "material": "nerve",
+     "layer": "nerves"
+    },
+    {
+     "id": "nerves_n_opticus",
+     "latin": "Nervus opticus (II)",
+     "name": {
+      "uz": "Ko‘ruv nervi (II)",
+      "ru": "Зрительный нерв (II)",
+      "en": "Optic nerve (II)"
+     },
+     "color": "#F4D86C",
+     "material": "nerve",
+     "layer": "nerves"
+    },
+    {
+     "id": "nerves_n_oculomotorius",
+     "latin": "Nervus oculomotorius (III)",
+     "name": {
+      "uz": "Ko‘zni harakatlantiruvchi nerv (III)",
+      "ru": "Глазодвигательный нерв (III)",
+      "en": "Oculomotor nerve (III)"
+     },
+     "color": "#F2C94C",
+     "material": "nerve",
+     "layer": "nerves"
+    },
+    {
+     "id": "nerves_n_trochlearis",
+     "latin": "Nervus trochlearis (IV)",
+     "name": {
+      "uz": "G‘altak nervi (IV)",
+      "ru": "Блоковый нерв (IV)",
+      "en": "Trochlear nerve (IV)"
+     },
+     "color": "#EFBE3A",
+     "material": "nerve",
+     "layer": "nerves"
+    },
+    {
+     "id": "nerves_n_trigeminus",
+     "latin": "Nervus trigeminus (V)",
+     "name": {
+      "uz": "Uch shoxli nerv (V)",
+      "ru": "Тройничный нерв (V)",
+      "en": "Trigeminal nerve (V)"
+     },
+     "color": "#F5D35A",
+     "material": "nerve",
+     "layer": "nerves"
+    },
+    {
+     "id": "nerves_n_abducens",
+     "latin": "Nervus abducens (VI)",
+     "name": {
+      "uz": "Uzoqlashtiruvchi nerv (VI)",
+      "ru": "Отводящий нерв (VI)",
+      "en": "Abducens nerve (VI)"
+     },
+     "color": "#E8B530",
+     "material": "nerve",
+     "layer": "nerves"
+    },
+    {
+     "id": "nerves_n_facialis",
+     "latin": "Nervus facialis (VII)",
+     "name": {
+      "uz": "Yuz nervi (VII)",
+      "ru": "Лицевой нерв (VII)",
+      "en": "Facial nerve (VII)"
+     },
+     "color": "#F0CF4E",
+     "material": "nerve",
+     "layer": "nerves"
+    },
+    {
+     "id": "nerves_n_vestibulocochlearis",
+     "latin": "Nervus vestibulocochlearis (VIII)",
+     "name": {
+      "uz": "Dahliz-chig‘anoq nervi (VIII)",
+      "ru": "Преддверно-улитковый нерв (VIII)",
+      "en": "Vestibulocochlear nerve (VIII)"
+     },
+     "color": "#F7DA6A",
+     "material": "nerve",
+     "layer": "nerves"
+    },
+    {
+     "id": "nerves_n_glossopharyngeus",
+     "latin": "Nervus glossopharyngeus (IX)",
+     "name": {
+      "uz": "Til-halqum nervi (IX)",
+      "ru": "Языкоглоточный нерв (IX)",
+      "en": "Glossopharyngeal nerve (IX)"
+     },
+     "color": "#E9C043",
+     "material": "nerve",
+     "layer": "nerves"
+    },
+    {
+     "id": "nerves_n_vagus",
+     "latin": "Nervus vagus (X)",
+     "name": {
+      "uz": "Adashgan nerv (X)",
+      "ru": "Блуждающий нерв (X)",
+      "en": "Vagus nerve (X)"
+     },
+     "color": "#F3CB3F",
+     "material": "nerve",
+     "layer": "nerves"
+    },
+    {
+     "id": "nerves_n_accessorius",
+     "latin": "Nervus accessorius (XI)",
+     "name": {
+      "uz": "Qo‘shimcha nerv (XI)",
+      "ru": "Добавочный нерв (XI)",
+      "en": "Accessory nerve (XI)"
+     },
+     "color": "#E5B83A",
+     "material": "nerve",
+     "layer": "nerves"
+    },
+    {
+     "id": "nerves_n_hypoglossus",
+     "latin": "Nervus hypoglossus (XII)",
+     "name": {
+      "uz": "Til osti nervi (XII)",
+      "ru": "Подъязычный нерв (XII)",
+      "en": "Hypoglossal nerve (XII)"
+     },
+     "color": "#F1D35B",
+     "material": "nerve",
+     "layer": "nerves"
+    },
+    {
+     "id": "nerves_radices_spinales",
+     "latin": "Radices et ganglia spinalia",
+     "name": {
+      "uz": "Orqa miya nervlari ildizlari va tugunlari",
+      "ru": "Корешки и спинномозговые узлы",
+      "en": "Spinal roots and ganglia"
+     },
+     "color": "#EAD27A",
+     "material": "nerve",
+     "layer": "nerves"
+    },
+    {
+     "id": "nerves_plexus_brachialis",
+     "latin": "Plexus brachialis",
+     "name": {
+      "uz": "Yelka chigali",
+      "ru": "Плечевое сплетение",
+      "en": "Brachial plexus"
+     },
+     "color": "#F2D04A",
+     "material": "nerve",
+     "layer": "nerves"
+    },
+    {
+     "id": "nerves_rami_breves_plexus_brachialis",
+     "latin": "Nervi plexus brachialis breves",
+     "name": {
+      "uz": "Yelka chigalining kalta shoxlari",
+      "ru": "Короткие ветви плечевого сплетения",
+      "en": "Short branches of the brachial plexus"
+     },
+     "color": "#E6C246",
+     "material": "nerve",
+     "layer": "nerves"
+    },
+    {
+     "id": "nerves_n_musculocutaneus",
+     "latin": "Nervus musculocutaneus",
+     "name": {
+      "uz": "Muskul-teri nervi",
+      "ru": "Мышечно-кожный нерв",
+      "en": "Musculocutaneous nerve"
+     },
+     "color": "#F5D962",
+     "material": "nerve",
+     "layer": "nerves"
+    },
+    {
+     "id": "nerves_n_axillaris",
+     "latin": "Nervus axillaris",
+     "name": {
+      "uz": "Qo‘ltiq osti nervi",
+      "ru": "Подмышечный нерв",
+      "en": "Axillary nerve"
+     },
+     "color": "#EBC53F",
+     "material": "nerve",
+     "layer": "nerves"
+    },
+    {
+     "id": "nerves_n_radialis",
+     "latin": "Nervus radialis",
+     "name": {
+      "uz": "Bilak (nur) nervi",
+      "ru": "Лучевой нерв",
+      "en": "Radial nerve"
+     },
+     "color": "#F0CA3C",
+     "material": "nerve",
+     "layer": "nerves"
+    },
+    {
+     "id": "nerves_n_medianus",
+     "latin": "Nervus medianus",
+     "name": {
+      "uz": "O‘rta nerv",
+      "ru": "Срединный нерв",
+      "en": "Median nerve"
+     },
+     "color": "#F7DC6F",
+     "material": "nerve",
+     "layer": "nerves"
+    },
+    {
+     "id": "nerves_n_ulnaris",
+     "latin": "Nervus ulnaris",
+     "name": {
+      "uz": "Tirsak nervi",
+      "ru": "Локтевой нерв",
+      "en": "Ulnar nerve"
+     },
+     "color": "#E9BD34",
+     "material": "nerve",
+     "layer": "nerves"
+    },
+    {
+     "id": "nerves_nn_cutanei_membri_sup",
+     "latin": "Nn. cutanei brachii et antebrachii mediales",
+     "name": {
+      "uz": "Yelka va bilakning medial teri nervlari",
+      "ru": "Медиальные кожные нервы плеча и предплечья",
+      "en": "Medial cutaneous nerves of arm and forearm"
+     },
+     "color": "#F3D676",
+     "material": "nerve",
+     "layer": "nerves"
+    },
+    {
+     "id": "nerves_nn_intercostales",
+     "latin": "Nervi intercostales",
+     "name": {
+      "uz": "Qovurg‘alararo nervlar",
+      "ru": "Межрёберные нервы",
+      "en": "Intercostal nerves"
+     },
+     "color": "#EFD15A",
+     "material": "nerve",
+     "layer": "nerves"
+    },
+    {
+     "id": "nerves_plexus_lumbalis_rami",
+     "latin": "Nn. iliohypogastricus, ilioinguinalis, genitofemoralis, cutaneus femoris lateralis",
+     "name": {
+      "uz": "Yonbosh-qorin osti, yonbosh-chov, son-tanosil va sonning lateral teri nervlari",
+      "ru": "Подвздошно-подчревный, подвздошно-паховый, бедренно-половой и латеральный кожный нерв бедра",
+      "en": "Iliohypogastric, ilio-inguinal, genitofemoral and lateral femoral cutaneous nerves"
+     },
+     "color": "#F4DB72",
+     "material": "nerve",
+     "layer": "nerves"
+    },
+    {
+     "id": "nerves_n_femoralis",
+     "latin": "Nervus femoralis",
+     "name": {
+      "uz": "Son nervi",
+      "ru": "Бедренный нерв",
+      "en": "Femoral nerve"
+     },
+     "color": "#F2D04A",
+     "material": "nerve",
+     "layer": "nerves"
+    },
+    {
+     "id": "nerves_n_obturatorius",
+     "latin": "Nervus obturatorius",
+     "name": {
+      "uz": "Yopqich nerv",
+      "ru": "Запирательный нерв",
+      "en": "Obturator nerve"
+     },
+     "color": "#E6C04A",
+     "material": "nerve",
+     "layer": "nerves"
+    },
+    {
+     "id": "nerves_nn_glutei",
+     "latin": "Nn. glutei, pudendus et rami plexus sacralis",
+     "name": {
+      "uz": "Dumba nervlari, uyat nervi va dumg‘aza chigali shoxlari",
+      "ru": "Ягодичные, половой нервы и ветви крестцового сплетения",
+      "en": "Gluteal and pudendal nerves, branches of the sacral plexus"
+     },
+     "color": "#EDC845",
+     "material": "nerve",
+     "layer": "nerves"
+    },
+    {
+     "id": "nerves_n_ischiadicus",
+     "latin": "Nervus ischiadicus",
+     "name": {
+      "uz": "Quymich nervi",
+      "ru": "Седалищный нерв",
+      "en": "Sciatic nerve"
+     },
+     "color": "#F7D44C",
+     "material": "nerve",
+     "layer": "nerves"
+    },
+    {
+     "id": "nerves_n_tibialis",
+     "latin": "Nervus tibialis",
+     "name": {
+      "uz": "Katta boldir nervi",
+      "ru": "Большеберцовый нерв",
+      "en": "Tibial nerve"
+     },
+     "color": "#F0CB45",
+     "material": "nerve",
+     "layer": "nerves"
+    },
+    {
+     "id": "nerves_n_fibularis_communis",
+     "latin": "Nervus fibularis communis",
+     "name": {
+      "uz": "Umumiy kichik boldir nervi",
+      "ru": "Общий малоберцовый нерв",
+      "en": "Common fibular nerve"
+     },
+     "color": "#E7BE38",
+     "material": "nerve",
+     "layer": "nerves"
+    },
+    {
+     "id": "nerves_truncus_sympathicus",
+     "latin": "Truncus sympathicus",
+     "name": {
+      "uz": "Simpatik stvol",
+      "ru": "Симпатический ствол",
+      "en": "Sympathetic trunk"
+     },
+     "color": "#D9B85A",
+     "material": "nerve",
+     "layer": "nerves"
+    },
+    {
+     "id": "senses_sclera",
+     "latin": "Sclera",
+     "name": {
+      "uz": "Oqsil parda (sklera)",
+      "ru": "Склера",
+      "en": "Sclera"
+     },
+     "color": "#F3F1EA",
+     "material": "eye",
+     "layer": "senses"
+    },
+    {
+     "id": "senses_cornea",
+     "latin": "Cornea",
+     "name": {
+      "uz": "Shox parda",
+      "ru": "Роговица",
+      "en": "Cornea"
+     },
+     "color": "#CFE6F0",
+     "material": "eye",
+     "layer": "senses"
+    },
+    {
+     "id": "senses_iris",
+     "latin": "Iris",
+     "name": {
+      "uz": "Rangdor parda",
+      "ru": "Радужка",
+      "en": "Iris"
+     },
+     "color": "#6B8E4E",
+     "material": "eye",
+     "layer": "senses"
+    },
+    {
+     "id": "senses_lens",
+     "latin": "Lens",
+     "name": {
+      "uz": "Gavhar",
+      "ru": "Хрусталик",
+      "en": "Lens"
+     },
+     "color": "#E8EEF2",
+     "material": "eye",
+     "layer": "senses"
+    },
+    {
+     "id": "senses_retina",
+     "latin": "Retina",
+     "name": {
+      "uz": "To‘r parda",
+      "ru": "Сетчатка",
+      "en": "Retina"
+     },
+     "color": "#D0705E",
+     "material": "eye",
+     "layer": "senses"
+    },
+    {
+     "id": "senses_corpus_vitreum",
+     "latin": "Corpus vitreum",
+     "name": {
+      "uz": "Shishasimon tana",
+      "ru": "Стекловидное тело",
+      "en": "Vitreous body"
+     },
+     "color": "#D6E7EE",
+     "material": "eye",
+     "layer": "senses"
+    },
+    {
+     "id": "senses_camera_anterior",
+     "latin": "Camera anterior bulbi",
+     "name": {
+      "uz": "Ko‘z olmasining oldingi kamerasi",
+      "ru": "Передняя камера глаза",
+      "en": "Anterior chamber"
+     },
+     "color": "#BFDCEA",
+     "material": "eye",
+     "layer": "senses"
+    },
+    {
+     "id": "senses_vagina_bulbi",
+     "latin": "Ligamentum suspensorium bulbi",
+     "name": {
+      "uz": "Ko‘z olmasining osuvchi boylami",
+      "ru": "Подвешивающая связка глазного яблока",
+      "en": "Suspensory ligament of eyeball"
+     },
+     "color": "#E9DFC8",
+     "material": "ligament",
+     "layer": "senses"
+    },
+    {
+     "id": "senses_mm_recti",
+     "latin": "Musculi recti bulbi",
+     "name": {
+      "uz": "Ko‘zning to‘g‘ri muskullari",
+      "ru": "Прямые мышцы глаза",
+      "en": "Rectus muscles of the eye"
+     },
+     "color": "#B5473D",
+     "material": "muscle",
+     "layer": "senses"
+    },
+    {
+     "id": "senses_mm_obliqui",
+     "latin": "Musculi obliqui bulbi et trochlea",
+     "name": {
+      "uz": "Ko‘zning qiyshiq muskullari va g‘altagi",
+      "ru": "Косые мышцы глаза и блок",
+      "en": "Oblique muscles of the eye"
+     },
+     "color": "#C25A4C",
+     "material": "muscle",
+     "layer": "senses"
+    },
+    {
+     "id": "senses_m_levator_palpebrae",
+     "latin": "Musculus levator palpebrae superioris et tarsi",
+     "name": {
+      "uz": "Yuqori qovoqni ko‘taruvchi muskul va qovoq tog‘aylari",
+      "ru": "Мышца, поднимающая верхнее веко, и хрящи век",
+      "en": "Levator palpebrae superioris and tarsi"
+     },
+     "color": "#CC6656",
+     "material": "muscle",
+     "layer": "senses"
+    },
+    {
+     "id": "senses_apparatus_lacrimalis",
+     "latin": "Apparatus lacrimalis",
+     "name": {
+      "uz": "Ko‘z yosh apparati",
+      "ru": "Слёзный аппарат",
+      "en": "Lacrimal apparatus"
+     },
+     "color": "#9CC8E0",
+     "material": "gland",
+     "layer": "senses"
+    },
+    {
+     "id": "senses_membrana_tympani",
+     "latin": "Membrana tympanica",
+     "name": {
+      "uz": "Nog‘ora parda",
+      "ru": "Барабанная перепонка",
+      "en": "Tympanic membrane"
+     },
+     "color": "#E8C9B0",
+     "material": "mucosa",
+     "layer": "senses"
+    },
+    {
+     "id": "senses_cochlea",
+     "latin": "Cochlea",
+     "name": {
+      "uz": "Chig‘anoq",
+      "ru": "Улитка",
+      "en": "Cochlea"
+     },
+     "color": "#D9A6C4",
+     "material": "organ",
+     "layer": "senses"
+    },
+    {
+     "id": "senses_vestibulum",
+     "latin": "Vestibulum et canales semicirculares",
+     "name": {
+      "uz": "Dahliz va yarim aylana kanallar",
+      "ru": "Преддверие и полукружные каналы",
+      "en": "Vestibule and semicircular canals"
+     },
+     "color": "#B9A3D6",
+     "material": "organ",
+     "layer": "senses"
+    },
+    {
+     "id": "senses_tuba_auditiva",
+     "latin": "Tuba auditiva",
+     "name": {
+      "uz": "Eshitish nayi (Yevstaxiy nayi)",
+      "ru": "Слуховая (евстахиева) труба",
+      "en": "Auditory tube"
+     },
+     "color": "#E3B59A",
+     "material": "mucosa",
+     "layer": "senses"
+    },
+    {
+     "id": "respiratory_cart_nasi",
+     "latin": "Cartilagines nasi",
+     "name": {
+      "uz": "Burun tog‘aylari",
+      "ru": "Хрящи носа",
+      "en": "Nasal cartilages"
+     },
+     "color": "#BCD3E0",
+     "material": "cartilage",
+     "layer": "respiratory"
+    },
+    {
+     "id": "respiratory_tunica_mucosa_nasi",
+     "latin": "Tunica mucosa cavitatis nasi",
+     "name": {
+      "uz": "Burun bo‘shlig‘i shilliq qavati",
+      "ru": "Слизистая оболочка полости носа",
+      "en": "Nasal mucosa"
+     },
+     "color": "#E8919A",
+     "material": "mucosa",
+     "layer": "respiratory"
+    },
+    {
+     "id": "respiratory_nasopharynx",
+     "latin": "Pars nasalis pharyngis",
+     "name": {
+      "uz": "Halqumning burun qismi",
+      "ru": "Носоглотка",
+      "en": "Nasopharynx"
+     },
+     "color": "#E7A08F",
+     "material": "mucosa",
+     "layer": "respiratory"
+    },
+    {
+     "id": "respiratory_oropharynx",
+     "latin": "Pars oralis pharyngis",
+     "name": {
+      "uz": "Halqumning og‘iz qismi",
+      "ru": "Ротоглотка",
+      "en": "Oropharynx"
+     },
+     "color": "#DD8F80",
+     "material": "mucosa",
+     "layer": "respiratory"
+    },
+    {
+     "id": "respiratory_laryngopharynx",
+     "latin": "Pars laryngea pharyngis",
+     "name": {
+      "uz": "Halqumning hiqildoq qismi",
+      "ru": "Гортаноглотка",
+      "en": "Laryngopharynx"
+     },
+     "color": "#D48273",
+     "material": "mucosa",
+     "layer": "respiratory"
+    },
+    {
+     "id": "respiratory_epiglottis",
+     "latin": "Epiglottis",
+     "name": {
+      "uz": "Hiqildoq usti tog‘ayi",
+      "ru": "Надгортанник",
+      "en": "Epiglottis"
+     },
+     "color": "#C9DCE6",
+     "material": "cartilage",
+     "layer": "respiratory"
+    },
+    {
+     "id": "respiratory_cart_thyroidea",
+     "latin": "Cartilago thyroidea",
+     "name": {
+      "uz": "Qalqonsimon tog‘ay",
+      "ru": "Щитовидный хрящ",
+      "en": "Thyroid cartilage"
+     },
+     "color": "#B3CCDA",
+     "material": "cartilage",
+     "layer": "respiratory"
+    },
+    {
+     "id": "respiratory_cart_cricoidea",
+     "latin": "Cartilago cricoidea",
+     "name": {
+      "uz": "Uzuksimon tog‘ay",
+      "ru": "Перстневидный хрящ",
+      "en": "Cricoid cartilage"
+     },
+     "color": "#A9C5D6",
+     "material": "cartilage",
+     "layer": "respiratory"
+    },
+    {
+     "id": "respiratory_cart_arytenoidea",
+     "latin": "Cartilagines arytenoideae et corniculatae",
+     "name": {
+      "uz": "Cho‘michsimon va shoxsimon tog‘aylar",
+      "ru": "Черпаловидные и рожковидные хрящи",
+      "en": "Arytenoid and corniculate cartilages"
+     },
+     "color": "#C3D7E3",
+     "material": "cartilage",
+     "layer": "respiratory"
+    },
+    {
+     "id": "respiratory_ligg_laryngis",
+     "latin": "Ligamenta et membranae laryngis",
+     "name": {
+      "uz": "Hiqildoq boylamlari va pardalari",
+      "ru": "Связки и мембраны гортани",
+      "en": "Laryngeal ligaments and membranes"
+     },
+     "color": "#E9DFC8",
+     "material": "ligament",
+     "layer": "respiratory"
+    },
+    {
+     "id": "respiratory_mm_laryngis",
+     "latin": "Musculi laryngis",
+     "name": {
+      "uz": "Hiqildoq muskullari",
+      "ru": "Мышцы гортани",
+      "en": "Laryngeal muscles"
+     },
+     "color": "#B5473D",
+     "material": "muscle",
+     "layer": "respiratory"
+    },
+    {
+     "id": "respiratory_trachea",
+     "latin": "Trachea",
+     "name": {
+      "uz": "Kekirdak",
+      "ru": "Трахея",
+      "en": "Trachea"
+     },
+     "color": "#D9E6EE",
+     "material": "cartilage",
+     "layer": "respiratory"
+    },
+    {
+     "id": "respiratory_bronchi_principales",
+     "latin": "Bronchi principales",
+     "name": {
+      "uz": "Bosh bronxlar",
+      "ru": "Главные бронхи",
+      "en": "Main bronchi"
+     },
+     "color": "#CFE0EA",
+     "material": "cartilage",
+     "layer": "respiratory"
+    },
+    {
+     "id": "respiratory_bronchi_lobares",
+     "latin": "Bronchi lobares",
+     "name": {
+      "uz": "Bo‘lak bronxlari",
+      "ru": "Долевые бронхи",
+      "en": "Lobar bronchi"
+     },
+     "color": "#C2D8E5",
+     "material": "cartilage",
+     "layer": "respiratory"
+    },
+    {
+     "id": "respiratory_bronchi_segmentales",
+     "latin": "Bronchi segmentales",
+     "name": {
+      "uz": "Segment bronxlari",
+      "ru": "Сегментарные бронхи",
+      "en": "Segmental bronchi"
+     },
+     "color": "#B4CEDE",
+     "material": "cartilage",
+     "layer": "respiratory"
+    },
+    {
+     "id": "respiratory_lobus_sup_dexter",
+     "latin": "Lobus superior pulmonis dextri",
+     "name": {
+      "uz": "O‘ng o‘pkaning yuqori bo‘lagi",
+      "ru": "Верхняя доля правого лёгкого",
+      "en": "Superior lobe of right lung"
+     },
+     "color": "#E7A3A8",
+     "material": "organ",
+     "layer": "respiratory"
+    },
+    {
+     "id": "respiratory_lobus_medius",
+     "latin": "Lobus medius pulmonis dextri",
+     "name": {
+      "uz": "O‘ng o‘pkaning o‘rta bo‘lagi",
+      "ru": "Средняя доля правого лёгкого",
+      "en": "Middle lobe of right lung"
+     },
+     "color": "#DE9198",
+     "material": "organ",
+     "layer": "respiratory"
+    },
+    {
+     "id": "respiratory_lobus_inf_dexter",
+     "latin": "Lobus inferior pulmonis dextri",
+     "name": {
+      "uz": "O‘ng o‘pkaning pastki bo‘lagi",
+      "ru": "Нижняя доля правого лёгкого",
+      "en": "Inferior lobe of right lung"
+     },
+     "color": "#D48089",
+     "material": "organ",
+     "layer": "respiratory"
+    },
+    {
+     "id": "respiratory_lobus_sup_sinister",
+     "latin": "Lobus superior pulmonis sinistri",
+     "name": {
+      "uz": "Chap o‘pkaning yuqori bo‘lagi",
+      "ru": "Верхняя доля левого лёгкого",
+      "en": "Superior lobe of left lung"
+     },
+     "color": "#E9A9AD",
+     "material": "organ",
+     "layer": "respiratory"
+    },
+    {
+     "id": "respiratory_lobus_inf_sinister",
+     "latin": "Lobus inferior pulmonis sinistri",
+     "name": {
+      "uz": "Chap o‘pkaning pastki bo‘lagi",
+      "ru": "Нижняя доля левого лёгкого",
+      "en": "Inferior lobe of left lung"
+     },
+     "color": "#D98990",
+     "material": "organ",
+     "layer": "respiratory"
+    },
+    {
+     "id": "respiratory_pleura",
+     "latin": "Pleura",
+     "name": {
+      "uz": "Plevra",
+      "ru": "Плевра",
+      "en": "Pleura"
+     },
+     "color": "#D8E8EC",
+     "material": "mucosa",
+     "layer": "respiratory"
+    },
+    {
+     "id": "digestive_gingiva",
+     "latin": "Gingiva",
+     "name": {
+      "uz": "Milk",
+      "ru": "Десна",
+      "en": "Gingiva"
+     },
+     "color": "#E59AA0",
+     "material": "mucosa",
+     "layer": "digestive"
+    },
+    {
+     "id": "digestive_lingua",
+     "latin": "Lingua",
+     "name": {
+      "uz": "Til",
+      "ru": "Язык",
+      "en": "Tongue"
+     },
+     "color": "#D9737A",
+     "material": "muscle",
+     "layer": "digestive"
+    },
+    {
+     "id": "digestive_palatum_molle",
+     "latin": "Palatum molle et uvula",
+     "name": {
+      "uz": "Yumshoq tanglay va tilcha",
+      "ru": "Мягкое нёбо и язычок",
+      "en": "Soft palate and uvula"
+     },
+     "color": "#E3A096",
+     "material": "mucosa",
+     "layer": "digestive"
+    },
+    {
+     "id": "digestive_gl_parotidea",
+     "latin": "Glandula parotidea et ductus parotideus",
+     "name": {
+      "uz": "Quloq oldi bezi va uning yo‘li",
+      "ru": "Околоушная железа и её проток",
+      "en": "Parotid gland and duct"
+     },
+     "color": "#E4C07A",
+     "material": "gland",
+     "layer": "digestive"
+    },
+    {
+     "id": "digestive_gl_submandibularis",
+     "latin": "Glandula submandibularis",
+     "name": {
+      "uz": "Jag‘ osti bezi",
+      "ru": "Поднижнечелюстная железа",
+      "en": "Submandibular gland"
+     },
+     "color": "#DDB66F",
+     "material": "gland",
+     "layer": "digestive"
+    },
+    {
+     "id": "digestive_gl_sublingualis",
+     "latin": "Glandula sublingualis",
+     "name": {
+      "uz": "Til osti bezi",
+      "ru": "Подъязычная железа",
+      "en": "Sublingual gland"
+     },
+     "color": "#E8C88A",
+     "material": "gland",
+     "layer": "digestive"
+    },
+    {
+     "id": "digestive_oesophagus",
+     "latin": "Oesophagus",
+     "name": {
+      "uz": "Qizilo‘ngach",
+      "ru": "Пищевод",
+      "en": "Oesophagus"
+     },
+     "color": "#D98A7E",
+     "material": "mucosa",
+     "layer": "digestive"
+    },
+    {
+     "id": "digestive_gaster",
+     "latin": "Gaster",
+     "name": {
+      "uz": "Me’da",
+      "ru": "Желудок",
+      "en": "Stomach"
+     },
+     "color": "#E4908A",
+     "material": "organ",
+     "layer": "digestive"
+    },
+    {
+     "id": "digestive_mucosa_gastrica",
+     "latin": "Tunica mucosa gastrica",
+     "name": {
+      "uz": "Me’da shilliq qavati",
+      "ru": "Слизистая оболочка желудка",
+      "en": "Gastric mucosa"
+     },
+     "color": "#F0A8A0",
+     "material": "mucosa",
+     "layer": "digestive"
+    },
+    {
+     "id": "digestive_duodenum",
+     "latin": "Duodenum",
+     "name": {
+      "uz": "O‘n ikki barmoqli ichak",
+      "ru": "Двенадцатиперстная кишка",
+      "en": "Duodenum"
+     },
+     "color": "#E7A487",
+     "material": "organ",
+     "layer": "digestive"
+    },
+    {
+     "id": "digestive_jejunum_ileum",
+     "latin": "Jejunum et ileum",
+     "name": {
+      "uz": "Och va yonbosh ichak",
+      "ru": "Тощая и подвздошная кишка",
+      "en": "Jejunum and ileum"
+     },
+     "color": "#EBB09A",
+     "material": "organ",
+     "layer": "digestive"
+    },
+    {
+     "id": "digestive_appendix",
+     "latin": "Appendix vermiformis et mesoappendix",
+     "name": {
+      "uz": "Chuvalchangsimon o‘simta va uning tutqichi",
+      "ru": "Червеобразный отросток и его брыжейка",
+      "en": "Vermiform appendix and meso-appendix"
+     },
+     "color": "#D99A80",
+     "material": "organ",
+     "layer": "digestive"
+    },
+    {
+     "id": "digestive_colon_ascendens",
+     "latin": "Colon ascendens",
+     "name": {
+      "uz": "Ko‘tariluvchi chambar ichak",
+      "ru": "Восходящая ободочная кишка",
+      "en": "Ascending colon"
+     },
+     "color": "#D8A07E",
+     "material": "organ",
+     "layer": "digestive"
+    },
+    {
+     "id": "digestive_colon_transversum",
+     "latin": "Colon transversum",
+     "name": {
+      "uz": "Ko‘ndalang chambar ichak",
+      "ru": "Поперечная ободочная кишка",
+      "en": "Transverse colon"
+     },
+     "color": "#D19673",
+     "material": "organ",
+     "layer": "digestive"
+    },
+    {
+     "id": "digestive_colon_descendens",
+     "latin": "Colon descendens",
+     "name": {
+      "uz": "Tushuvchi chambar ichak",
+      "ru": "Нисходящая ободочная кишка",
+      "en": "Descending colon"
+     },
+     "color": "#C98D6B",
+     "material": "organ",
+     "layer": "digestive"
+    },
+    {
+     "id": "digestive_colon_sigmoideum",
+     "latin": "Colon sigmoideum",
+     "name": {
+      "uz": "Sigmasimon ichak",
+      "ru": "Сигмовидная кишка",
+      "en": "Sigmoid colon"
+     },
+     "color": "#C08463",
+     "material": "organ",
+     "layer": "digestive"
+    },
+    {
+     "id": "digestive_taeniae_coli",
+     "latin": "Taeniae coli",
+     "name": {
+      "uz": "Chambar ichak tasmalari",
+      "ru": "Ленты ободочной кишки",
+      "en": "Taeniae coli"
+     },
+     "color": "#EFD7B5",
+     "material": "tendon",
+     "layer": "digestive"
+    },
+    {
+     "id": "digestive_hepar",
+     "latin": "Hepar",
+     "name": {
+      "uz": "Jigar",
+      "ru": "Печень",
+      "en": "Liver"
+     },
+     "color": "#9C4A3C",
+     "material": "organ",
+     "layer": "digestive"
+    },
+    {
+     "id": "digestive_vesica_biliaris",
+     "latin": "Vesica biliaris et ductus choledochus",
+     "name": {
+      "uz": "O‘t pufagi va umumiy o‘t yo‘li",
+      "ru": "Желчный пузырь и общий желчный проток",
+      "en": "Gallbladder and bile duct"
+     },
+     "color": "#6FA35A",
+     "material": "organ",
+     "layer": "digestive"
+    },
+    {
+     "id": "digestive_pancreas",
+     "latin": "Pancreas",
+     "name": {
+      "uz": "Oshqozon osti bezi",
+      "ru": "Поджелудочная железа",
+      "en": "Pancreas"
+     },
+     "color": "#E8C07E",
+     "material": "gland",
+     "layer": "digestive"
+    },
+    {
+     "id": "digestive_ductus_pancreatici",
+     "latin": "Ductus pancreaticus et ductus pancreaticus accessorius",
+     "name": {
+      "uz": "Oshqozon osti bezi yo‘llari",
+      "ru": "Протоки поджелудочной железы",
+      "en": "Pancreatic ducts"
+     },
+     "color": "#C9A060",
+     "material": "gland",
+     "layer": "digestive"
+    },
+    {
+     "id": "digestive_omentum_majus",
+     "latin": "Omentum majus",
+     "name": {
+      "uz": "Katta charvi",
+      "ru": "Большой сальник",
+      "en": "Greater omentum"
+     },
+     "color": "#F1D9A0",
+     "material": "fat",
+     "layer": "digestive"
+    },
+    {
+     "id": "digestive_omentum_minus",
+     "latin": "Omentum minus",
+     "name": {
+      "uz": "Kichik charvi",
+      "ru": "Малый сальник",
+      "en": "Lesser omentum"
+     },
+     "color": "#EED6A6",
+     "material": "fat",
+     "layer": "digestive"
+    },
+    {
+     "id": "digestive_mesocolon",
+     "latin": "Mesocolon",
+     "name": {
+      "uz": "Chambar ichak tutqichi",
+      "ru": "Брыжейка ободочной кишки",
+      "en": "Mesocolon"
+     },
+     "color": "#EBD3A8",
+     "material": "fat",
+     "layer": "digestive"
+    },
+    {
+     "id": "urogenital_ren",
+     "latin": "Ren",
+     "name": {
+      "uz": "Buyrak",
+      "ru": "Почка",
+      "en": "Kidney"
+     },
+     "color": "#A24A42",
+     "material": "organ",
+     "layer": "urogenital"
+    },
+    {
+     "id": "urogenital_pelvis_renalis",
+     "latin": "Pelvis renalis",
+     "name": {
+      "uz": "Buyrak jomi",
+      "ru": "Почечная лоханка",
+      "en": "Renal pelvis"
+     },
+     "color": "#E3B65F",
+     "material": "organ",
+     "layer": "urogenital"
+    },
+    {
+     "id": "urogenital_ureter",
+     "latin": "Ureter",
+     "name": {
+      "uz": "Siydik yo‘li (siydik nayi)",
+      "ru": "Мочеточник",
+      "en": "Ureter"
+     },
+     "color": "#E8C56E",
+     "material": "organ",
+     "layer": "urogenital"
+    },
+    {
+     "id": "urogenital_vesica_urinaria",
+     "latin": "Vesica urinaria",
+     "name": {
+      "uz": "Siydik pufagi",
+      "ru": "Мочевой пузырь",
+      "en": "Urinary bladder"
+     },
+     "color": "#E6B85C",
+     "material": "organ",
+     "layer": "urogenital"
+    },
+    {
+     "id": "urogenital_urethra",
+     "latin": "Urethra masculina",
+     "name": {
+      "uz": "Erkaklar siydik chiqaruv kanali",
+      "ru": "Мужской мочеиспускательный канал",
+      "en": "Male urethra"
+     },
+     "color": "#EFCF85",
+     "material": "organ",
+     "layer": "urogenital"
+    },
+    {
+     "id": "urogenital_gl_suprarenalis",
+     "latin": "Glandula suprarenalis",
+     "name": {
+      "uz": "Buyrak usti bezi",
+      "ru": "Надпочечник",
+      "en": "Suprarenal gland"
+     },
+     "color": "#E09B3D",
+     "material": "gland",
+     "layer": "urogenital"
+    },
+    {
+     "id": "urogenital_prostata",
+     "latin": "Prostata",
+     "name": {
+      "uz": "Prostata bezi",
+      "ru": "Предстательная железа",
+      "en": "Prostate"
+     },
+     "color": "#C98A6A",
+     "material": "gland",
+     "layer": "urogenital"
+    },
+    {
+     "id": "urogenital_gl_vesiculosa",
+     "latin": "Glandula vesiculosa (vesicula seminalis)",
+     "name": {
+      "uz": "Urug‘ pufakchasi",
+      "ru": "Семенной пузырёк",
+      "en": "Seminal gland"
+     },
+     "color": "#D8A57A",
+     "material": "gland",
+     "layer": "urogenital"
+    },
+    {
+     "id": "urogenital_ductus_deferens",
+     "latin": "Ductus deferens et ductus ejaculatorius",
+     "name": {
+      "uz": "Urug‘ yo‘li va otuvchi yo‘l",
+      "ru": "Семявыносящий и семявыбрасывающий протоки",
+      "en": "Ductus deferens and ejaculatory duct"
+     },
+     "color": "#F0E0A0",
+     "material": "organ",
+     "layer": "urogenital"
+    },
+    {
+     "id": "urogenital_testis",
+     "latin": "Testis",
+     "name": {
+      "uz": "Moyak",
+      "ru": "Яичко",
+      "en": "Testis"
+     },
+     "color": "#E8C4B8",
+     "material": "organ",
+     "layer": "urogenital"
+    },
+    {
+     "id": "urogenital_epididymis",
+     "latin": "Epididymis",
+     "name": {
+      "uz": "Moyak ortig‘i",
+      "ru": "Придаток яичка",
+      "en": "Epididymis"
+     },
+     "color": "#D9A896",
+     "material": "organ",
+     "layer": "urogenital"
+    },
+    {
+     "id": "urogenital_corpus_cavernosum",
+     "latin": "Corpus cavernosum penis",
+     "name": {
+      "uz": "Olatning g‘ovak tanasi",
+      "ru": "Пещеристое тело полового члена",
+      "en": "Corpus cavernosum of penis"
+     },
+     "color": "#D08B86",
+     "material": "organ",
+     "layer": "urogenital"
+    },
+    {
+     "id": "urogenital_corpus_spongiosum",
+     "latin": "Corpus spongiosum penis et glans penis",
+     "name": {
+      "uz": "Olatning g‘ovaksimon tanasi va boshchasi",
+      "ru": "Губчатое тело и головка полового члена",
+      "en": "Corpus spongiosum and glans penis"
+     },
+     "color": "#DC9E98",
+     "material": "organ",
+     "layer": "urogenital"
+    },
+    {
+     "id": "endocrine_hypophysis",
+     "latin": "Hypophysis (adenohypophysis, neurohypophysis)",
+     "name": {
+      "uz": "Gipofiz",
+      "ru": "Гипофиз",
+      "en": "Pituitary gland"
+     },
+     "color": "#E08A5A",
+     "material": "gland",
+     "layer": "endocrine"
+    },
+    {
+     "id": "endocrine_corpus_pineale",
+     "latin": "Glandula pinealis",
+     "name": {
+      "uz": "Epifiz (g‘uddasimon bez)",
+      "ru": "Шишковидная железа",
+      "en": "Pineal gland"
+     },
+     "color": "#D8A860",
+     "material": "gland",
+     "layer": "endocrine"
+    },
+    {
+     "id": "endocrine_gl_thyroidea",
+     "latin": "Glandula thyroidea",
+     "name": {
+      "uz": "Qalqonsimon bez",
+      "ru": "Щитовидная железа",
+      "en": "Thyroid gland"
+     },
+     "color": "#C9624E",
+     "material": "gland",
+     "layer": "endocrine"
+    },
+    {
+     "id": "endocrine_gll_parathyroideae",
+     "latin": "Glandulae parathyroideae",
+     "name": {
+      "uz": "Qalqonsimon bez oldi bezlari",
+      "ru": "Паращитовидные железы",
+      "en": "Parathyroid glands"
+     },
+     "color": "#E6B85C",
+     "material": "gland",
+     "layer": "endocrine"
+    }
+   ],
+   "group": "body",
+   "layers": [
+    {
+     "id": "skeleton",
+     "name": {
+      "uz": "Skelet",
+      "ru": "Скелет",
+      "en": "Skeleton"
+     }
+    },
+    {
+     "id": "joints",
+     "name": {
+      "uz": "Bo‘g‘imlar va boylamlar",
+      "ru": "Суставы и связки",
+      "en": "Joints and ligaments"
+     }
+    },
+    {
+     "id": "muscles",
+     "name": {
+      "uz": "Muskullar",
+      "ru": "Мышцы",
+      "en": "Muscles"
+     }
+    },
+    {
+     "id": "heart",
+     "name": {
+      "uz": "Yurak",
+      "ru": "Сердце",
+      "en": "Heart"
+     }
+    },
+    {
+     "id": "arteries",
+     "name": {
+      "uz": "Arteriyalar",
+      "ru": "Артерии",
+      "en": "Arteries"
+     }
+    },
+    {
+     "id": "veins",
+     "name": {
+      "uz": "Venalar",
+      "ru": "Вены",
+      "en": "Veins"
+     }
+    },
+    {
+     "id": "lymph",
+     "name": {
+      "uz": "Limfa tizimi",
+      "ru": "Лимфатическая система",
+      "en": "Lymphatic system"
+     }
+    },
+    {
+     "id": "brain",
+     "name": {
+      "uz": "Bosh va orqa miya",
+      "ru": "Головной и спинной мозг",
+      "en": "Brain and spinal cord"
+     }
+    },
+    {
+     "id": "nerves",
+     "name": {
+      "uz": "Nervlar",
+      "ru": "Нервы",
+      "en": "Nerves"
+     }
+    },
+    {
+     "id": "senses",
+     "name": {
+      "uz": "Ko‘z va quloq",
+      "ru": "Глаз и ухо",
+      "en": "Eye and ear"
+     }
+    },
+    {
+     "id": "respiratory",
+     "name": {
+      "uz": "Nafas olish tizimi",
+      "ru": "Дыхательная система",
+      "en": "Respiratory system"
+     }
+    },
+    {
+     "id": "digestive",
+     "name": {
+      "uz": "Hazm qilish tizimi",
+      "ru": "Пищеварительная система",
+      "en": "Digestive system"
+     }
+    },
+    {
+     "id": "urogenital",
+     "name": {
+      "uz": "Siydik-tanosil tizimi",
+      "ru": "Мочеполовая система",
+      "en": "Urogenital system"
+     }
+    },
+    {
+     "id": "endocrine",
+     "name": {
+      "uz": "Ichki sekretsiya bezlari",
+      "ru": "Железы внутренней секреции",
+      "en": "Endocrine glands"
+     }
+    }
+   ]
+  },
+  {
    "id": "skeleton",
    "subject": "Anatomiya",
-   "topic": "Umumiy tushunchalar",
+   "topic": "",
    "title": {
     "uz": "Skelet — to‘liq (3D)",
     "ru": "Скелет — полностью (3D)",
@@ -752,7 +6775,8 @@
      "color": "#EADCC0",
      "material": "bone"
     }
-   ]
+   ],
+   "group": "locomotor"
   },
   {
    "id": "joints-ligaments",
@@ -1055,7 +7079,8 @@
      "material": "bone",
      "context": true
     }
-   ]
+   ],
+   "group": "locomotor"
   },
   {
    "id": "muscles-head-neck",
@@ -1490,7 +7515,8 @@
      "material": "bone",
      "context": true
     }
-   ]
+   ],
+   "group": "locomotor"
   },
   {
    "id": "muscles-trunk",
@@ -1870,7 +7896,8 @@
      "material": "bone",
      "context": true
     }
-   ]
+   ],
+   "group": "locomotor"
   },
   {
    "id": "muscles-upper-limb",
@@ -2294,7 +8321,8 @@
      "material": "bone",
      "context": true
     }
-   ]
+   ],
+   "group": "locomotor"
   },
   {
    "id": "muscles-lower-limb",
@@ -2806,7 +8834,8 @@
      "material": "bone",
      "context": true
     }
-   ]
+   ],
+   "group": "locomotor"
   },
   {
    "id": "heart-anatomy",
@@ -3097,7 +9126,8 @@
      "color": "#6A92E6",
      "material": "vein"
     }
-   ]
+   ],
+   "group": "circulatory"
   },
   {
    "id": "arteries",
@@ -3609,7 +9639,8 @@
      "material": "bone",
      "context": true
     }
-   ]
+   ],
+   "group": "circulatory"
   },
   {
    "id": "veins",
@@ -4033,7 +10064,8 @@
      "material": "bone",
      "context": true
     }
-   ]
+   ],
+   "group": "circulatory"
   },
   {
    "id": "lymphoid-system",
@@ -4160,7 +10192,8 @@
      "material": "bone",
      "context": true
     }
-   ]
+   ],
+   "group": "circulatory"
   },
   {
    "id": "brain-spinal-cord",
@@ -4561,7 +10594,8 @@
      "color": "#D4DEE4",
      "material": "mucosa"
     }
-   ]
+   ],
+   "group": "nervous"
   },
   {
    "id": "peripheral-nerves",
@@ -4931,7 +10965,8 @@
      "material": "bone",
      "context": true
     }
-   ]
+   ],
+   "group": "nervous"
   },
   {
    "id": "eye-ear",
@@ -5156,7 +11191,8 @@
      "color": "#F7DA6A",
      "material": "nerve"
     }
-   ]
+   ],
+   "group": "nervous"
   },
   {
    "id": "respiratory-system",
@@ -5426,7 +11462,8 @@
      "material": "bone",
      "context": true
     }
-   ]
+   ],
+   "group": "viscera"
   },
   {
    "id": "digestive-anatomy",
@@ -5740,7 +11777,8 @@
      "material": "bone",
      "context": true
     }
-   ]
+   ],
+   "group": "viscera"
   },
   {
    "id": "urogenital-male",
@@ -5911,7 +11949,8 @@
      "material": "bone",
      "context": true
     }
-   ]
+   ],
+   "group": "viscera"
   },
   {
    "id": "endocrine-glands",
@@ -6039,7 +12078,8 @@
      "material": "bone",
      "context": true
     }
-   ]
+   ],
+   "group": "viscera"
   },
   {
    "id": "spine-column",
@@ -6316,7 +12356,8 @@
      "color": "#CFE6EA"
     }
    ],
-   "pins": []
+   "pins": [],
+   "group": "spine"
   },
   {
    "id": "vertebra-cervical",
@@ -6464,7 +12505,8 @@
      "y": 1424.19,
      "z": 66.05
     }
-   ]
+   ],
+   "group": "spine"
   },
   {
    "id": "vertebra-thoracic",
@@ -6612,7 +12654,8 @@
      "y": 1250.44,
      "z": 18.56
     }
-   ]
+   ],
+   "group": "spine"
   },
   {
    "id": "vertebra-lumbar",
@@ -6760,7 +12803,8 @@
      "y": 975.63,
      "z": 61.65
     }
-   ]
+   ],
+   "group": "spine"
   },
   {
    "id": "heart-coronary",

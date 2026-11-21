@@ -91,6 +91,20 @@ class Anatomy3DTest {
         assertTrue(gut.parts.any { it.latin == "Vena portae hepatis" && it.name.uz.startsWith("Darvoza venasi") })
     }
 
+    @Test fun layersAndGroupsAreParsedAndChecked() {
+        val layered = catalog().replace("\"credit\":", "\"group\":\"body\",\"layers\":[{\"id\":\"bones\",\"name\":{\"uz\":\"Skelet\",\"ru\":\"Скелет\",\"en\":\"Skeleton\"}}],\"credit\":")
+            .replace("\"color\":\"#E9DFC9\"}", "\"color\":\"#E9DFC9\",\"layer\":\"bones\"}")
+        val m = parseAnatomyCatalog(layered).single()
+        assertEquals("body", m.group)
+        assertEquals(listOf("bones"), m.layers.map { it.id })
+        assertEquals(setOf("a"), m.layerIds("bones"))
+        assertEquals("", m.parts.single { it.id == "b" }.layer)
+        // A part pointing at a layer the model does not declare is refused.
+        assertThrows(Exception::class.java) { parseAnatomyCatalog(layered.replace("\"layer\":\"bones\"", "\"layer\":\"nerves\"")) }
+        // Old catalogs without the new fields still parse.
+        assertEquals("", parseAnatomyCatalog(catalog()).single().group)
+    }
+
     @Test fun invalidCatalogsAreRejected() {
         assertEquals(1, parseAnatomyCatalog(catalog()).size)
         listOf(
@@ -169,6 +183,18 @@ class Anatomy3DTest {
         assertEquals("Atlas (vertebra cervicalis I)", skeleton.parts.single { it.id == "atlas" }.latin)
         val arteries = models.single { it.id == "arteries" }
         assertTrue(arteries.contextIds.isNotEmpty() && arteries.parts.filter { !it.context }.all { it.material == AnatomyMaterial.ARTERY })
+        // Every system sits in a section of the 3D list; the whole body comes first and has one layer per system.
+        systems.forEach { id -> assertTrue(id, models.single { it.id == id }.group in anatomyGroups.map { it.first }) }
+        val body = models.first()
+        assertEquals("whole-body", body.id)
+        assertEquals("body", body.group)
+        assertTrue(body.layers.size >= 12 && body.parts.size > 300)
+        assertTrue(body.parts.all { p -> body.layers.any { it.id == p.layer } } && body.contextIds.isEmpty())
+        assertEquals(body.parts.size, body.parts.map { it.latin }.toSet().size)
+        // Switching the muscles off removes them from "Find it".
+        val muscles = body.layerIds("muscles")
+        assertTrue(muscles.isNotEmpty())
+        repeat(5) { seed -> assertTrue(findRound(body, seed.toLong(), exclude = muscles).none { it in muscles }) }
         // catalog.json (read by older versions) still lists only MSZ1 files.
         assertTrue(parseAnatomyCatalog(hosted).none { it.file.startsWith("atlas3d/sys/") })
     }

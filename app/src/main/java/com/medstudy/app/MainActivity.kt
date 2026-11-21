@@ -306,8 +306,15 @@ private fun StudyShell(database: MedStudyDatabase, language: String, changeLangu
                         val children = topics.filter { it.parentId == if (topicId == -1) null else topicId }
                         val topicResources = resources.filter { it.topicId == topicId }
                         val topicQuizzes = quizCatalog.quizzes.filter { it.subjectUz == subject.titleUz && it.topicUz == (currentTopic?.titleUz ?: "") }
-                        val topicModels = anatomyCatalog.items.filter { it.subjectUz == subject.titleUz && it.topicUz == (currentTopic?.titleUz ?: "") }
-                        if (children.isEmpty() && topicResources.isEmpty() && topicQuizzes.isEmpty() && topicModels.isEmpty()) item {
+                        val subjectRootModels = anatomyCatalog.items.filter { it.subjectUz == subject.titleUz && it.topicUz == (currentTopic?.titleUz ?: "") }
+                        // Whole-body and system models are one tidy entry at the subject root; it opens the grouped 3D list.
+                        val systemModels = if (currentTopic == null) subjectRootModels.filter { it.group.isNotEmpty() } else emptyList()
+                        val topicModels = subjectRootModels - systemModels.toSet()
+                        if (systemModels.isNotEmpty()) item(key = "systems3d") { Box(Modifier.testTag("library_atlas3d")) {
+                            ActionCard(tr("3D atlas: tana tizimlari", "3D-атлас: системы тела", "3D atlas: body systems"),
+                                tr("${systemModels.size} ta model — butun tana va har bir tizim", "Моделей: ${systemModels.size} — всё тело и каждая система",
+                                    "${systemModels.size} models — whole body and each system"), Icons.Outlined.ViewInAr) { section = "atlas3d" } } }
+                        if (children.isEmpty() && topicResources.isEmpty() && topicQuizzes.isEmpty() && topicModels.isEmpty() && systemModels.isEmpty()) item {
                             EmptyMessage(tr("Manba hali joylanmagan", "Материал ещё не добавлен", "Resource not added yet"),
                                 tr("Bu bo‘lim uchun o‘quv manbasi keyinroq joylanadi.", "Учебный материал для этого раздела будет добавлен позже.", "Learning resources for this section will be added later."))
                         }
@@ -367,7 +374,7 @@ private fun StudyShell(database: MedStudyDatabase, language: String, changeLangu
                         val last = resources.find { it.id == lastRead }
                         if (last != null) item { ActionCard(tr("O‘qishni davom ettirish", "Продолжить чтение", "Continue reading"), last.title(language), Icons.Outlined.History) { open(last) } }
                         // 3D anatomy sits right under "continue reading"; downloads have their own tab at the bottom.
-                        item { Box(Modifier.testTag("home_atlas3d")) { ActionCard(tr("3D anatomiya", "3D-анатомия", "3D anatomy"), tr("Skelet, umurtqalar va yurak — aylantiring va o‘rganing", "Скелет, позвонки и сердце — вращайте и изучайте", "Skeleton, vertebrae and heart — rotate and explore"), Icons.Outlined.ViewInAr) { section = "atlas3d" } } }
+                        item { Box(Modifier.testTag("home_atlas3d")) { ActionCard(tr("3D anatomiya", "3D-анатомия", "3D anatomy"), tr("Butun tana va barcha tizimlar — aylantiring va o‘rganing", "Всё тело и все системы — вращайте и изучайте", "The whole body and every system — rotate and explore"), Icons.Outlined.ViewInAr) { section = "atlas3d" } } }
                         item { Text(tr("O‘quv makoningiz", "Ваше обучение", "Your study space"), style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold) }
                         // Subjects are reached from the banner and the "Fanlar" metric; the dictionary gets the featured card.
                         item { DictionaryFeature(language, openFlashcards = { section = "flash" }) { section = "latin" } }
