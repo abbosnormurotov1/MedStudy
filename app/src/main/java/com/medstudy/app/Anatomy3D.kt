@@ -17,9 +17,22 @@ import java.security.MessageDigest
  * selectable parts and surface pins; the geometry is a small binary mesh file (also on R2) that is
  * downloaded once, checked against its SHA-256 and kept for offline use.
  */
-/** [schematic]: drawn by MedStudy rather than scanned anatomy; [pathology]: shown only in the model's Pathology view. */
+/**
+ * [schematic]: drawn by MedStudy rather than scanned anatomy; [pathology]: shown only in the model's Pathology view;
+ * [material]: how the surface is shaded (bone, muscle, vessel…); [context]: orientation only (e.g. the skeleton
+ * behind a muscle model), never asked in "Find it".
+ */
 data class AnatomyPart(val id: String, val latin: String, val name: TopicTitle, val color: Int,
-    val schematic: Boolean = false, val pathology: Boolean = false)
+    val schematic: Boolean = false, val pathology: Boolean = false,
+    val material: AnatomyMaterial = AnatomyMaterial.ORGAN, val context: Boolean = false)
+
+/** Surface looks for the renderer; unknown names in the catalog fall back to [ORGAN]. */
+enum class AnatomyMaterial(val key: String) {
+    BONE("bone"), CARTILAGE("cartilage"), TOOTH("tooth"), LIGAMENT("ligament"), MUSCLE("muscle"), TENDON("tendon"),
+    ARTERY("artery"), VEIN("vein"), NERVE("nerve"), BRAIN("brain"), ORGAN("organ"), GLAND("gland"), LYMPH("lymph"),
+    MUCOSA("mucosa"), FAT("fat"), SKIN("skin"), EYE("eye");
+    companion object { fun of(key: String) = entries.find { it.key == key } ?: ORGAN }
+}
 data class AnatomyPin(val id: String, val latin: String, val name: TopicTitle, val x: Float, val y: Float, val z: Float)
 data class AnatomyModel(val id: String, val subjectUz: String, val topicUz: String, val title: TopicTitle,
     val file: String, val bytes: Long, val sha256: String, val credit: String,
@@ -30,12 +43,13 @@ data class AnatomyModel(val id: String, val subjectUz: String, val topicUz: Stri
     fun nameOf(id: String) = parts.find { it.id == id }?.name ?: pins.find { it.id == id }?.name
     val hasPathology: Boolean get() = parts.any { it.pathology }
     val pathologyIds: Set<String> get() = parts.filter { it.pathology }.map { it.id }.toSet()
+    val contextIds: Set<String> get() = parts.filter { it.context }.map { it.id }.toSet()
 }
 
 private val modelIdPattern = Regex("[a-z0-9][a-z0-9-]{0,63}")
 private val partIdPattern = Regex("[a-z0-9][a-z0-9_-]{0,63}")
 private val sha256Pattern = Regex("[0-9a-f]{64}")
-private const val MAX_MODEL_BYTES = 12_000_000L
+private const val MAX_MODEL_BYTES = 40_000_000L
 
 fun parseAnatomyCatalog(text: String): List<AnatomyModel> {
     val document = JSONObject(text)
@@ -63,7 +77,8 @@ fun parseAnatomyCatalog(text: String): List<AnatomyModel> {
             val color = o.optString("color", "#E9DFC9")
             require(Regex("#[0-9A-Fa-f]{6}").matches(color)) { "Bad colour in $id" }
             AnatomyPart(o.getString("id"), o.getString("latin").trim(), title(o, "name"), (0xFF000000 or color.substring(1).toLong(16)).toInt(),
-                o.optBoolean("schematic", false), o.optBoolean("pathology", false))
+                o.optBoolean("schematic", false), o.optBoolean("pathology", false),
+                AnatomyMaterial.of(o.optString("material", "")), o.optBoolean("context", false))
         }
         require(parts.isNotEmpty()) { "Model $id has no parts" }
         val pinsJson = m.optJSONArray("pins")
@@ -82,9 +97,16 @@ fun parseAnatomyCatalog(text: String): List<AnatomyModel> {
     return parsed
 }
 
-object AnatomyCatalog : HostedCatalog<List<AnatomyModel>>("atlas3d/catalog.json", ::parseAnatomyCatalog)
+/**
+ * catalog2 lists MSZ1 and MSZ2 models; app versions before 1.18 keep reading catalog.json, which lists
+ * only MSZ1 models they can open.
+ */
+object AnatomyCatalog : HostedCatalog<List<AnatomyModel>>("atlas3d/catalog2.json", ::parseAnatomyCatalog)
 
-/** A drawable piece of one part: interleaved position+normal floats and 16-bit triangle indices. */
+/** Floats per vertex: position (3), normal (3), ambient occlusion (1, 1 = fully open). */
+const val MESH_STRIDE = 7
+
+/** A drawable piece of one part: interleaved [MESH_STRIDE] floats per vertex and 16-bit triangle indices. */
 class MeshChunk(val vertices: FloatArray, val indices: ShortArray)
 /** One selectable part; large parts are split into several chunks so 16-bit indices suffice. */
 class MeshPart(val chunks: List<MeshChunk>)
@@ -102,28 +124,33 @@ class AnatomyMesh(val parts: List<MeshPart>) {
             val x = c.vertices[i]; val y = c.vertices[i + 1]; val z = c.vertices[i + 2]
             if (x < minX) minX = x; if (y < minY) minY = y; if (z < minZ) minZ = z
             if (x > maxX) maxX = x; if (y > maxY) maxY = y; if (z > maxZ) maxZ = z
-            i += 6 } }
+            i += MESH_STRIDE } }
         center = floatArrayOf((minX + maxX) / 2, (minY + maxY) / 2, (minZ + maxZ) / 2)
         halfExtent = floatArrayOf((maxX - minX) / 2, (maxY - minY) / 2, (maxZ - minZ) / 2)
         var r = 0f
         all.forEach { c -> var i = 0; while (i < c.vertices.size) {
             val dx = c.vertices[i] - center[0]; val dy = c.vertices[i + 1] - center[1]; val dz = c.vertices[i + 2] - center[2]
-            r = maxOf(r, kotlin.math.sqrt(dx * dx + dy * dy + dz * dz)); i += 6 } }
+            r = maxOf(r, kotlin.math.sqrt(dx * dx + dy * dy + dz * dz)); i += MESH_STRIDE } }
         radius = r.coerceAtLeast(1e-3f)
     }
 }
 
 /**
- * Reads an "MSZ1" file: the magic, then a zlib stream holding the part count and, per part, its chunks.
- * A chunk stores vertex and triangle counts, the position origin and scale, 16-bit quantised positions,
- * 8-bit normals (padded to an even length) and 16-bit triangle indices.
+ * Reads an "MSZ1"/"MSZ2" file: the magic, then a zlib stream holding the part count and, per part, its chunks.
+ * A chunk stores vertex and triangle counts, the position origin and scale, then:
+ * - MSZ1: interleaved 16-bit quantised positions, interleaved 8-bit normals (padded to an even length),
+ *   16-bit triangle indices;
+ * - MSZ2: positions as three planes (x, y, z) of 16-bit deltas, normals as three 8-bit planes, one
+ *   ambient-occlusion byte per vertex, and indices as 16-bit deltas (all deltas wrap at 2^16).
  */
 fun parseAnatomyMesh(bytes: ByteArray, expectedParts: Int): AnatomyMesh {
-    require(bytes.size > 4 && String(bytes, 0, 4, Charsets.US_ASCII) == "MSZ1") { "Not a MedStudy mesh" }
+    val magic = if (bytes.size > 4) String(bytes, 0, 4, Charsets.US_ASCII) else ""
+    require(magic == "MSZ1" || magic == "MSZ2") { "Not a MedStudy mesh" }
+    val withAo = magic == "MSZ2"
     val body = java.util.zip.InflaterInputStream(bytes.inputStream(4, bytes.size - 4)).use { input ->
         val out = java.io.ByteArrayOutputStream(); val buffer = ByteArray(64 * 1024)
         while (true) { val n = input.read(buffer); if (n == -1) break; out.write(buffer, 0, n)
-            require(out.size() <= 64_000_000) { "Mesh too large" } }
+            require(out.size() <= 200_000_000) { "Mesh too large" } }
         out.toByteArray()
     }
     val b = ByteBuffer.wrap(body).order(ByteOrder.LITTLE_ENDIAN)
@@ -136,12 +163,23 @@ fun parseAnatomyMesh(bytes: ByteArray, expectedParts: Int): AnatomyMesh {
             val vertexCount = b.int; val triangleCount = b.int
             require(vertexCount in 3..65_535 && triangleCount in 1..1_000_000) { "Bad mesh chunk" }
             val origin = FloatArray(3) { b.float }; val scale = FloatArray(3) { b.float }
-            val vertices = FloatArray(vertexCount * 6)
-            for (v in 0 until vertexCount) for (k in 0 until 3)
-                vertices[v * 6 + k] = origin[k] + (b.short.toInt() and 0xFFFF) * scale[k]
-            for (v in 0 until vertexCount) for (k in 0 until 3) vertices[v * 6 + 3 + k] = b.get() / 127f
-            if (vertexCount * 3 % 2 == 1) b.get()
-            val indices = ShortArray(triangleCount * 3) { b.short }
+            val vertices = FloatArray(vertexCount * MESH_STRIDE)
+            val indices = ShortArray(triangleCount * 3)
+            if (withAo) {
+                for (k in 0 until 3) { var q = 0
+                    for (v in 0 until vertexCount) { q = (q + b.short) and 0xFFFF; vertices[v * MESH_STRIDE + k] = origin[k] + q * scale[k] } }
+                for (k in 0 until 3) for (v in 0 until vertexCount) vertices[v * MESH_STRIDE + 3 + k] = b.get() / 127f
+                for (v in 0 until vertexCount) vertices[v * MESH_STRIDE + 6] = (b.get().toInt() and 0xFF) / 255f
+                var i = 0
+                for (t in indices.indices) { i = (i + b.short) and 0xFFFF; indices[t] = i.toShort() }
+            } else {
+                for (v in 0 until vertexCount) for (k in 0 until 3)
+                    vertices[v * MESH_STRIDE + k] = origin[k] + (b.short.toInt() and 0xFFFF) * scale[k]
+                for (v in 0 until vertexCount) for (k in 0 until 3) vertices[v * MESH_STRIDE + 3 + k] = b.get() / 127f
+                for (v in 0 until vertexCount) vertices[v * MESH_STRIDE + 6] = 1f
+                if (vertexCount * 3 % 2 == 1) b.get()
+                for (t in indices.indices) indices[t] = b.short
+            }
             require(indices.all { (it.toInt() and 0xFFFF) < vertexCount }) { "Index out of range" }
             MeshChunk(vertices, indices)
         })
@@ -210,9 +248,9 @@ const val FIND_ROUND = 10
  * A "find it" round: up to [FIND_ROUND] targets in a seeded order. Paired pins (left and right transverse
  * process) share a Latin name, so a round asks for each name once and either side counts as correct.
  */
-/** A "Find it" round; pathology parts take part only while the Pathology view is on. */
+/** A "Find it" round; pathology parts take part only while the Pathology view is on; context parts never. */
 fun findRound(model: AnatomyModel, seed: Long, withPathology: Boolean = false): List<String> =
-    model.targets.filter { withPathology || it.first !in model.pathologyIds }.distinctBy { it.second }.map { it.first }
+    model.targets.filter { (withPathology || it.first !in model.pathologyIds) && it.first !in model.contextIds }.distinctBy { it.second }.map { it.first }
         .shuffled(kotlin.random.Random(seed)).take(FIND_ROUND)
 
 fun findCorrect(model: AnatomyModel, target: String, picked: String?): Boolean =

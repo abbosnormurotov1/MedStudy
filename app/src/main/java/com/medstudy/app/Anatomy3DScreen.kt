@@ -136,6 +136,7 @@ private fun AnatomyExplorer(model: AnatomyModel, mesh: AnatomyMesh, language: St
     var selected by rememberSaveable(model.id) { mutableStateOf("") }
     var hiddenText by rememberSaveable(model.id) { mutableStateOf("") }
     var showList by remember { mutableStateOf(false) }
+    var listQuery by remember { mutableStateOf("") }
     // Models with pathology parts open in the Normal view; Pathology adds the abnormal findings in red.
     var pathology by rememberSaveable(model.id) { mutableStateOf(false) }
     val pathologyHidden = if (pathology) emptySet() else model.pathologyIds
@@ -260,8 +261,16 @@ private fun AnatomyExplorer(model: AnatomyModel, mesh: AnatomyMesh, language: St
     if (showList) AlertDialog(onDismissRequest = { showList = false }, confirmButton = { TextButton(onClick = { showList = false }) { Text(tr("Yopish", "Закрыть", "Close")) } },
         title = { Text(model.title.text(language)) },
         text = {
+          Column {
+            // Whole-system models have a hundred parts or more, so the list can be searched in any language or Latin.
+            if (model.parts.size > 20) OutlinedTextField(listQuery, { listQuery = it }, singleLine = true,
+                placeholder = { Text(tr("Qidirish", "Поиск", "Search")) }, leadingIcon = { Icon(Icons.Outlined.Search, null) },
+                modifier = Modifier.fillMaxWidth().padding(bottom = 8.dp).testTag("atlas3d_search"))
+            val q = listQuery.trim().lowercase()
             LazyColumn(Modifier.heightIn(max = 420.dp).testTag("atlas3d_parts")) {
-                items(model.targets.filter { pathology || it.first !in model.pathologyIds }.distinctBy { it.second }, key = { it.first }) { (id, latin) ->
+                items(model.targets.filter { pathology || it.first !in model.pathologyIds }.distinctBy { it.second }
+                    .filter { (id, latin) -> q.isEmpty() || latin.lowercase().contains(q) ||
+                        model.nameOf(id)?.let { n -> listOf(n.uz, n.ru, n.en).any { it.lowercase().contains(q) } } == true }, key = { it.first }) { (id, latin) ->
                     Column(Modifier.fillMaxWidth().clickable { selected = id; hiddenText = (hidden - id).joinToString(","); showList = false }.padding(vertical = 8.dp).testTag("atlas3d_item_$id")) {
                         Text(latin, fontStyle = FontStyle.Italic, fontWeight = FontWeight.Medium)
                         Text(model.nameOf(id)?.text(language) ?: "", style = MaterialTheme.typography.bodySmall)
@@ -269,6 +278,7 @@ private fun AnatomyExplorer(model: AnatomyModel, mesh: AnatomyMesh, language: St
                     }
                 }
             }
+          }
         })
 }
 
@@ -289,11 +299,12 @@ private fun PartTags(part: AnatomyPart, language: String) {
 @Composable
 private fun GlViewport(mesh: AnatomyMesh, model: AnatomyModel, scene: AnatomyScene, onScene: (AnatomyScene) -> Unit, onPick: (Int?) -> Unit, modifier: Modifier) {
     val context = LocalContext.current
-    val renderer = remember(mesh) { AnatomyRenderer(mesh, model.parts.map { it.color }.toIntArray(), model.pins.map { floatArrayOf(it.x, it.y, it.z) }) }
+    val renderer = remember(mesh) { AnatomyRenderer(mesh, model.parts.map { it.color }.toIntArray(), model.pins.map { floatArrayOf(it.x, it.y, it.z) },
+        model.parts.map { it.material }) }
     val view = remember(mesh) {
         GLSurfaceView(context).apply {
             setEGLContextClientVersion(2)
-            setEGLConfigChooser(8, 8, 8, 8, 16, 0)
+            setEGLConfigChooser(AnatomyConfigChooser())
             preserveEGLContextOnPause = true
             setRenderer(renderer)
             renderMode = GLSurfaceView.RENDERMODE_WHEN_DIRTY
@@ -326,7 +337,7 @@ private fun GlViewport(mesh: AnatomyMesh, model: AnatomyModel, scene: AnatomySce
                         } else if (pressed.size >= 2) {
                             val zoom = event.calculateZoom(); val pan = event.calculatePan()
                             val k = 2.4f / (size.height * s.zoom)
-                            update(s.copy(zoom = (s.zoom * zoom).coerceIn(0.5f, 8f), panX = s.panX + pan.x * k, panY = s.panY - pan.y * k))
+                            update(s.copy(zoom = (s.zoom * zoom).coerceIn(0.5f, 25f), panX = s.panX + pan.x * k, panY = s.panY - pan.y * k))
                         }
                         if (pressed.size > 1 || pressed.any { it.positionChange().getDistance() > 0.5f }) event.changes.forEach { if (it.positionChange() != Offset.Zero) it.consume() }
                     } while (event.changes.any { it.pressed })
