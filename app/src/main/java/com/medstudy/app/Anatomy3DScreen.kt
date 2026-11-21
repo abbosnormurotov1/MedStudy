@@ -79,7 +79,16 @@ internal fun Anatomy3DListScreen(state: HostedListState<AnatomyModel>, language:
             EmptyMessage(tr("Modellar yuklanmadi", "Модели не загрузились", "Models did not load"), tr("Internetni tekshirib, qayta urining.", "Проверьте интернет и повторите.", "Check the connection and retry."))
             TextButton(onClick = state.retry) { Text(tr("Qayta urinish", "Повторить", "Retry")) }
         }
-        state.items.groupBy { it.subjectUz }.forEach { (subject, models) ->
+        // Body systems in sections (whole body, musculoskeletal, circulatory…), then other subjects' models.
+        val known = anatomyGroups.map { it.first }.toSet()
+        anatomyGroups.forEach { (key, title) ->
+            val models = state.items.filter { it.group == key }
+            if (models.isNotEmpty()) {
+                item(key = "group_$key") { Text(title.text(language), style = MaterialTheme.typography.titleMedium, modifier = Modifier.padding(top = 4.dp).testTag("atlas3d_group_$key")) }
+                items(models, key = { "model_${it.id}" }) { m -> Box(Modifier.testTag("atlas3d_${m.id}")) { AnatomyModelCard(m, language, store) { open(m.id) } } }
+            }
+        }
+        state.items.filter { it.group !in known }.groupBy { it.subjectUz }.forEach { (subject, models) ->
             item(key = "subject_$subject") { Text(subjectTitle(subject), style = MaterialTheme.typography.titleMedium, modifier = Modifier.padding(top = 4.dp)) }
             items(models, key = { "model_${it.id}" }) { m -> Box(Modifier.testTag("atlas3d_${m.id}")) { AnatomyModelCard(m, language, store) { open(m.id) } } }
         }
@@ -137,6 +146,11 @@ private fun AnatomyExplorer(model: AnatomyModel, mesh: AnatomyMesh, language: St
     var hiddenText by rememberSaveable(model.id) { mutableStateOf("") }
     var showList by remember { mutableStateOf(false) }
     var listQuery by remember { mutableStateOf("") }
+    // Combined models: body systems (layers) the student has switched off.
+    var hiddenLayersText by rememberSaveable(model.id) { mutableStateOf("") }
+    var showLayers by remember { mutableStateOf(false) }
+    val hiddenLayers = hiddenLayersText.split(',').filter { it.isNotBlank() }.toSet()
+    val layerHidden = remember(model, hiddenLayersText) { hiddenLayers.flatMap { model.layerIds(it) }.toSet() }
     // Models with pathology parts open in the Normal view; Pathology adds the abnormal findings in red.
     var pathology by rememberSaveable(model.id) { mutableStateOf(false) }
     val pathologyHidden = if (pathology) emptySet() else model.pathologyIds
@@ -145,7 +159,7 @@ private fun AnatomyExplorer(model: AnatomyModel, mesh: AnatomyMesh, language: St
     var step by rememberSaveable(model.id) { mutableIntStateOf(0) }
     var score by rememberSaveable(model.id) { mutableIntStateOf(0) }
     var feedback by remember { mutableStateOf<Pair<String, Boolean>?>(null) }  // picked id, right?
-    val round = remember(model, seed, pathology) { findRound(model, seed, pathology) }
+    val round = remember(model, seed, pathology, layerHidden) { findRound(model, seed, pathology, layerHidden) }
     val hidden = hiddenText.split(',').filter { it.isNotBlank() }.toSet()
     fun indexOf(id: String) = ids.indexOf(id)
 
@@ -158,7 +172,7 @@ private fun AnatomyExplorer(model: AnatomyModel, mesh: AnatomyMesh, language: St
         }
     }
     val shown = scene.copy(background = background, highlight = highlight,
-        hidden = ((if (finding) emptySet() else hidden) + pathologyHidden).map { indexOf(it) }.filter { it >= 0 }.toSet())
+        hidden = ((if (finding) emptySet() else hidden) + pathologyHidden + layerHidden).map { indexOf(it) }.filter { it >= 0 }.toSet())
 
     LaunchedEffect(feedback) {
         val f = feedback ?: return@LaunchedEffect
@@ -189,6 +203,9 @@ private fun AnatomyExplorer(model: AnatomyModel, mesh: AnatomyMesh, language: St
             FilterChip(selected = finding, onClick = { finding = true; seed = clock(); step = 0; score = 0; feedback = null; selected = "" },
                 label = { Text(tr("Topib ber", "Найди", "Find it")) }, leadingIcon = { Icon(Icons.Outlined.TouchApp, null, Modifier.size(18.dp)) }, modifier = Modifier.testTag("atlas3d_find"))
             Spacer(Modifier.weight(1f))
+            if (model.layers.isNotEmpty()) IconButton(onClick = { showLayers = true }, modifier = Modifier.testTag("atlas3d_layers")) {
+                Icon(Icons.Outlined.Layers, tr("Tizimlar", "Системы", "Systems"),
+                    tint = if (hiddenLayers.isNotEmpty()) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurfaceVariant) }
             if (!finding) IconButton(onClick = { scene = scene.copy(xray = !scene.xray) }, modifier = Modifier.testTag("atlas3d_xray")) {
                 Icon(if (scene.xray) Icons.Outlined.Visibility else Icons.Outlined.VisibilityOff, tr("Rentgen", "Рентген", "X-ray"),
                     tint = if (scene.xray) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurfaceVariant) }
@@ -271,7 +288,10 @@ private fun AnatomyExplorer(model: AnatomyModel, mesh: AnatomyMesh, language: St
                 items(model.targets.filter { pathology || it.first !in model.pathologyIds }.distinctBy { it.second }
                     .filter { (id, latin) -> q.isEmpty() || latin.lowercase().contains(q) ||
                         model.nameOf(id)?.let { n -> listOf(n.uz, n.ru, n.en).any { it.lowercase().contains(q) } } == true }, key = { it.first }) { (id, latin) ->
-                    Column(Modifier.fillMaxWidth().clickable { selected = id; hiddenText = (hidden - id).joinToString(","); showList = false }.padding(vertical = 8.dp).testTag("atlas3d_item_$id")) {
+                    Column(Modifier.fillMaxWidth().clickable {
+                        selected = id; hiddenText = (hidden - id).joinToString(",")
+                        model.parts.find { it.id == id }?.layer?.let { l -> hiddenLayersText = (hiddenLayers - l).joinToString(",") }
+                        showList = false }.padding(vertical = 8.dp).testTag("atlas3d_item_$id")) {
                         Text(latin, fontStyle = FontStyle.Italic, fontWeight = FontWeight.Medium)
                         Text(model.nameOf(id)?.text(language) ?: "", style = MaterialTheme.typography.bodySmall)
                         model.parts.find { it.id == id }?.let { part -> PartTags(part, language) }
@@ -279,6 +299,28 @@ private fun AnatomyExplorer(model: AnatomyModel, mesh: AnatomyMesh, language: St
                 }
             }
           }
+        })
+
+    if (showLayers) AlertDialog(onDismissRequest = { showLayers = false },
+        confirmButton = { TextButton(onClick = { showLayers = false }) { Text(tr("Tayyor", "Готово", "Done")) } },
+        dismissButton = { TextButton(onClick = { hiddenLayersText = "" }) { Text(tr("Hammasini ko‘rsatish", "Показать все", "Show all")) } },
+        title = { Text(tr("Tizimlar", "Системы", "Systems")) },
+        text = {
+            LazyColumn(Modifier.heightIn(max = 440.dp).testTag("atlas3d_layer_list")) {
+                items(model.layers, key = { it.id }) { layer ->
+                    val on = layer.id !in hiddenLayers
+                    fun toggle() { hiddenLayersText = (if (on) hiddenLayers + layer.id else hiddenLayers - layer.id).joinToString(",")
+                        if (on && model.parts.find { it.id == selected }?.layer == layer.id) selected = "" }
+                    Row(Modifier.fillMaxWidth().clickable { toggle() }.padding(vertical = 2.dp).testTag("atlas3d_layer_${layer.id}"),
+                        verticalAlignment = Alignment.CenterVertically) {
+                        Checkbox(checked = on, onCheckedChange = { toggle() })
+                        Text(layer.name.text(language), style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f))
+                        // "Only": show this system alone.
+                        TextButton(onClick = { hiddenLayersText = model.layers.map { it.id }.filter { it != layer.id }.joinToString(",") }) {
+                            Text(tr("Faqat", "Только", "Only")) }
+                    }
+                }
+            }
         })
 }
 

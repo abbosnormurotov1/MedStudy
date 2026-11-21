@@ -24,7 +24,12 @@ import java.security.MessageDigest
  */
 data class AnatomyPart(val id: String, val latin: String, val name: TopicTitle, val color: Int,
     val schematic: Boolean = false, val pathology: Boolean = false,
-    val material: AnatomyMaterial = AnatomyMaterial.ORGAN, val context: Boolean = false)
+    val material: AnatomyMaterial = AnatomyMaterial.ORGAN, val context: Boolean = false,
+    /** Id of the model layer (body system) this part belongs to; "" when the model has no layers. */
+    val layer: String = "")
+
+/** A body system inside a combined model that can be shown or hidden as a whole. */
+data class AnatomyLayer(val id: String, val name: TopicTitle)
 
 /** Surface looks for the renderer; unknown names in the catalog fall back to [ORGAN]. */
 enum class AnatomyMaterial(val key: String) {
@@ -36,7 +41,9 @@ enum class AnatomyMaterial(val key: String) {
 data class AnatomyPin(val id: String, val latin: String, val name: TopicTitle, val x: Float, val y: Float, val z: Float)
 data class AnatomyModel(val id: String, val subjectUz: String, val topicUz: String, val title: TopicTitle,
     val file: String, val bytes: Long, val sha256: String, val credit: String,
-    val parts: List<AnatomyPart>, val pins: List<AnatomyPin>) {
+    val parts: List<AnatomyPart>, val pins: List<AnatomyPin>,
+    /** Section of the 3D list (see [anatomyGroups]); "" lists the model under its subject. */
+    val group: String = "", val layers: List<AnatomyLayer> = emptyList()) {
     /** Everything a student can pick: parts first, then pins, in one id space. */
     val targets: List<Pair<String, String>> get() = parts.map { it.id to it.latin } + pins.map { it.id to it.latin }
     fun latinOf(id: String) = parts.find { it.id == id }?.latin ?: pins.find { it.id == id }?.latin
@@ -44,7 +51,18 @@ data class AnatomyModel(val id: String, val subjectUz: String, val topicUz: Stri
     val hasPathology: Boolean get() = parts.any { it.pathology }
     val pathologyIds: Set<String> get() = parts.filter { it.pathology }.map { it.id }.toSet()
     val contextIds: Set<String> get() = parts.filter { it.context }.map { it.id }.toSet()
+    fun layerIds(layer: String): Set<String> = parts.filter { it.layer == layer }.map { it.id }.toSet()
 }
+
+/** Sections of the 3D list, in display order: the whole body first, then the body systems. */
+val anatomyGroups: List<Pair<String, TopicTitle>> = listOf(
+    "body" to TopicTitle("Butun tana", "Всё тело", "Whole body"),
+    "locomotor" to TopicTitle("Tayanch-harakat tizimi", "Опорно-двигательный аппарат", "Musculoskeletal system"),
+    "circulatory" to TopicTitle("Qon aylanish va limfa tizimi", "Кровеносная и лимфатическая системы", "Circulatory and lymphatic systems"),
+    "nervous" to TopicTitle("Asab tizimi va sezgi a’zolari", "Нервная система и органы чувств", "Nervous system and sense organs"),
+    "viscera" to TopicTitle("Ichki a’zolar", "Внутренние органы", "Internal organs"),
+    "spine" to TopicTitle("Umurtqa pog‘onasi", "Позвоночный столб", "Vertebral column"),
+)
 
 private val modelIdPattern = Regex("[a-z0-9][a-z0-9-]{0,63}")
 private val partIdPattern = Regex("[a-z0-9][a-z0-9_-]{0,63}")
@@ -78,7 +96,7 @@ fun parseAnatomyCatalog(text: String): List<AnatomyModel> {
             require(Regex("#[0-9A-Fa-f]{6}").matches(color)) { "Bad colour in $id" }
             AnatomyPart(o.getString("id"), o.getString("latin").trim(), title(o, "name"), (0xFF000000 or color.substring(1).toLong(16)).toInt(),
                 o.optBoolean("schematic", false), o.optBoolean("pathology", false),
-                AnatomyMaterial.of(o.optString("material", "")), o.optBoolean("context", false))
+                AnatomyMaterial.of(o.optString("material", "")), o.optBoolean("context", false), o.optString("layer", ""))
         }
         require(parts.isNotEmpty()) { "Model $id has no parts" }
         val pinsJson = m.optJSONArray("pins")
@@ -90,8 +108,14 @@ fun parseAnatomyCatalog(text: String): List<AnatomyModel> {
         val ids = parts.map { it.id } + pins.map { it.id }
         require(ids.all { partIdPattern.matches(it) } && ids.toSet().size == ids.size) { "Bad or duplicate part id in $id" }
         require((parts.map { it.latin } + pins.map { it.latin }).all { it.isNotEmpty() }) { "Latin name missing in $id" }
+        val layersJson = m.optJSONArray("layers")
+        val layers = (0 until (layersJson?.length() ?: 0)).map { l ->
+            val o = layersJson!!.getJSONObject(l); AnatomyLayer(o.getString("id"), title(o, "name"))
+        }
+        require(parts.all { it.layer.isEmpty() || layers.any { l -> l.id == it.layer } }) { "Unknown layer in $id" }
         AnatomyModel(id, m.getString("subject"), m.optString("topic", ""), title(m, "title"), file, bytes, sha,
-            m.getString("credit").trim().also { require(it.isNotEmpty()) { "Credit missing in $id" } }, parts, pins)
+            m.getString("credit").trim().also { require(it.isNotEmpty()) { "Credit missing in $id" } }, parts, pins,
+            m.optString("group", ""), layers)
     }
     require(parsed.map { it.id }.toSet().size == parsed.size) { "Duplicate model id" }
     return parsed
@@ -248,9 +272,12 @@ const val FIND_ROUND = 10
  * A "find it" round: up to [FIND_ROUND] targets in a seeded order. Paired pins (left and right transverse
  * process) share a Latin name, so a round asks for each name once and either side counts as correct.
  */
-/** A "Find it" round; pathology parts take part only while the Pathology view is on; context parts never. */
-fun findRound(model: AnatomyModel, seed: Long, withPathology: Boolean = false): List<String> =
-    model.targets.filter { (withPathology || it.first !in model.pathologyIds) && it.first !in model.contextIds }.distinctBy { it.second }.map { it.first }
+/**
+ * A "Find it" round; pathology parts take part only while the Pathology view is on; context parts never;
+ * [exclude] removes parts the student has hidden (layers that are switched off).
+ */
+fun findRound(model: AnatomyModel, seed: Long, withPathology: Boolean = false, exclude: Set<String> = emptySet()): List<String> =
+    model.targets.filter { (withPathology || it.first !in model.pathologyIds) && it.first !in model.contextIds && it.first !in exclude }.distinctBy { it.second }.map { it.first }
         .shuffled(kotlin.random.Random(seed)).take(FIND_ROUND)
 
 fun findCorrect(model: AnatomyModel, target: String, picked: String?): Boolean =
