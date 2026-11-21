@@ -108,10 +108,69 @@ class Anatomy3DTest {
         assertEquals(2, mesh.parts.size)
         val v = mesh.parts[1].chunks.single().vertices
         assertEquals(1f, v[0], 1e-4f); assertEquals(1f, v[3 * 0 + 5], 1e-2f)   // origin x and the normal's z
-        assertEquals(2f, v[6], 1e-3f)                                             // 1 + 65535 * (1 / 65535)
+        assertEquals(2f, v[MESH_STRIDE], 1e-3f)                                   // 1 + 65535 * (1 / 65535)
+        assertEquals(1f, v[6], 0f)                                                // MSZ1 has no occlusion: fully open
         assertTrue(mesh.radius > 0f)
         assertThrows(Exception::class.java) { parseAnatomyMesh(meshBytes(), 3) }
         assertThrows(Exception::class.java) { parseAnatomyMesh(byteArrayOf(1, 2, 3, 4, 5), 2) }
+    }
+
+    /** MSZ2: planar delta-coded positions, planar normals, occlusion bytes, delta-coded indices. */
+    private fun msz2Bytes(): ByteArray {
+        val body = ByteBuffer.allocate(256).order(ByteOrder.LITTLE_ENDIAN)
+        body.putInt(1); body.putInt(1); body.putInt(4); body.putInt(2)
+        floatArrayOf(10f, 0f, 0f, 1f, 1f, 1f).forEach { body.putFloat(it) }
+        // x = 0, 5, 3, 65535 (the last delta wraps), y = 0, 0, 1, 1, z = 7 each
+        shortArrayOf(0, 5, -2, -4).forEach { body.putShort(it) }
+        shortArrayOf(0, 0, 1, 0).forEach { body.putShort(it) }
+        shortArrayOf(7, 0, 0, 0).forEach { body.putShort(it) }
+        byteArrayOf(0, 0, 0, 0, 127, 127, 127, 127, 0, 0, 0, 0).forEach { body.put(it) }   // nx, ny, nz planes
+        byteArrayOf(-1, 0, -128, 64).forEach { body.put(it) }                                  // occlusion 255, 0, 128, 64
+        shortArrayOf(0, 1, 1, 1, -1, -1).forEach { body.putShort(it) }                         // triangles 0 1 2, 3 2 1
+        val out = ByteArrayOutputStream().apply { write("MSZ2".toByteArray()) }
+        DeflaterOutputStream(out).use { it.write(body.array(), 0, body.position()) }
+        return out.toByteArray()
+    }
+
+    @Test fun msz2DecodesDeltasNormalsAndOcclusion() {
+        val chunk = parseAnatomyMesh(msz2Bytes(), 1).parts.single().chunks.single()
+        val v = chunk.vertices
+        assertEquals(4 * MESH_STRIDE, v.size)
+        assertEquals(listOf(10f, 15f, 13f, 10f + 65535f), (0 until 4).map { v[it * MESH_STRIDE] })
+        assertEquals(listOf(0f, 0f, 1f, 1f), (0 until 4).map { v[it * MESH_STRIDE + 1] })
+        assertEquals(7f, v[3 * MESH_STRIDE + 2], 0f)
+        assertEquals(1f, v[MESH_STRIDE + 4], 1e-6f)                        // normal y
+        assertEquals(listOf(1f, 0f, 128 / 255f, 64 / 255f), (0 until 4).map { v[it * MESH_STRIDE + 6] })
+        assertEquals(listOf<Short>(0, 1, 2, 3, 2, 1), chunk.indices.toList())
+        assertThrows(Exception::class.java) { parseAnatomyMesh(msz2Bytes(), 2) }
+    }
+
+    /** catalog2 (read by 1.18+) keeps every MSZ1 model and adds the Z-Anatomy whole-system models. */
+    @Test fun catalog2ListsAllBodySystems() {
+        val models = parseAnatomyCatalog(java.io.File("../hosting/atlas3d/catalog2.json").readText())
+        val old = parseAnatomyCatalog(hosted).map { it.id }
+        assertTrue(models.map { it.id }.containsAll(old))
+        val systems = listOf("skeleton", "joints-ligaments", "muscles-head-neck", "muscles-trunk", "muscles-upper-limb", "muscles-lower-limb", "heart-anatomy",
+            "arteries", "veins", "lymphoid-system", "brain-spinal-cord", "peripheral-nerves", "eye-ear", "respiratory-system", "digestive-anatomy",
+            "urogenital-male", "endocrine-glands")
+        assertTrue(models.map { it.id }.containsAll(systems))
+        systems.forEach { id ->
+            val m = models.single { it.id == id }
+            assertEquals("Anatomiya", m.subjectUz)
+            assertTrue(id, m.file.startsWith("atlas3d/sys/") && m.credit.contains("Z-Anatomy") && m.credit.contains("CC BY-SA 4.0"))
+            assertTrue(id, m.bytes in 1..40_000_000)
+            assertTrue(id, m.parts.size >= 8)
+            // Context parts (the pale skeleton) never come up in "Find it".
+            repeat(5) { seed -> assertTrue(findRound(m, seed.toLong()).none { it in m.contextIds }) }
+        }
+        // The skeleton keeps its id, so its best score carries over; now from Z-Anatomy with every bone named.
+        val skeleton = models.single { it.id == "skeleton" }
+        assertTrue(skeleton.parts.size > 60 && skeleton.parts.all { it.material == AnatomyMaterial.BONE || it.material == AnatomyMaterial.CARTILAGE || it.material == AnatomyMaterial.TOOTH })
+        assertEquals("Atlas (vertebra cervicalis I)", skeleton.parts.single { it.id == "atlas" }.latin)
+        val arteries = models.single { it.id == "arteries" }
+        assertTrue(arteries.contextIds.isNotEmpty() && arteries.parts.filter { !it.context }.all { it.material == AnatomyMaterial.ARTERY })
+        // catalog.json (read by older versions) still lists only MSZ1 files.
+        assertTrue(parseAnatomyCatalog(hosted).none { it.file.startsWith("atlas3d/sys/") })
     }
 
     @Test fun findRoundAsksEachNameOnceAndAcceptsEitherSideOfAPair() {
