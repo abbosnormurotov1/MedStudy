@@ -1772,6 +1772,796 @@
         }
       ],
       "pins": []
+    },
+    {
+      "id": "abdominal-wall-hernias",
+      "subject": "Operativ jarrohlik va topografik anatomiya",
+      "topic": "",
+      "title": {
+        "uz": "Qorin devori, chov va son kanallari, churralar — 3D",
+        "ru": "Брюшная стенка, паховый и бедренный каналы, грыжи — 3D",
+        "en": "Abdominal wall, inguinal and femoral canals, hernias — 3D"
+      },
+      "file": "atlas3d/abdominal-wall-hernias.msm",
+      "bytes": 2983472,
+      "sha256": "60334e2af1ff758ebdcdcf8bdc6f569bea24538877b015e2290f75708cfe77cf",
+      "credit": "Z-Anatomy — the libre 3D atlas of anatomy, CC BY-SA 4.0 (z-anatomy.com), based on BodyParts3D © DBCLS; schematic and pathology parts: MedStudy, CC BY-SA 4.0",
+      "parts": [
+        {
+          "id": "pelvis",
+          "latin": "Ossa pelvis (os coxae, os sacrum)",
+          "name": {
+            "uz": "Chanoq suyaklari",
+            "ru": "Кости таза",
+            "en": "Pelvic bones"
+          },
+          "color": "#E9DFC9"
+        },
+        {
+          "id": "vertebrae",
+          "latin": "Vertebrae lumbales",
+          "name": {
+            "uz": "Bel umurtqalari",
+            "ru": "Поясничные позвонки",
+            "en": "Lumbar vertebrae"
+          },
+          "color": "#E3CF72"
+        },
+        {
+          "id": "rectus",
+          "latin": "Musculus rectus abdominis",
+          "name": {
+            "uz": "Qorinning to‘g‘ri muskuli",
+            "ru": "Прямая мышца живота",
+            "en": "Rectus abdominis"
+          },
+          "color": "#C0504D"
+        },
+        {
+          "id": "pyramidalis",
+          "latin": "Musculus pyramidalis",
+          "name": {
+            "uz": "Piramidasimon muskul",
+            "ru": "Пирамидальная мышца",
+            "en": "Pyramidalis"
+          },
+          "color": "#CF6E5E"
+        },
+        {
+          "id": "obl_ext",
+          "latin": "Musculus obliquus externus abdominis",
+          "name": {
+            "uz": "Qorinning tashqi qiyshiq muskuli",
+            "ru": "Наружная косая мышца живота",
+            "en": "External oblique"
+          },
+          "color": "#B85C4A"
+        },
+        {
+          "id": "obl_int",
+          "latin": "Musculus obliquus internus abdominis",
+          "name": {
+            "uz": "Qorinning ichki qiyshiq muskuli",
+            "ru": "Внутренняя косая мышца живота",
+            "en": "Internal oblique"
+          },
+          "color": "#A65449"
+        },
+        {
+          "id": "transversus",
+          "latin": "Musculus transversus abdominis",
+          "name": {
+            "uz": "Qorinning ko‘ndalang muskuli",
+            "ru": "Поперечная мышца живота",
+            "en": "Transversus abdominis"
+          },
+          "color": "#97564C"
+        },
+        {
+          "id": "linea_alba",
+          "latin": "Linea alba",
+          "name": {
+            "uz": "Oq chiziq",
+            "ru": "Белая линия живота",
+            "en": "Linea alba"
+          },
+          "color": "#F1EBDD"
+        },
+        {
+          "id": "fascia_tr",
+          "latin": "Fascia transversalis",
+          "name": {
+            "uz": "Ko‘ndalang fassiya",
+            "ru": "Поперечная фасция",
+            "en": "Transversalis fascia"
+          },
+          "color": "#D9C8A9"
+        },
+        {
+          "id": "lig_ing",
+          "latin": "Ligamentum inguinale (Pouparti)",
+          "name": {
+            "uz": "Chov boylami",
+            "ru": "Паховая связка",
+            "en": "Inguinal ligament"
+          },
+          "color": "#F2E3B3"
+        },
+        {
+          "id": "vesica",
+          "latin": "Vesica urinaria",
+          "name": {
+            "uz": "Siydik pufagi",
+            "ru": "Мочевой пузырь",
+            "en": "Urinary bladder"
+          },
+          "color": "#E6B85C"
+        },
+        {
+          "id": "testis",
+          "latin": "Testis et epididymis",
+          "name": {
+            "uz": "Moyak va uning ortig‘i",
+            "ru": "Яичко и придаток",
+            "en": "Testis and epididymis"
+          },
+          "color": "#E8C4B8"
+        },
+        {
+          "id": "d_deferens",
+          "latin": "Ductus deferens (funiculus spermaticus)",
+          "name": {
+            "uz": "Urug‘ yo‘li (urug‘ tizimchasi ichida)",
+            "ru": "Семявыносящий проток (в семенном канатике)",
+            "en": "Ductus deferens (in the spermatic cord)"
+          },
+          "color": "#F0E0A0"
+        },
+        {
+          "id": "a_femoralis",
+          "latin": "Arteria iliaca externa et a. femoralis",
+          "name": {
+            "uz": "Tashqi yonbosh va son arteriyasi",
+            "ru": "Наружная подвздошная и бедренная артерии",
+            "en": "External iliac and femoral arteries"
+          },
+          "color": "#E0392B"
+        },
+        {
+          "id": "v_femoralis",
+          "latin": "Vena iliaca externa et v. femoralis",
+          "name": {
+            "uz": "Tashqi yonbosh va son venasi",
+            "ru": "Наружная подвздошная и бедренная вены",
+            "en": "External iliac and femoral veins"
+          },
+          "color": "#4A6FC2"
+        },
+        {
+          "id": "v_saphena",
+          "latin": "Vena saphena magna (pars proximalis)",
+          "name": {
+            "uz": "Katta teri osti venasi (yuqori qismi)",
+            "ru": "Большая подкожная вена (верхняя часть)",
+            "en": "Great saphenous vein (upper part)"
+          },
+          "color": "#5B7FD0"
+        },
+        {
+          "id": "n_femoralis",
+          "latin": "Nervus femoralis",
+          "name": {
+            "uz": "Son nervi",
+            "ru": "Бедренный нерв",
+            "en": "Femoral nerve"
+          },
+          "color": "#F4D03F"
+        },
+        {
+          "id": "a_epig_inf",
+          "latin": "Arteria et vena epigastrica inferior",
+          "name": {
+            "uz": "Pastki qorin usti arteriyasi va venasi",
+            "ru": "Нижние надчревные артерия и вена",
+            "en": "Inferior epigastric artery and vein"
+          },
+          "color": "#FF5A3C"
+        },
+        {
+          "id": "a_obturatoria",
+          "latin": "Arteria obturatoria",
+          "name": {
+            "uz": "Yopqich arteriya (odatiy)",
+            "ru": "Запирательная артерия (типичная)",
+            "en": "Obturator artery (typical)"
+          },
+          "color": "#E0392B"
+        },
+        {
+          "id": "n_ilioing",
+          "latin": "Nervus ilioinguinalis",
+          "name": {
+            "uz": "Yonbosh-chov nervi",
+            "ru": "Подвздошно-паховый нерв",
+            "en": "Ilio-inguinal nerve"
+          },
+          "color": "#F7DC6F"
+        },
+        {
+          "id": "n_iliohyp",
+          "latin": "Nervus iliohypogastricus",
+          "name": {
+            "uz": "Yonbosh-qorin osti nervi",
+            "ru": "Подвздошно-подчревный нерв",
+            "en": "Iliohypogastric nerve"
+          },
+          "color": "#F4D03F"
+        },
+        {
+          "id": "n_genit",
+          "latin": "Ramus genitalis n. genitofemoralis",
+          "name": {
+            "uz": "Son-tanosil nervining tanosil shoxi",
+            "ru": "Половая ветвь бедренно-полового нерва",
+            "en": "Genital branch of genitofemoral nerve"
+          },
+          "color": "#F9E79F"
+        },
+        {
+          "id": "canalis_ing",
+          "latin": "Canalis inguinalis",
+          "name": {
+            "uz": "Chov kanali",
+            "ru": "Паховый канал",
+            "en": "Inguinal canal"
+          },
+          "color": "#5BC0BE",
+          "schematic": true
+        },
+        {
+          "id": "anulus_prof",
+          "latin": "Anulus inguinalis profundus",
+          "name": {
+            "uz": "Chov kanalining chuqur (ichki) halqasi",
+            "ru": "Глубокое паховое кольцо",
+            "en": "Deep inguinal ring"
+          },
+          "color": "#FF9F0A",
+          "schematic": true
+        },
+        {
+          "id": "anulus_superf",
+          "latin": "Anulus inguinalis superficialis",
+          "name": {
+            "uz": "Chov kanalining yuza (tashqi) halqasi",
+            "ru": "Поверхностное паховое кольцо",
+            "en": "Superficial inguinal ring"
+          },
+          "color": "#FFB347",
+          "schematic": true
+        },
+        {
+          "id": "canalis_fem",
+          "latin": "Canalis femoralis",
+          "name": {
+            "uz": "Son kanali",
+            "ru": "Бедренный канал",
+            "en": "Femoral canal"
+          },
+          "color": "#7FD3C4",
+          "schematic": true
+        },
+        {
+          "id": "anulus_fem",
+          "latin": "Anulus femoralis",
+          "name": {
+            "uz": "Son kanalining ichki halqasi",
+            "ru": "Бедренное кольцо",
+            "en": "Femoral ring"
+          },
+          "color": "#FFB347",
+          "schematic": true
+        },
+        {
+          "id": "hiatus_saph",
+          "latin": "Hiatus saphenus (anulus femoralis externus)",
+          "name": {
+            "uz": "Son kanalining tashqi halqasi (teri osti teshigi)",
+            "ru": "Подкожная щель (наружное кольцо)",
+            "en": "Saphenous opening (outer ring)"
+          },
+          "color": "#FFD08A",
+          "schematic": true
+        },
+        {
+          "id": "lig_lacunare",
+          "latin": "Ligamentum lacunare (Gimbernati)",
+          "name": {
+            "uz": "Lakunar (Jimbernat) boylami",
+            "ru": "Лакунарная (жимбернатова) связка",
+            "en": "Lacunar (Gimbernat's) ligament"
+          },
+          "color": "#E7D39A",
+          "schematic": true
+        },
+        {
+          "id": "anulus_umb",
+          "latin": "Anulus umbilicalis",
+          "name": {
+            "uz": "Kindik halqasi",
+            "ru": "Пупочное кольцо",
+            "en": "Umbilical ring"
+          },
+          "color": "#FFB347",
+          "schematic": true
+        },
+        {
+          "id": "hernia_obl",
+          "latin": "Hernia inguinalis obliqua (indirecta)",
+          "name": {
+            "uz": "Qiyshiq chov churrasi (o‘ngda)",
+            "ru": "Косая паховая грыжа (справа)",
+            "en": "Indirect inguinal hernia (right)"
+          },
+          "color": "#FF3B5C",
+          "schematic": true,
+          "pathology": true
+        },
+        {
+          "id": "hernia_dir",
+          "latin": "Hernia inguinalis directa",
+          "name": {
+            "uz": "To‘g‘ri chov churrasi (chapda)",
+            "ru": "Прямая паховая грыжа (слева)",
+            "en": "Direct inguinal hernia (left)"
+          },
+          "color": "#FF5C7A",
+          "schematic": true,
+          "pathology": true
+        },
+        {
+          "id": "hernia_fem",
+          "latin": "Hernia femoralis",
+          "name": {
+            "uz": "Son churrasi (o‘ngda)",
+            "ru": "Бедренная грыжа (справа)",
+            "en": "Femoral hernia (right)"
+          },
+          "color": "#FF6F61",
+          "schematic": true,
+          "pathology": true
+        },
+        {
+          "id": "hernia_umb",
+          "latin": "Hernia umbilicalis",
+          "name": {
+            "uz": "Kindik churrasi",
+            "ru": "Пупочная грыжа",
+            "en": "Umbilical hernia"
+          },
+          "color": "#FF3B5C",
+          "schematic": true,
+          "pathology": true
+        },
+        {
+          "id": "hernia_epig",
+          "latin": "Hernia lineae albae (epigastrica)",
+          "name": {
+            "uz": "Oq chiziq (epigastral) churrasi",
+            "ru": "Грыжа белой линии (эпигастральная)",
+            "en": "Epigastric hernia of the linea alba"
+          },
+          "color": "#FF7A8A",
+          "schematic": true,
+          "pathology": true
+        },
+        {
+          "id": "corona_mortis",
+          "latin": "Corona mortis (a. obturatoria ex a. epigastrica inferiore)",
+          "name": {
+            "uz": "O‘lim toji — yopqich arteriyaning pastki qorin usti arteriyasidan chiqishi (variant)",
+            "ru": "«Корона смерти» — запирательная артерия из нижней надчревной (вариант)",
+            "en": "Corona mortis — obturator artery from the inferior epigastric (variant)"
+          },
+          "color": "#B03A8C",
+          "schematic": true,
+          "pathology": true
+        }
+      ],
+      "pins": []
+    },
+    {
+      "id": "peritoneum-bursae",
+      "subject": "Operativ jarrohlik va topografik anatomiya",
+      "topic": "",
+      "title": {
+        "uz": "Qorin parda, charvilar va xaltalar — 3D",
+        "ru": "Брюшина, сальники и сумки — 3D",
+        "en": "Peritoneum, omenta and bursae — 3D"
+      },
+      "file": "atlas3d/peritoneum-bursae.msm",
+      "bytes": 2968896,
+      "sha256": "e30db4521575e5b0898dcba806cb0ce69f5c939338a2335431d840544da733af",
+      "credit": "Z-Anatomy — the libre 3D atlas of anatomy, CC BY-SA 4.0 (z-anatomy.com), based on BodyParts3D © DBCLS; schematic and pathology parts: MedStudy, CC BY-SA 4.0",
+      "parts": [
+        {
+          "id": "liver",
+          "latin": "Hepar",
+          "name": {
+            "uz": "Jigar",
+            "ru": "Печень",
+            "en": "Liver"
+          },
+          "color": "#9E4635"
+        },
+        {
+          "id": "vesica_fellea",
+          "latin": "Vesica biliaris",
+          "name": {
+            "uz": "O‘t pufagi",
+            "ru": "Жёлчный пузырь",
+            "en": "Gallbladder"
+          },
+          "color": "#5FA84E"
+        },
+        {
+          "id": "oesophagus",
+          "latin": "Oesophagus (pars abdominalis)",
+          "name": {
+            "uz": "Qizilo‘ngach (qorin qismi)",
+            "ru": "Пищевод (брюшная часть)",
+            "en": "Oesophagus (abdominal part)"
+          },
+          "color": "#D98880"
+        },
+        {
+          "id": "gaster",
+          "latin": "Gaster",
+          "name": {
+            "uz": "Me’da",
+            "ru": "Желудок",
+            "en": "Stomach"
+          },
+          "color": "#E9967A"
+        },
+        {
+          "id": "duodenum",
+          "latin": "Duodenum",
+          "name": {
+            "uz": "O‘n ikki barmoqli ichak",
+            "ru": "Двенадцатиперстная кишка",
+            "en": "Duodenum"
+          },
+          "color": "#EDB27C"
+        },
+        {
+          "id": "intestinum_tenue",
+          "latin": "Jejunum et ileum",
+          "name": {
+            "uz": "Och va yonbosh ichak",
+            "ru": "Тощая и подвздошная кишка",
+            "en": "Jejunum and ileum"
+          },
+          "color": "#F2B8A6"
+        },
+        {
+          "id": "colon_asc",
+          "latin": "Colon ascendens (cum caeco)",
+          "name": {
+            "uz": "Ko‘tariluvchi chambar ichak (ko‘r ichak bilan)",
+            "ru": "Восходящая ободочная (со слепой) кишка",
+            "en": "Ascending colon (with caecum)"
+          },
+          "color": "#D6AE74"
+        },
+        {
+          "id": "colon_trans",
+          "latin": "Colon transversum",
+          "name": {
+            "uz": "Ko‘ndalang chambar ichak",
+            "ru": "Поперечная ободочная кишка",
+            "en": "Transverse colon"
+          },
+          "color": "#DDB983"
+        },
+        {
+          "id": "colon_desc",
+          "latin": "Colon descendens",
+          "name": {
+            "uz": "Pastga tushuvchi chambar ichak",
+            "ru": "Нисходящая ободочная кишка",
+            "en": "Descending colon"
+          },
+          "color": "#D3A86C"
+        },
+        {
+          "id": "colon_sigm",
+          "latin": "Colon sigmoideum",
+          "name": {
+            "uz": "Sigmasimon ichak",
+            "ru": "Сигмовидная кишка",
+            "en": "Sigmoid colon"
+          },
+          "color": "#C99B62"
+        },
+        {
+          "id": "appendix",
+          "latin": "Appendix vermiformis",
+          "name": {
+            "uz": "Chuvalchangsimon o‘simta",
+            "ru": "Червеобразный отросток",
+            "en": "Vermiform appendix"
+          },
+          "color": "#B5813F"
+        },
+        {
+          "id": "mesoappendix",
+          "latin": "Mesoappendix",
+          "name": {
+            "uz": "O‘simta tutqichi",
+            "ru": "Брыжейка червеобразного отростка",
+            "en": "Mesoappendix"
+          },
+          "color": "#F3E2C7"
+        },
+        {
+          "id": "pancreas",
+          "latin": "Pancreas",
+          "name": {
+            "uz": "Oshqozon osti bezi",
+            "ru": "Поджелудочная железа",
+            "en": "Pancreas"
+          },
+          "color": "#F2C76E"
+        },
+        {
+          "id": "lien",
+          "latin": "Lien (splen)",
+          "name": {
+            "uz": "Taloq",
+            "ru": "Селезёнка",
+            "en": "Spleen"
+          },
+          "color": "#8E3B5C"
+        },
+        {
+          "id": "ren",
+          "latin": "Renes",
+          "name": {
+            "uz": "Buyraklar",
+            "ru": "Почки",
+            "en": "Kidneys"
+          },
+          "color": "#A0522D"
+        },
+        {
+          "id": "omentum_maj",
+          "latin": "Omentum majus",
+          "name": {
+            "uz": "Katta charvi",
+            "ru": "Большой сальник",
+            "en": "Greater omentum"
+          },
+          "color": "#F7E7B4"
+        },
+        {
+          "id": "omentum_min",
+          "latin": "Omentum minus (lig. hepatogastricum et hepatoduodenale)",
+          "name": {
+            "uz": "Kichik charvi (jigar-me’da va jigar-o‘n ikki barmoq boylamlari)",
+            "ru": "Малый сальник (печёночно-желудочная и печёночно-двенадцатиперстная связки)",
+            "en": "Lesser omentum (hepatogastric and hepatoduodenal ligaments)"
+          },
+          "color": "#F3D9A4"
+        },
+        {
+          "id": "mesocolon",
+          "latin": "Mesocolon transversum",
+          "name": {
+            "uz": "Ko‘ndalang chambar ichak tutqichi",
+            "ru": "Брыжейка поперечной ободочной кишки",
+            "en": "Transverse mesocolon"
+          },
+          "color": "#EFD6A8"
+        },
+        {
+          "id": "diaphragma",
+          "latin": "Diaphragma (pars posterior)",
+          "name": {
+            "uz": "Diafragma (orqa qismi)",
+            "ru": "Диафрагма (задняя часть)",
+            "en": "Diaphragm (posterior part)"
+          },
+          "color": "#D28C7A"
+        },
+        {
+          "id": "vertebrae",
+          "latin": "Vertebrae lumbales",
+          "name": {
+            "uz": "Bel umurtqalari",
+            "ru": "Поясничные позвонки",
+            "en": "Lumbar vertebrae"
+          },
+          "color": "#E3CF72"
+        },
+        {
+          "id": "aorta_vci",
+          "latin": "Aorta abdominalis et vena cava inferior",
+          "name": {
+            "uz": "Qorin aortasi va pastki kovak vena",
+            "ru": "Брюшная аорта и нижняя полая вена",
+            "en": "Abdominal aorta and inferior vena cava"
+          },
+          "color": "#C0392B"
+        },
+        {
+          "id": "v_portae",
+          "latin": "Vena portae hepatis (cum v. splenica et v. mesenterica superiore)",
+          "name": {
+            "uz": "Darvoza venasi (taloq va yuqori tutqich venalari bilan)",
+            "ru": "Воротная вена (с селезёночной и верхней брыжеечной)",
+            "en": "Portal vein (with splenic and superior mesenteric veins)"
+          },
+          "color": "#4A6FC2"
+        },
+        {
+          "id": "tr_coeliacus",
+          "latin": "Truncus coeliacus et rami",
+          "name": {
+            "uz": "Qorin poyasi va shoxlari",
+            "ru": "Чревный ствол и ветви",
+            "en": "Celiac trunk and branches"
+          },
+          "color": "#E0392B"
+        },
+        {
+          "id": "bursa_hep_d",
+          "latin": "Bursa hepatica dextra",
+          "name": {
+            "uz": "Jigarning o‘ng xaltasi",
+            "ru": "Правая печёночная сумка",
+            "en": "Right hepatic bursa"
+          },
+          "color": "#7FB3E6",
+          "schematic": true
+        },
+        {
+          "id": "bursa_hep_s",
+          "latin": "Bursa hepatica sinistra",
+          "name": {
+            "uz": "Jigarning chap xaltasi",
+            "ru": "Левая печёночная сумка",
+            "en": "Left hepatic bursa"
+          },
+          "color": "#9CC7EE",
+          "schematic": true
+        },
+        {
+          "id": "lig_falc",
+          "latin": "Ligamentum falciforme hepatis",
+          "name": {
+            "uz": "Jigarning o‘roqsimon boylami",
+            "ru": "Серповидная связка печени",
+            "en": "Falciform ligament"
+          },
+          "color": "#F5E6C8",
+          "schematic": true
+        },
+        {
+          "id": "bursa_pregastr",
+          "latin": "Bursa pregastrica",
+          "name": {
+            "uz": "Oshqozon oldi xaltasi",
+            "ru": "Преджелудочная сумка",
+            "en": "Pregastric bursa"
+          },
+          "color": "#8FD0C8",
+          "schematic": true
+        },
+        {
+          "id": "bursa_oment",
+          "latin": "Bursa omentalis (cum vestibulo)",
+          "name": {
+            "uz": "Charvi xaltasi (dahlizi bilan)",
+            "ru": "Сальниковая сумка (с преддверием)",
+            "en": "Omental bursa (with vestibule)"
+          },
+          "color": "#6FA8DC",
+          "schematic": true
+        },
+        {
+          "id": "for_epiploicum",
+          "latin": "Foramen omentale (epiploicum, Winslowi)",
+          "name": {
+            "uz": "Charvi (Vinslou) teshigi",
+            "ru": "Сальниковое (винслово) отверстие",
+            "en": "Omental (epiploic) foramen of Winslow"
+          },
+          "color": "#FF9F0A",
+          "schematic": true
+        },
+        {
+          "id": "canalis_lat_d",
+          "latin": "Canalis lateralis dexter (sulcus paracolicus)",
+          "name": {
+            "uz": "O‘ng yon kanal",
+            "ru": "Правый боковой канал",
+            "en": "Right paracolic gutter"
+          },
+          "color": "#9BD3E8",
+          "schematic": true
+        },
+        {
+          "id": "canalis_lat_s",
+          "latin": "Canalis lateralis sinister (sulcus paracolicus)",
+          "name": {
+            "uz": "Chap yon kanal",
+            "ru": "Левый боковой канал",
+            "en": "Left paracolic gutter"
+          },
+          "color": "#9BD3E8",
+          "schematic": true
+        },
+        {
+          "id": "sinus_mes_d",
+          "latin": "Sinus mesentericus dexter",
+          "name": {
+            "uz": "O‘ng tutqich sinusi",
+            "ru": "Правый брыжеечный синус",
+            "en": "Right mesenteric sinus"
+          },
+          "color": "#B4D8F0",
+          "schematic": true
+        },
+        {
+          "id": "sinus_mes_s",
+          "latin": "Sinus mesentericus sinister",
+          "name": {
+            "uz": "Chap tutqich sinusi",
+            "ru": "Левый брыжеечный синус",
+            "en": "Left mesenteric sinus"
+          },
+          "color": "#B4D8F0",
+          "schematic": true
+        },
+        {
+          "id": "abscessus_subphr",
+          "latin": "Abscessus subphrenicus dexter",
+          "name": {
+            "uz": "O‘ng diafragma osti abssessi (jigar o‘ng xaltasida)",
+            "ru": "Правосторонний поддиафрагмальный абсцесс",
+            "en": "Right subphrenic abscess"
+          },
+          "color": "#E3B505",
+          "schematic": true,
+          "pathology": true
+        },
+        {
+          "id": "pseudocysta",
+          "latin": "Pseudocysta pancreatis in bursa omentali",
+          "name": {
+            "uz": "Oshqozon osti bezi soxta kistasi (charvi xaltasida)",
+            "ru": "Псевдокиста поджелудочной железы в сальниковой сумке",
+            "en": "Pancreatic pseudocyst in the omental bursa"
+          },
+          "color": "#C0392B",
+          "schematic": true,
+          "pathology": true
+        },
+        {
+          "id": "abscessus_app",
+          "latin": "Abscessus periappendicularis",
+          "name": {
+            "uz": "Chuvalchangsimon o‘simta atrofi abssessi",
+            "ru": "Периаппендикулярный абсцесс",
+            "en": "Periappendiceal abscess"
+          },
+          "color": "#E3B505",
+          "schematic": true,
+          "pathology": true
+        }
+      ],
+      "pins": []
     }
   ]
 }

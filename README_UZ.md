@@ -1,4 +1,6 @@
-# MedStudy 1.16.0
+# MedStudy 1.17.0
+
+3D: «Qorin devori, chov va son kanallari, churralar» va «Qorin parda, charvilar va xaltalar» (Z-Anatomy asosida, CC BY-SA 4.0). Yangi «Norma | Patologiya» tugmasi: churralar, abssess, soxta kista, «o‘lim toji» faqat Patologiyada; sxematik qismlar «Sxema» belgisi bilan. Batafsil: RELEASE_1_17_0.md.
 
 3D (kontent, ilova o‘zgarmagan): «Ovqat hazm qilish tizimi — 3D» — Operativ jarrohlik va topografik anatomiya fanida. 36 tuzilma: qizilo‘ngachdan to‘g‘ri ichakkacha, jigar Couinaud bo‘yicha I–VIII segmentlarda, o‘t pufagi va yo‘llari, oshqozon osti bezi va Virsung yo‘li, taloq, darvoza venasi tizimi, jigar venalari, qorin poyasi, jigar, taloq, chap me’da, me’da-o‘n ikki barmoq va yuqori tutqich arteriyalari. BodyParts3D 4.0 (CC BY 4.0); kam poligonli a’zolar Loop usulida silliqlangan. R2: atlas3d/digestive-system.msm (4,1 MB).
 
@@ -54,6 +56,6 @@ Bu yordamchining tibbiy-semantik tekshiruvi, mustaqil ekspert sertifikatsiyasi e
 
 Faol katalog: app/src/main/assets/dictionary/catalog-v4.json (lug‘at sxemasi4). Bor tillar aniq ko‘rsatiladi; bo‘sh tarjima qidiruvda qatnashmaydi. Uch tildagi ikki yo‘nalishli qidiruv va EN solishtirish saqlangan. PDF/video, yuklamalar, profil, kutubxona, navigatsiya va sozlamalar o‘zgarmagan.
 
-Build: JDK17, SDK35, Gradle8.9; ./gradlew :app:assembleDebug :app:testDebugUnitTest :app:lintDebug. Paket com.medstudy.app, versionName1.16.0, versionCode54; DBschema3 va avvalgi signer saqlanadi.
+Build: JDK17, SDK35, Gradle8.9; ./gradlew :app:assembleDebug :app:testDebugUnitTest :app:lintDebug. Paket com.medstudy.app, versionName1.17.0, versionCode55; DBschema3 va avvalgi signer saqlanadi.
 
 Source ZIP foydalanuvchi bergan kitob va ilovani yangilash uchun signing kalitini saqlaydi; shaxsiy foydalanish uchun. Versiya ruxsati: docs/VERSION_POLICY.md.

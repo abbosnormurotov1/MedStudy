@@ -3,6 +3,7 @@ package com.medstudy.app
 import android.opengl.GLSurfaceView
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.gestures.awaitEachGesture
 import androidx.compose.foundation.gestures.awaitFirstDown
 import androidx.compose.foundation.gestures.calculatePan
@@ -122,6 +123,7 @@ internal fun Anatomy3DScreen(model: AnatomyModel, language: String, store: Anato
     AnatomyExplorer(model, loaded, language, store, flashStore, modifier, clock, viewport)
 }
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun AnatomyExplorer(model: AnatomyModel, mesh: AnatomyMesh, language: String, store: AnatomyStore, flashStore: FlashStore,
     modifier: Modifier, clock: () -> Long, viewport: AnatomyViewport) {
@@ -134,12 +136,15 @@ private fun AnatomyExplorer(model: AnatomyModel, mesh: AnatomyMesh, language: St
     var selected by rememberSaveable(model.id) { mutableStateOf("") }
     var hiddenText by rememberSaveable(model.id) { mutableStateOf("") }
     var showList by remember { mutableStateOf(false) }
+    // Models with pathology parts open in the Normal view; Pathology adds the abnormal findings in red.
+    var pathology by rememberSaveable(model.id) { mutableStateOf(false) }
+    val pathologyHidden = if (pathology) emptySet() else model.pathologyIds
     // "Find it" round state.
     var seed by rememberSaveable(model.id) { mutableLongStateOf(0L) }
     var step by rememberSaveable(model.id) { mutableIntStateOf(0) }
     var score by rememberSaveable(model.id) { mutableIntStateOf(0) }
     var feedback by remember { mutableStateOf<Pair<String, Boolean>?>(null) }  // picked id, right?
-    val round = remember(model, seed) { findRound(model, seed) }
+    val round = remember(model, seed, pathology) { findRound(model, seed, pathology) }
     val hidden = hiddenText.split(',').filter { it.isNotBlank() }.toSet()
     fun indexOf(id: String) = ids.indexOf(id)
 
@@ -151,7 +156,8 @@ private fun AnatomyExplorer(model: AnatomyModel, mesh: AnatomyMesh, language: St
             if (!right) round.getOrNull(step)?.let { target -> ids.forEachIndexed { i, id -> if (model.latinOf(id) == model.latinOf(target)) put(i, SHOWN) } }
         }
     }
-    val shown = scene.copy(background = background, highlight = highlight, hidden = if (finding) emptySet() else hidden.map { indexOf(it) }.filter { it >= 0 }.toSet())
+    val shown = scene.copy(background = background, highlight = highlight,
+        hidden = ((if (finding) emptySet() else hidden) + pathologyHidden).map { indexOf(it) }.filter { it >= 0 }.toSet())
 
     LaunchedEffect(feedback) {
         val f = feedback ?: return@LaunchedEffect
@@ -188,6 +194,12 @@ private fun AnatomyExplorer(model: AnatomyModel, mesh: AnatomyMesh, language: St
             IconButton(onClick = { scene = AnatomyScene(yaw = 0f, pitch = 0f, xray = scene.xray, showPins = scene.showPins) }, modifier = Modifier.testTag("atlas3d_reset")) {
                 Icon(Icons.Outlined.CenterFocusStrong, tr("Ko‘rinishni tiklash", "Сбросить вид", "Reset view")) }
         }
+        if (model.hasPathology) SingleChoiceSegmentedButtonRow(Modifier.fillMaxWidth().padding(horizontal = 12.dp).padding(bottom = 6.dp).testTag("atlas3d_mode")) {
+            SegmentedButton(selected = !pathology, onClick = { pathology = false; if (selected in model.pathologyIds) selected = ""; seed = clock(); step = 0; score = 0; feedback = null },
+                shape = SegmentedButtonDefaults.itemShape(0, 2), modifier = Modifier.testTag("atlas3d_normal")) { Text(tr("Norma", "Норма", "Normal")) }
+            SegmentedButton(selected = pathology, onClick = { pathology = true; seed = clock(); step = 0; score = 0; feedback = null },
+                shape = SegmentedButtonDefaults.itemShape(1, 2), modifier = Modifier.testTag("atlas3d_pathology")) { Text(tr("Patologiya", "Патология", "Pathology")) }
+        }
         Box(Modifier.weight(1f).fillMaxWidth()) {
             viewport(mesh, model, shown, { scene = scene.copy(yaw = it.yaw, pitch = it.pitch, zoom = it.zoom, panX = it.panX, panY = it.panY) },
                 { onPick(it) }, Modifier.fillMaxSize())
@@ -217,6 +229,7 @@ private fun AnatomyExplorer(model: AnatomyModel, mesh: AnatomyMesh, language: St
                     selected.isNotEmpty() -> {
                         Text(model.latinOf(selected) ?: "", style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.SemiBold, fontStyle = FontStyle.Italic, modifier = Modifier.testTag("atlas3d_latin"))
                         Text(model.nameOf(selected)?.text(language) ?: "", style = MaterialTheme.typography.bodyLarge, modifier = Modifier.testTag("atlas3d_name"))
+                        model.parts.find { it.id == selected }?.let { part -> PartTags(part, language) }
                         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                             if (indexOf(selected) < partCount) {
                                 AssistChip(onClick = { hiddenText = (hidden + selected).joinToString(","); selected = "" }, label = { Text(tr("Yashirish", "Скрыть", "Hide")) },
@@ -248,14 +261,28 @@ private fun AnatomyExplorer(model: AnatomyModel, mesh: AnatomyMesh, language: St
         title = { Text(model.title.text(language)) },
         text = {
             LazyColumn(Modifier.heightIn(max = 420.dp).testTag("atlas3d_parts")) {
-                items(model.targets.distinctBy { it.second }, key = { it.first }) { (id, latin) ->
+                items(model.targets.filter { pathology || it.first !in model.pathologyIds }.distinctBy { it.second }, key = { it.first }) { (id, latin) ->
                     Column(Modifier.fillMaxWidth().clickable { selected = id; hiddenText = (hidden - id).joinToString(","); showList = false }.padding(vertical = 8.dp).testTag("atlas3d_item_$id")) {
                         Text(latin, fontStyle = FontStyle.Italic, fontWeight = FontWeight.Medium)
                         Text(model.nameOf(id)?.text(language) ?: "", style = MaterialTheme.typography.bodySmall)
+                        model.parts.find { it.id == id }?.let { part -> PartTags(part, language) }
                     }
                 }
             }
         })
+}
+
+/** Small labels under a part's name: drawn as a scheme, and/or a pathology finding. */
+@Composable
+private fun PartTags(part: AnatomyPart, language: String) {
+    if (!part.schematic && !part.pathology) return
+    Row(horizontalArrangement = Arrangement.spacedBy(6.dp), modifier = Modifier.padding(top = 2.dp)) {
+        if (part.pathology) Text(localized(language, "Patologiya", "Патология", "Pathology"), style = MaterialTheme.typography.labelSmall,
+            color = Color(0xFFB3261E), modifier = Modifier.background(Color(0x1FB3261E), RoundedCornerShape(50)).padding(horizontal = 8.dp, vertical = 2.dp).testTag("atlas3d_tag_pathology"))
+        if (part.schematic) Text(localized(language, "Sxema", "Схема", "Schematic"), style = MaterialTheme.typography.labelSmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.background(MaterialTheme.colorScheme.surfaceVariant, RoundedCornerShape(50))
+                .padding(horizontal = 8.dp, vertical = 2.dp).testTag("atlas3d_tag_schematic"))
+    }
 }
 
 /** The real OpenGL view, with one-finger rotation, pinch zoom, two-finger pan and tap picking. */

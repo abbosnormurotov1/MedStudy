@@ -52,6 +52,8 @@
 
 1.16.0 — profil 3-paket, 12-band: haftalik kurs reytingi.
 
-Joriy yangilanish: versionName `1.16.0`, versionCode `54`.
+1.17.0 — 3D: qorin devori/kanallar/churralar va qorin parda/xaltalar; Norma | Patologiya rejimi.
+
+Joriy yangilanish: versionName `1.17.0`, versionCode `55`.
 
 Lug‘at belgisi haqiqiy faol atamalar sonidan olinadi: 6900 dan kam — `5000+`; 6900–7000 — `7000`; 7000 dan ko‘p — `7000+`. Foydalanuvchi shartlaridagi 7000–7100 oralig‘i ikki bandga tushadi; 7000 dan ortiq uchun aniq `7000+` bandi ustun olindi. Joriy 8318 atama uchun `7000+` ko‘rsatiladi. Bo‘sh qidiruvda jami son chiqarilmaydi.
